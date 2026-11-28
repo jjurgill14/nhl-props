@@ -31,8 +31,11 @@ PAGE = 100
 SORT = json.dumps([{"property": "gameId", "direction": "ASC"}, {"property": "playerId", "direction": "ASC"}])
 
 
+KIND = "skater"  # "goalie" when pulling goalie game logs
+
+
 def _page(report: str, season: str, lo: str, hi: str, start: int) -> dict:
-    url = (f"{NHL_STATS}/skater/{report}?isAggregate=false&isGame=true&start={start}&limit={PAGE}"
+    url = (f"{NHL_STATS}/{KIND}/{report}?isAggregate=false&isGame=true&start={start}&limit={PAGE}"
            f"&sort={SORT}&cayenneExp=gameTypeId=2 and seasonId={season}"
            f' and gameDate>="{lo}" and gameDate<="{hi} 23:59:59"')
     return get_json(url)
@@ -95,6 +98,29 @@ def bulk(season: str) -> list[dict]:
     return out
 
 
+GOALIE_FIELDS = ["game_id", "date", "team", "opp", "home", "player_id", "player", "started", "toi_s",
+                 "shots_against", "saves", "goals_against", "decision"]
+
+
+def goalies(season: str) -> list[dict]:
+    """One row per goalie appearance, from the stats API's per-game goalie summary."""
+    global KIND
+    KIND = "goalie"
+    try:
+        rows = _report("summary", season)
+    finally:
+        KIND = "skater"
+    out = []
+    for r in rows:
+        dec = "W" if r.get("wins") else "L" if r.get("losses") else "O" if r.get("otLosses") else ""
+        out.append({"game_id": r["gameId"], "date": r.get("gameDate"), "team": r.get("teamAbbrev"),
+                    "opp": r.get("opponentTeamAbbrev"), "home": int(r.get("homeRoad") == "H"),
+                    "player_id": r["playerId"], "player": r.get("goalieFullName"), "started": r.get("gamesStarted"),
+                    "toi_s": round(r.get("timeOnIce") or 0), "shots_against": r.get("shotsAgainst"),
+                    "saves": r.get("saves"), "goals_against": r.get("goalsAgainst"), "decision": dec})
+    return out
+
+
 def _one_game(gid: int) -> list[dict]:
     try:
         rows = [r for r in results.boxscore_rows(results.fetch_boxscore(gid)) if r["pos"] != "G"]
@@ -125,6 +151,15 @@ def per_game(season: str) -> list[dict]:
 
 def main(seasons: list[str]) -> None:
     OUT.mkdir(parents=True, exist_ok=True)
+    if seasons and seasons[0] == "--goalies":
+        for season in seasons[1:]:
+            rows = sorted(goalies(season), key=lambda r: (r["game_id"], r["team"], r["player_id"]))
+            with gzip.open(OUT / f"goalies_{season}.csv.gz", "wt", newline="") as f:
+                w = csv.DictWriter(f, fieldnames=GOALIE_FIELDS)
+                w.writeheader()
+                w.writerows(rows)
+            print(f"{season}: {len(rows)} goalie appearances, {len({r['game_id'] for r in rows})} games")
+        return
     for season in seasons:
         t0 = time.time()
         try:

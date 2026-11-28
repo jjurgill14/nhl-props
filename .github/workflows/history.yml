@@ -7,6 +7,10 @@ on:
         description: "Season ids, space separated (e.g. 20252026 20242025)"
         required: true
         default: "20252026"
+      goalies:
+        description: "Pull goalie game logs instead of skaters"
+        type: boolean
+        default: false
 permissions:
   contents: write
 jobs:
@@ -23,7 +27,7 @@ jobs:
       - name: pull
         env:
           PYTHONPATH: src
-        run: python tools/history_pull.py ${{ github.event.inputs.seasons }}
+        run: python tools/history_pull.py ${{ github.event.inputs.goalies == 'true' && '--goalies' || '' }} ${{ github.event.inputs.seasons }}
       - name: Commit data
         run: |
           git config user.name "nhl-props-bot"
