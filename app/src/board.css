@@ -636,3 +636,13 @@ button:disabled{cursor:default;opacity:.55}
 .mu-res-rk>span.g1{color:#4ade80}.mu-res-rk>span.r1{color:#f87171}
 .pr-rk.g1{color:#4ade80}.pr-rk.r1{color:#f87171}
 .tr-card-h b{min-height:2.5em;display:flex;flex-wrap:wrap;align-items:flex-end;gap:0 4px}
+
+/* props page: show/hide a player without removing them (click the pattern swatch) */
+button.pr-key{background:none;border:1px solid transparent;border-radius:8px;padding:4px 5px 3px;cursor:pointer;font:inherit;color:inherit}
+button.pr-key:hover{border-color:#3d6b74;background:rgba(105,203,209,.08)}
+button.pr-key:focus-visible{outline:2px solid #69cbd1;outline-offset:2px}
+.pr-key i{font-style:normal;font-size:8px;font-weight:800;letter-spacing:.12em;color:#8fb0c0;line-height:1;margin-top:1px}
+.pr-card.off{background:#0f1720;border-style:dashed}
+.pr-card.off:before{display:none}
+.pr-card.off img,.pr-card.off>div:not(.pr-line-pick),.pr-card.off .pr-line-pick{opacity:.38}
+.pr-card.off .pr-key b{color:#8fb0c0}.pr-card.off .pr-key i{color:#4ade80}

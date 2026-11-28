@@ -35,6 +35,8 @@ interface Series {
   player: PlayerLog
   rows: GameLogRow[] // last N, aligned to `games` (null-filled when a player missed one)
   line: number
+  /** position among ALL selected players — fixes the bar pattern, so hiding someone never changes it */
+  slot: number
 }
 
 export interface PropsTarget {
@@ -75,6 +77,14 @@ export function PropsPage({ board, target, onChange, searchFocus }: Props) {
     onChange({ ...target, players: ids })
   }
   const [venue, setVenue] = useState<'all' | 'home' | 'away'>('all')
+  // Hidden players stay selected (card, pattern, line) but drop out of the chart, the log and every number.
+  const [hidden, setHidden] = useState<number[]>([])
+  const toggleHidden = (id: number) =>
+    setHidden((h) => {
+      if (h.includes(id)) return h.filter((x) => x !== id)
+      const left = target.players.filter((x) => x !== id && !h.includes(x))
+      return left.length ? [...h, id] : [] // hiding the last one showing brings everyone back
+    })
 
   useEffect(() => {
     for (const id of target.players) {
@@ -102,7 +112,11 @@ export function PropsPage({ board, target, onChange, searchFocus }: Props) {
     if (!statDef.lines.includes(line)) setAllLines(statDef.lines[0])
   }, [stat, statDef, line])
 
-  const players = target.players.map((id) => logs[id]).filter((p): p is PlayerLog => !!p && p !== 'error')
+  const allPlayers = target.players.map((id) => logs[id]).filter((p): p is PlayerLog => !!p && p !== 'error')
+  const visible = allPlayers.filter((p) => !hidden.includes(p.id))
+  const players = visible.length ? visible : allPlayers
+  const isHidden = (id: number) => visible.length > 0 && hidden.includes(id)
+  const multi = allPlayers.length > 1
   const loading = target.players.some((id) => !logs[id])
   const failed = target.players.filter((id) => logs[id] === 'error')
 
@@ -121,6 +135,7 @@ export function PropsPage({ board, target, onChange, searchFocus }: Props) {
   const series: Series[] = players.map((p) => ({
     player: p,
     line: lineFor(p.id),
+    slot: allPlayers.indexOf(p),
     rows: games.map((g) => p.log.find((r) => r.game_id === g.game_id)!),
   }))
 
@@ -166,6 +181,7 @@ export function PropsPage({ board, target, onChange, searchFocus }: Props) {
   const pct = ([k, m]: readonly [number, number]) => (m ? `${Math.round((100 * k) / m)}%` : '–')
   const MAXP = 3
   const canAdd = target.players.length < MAXP
+  const solo = series[0]?.line ?? line // the one showing player's own line
 
   return (
     <>
@@ -178,22 +194,23 @@ export function PropsPage({ board, target, onChange, searchFocus }: Props) {
           </h1>
           <p>{pair ? `Shared games only — ${players.length === 3 ? 'all three' : 'both'} dressed. Hit = each clears the line in the same game.` : 'Player props trends, form, and key numbers to inform your bets.'}</p>
         </div>
-        <div className={`pr-cards${pair ? ' stack' : ''}`}>
+        <div className={`pr-cards${multi ? ' stack' : ''}`}>
           <div className="pr-search-slot">
             <PlayerSearch
               placeholder={canAdd ? `Add a player… (${target.players.length}/${MAXP} — a pair or a full line)` : 'Replace the last player…'}
               onPick={(id) => { if (target.players.includes(id)) return; onChange({ ...target, players: canAdd ? [...target.players, id] : [...target.players.slice(0, MAXP - 1), id] }) }}
             />
           </div>
-          {players.map((p, pi) => {
+          {allPlayers.map((p, pi) => {
             const t = teamOf(p.team)
+            const off = isHidden(p.id)
             return (
               <div
-                className={`pr-card${pair ? ' compact' : ''}${dragId === p.id ? ' dragging' : ''}`}
+                className={`pr-card${multi ? ' compact' : ''}${dragId === p.id ? ' dragging' : ''}${off ? ' off' : ''}`}
                 key={p.id}
                 style={{ ['--team-accent' as string]: t?.color ?? '#69cbd1' }}
-                draggable={pair}
-                title={pair ? 'Drag to reorder' : undefined}
+                draggable={multi}
+                title={multi ? 'Drag to reorder' : undefined}
                 onDragStart={(e) => {
                   setDragId(p.id)
                   e.dataTransfer.effectAllowed = 'move'
@@ -208,12 +225,13 @@ export function PropsPage({ board, target, onChange, searchFocus }: Props) {
                 }}
                 onDragEnd={() => setDragId(null)}
               >
-                {pair && <span className="pr-grip" aria-hidden="true">⋮⋮</span>}
-                {pair && (
-                  <span className="pr-key" title={`${p.name}'s bars`}>
-                    <Swatch idx={pi} />
+                {multi && <span className="pr-grip" aria-hidden="true">⋮⋮</span>}
+                {multi && (
+                  <button className="pr-key" aria-pressed={!off} aria-label={`${off ? 'Show' : 'Hide'} ${p.name}`} title={off ? `Show ${p.name}` : `Hide ${p.name} (stays selected)`} onClick={() => toggleHidden(p.id)}>
+                    <Swatch idx={pi} off={off} />
                     <b>{code(p)}</b>
-                  </span>
+                    <i>{off ? 'SHOW' : 'HIDE'}</i>
+                  </button>
                 )}
                 <img src={LOGO(p.team)} alt="" />
                 <div>
@@ -223,7 +241,7 @@ export function PropsPage({ board, target, onChange, searchFocus }: Props) {
                     {t ? `${t.city} ${t.name}`.toUpperCase() : p.team}
                   </small>
                 </div>
-                {pair && (
+                {multi && (
                   <div className="pr-line-pick demo-switch" title="This player's line">
                     {statDef.lines.map((l) => (
                       <button key={l} className={lineFor(p.id) === l ? 'selected' : ''} aria-pressed={lineFor(p.id) === l} onClick={() => setLines((m) => ({ ...m, [p.id]: l }))}>
@@ -232,8 +250,8 @@ export function PropsPage({ board, target, onChange, searchFocus }: Props) {
                     ))}
                   </div>
                 )}
-                {pair && (
-                  <button className="pr-remove" title="Remove from view" onClick={() => onChange({ ...target, players: target.players.filter((x) => x !== p.id) })}>
+                {multi && (
+                  <button className="pr-remove" title="Remove from view" onClick={() => { setHidden((h) => h.filter((x) => x !== p.id)); onChange({ ...target, players: target.players.filter((x) => x !== p.id) }) }}>
                     ×
                   </button>
                 )}
@@ -253,8 +271,8 @@ export function PropsPage({ board, target, onChange, searchFocus }: Props) {
           </>
         ) : (
           <>
-            <div className="stat"><div className="stat-label">L10 over {line} hit rate</div><div className="stat-main"><span className="stat-value">{rate(l10[0]).join('/')}</span><span className="stat-suffix">({pct(rate(l10[0]))})</span></div></div>
-            <div className="stat"><div className="stat-label">L5 over {line} hit rate</div><div className="stat-main"><span className="stat-value">{rate(l5[0]).join('/')}</span><span className="stat-suffix">({pct(rate(l5[0]))})</span></div></div>
+            <div className="stat"><div className="stat-label">L10 over {solo} hit rate</div><div className="stat-main"><span className="stat-value">{rate(l10[0], solo).join('/')}</span><span className="stat-suffix">({pct(rate(l10[0], solo))})</span></div></div>
+            <div className="stat"><div className="stat-label">L5 over {solo} hit rate</div><div className="stat-main"><span className="stat-value">{rate(l5[0], solo).join('/')}</span><span className="stat-suffix">({pct(rate(l5[0], solo))})</span></div></div>
             <div className="stat"><div className="stat-label">L10 average {statDef.label.toLowerCase()}</div><div className="stat-main"><span className="stat-value">{avg(l10[0])}</span></div></div>
             <div className="stat"><div className="stat-label">Most recent game</div><div className="stat-main"><span className="stat-value">{l10[0].at(-1)?.[stat] ?? '–'}</span><span className="stat-suffix">{statDef.label.toLowerCase()}</span></div></div>
           </>
@@ -310,7 +328,7 @@ export function PropsPage({ board, target, onChange, searchFocus }: Props) {
             {title} — {statDef.label} per Game (Last {games.length}{venue === 'all' ? '' : venue === 'home' ? ' home' : ' away'})
           </h2>
           <span className="tag pr-tag">
-            {statDef.label.toUpperCase()} — OVER {line}
+            {statDef.label.toUpperCase()} — OVER {pair ? lineLabel : solo}
           </span>
         </header>
         <Chart games={games} series={series} stat={stat} yMax={yMax} board={board} />
@@ -322,11 +340,11 @@ export function PropsPage({ board, target, onChange, searchFocus }: Props) {
             GAME LOG (LAST {games.length}) — {statDef.label.toUpperCase()}
           </h3>
           <span className="pr-legend">
-            <i style={{ background: '#4ade80' }} /> Over {line} (Hit) <i style={{ background: '#f87171' }} /> Under {line} (Miss)
+            <i style={{ background: '#4ade80' }} /> Over {pair ? 'line' : solo} (Hit) <i style={{ background: '#f87171' }} /> Under {pair ? 'line' : solo} (Miss)
             {pair &&
-              players.map((p, i) => (
+              series.map(({ player: p, slot }) => (
                 <span key={p.id}>
-                  {' '}· <Swatch idx={i} small /> <b>{code(p)}</b> {p.name.split(' ').slice(-1)[0]} (line {lineFor(p.id)})
+                  {' '}· <Swatch idx={slot} small /> <b>{code(p)}</b> {p.name.split(' ').slice(-1)[0]} (line {lineFor(p.id)})
                 </span>
               ))}
           </span>
@@ -362,7 +380,7 @@ export function PropsPage({ board, target, onChange, searchFocus }: Props) {
 
 // Bar fills per player slot: solid, diagonal stripes, dots. Hit/miss colour still carries the result,
 // so the swatch is shown in "hit" green — it is the shape that identifies the player.
-export function Swatch({ idx, small = false }: { idx: number; small?: boolean }) {
+export function Swatch({ idx, small = false, off = false }: { idx: number; small?: boolean; off?: boolean }) {
   const s = small ? 14 : 26
   const id = `sw-${idx}-${small ? 's' : 'l'}`
   return (
@@ -377,7 +395,7 @@ export function Swatch({ idx, small = false }: { idx: number; small?: boolean })
           <circle cx="3" cy="3" r="1.7" fill="#4ade80" />
         </pattern>
       </defs>
-      <rect x="1" y="1" width="24" height="24" rx="5" fill={idx === 0 ? '#4ade80' : `url(#${id}-${idx === 1 ? 'stripe' : 'dots'})`} stroke="#4ade80" strokeWidth="1.5" />
+      <rect x="1" y="1" width="24" height="24" rx="5" fill={off ? 'none' : idx === 0 ? '#4ade80' : `url(#${id}-${idx === 1 ? 'stripe' : 'dots'})`} stroke={off ? '#5d7482' : '#4ade80'} strokeWidth="1.5" strokeDasharray={off ? '3 3' : undefined} />
     </svg>
   )
 }
@@ -433,11 +451,11 @@ function Chart({ games, series, stat, yMax, board }: { games: GameLogRow[]; seri
               const h = Math.max(4, ih * (v / yMax))
               const isHit = v > s.line
               const base = isHit ? '#4ade80' : '#f87171'
-              const fill = si === 0 ? base : `url(#${si === 1 ? 'stripe' : 'dots'}-${isHit ? 'hit' : 'miss'})`
+              const fill = s.slot === 0 ? base : `url(#${s.slot === 1 ? 'stripe' : 'dots'}-${isHit ? 'hit' : 'miss'})`
               return (
                 <g key={si}>
                   <title>{s.player.name}: {v}</title>
-                  <rect x={x} y={v === 0 ? T + ih - 4 : y(v)} width={bw - 4} height={v === 0 ? 4 : h} rx="2" fill={fill} stroke={si === 0 ? 'none' : base} strokeWidth={si === 0 ? 0 : 1.5} opacity={v === 0 ? 0.7 : 1} />
+                  <rect x={x} y={v === 0 ? T + ih - 4 : y(v)} width={bw - 4} height={v === 0 ? 4 : h} rx="2" fill={fill} stroke={s.slot === 0 ? 'none' : base} strokeWidth={s.slot === 0 ? 0 : 1.5} opacity={v === 0 ? 0.7 : 1} />
                   <text x={x + (bw - 4) / 2} y={(v === 0 ? T + ih - 4 : y(v)) - 7} fill="#e6edf3" fontSize="14" fontWeight="700" textAnchor="middle">{v}</text>
                   {k > 1 && (
                     <text x={x + (bw - 4) / 2} y={T + ih + 12} fill="#8fb0c0" fontSize={k > 2 ? 9 : 10} fontWeight="800" textAnchor="middle" letterSpacing=".04em">{code(s.player.name)}</text>
