@@ -49232,7 +49232,7 @@
    ]
   }
  },
- "generated_utc": "2026-11-28T21:46:40.396514+00:00",
+ "generated_utc": "2026-11-28T22:01:53.645293+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -53063,7 +53063,7 @@
     "sv": "0.897",
     "gaa": "2.56",
     "lineup_as_of": "2026-11-28T16:28:35.750Z",
-    "lineup_checked": "2026-11-28T20:09:21.517649+00:00",
+    "lineup_checked": "2026-11-28T22:01:43.181429+00:00",
     "lineup_stale": false,
     "ga_rk": 19,
     "gf_rk": 8,
@@ -53177,8 +53177,8 @@
    },
    "markets": {
     "moneyline": {
-     "away": "+230",
-     "home": "-270",
+     "away": "-278",
+     "home": "+225",
      "provider": "Daily Faceoff",
      "as_of": "2026-11-28T16:09:30.036Z"
     },
@@ -53774,7 +53774,7 @@
     "away": {
      "team": "TBL",
      "as_of": "2026-11-28T16:28:35.750Z",
-     "checked": "2026-11-28T20:09:21.517649+00:00",
+     "checked": "2026-11-28T22:01:43.181429+00:00",
      "stale": false,
      "source": "Last Game (2026-11-27)",
      "updated_dfo": "2026-11-28T16:28:35.750Z",
@@ -53787,7 +53787,7 @@
         "slot": null,
         "player_id": 8479542,
         "dfo_id": 27046,
-        "gtd": false,
+        "gtd": true,
         "injury": null,
         "pp": 2,
         "pk": 2,
@@ -54731,7 +54731,7 @@
         "slot": 1,
         "player_id": 8479542,
         "dfo_id": 27046,
-        "gtd": false,
+        "gtd": true,
         "injury": null,
         "pp": 2,
         "pk": 2,
@@ -55117,7 +55117,7 @@
         "slot": 2,
         "player_id": 8479542,
         "dfo_id": 27046,
-        "gtd": false,
+        "gtd": true,
         "injury": null,
         "pp": 2,
         "pk": 2,
@@ -55245,7 +55245,12 @@
       {
        "player": "Victor Hedman",
        "status": "DTD",
-       "news": "Hedman (undisclosed) left Friday's game vs. Ottawa and is not expected to return."
+       "news": "Hedman (undisclosed) will not play on Saturday."
+      },
+      {
+       "player": "Brandon Hagel",
+       "status": "DTD",
+       "news": "Hagel (undisclosed) will not play on Saturday."
       }
      ],
      "unit_ratings": {
@@ -55274,7 +55279,7 @@
        "rating": 80.3561279668063
       },
       "f3": {
-       "rank": 24,
+       "rank": 23,
        "rating": 72.25861434426167
       },
       "f4": {
@@ -76475,19 +76480,25 @@
     "color2": "#C8102E",
     "record": "11-12-0",
     "b2b": true,
-    "goalie": "Charlie Lindgren",
-    "goalie_status": "",
-    "goalie_news": "",
-    "goalie_source": "",
-    "sv": "0.849",
-    "gaa": "3.83",
+    "goalie": "Clay Stevenson",
+    "goalie_status": "Confirmed",
+    "goalie_news": "Stevenson will start in St. Louis on Saturday.",
+    "goalie_source": "Mike Vogel",
+    "sv": "0.87",
+    "gaa": "3.61",
     "lineup_as_of": "2026-11-28T16:21:39.150Z",
-    "lineup_checked": "2026-11-28T21:00:49.384106+00:00",
+    "lineup_checked": "2026-11-28T22:01:43.969555+00:00",
     "lineup_stale": false,
     "ga_rk": 2,
     "gf_rk": 7,
     "ppga_rk": 7,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-11-28T22:01:43.974258+00:00",
+      "kind": "goalie",
+      "text": "G: Clay Stevenson (Confirmed) replaces Charlie Lindgren"
+     }
+    ],
     "rates": {
      "gp": 23,
      "pp_gp": 23,
@@ -77332,7 +77343,7 @@
     "away": {
      "team": "WSH",
      "as_of": "2026-11-28T16:21:39.150Z",
-     "checked": "2026-11-28T21:00:49.384106+00:00",
+     "checked": "2026-11-28T22:01:43.969555+00:00",
      "stale": false,
      "source": "Last Game (2026-11-27)",
      "updated_dfo": "2026-11-28T16:21:39.150Z",
@@ -78041,12 +78052,12 @@
      "goalies": [
       [
        {
-        "name": "Charlie Lindgren",
-        "jersey": 79,
+        "name": "Clay Stevenson",
+        "jersey": 33,
         "pos": "G",
         "slot": 1,
-        "player_id": 8479292,
-        "dfo_id": 2615,
+        "player_id": null,
+        "dfo_id": 36270,
         "gtd": false,
         "injury": null,
         "pp": null,
@@ -78055,7 +78066,7 @@
         "season": {
          "a": null,
          "g": null,
-         "gp": 8,
+         "gp": 5,
          "p": null,
          "ppp": null,
          "sog": null,
@@ -78077,9 +78088,9 @@
          "pp": 0,
          "new": false
         },
-        "record": "3-5-0",
-        "sv_pct": "0.848",
-        "starts": 6
+        "record": null,
+        "sv_pct": null,
+        "starts": 0
        }
       ],
       [
@@ -78840,11 +78851,11 @@
        "rating": 75.7310075008915
       },
       "d2": {
-       "rank": 26,
+       "rank": 25,
        "rating": 72.58151788250368
       },
       "d3": {
-       "rank": 28,
+       "rank": 30,
        "rating": 0
       },
       "d4": {
@@ -78868,8 +78879,8 @@
        "rating": 71.629997800213
       },
       "g": {
-       "rank": 21,
-       "rating": 67.19535710659711
+       "rank": 27,
+       "rating": 0
       },
       "pk1": {
        "rank": 11,
@@ -84481,8 +84492,8 @@
     "goalie_source": "Catherine Bogart",
     "sv": "0.88",
     "gaa": "3.09",
-    "lineup_as_of": "2026-11-27T17:53:39.136Z",
-    "lineup_checked": "2026-11-28T14:47:26.078557+00:00",
+    "lineup_as_of": "2026-11-28T16:20:23.867Z",
+    "lineup_checked": "2026-11-28T22:01:44.175763+00:00",
     "lineup_stale": false,
     "ga_rk": 12,
     "gf_rk": 10,
@@ -84540,7 +84551,7 @@
     "sv": "0.912",
     "gaa": "2.07",
     "lineup_as_of": "2026-11-27T18:56:21.820Z",
-    "lineup_checked": "2026-11-28T09:39:39.085404+00:00",
+    "lineup_checked": "2026-11-28T22:01:44.245177+00:00",
     "lineup_stale": false,
     "ga_rk": 30,
     "gf_rk": 26,
@@ -84657,7 +84668,7 @@
       "player": "Wyatt Johnston",
       "team": "DAL",
       "pp": 1,
-      "line": 2,
+      "line": 1,
       "bias": null,
       "players": [
        8482740
@@ -84790,7 +84801,7 @@
       "player": "Wyatt Johnston",
       "team": "DAL",
       "pp": 1,
-      "line": 2,
+      "line": 1,
       "players": [
        8482740
       ]
@@ -84820,7 +84831,7 @@
       "player": "Wyatt Johnston",
       "team": "DAL",
       "pp": 1,
-      "line": 2,
+      "line": 1,
       "players": [
        8482740
       ]
@@ -84862,7 +84873,7 @@
       "player": "Roope Hintz",
       "team": "DAL",
       "pp": 1,
-      "line": 1,
+      "line": 2,
       "players": [
        8478449
       ]
@@ -84902,11 +84913,11 @@
       "prob": 0.284,
       "fair": "+252",
       "need": "+273",
-      "rationale": "D1 \u00b7 3 of L5 \u00b7 4 of L10 \u00b7 10 of 27 season \u00b7 B2B",
+      "rationale": "D2 \u00b7 3 of L5 \u00b7 4 of L10 \u00b7 10 of 27 season \u00b7 B2B",
       "player": "Andrew Peeke",
       "team": "UTA",
       "pp": null,
-      "line": 1,
+      "line": 2,
       "players": [
        8479369
       ],
@@ -84964,11 +84975,11 @@
       "prob": 0.207,
       "fair": "+383",
       "need": "+411",
-      "rationale": "D2 \u00b7 PP2 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 5 of 27 season \u00b7 B2B",
+      "rationale": "D3 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 5 of 27 season \u00b7 B2B",
       "player": "MacKenzie Weegar",
       "team": "UTA",
-      "pp": 2,
-      "line": 2,
+      "pp": null,
+      "line": 3,
       "players": [
        8477346
       ],
@@ -85026,11 +85037,11 @@
       "prob": 0.144,
       "fair": "+594",
       "need": "+635",
-      "rationale": "D1 \u00b7 2 of L5 \u00b7 2 of L10 \u00b7 4 of 27 season \u00b7 B2B",
+      "rationale": "D2 \u00b7 2 of L5 \u00b7 2 of L10 \u00b7 4 of 27 season \u00b7 B2B",
       "player": "Andrew Peeke",
       "team": "UTA",
       "pp": null,
-      "line": 1,
+      "line": 2,
       "players": [
        8479369
       ],
@@ -85039,19 +85050,35 @@
     ],
     "pair": [
      {
-      "selection": "Johnston + Robertson \u00b7 both 1+ point",
-      "prob": 0.569,
-      "fair": "-132",
-      "need": "-116",
-      "rationale": "Both scored 6 of 8 games together \u00b7 independent 33% \u00b7 correlated",
+      "selection": "Rantanen + Johnston \u00b7 both 1+ point",
+      "prob": 0.577,
+      "fair": "-136",
+      "need": "-119",
+      "rationale": "Both scored 14 of 22 games together \u00b7 independent 36% \u00b7 correlated",
+      "team": "DAL",
+      "line": 1,
+      "read": "correlated",
+      "both": 14,
+      "n": 22,
+      "players": [
+       8478420,
+       8482740
+      ]
+     },
+     {
+      "selection": "Robertson + Hintz \u00b7 both 1+ point",
+      "prob": 0.487,
+      "fair": "+105",
+      "need": "+118",
+      "rationale": "Both scored 11 of 20 games together \u00b7 independent 28% \u00b7 correlated",
       "team": "DAL",
       "line": 2,
       "read": "correlated",
-      "both": 6,
-      "n": 8,
+      "both": 11,
+      "n": 20,
       "players": [
-       8482740,
-       8480027
+       8480027,
+       8478449
       ]
      },
      {
@@ -85101,22 +85128,6 @@
        8483431,
        8475314
       ]
-     },
-     {
-      "selection": "Keller + Trocheck \u00b7 both 1+ point",
-      "prob": 0.35,
-      "fair": "+186",
-      "need": "+203",
-      "rationale": "Both scored 5 of 12 games together \u00b7 independent 22% \u00b7 correlated",
-      "team": "UTA",
-      "line": 1,
-      "read": "correlated",
-      "both": 5,
-      "n": 12,
-      "players": [
-       8479343,
-       8476389
-      ]
      }
     ],
     "two": [
@@ -85143,7 +85154,7 @@
       "player": "Roope Hintz",
       "team": "DAL",
       "pp": 1,
-      "line": 1,
+      "line": 2,
       "players": [
        8478449
       ]
@@ -85185,7 +85196,7 @@
       "player": "Wyatt Johnston",
       "team": "DAL",
       "pp": 1,
-      "line": 2,
+      "line": 1,
       "players": [
        8482740
       ]
@@ -85193,19 +85204,35 @@
     ],
     "pp1": [
      {
-      "selection": "Johnston + Robertson \u00b7 PP1 mates \u00b7 both 1+ point",
-      "prob": 0.569,
-      "fair": "-132",
-      "need": "-116",
-      "rationale": "Both scored 6 of 8 games together \u00b7 independent 33% \u00b7 correlated",
+      "selection": "Rantanen + Johnston \u00b7 PP1 mates \u00b7 both 1+ point",
+      "prob": 0.577,
+      "fair": "-136",
+      "need": "-119",
+      "rationale": "Both scored 14 of 22 games together \u00b7 independent 36% \u00b7 correlated",
+      "team": "DAL",
+      "line": 1,
+      "read": "correlated",
+      "both": 14,
+      "n": 22,
+      "players": [
+       8478420,
+       8482740
+      ]
+     },
+     {
+      "selection": "Robertson + Hintz \u00b7 PP1 mates \u00b7 both 1+ point",
+      "prob": 0.487,
+      "fair": "+105",
+      "need": "+118",
+      "rationale": "Both scored 11 of 20 games together \u00b7 independent 28% \u00b7 correlated",
       "team": "DAL",
       "line": 2,
       "read": "correlated",
-      "both": 6,
-      "n": 8,
+      "both": 11,
+      "n": 20,
       "players": [
-       8482740,
-       8480027
+       8480027,
+       8478449
       ]
      },
      {
@@ -85239,22 +85266,6 @@
        8479343,
        8476389
       ]
-     },
-     {
-      "selection": "Rantanen + Hintz \u00b7 PP1 mates \u00b7 both 1+ point",
-      "prob": 0.283,
-      "fair": "+254",
-      "need": "+275",
-      "rationale": "Both scored 1 of 4 games together \u00b7 independent 30% \u00b7 new pair",
-      "team": "DAL",
-      "line": 1,
-      "read": "new pair",
-      "both": 1,
-      "n": 4,
-      "players": [
-       8478420,
-       8478449
-      ]
      }
     ],
     "btts2": [
@@ -85271,11 +85282,11 @@
    "lineup": {
     "away": {
      "team": "UTA",
-     "as_of": "2026-11-27T17:53:39.136Z",
-     "checked": "2026-11-28T14:47:26.078557+00:00",
+     "as_of": "2026-11-28T16:20:23.867Z",
+     "checked": "2026-11-28T22:01:44.175763+00:00",
      "stale": false,
-     "source": "Utah Mammoth",
-     "updated_dfo": "2026-11-27T17:53:39.136Z",
+     "source": "Last Game (2026-11-27)",
+     "updated_dfo": "2026-11-28T16:20:23.867Z",
      "forwards": [
       [
        {
@@ -85783,41 +85794,41 @@
         }
        },
        {
-        "name": "Andrew Peeke",
-        "jersey": 20,
+        "name": "Gregor Biber",
+        "jersey": 94,
         "pos": "RD",
         "slot": null,
-        "player_id": 8479369,
-        "dfo_id": 27242,
+        "player_id": 8485010,
+        "dfo_id": 38911,
         "gtd": false,
         "injury": null,
         "pp": null,
-        "pk": 2,
+        "pk": null,
         "bias": null,
         "season": {
-         "a": 7,
-         "g": 4,
-         "gp": 27,
-         "p": 11,
+         "a": 0,
+         "g": 0,
+         "gp": 1,
+         "p": 0,
          "ppp": 0,
-         "sog": 26,
-         "toi_s": 29991
+         "sog": 2,
+         "toi_s": 573
         },
         "last5": {
-         "a": 1,
-         "g": 2,
-         "gp": 5,
-         "p": 3,
+         "a": 0,
+         "g": 0,
+         "gp": 2,
+         "p": 0,
          "ppp": 0,
-         "sog": 8,
-         "toi_s": 6237
+         "sog": 3,
+         "toi_s": 1471
         },
-        "l5_point_games": 3,
-        "gp": 27,
+        "l5_point_games": 0,
+        "gp": 1,
         "move": {
-         "ev": 1,
+         "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        }
       ],
@@ -85861,15 +85872,55 @@
         }
        },
        {
+        "name": "Andrew Peeke",
+        "jersey": 20,
+        "pos": "RD",
+        "slot": null,
+        "player_id": 8479369,
+        "dfo_id": 27242,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": 2,
+        "bias": null,
+        "season": {
+         "a": 7,
+         "g": 4,
+         "gp": 27,
+         "p": 11,
+         "ppp": 0,
+         "sog": 26,
+         "toi_s": 29991
+        },
+        "last5": {
+         "a": 1,
+         "g": 2,
+         "gp": 5,
+         "p": 3,
+         "ppp": 0,
+         "sog": 8,
+         "toi_s": 6237
+        },
+        "l5_point_games": 3,
+        "gp": 27,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": false
+        }
+       }
+      ],
+      [
+       {
         "name": "MacKenzie Weegar",
         "jersey": 52,
-        "pos": "RD",
+        "pos": "LD",
         "slot": null,
         "player_id": 8477346,
         "dfo_id": 2777,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": null,
         "pk": 1,
         "bias": "A",
         "season": {
@@ -85894,48 +85945,8 @@
         "gp": 27,
         "move": {
          "ev": -1,
-         "pp": 1,
-         "new": false
-        }
-       }
-      ],
-      [
-       {
-        "name": "Gregor Biber",
-        "jersey": 94,
-        "pos": "LD",
-        "slot": null,
-        "player_id": 8485010,
-        "dfo_id": 38911,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": null,
-        "bias": null,
-        "season": {
-         "a": 0,
-         "g": 0,
-         "gp": 1,
-         "p": 0,
-         "ppp": 0,
-         "sog": 2,
-         "toi_s": 573
-        },
-        "last5": {
-         "a": 0,
-         "g": 0,
-         "gp": 2,
-         "p": 0,
-         "ppp": 0,
-         "sog": 3,
-         "toi_s": 1471
-        },
-        "l5_point_games": 0,
-        "gp": 1,
-        "move": {
-         "ev": 0,
          "pp": 0,
-         "new": true
+         "new": false
         }
        },
        {
@@ -85947,7 +85958,7 @@
         "dfo_id": 30457,
         "gtd": false,
         "injury": null,
-        "pp": null,
+        "pp": 2,
         "pk": null,
         "bias": null,
         "season": {
@@ -85972,7 +85983,7 @@
         "gp": 8,
         "move": {
          "ev": 0,
-         "pp": -1,
+         "pp": 0,
          "new": false
         }
        }
@@ -86375,40 +86386,40 @@
         }
        },
        {
-        "name": "MacKenzie Weegar",
-        "jersey": 52,
+        "name": "Zac Jones",
+        "jersey": 15,
         "pos": null,
         "slot": 4,
-        "player_id": 8477346,
-        "dfo_id": 2777,
+        "player_id": 8481708,
+        "dfo_id": 30457,
         "gtd": false,
         "injury": null,
         "pp": 2,
-        "pk": 1,
-        "bias": "A",
+        "pk": null,
+        "bias": null,
         "season": {
-         "a": 7,
+         "a": 0,
          "g": 2,
-         "gp": 27,
-         "p": 9,
+         "gp": 8,
+         "p": 2,
          "ppp": 0,
-         "sog": 50,
-         "toi_s": 36009
+         "sog": 13,
+         "toi_s": 7030
         },
         "last5": {
-         "a": 4,
+         "a": 0,
          "g": 0,
          "gp": 5,
-         "p": 4,
+         "p": 0,
          "ppp": 0,
-         "sog": 10,
-         "toi_s": 6810
+         "sog": 5,
+         "toi_s": 4525
         },
-        "l5_point_games": 2,
-        "gp": 27,
+        "l5_point_games": 0,
+        "gp": 8,
         "move": {
-         "ev": -1,
-         "pp": 1,
+         "ev": 0,
+         "pp": 0,
          "new": false
         }
        },
@@ -86577,7 +86588,7 @@
         "dfo_id": 2777,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": null,
         "pk": 1,
         "bias": "A",
         "season": {
@@ -86602,7 +86613,7 @@
         "gp": 27,
         "move": {
          "ev": -1,
-         "pp": 1,
+         "pp": 0,
          "new": false
         }
        }
@@ -86755,7 +86766,7 @@
         "l5_point_games": 3,
         "gp": 27,
         "move": {
-         "ev": 1,
+         "ev": 0,
          "pp": 0,
          "new": false
         }
@@ -86791,31 +86802,31 @@
      ],
      "unit_ratings": {
       "d1": {
-       "rank": 22,
-       "rating": 73.7466537666546
+       "rank": 15,
+       "rating": 74.9227894568078
       },
       "d2": {
-       "rank": 22,
-       "rating": 73.3491047234105
+       "rank": 26,
+       "rating": 72.57051807650141
       },
       "d3": {
-       "rank": 27,
-       "rating": 0
+       "rank": 10,
+       "rating": 73.3491047234105
       },
       "d4": {
        "rank": 6,
        "rating": 0
       },
       "f1": {
-       "rank": 29,
+       "rank": 28,
        "rating": 73.42955204638787
       },
       "f2": {
-       "rank": 12,
+       "rank": 13,
        "rating": 75.44358811055992
       },
       "f3": {
-       "rank": 21,
+       "rank": 20,
        "rating": 72.78468950711832
       },
       "f4": {
@@ -86843,7 +86854,7 @@
     "home": {
      "team": "DAL",
      "as_of": "2026-11-27T18:56:21.820Z",
-     "checked": "2026-11-28T09:39:39.085404+00:00",
+     "checked": "2026-11-28T22:01:44.245177+00:00",
      "stale": false,
      "source": "Projected",
      "updated_dfo": "2026-11-27T18:56:21.820Z",
@@ -86888,39 +86899,39 @@
         }
        },
        {
-        "name": "Roope Hintz",
-        "jersey": 24,
+        "name": "Wyatt Johnston",
+        "jersey": 53,
         "pos": "C",
         "slot": null,
-        "player_id": 8478449,
-        "dfo_id": 2863,
+        "player_id": 8482740,
+        "dfo_id": 30835,
         "gtd": false,
         "injury": null,
         "pp": 1,
         "pk": null,
-        "bias": "A",
+        "bias": null,
         "season": {
-         "a": 14,
-         "g": 9,
-         "gp": 25,
+         "a": 15,
+         "g": 8,
+         "gp": 23,
          "p": 23,
-         "ppp": 5,
-         "sog": 45,
-         "toi_s": 24891
+         "ppp": 9,
+         "sog": 64,
+         "toi_s": 27142
         },
         "last5": {
-         "a": 3,
-         "g": 1,
+         "a": 2,
+         "g": 3,
          "gp": 5,
-         "p": 4,
+         "p": 5,
          "ppp": 1,
-         "sog": 8,
-         "toi_s": 5125
+         "sog": 14,
+         "toi_s": 5943
         },
-        "l5_point_games": 2,
-        "gp": 25,
+        "l5_point_games": 5,
+        "gp": 23,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -87004,39 +87015,39 @@
         }
        },
        {
-        "name": "Wyatt Johnston",
-        "jersey": 53,
+        "name": "Roope Hintz",
+        "jersey": 24,
         "pos": "C",
         "slot": null,
-        "player_id": 8482740,
-        "dfo_id": 30835,
+        "player_id": 8478449,
+        "dfo_id": 2863,
         "gtd": false,
         "injury": null,
         "pp": 1,
         "pk": null,
-        "bias": null,
+        "bias": "A",
         "season": {
-         "a": 15,
-         "g": 8,
-         "gp": 23,
+         "a": 14,
+         "g": 9,
+         "gp": 25,
          "p": 23,
-         "ppp": 9,
-         "sog": 64,
-         "toi_s": 27142
+         "ppp": 5,
+         "sog": 45,
+         "toi_s": 24891
         },
         "last5": {
-         "a": 2,
-         "g": 3,
+         "a": 3,
+         "g": 1,
          "gp": 5,
-         "p": 5,
+         "p": 4,
          "ppp": 1,
-         "sog": 14,
-         "toi_s": 5943
+         "sog": 8,
+         "toi_s": 5125
         },
-        "l5_point_games": 5,
-        "gp": 23,
+        "l5_point_games": 2,
+        "gp": 25,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -87672,7 +87683,7 @@
         "l5_point_games": 5,
         "gp": 23,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -87710,7 +87721,7 @@
         "l5_point_games": 2,
         "gp": 25,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -88360,7 +88371,7 @@
        "rating": 0
       },
       "d3": {
-       "rank": 12,
+       "rank": 15,
        "rating": 72.5573099107805
       },
       "d4": {
@@ -88368,19 +88379,19 @@
        "rating": 0
       },
       "f1": {
-       "rank": 22,
-       "rating": 74.4442067714292
+       "rank": 21,
+       "rating": 74.67017035771146
       },
       "f2": {
-       "rank": 26,
-       "rating": 73.16649060258571
+       "rank": 20,
+       "rating": 73.5793851007252
       },
       "f3": {
        "rank": 3,
        "rating": 76.1303229605744
       },
       "f4": {
-       "rank": 9,
+       "rank": 10,
        "rating": 72.93377227026666
       },
       "g": {
@@ -88422,9 +88433,9 @@
     "record": "12-14-2",
     "b2b": true,
     "goalie": "Alex Nedeljkovic",
-    "goalie_status": "",
-    "goalie_news": "",
-    "goalie_source": "",
+    "goalie_status": "Confirmed",
+    "goalie_news": "Nedeljkovic will start in Colorado on Saturday.",
+    "goalie_source": "Curtis Pashelka",
     "sv": "0.889",
     "gaa": "3.45",
     "lineup_as_of": "2026-11-27T20:37:48.326Z",
