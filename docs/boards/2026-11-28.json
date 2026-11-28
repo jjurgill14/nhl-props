@@ -49232,7 +49232,7 @@
    ]
   }
  },
- "generated_utc": "2026-11-28T23:49:56.453241+00:00",
+ "generated_utc": "2026-11-28T23:55:07.919460+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -49255,7 +49255,7 @@
    "id": "01",
    "game_id": 2026020415,
    "start_utc": "2026-11-28T21:00:00Z",
-   "status": "CRIT",
+   "status": "FINAL",
    "venue": "T-Mobile Arena",
    "away": {
     "abbr": "MTL",
@@ -60921,13 +60921,24 @@
     "goalie_source": "Amanda Stein",
     "sv": "0.899",
     "gaa": "2.62",
-    "lineup_as_of": "2026-11-28T16:19:12.561Z",
-    "lineup_checked": "2026-11-28T21:00:48.922885+00:00",
+    "lineup_as_of": "2026-11-28T23:52:17.049Z",
+    "lineup_checked": "2026-11-28T23:54:59.120189+00:00",
     "lineup_stale": false,
     "ga_rk": 17,
     "gf_rk": 4,
     "ppga_rk": 13,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-11-28T23:54:59.127864+00:00",
+      "kind": "in",
+      "text": "IN: Declan Chisholm (was DTD) \u2192 L3"
+     },
+     {
+      "at": "2026-11-28T23:54:59.127864+00:00",
+      "kind": "out",
+      "text": "OUT: Vladislav Kolyachonok (was L3)"
+     }
+    ],
     "rates": {
      "gp": 26,
      "pp_gp": 26,
@@ -60970,7 +60981,7 @@
      "away": "-162",
      "home": "+136",
      "provider": "Daily Faceoff",
-     "as_of": "2026-11-28T16:19:12.561Z"
+     "as_of": "2026-11-28T23:52:17.049Z"
     },
     "total": {
      "line": 6.5,
@@ -63233,11 +63244,11 @@
     },
     "home": {
      "team": "NJD",
-     "as_of": "2026-11-28T16:19:12.561Z",
-     "checked": "2026-11-28T21:00:48.922885+00:00",
+     "as_of": "2026-11-28T23:52:17.049Z",
+     "checked": "2026-11-28T23:54:59.120189+00:00",
      "stale": false,
-     "source": "Last Game (2026-11-27)",
-     "updated_dfo": "2026-11-28T16:19:12.561Z",
+     "source": "New Jersey Devils",
+     "updated_dfo": "2026-11-28T23:52:17.049Z",
      "forwards": [
       [
        {
@@ -63901,25 +63912,25 @@
         }
        },
        {
-        "name": "Vladislav Kolyachonok",
-        "jersey": 18,
+        "name": "Declan Chisholm",
+        "jersey": 47,
         "pos": "RD",
         "slot": null,
-        "player_id": 8481609,
-        "dfo_id": 29791,
+        "player_id": 8480990,
+        "dfo_id": 28803,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": 2,
         "bias": null,
         "season": {
-         "a": 0,
-         "g": 1,
-         "gp": 2,
-         "p": 1,
+         "a": 3,
+         "g": 3,
+         "gp": 23,
+         "p": 6,
          "ppp": 0,
-         "sog": 2,
-         "toi_s": 1686
+         "sog": 14,
+         "toi_s": 19687
         },
         "last5": {
          "a": 0,
@@ -63927,15 +63938,15 @@
          "gp": 5,
          "p": 1,
          "ppp": 0,
-         "sog": 5,
-         "toi_s": 4872
+         "sog": 4,
+         "toi_s": 4243
         },
         "l5_point_games": 1,
-        "gp": 2,
+        "gp": 23,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": true
+         "new": false
         }
        }
       ]
@@ -64647,25 +64658,25 @@
         }
        },
        {
-        "name": "Vladislav Kolyachonok",
-        "jersey": 18,
+        "name": "Declan Chisholm",
+        "jersey": 47,
         "pos": null,
         "slot": 3,
-        "player_id": 8481609,
-        "dfo_id": 29791,
+        "player_id": 8480990,
+        "dfo_id": 28803,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": 2,
         "bias": null,
         "season": {
-         "a": 0,
-         "g": 1,
-         "gp": 2,
-         "p": 1,
+         "a": 3,
+         "g": 3,
+         "gp": 23,
+         "p": 6,
          "ppp": 0,
-         "sog": 2,
-         "toi_s": 1686
+         "sog": 14,
+         "toi_s": 19687
         },
         "last5": {
          "a": 0,
@@ -64673,15 +64684,15 @@
          "gp": 5,
          "p": 1,
          "ppp": 0,
-         "sog": 5,
-         "toi_s": 4872
+         "sog": 4,
+         "toi_s": 4243
         },
         "l5_point_games": 1,
-        "gp": 2,
+        "gp": 23,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": true
+         "new": false
         }
        },
        {
@@ -64744,11 +64755,6 @@
        "player": "Brenden Dillon",
        "status": "OUT",
        "news": "Dillon has been suspended for four games for his hit on Denton Mateychuk."
-      },
-      {
-       "player": "Declan Chisholm",
-       "status": "DTD",
-       "news": "Chisholm (illness) is out vs. Calgary on Friday."
       }
      ],
      "unit_ratings": {
@@ -64761,7 +64767,7 @@
        "rating": 74.91952033128067
       },
       "d3": {
-       "rank": 28,
+       "rank": 29,
        "rating": 0
       },
       "d4": {
@@ -64773,7 +64779,7 @@
        "rating": 73.13806832834695
       },
       "f2": {
-       "rank": 23,
+       "rank": 22,
        "rating": 73.48069341383469
       },
       "f3": {
@@ -64781,7 +64787,7 @@
        "rating": 71.75868231585376
       },
       "f4": {
-       "rank": 22,
+       "rank": 23,
        "rating": 71.17173615897946
       },
       "g": {
@@ -64828,8 +64834,8 @@
     "goalie_source": "Jonny Lazarus",
     "sv": "0.878",
     "gaa": "3.42",
-    "lineup_as_of": "2026-11-28T16:18:25.180Z",
-    "lineup_checked": "2026-11-28T21:00:48.985123+00:00",
+    "lineup_as_of": "2026-11-28T23:51:19.675Z",
+    "lineup_checked": "2026-11-28T23:54:59.198319+00:00",
     "lineup_stale": false,
     "ga_rk": 7,
     "gf_rk": 30,
@@ -65162,7 +65168,7 @@
       "player": "Morgan Frost",
       "team": "CGY",
       "pp": 1,
-      "line": 4,
+      "line": 3,
       "players": [
        8480028
       ]
@@ -65288,17 +65294,17 @@
       "sneaky": true
      },
      {
-      "selection": "Martin Pospisil \u00b7 1+ assist",
+      "selection": "Adam Klapka \u00b7 1+ assist",
       "prob": 0.211,
       "fair": "+373",
       "need": "+401",
-      "rationale": "L4 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 6 of 24 season \u00b7 B2B",
-      "player": "Martin Pospisil",
+      "rationale": "L3 \u00b7 PP2 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 6 of 27 season \u00b7 B2B",
+      "player": "Adam Klapka",
       "team": "CGY",
-      "pp": null,
-      "line": 4,
+      "pp": 2,
+      "line": 3,
       "players": [
-       8481028
+       8483609
       ],
       "sneaky": true
      }
@@ -65309,11 +65315,11 @@
       "prob": 0.203,
       "fair": "+392",
       "need": "+421",
-      "rationale": "L3 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 3 of 24 season \u00b7 B2B",
+      "rationale": "L4 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 3 of 24 season \u00b7 B2B",
       "player": "Jonathan Castagna",
       "team": "CGY",
       "pp": null,
-      "line": 3,
+      "line": 4,
       "players": [
        8484154
       ],
@@ -65508,11 +65514,11 @@
    "lineup": {
     "away": {
      "team": "CGY",
-     "as_of": "2026-11-28T16:18:25.180Z",
-     "checked": "2026-11-28T21:00:48.985123+00:00",
+     "as_of": "2026-11-28T23:51:19.675Z",
+     "checked": "2026-11-28T23:54:59.198319+00:00",
      "stale": false,
-     "source": "Last Game (2026-11-27)",
-     "updated_dfo": "2026-11-28T16:18:25.180Z",
+     "source": "Derek Wills",
+     "updated_dfo": "2026-11-28T23:51:19.675Z",
      "forwards": [
       [
        {
@@ -65670,9 +65676,47 @@
         }
        },
        {
+        "name": "Martin Pospisil",
+        "jersey": 76,
+        "pos": "C",
+        "slot": null,
+        "player_id": 8481028,
+        "dfo_id": 28414,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": null,
+        "bias": "A",
+        "season": {
+         "a": 6,
+         "g": 4,
+         "gp": 24,
+         "p": 10,
+         "ppp": 0,
+         "sog": 36,
+         "toi_s": 18979
+        },
+        "last5": {
+         "a": 2,
+         "g": 1,
+         "gp": 5,
+         "p": 3,
+         "ppp": 0,
+         "sog": 8,
+         "toi_s": 3545
+        },
+        "l5_point_games": 2,
+        "gp": 24,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": true
+        }
+       },
+       {
         "name": "Ryan Strome",
         "jersey": 22,
-        "pos": "C",
+        "pos": "RW",
         "slot": null,
         "player_id": 8476458,
         "dfo_id": 1825,
@@ -65705,6 +65749,84 @@
          "ev": 0,
          "pp": 0,
          "new": false
+        }
+       }
+      ],
+      [
+       {
+        "name": "Aydar Suniev",
+        "jersey": 61,
+        "pos": "LW",
+        "slot": null,
+        "player_id": 8484234,
+        "dfo_id": 34016,
+        "gtd": false,
+        "injury": null,
+        "pp": 2,
+        "pk": null,
+        "bias": "A",
+        "season": {
+         "a": 4,
+         "g": 4,
+         "gp": 24,
+         "p": 8,
+         "ppp": 1,
+         "sog": 40,
+         "toi_s": 18485
+        },
+        "last5": {
+         "a": 1,
+         "g": 0,
+         "gp": 5,
+         "p": 1,
+         "ppp": 0,
+         "sog": 11,
+         "toi_s": 3885
+        },
+        "l5_point_games": 1,
+        "gp": 24,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": false
+        }
+       },
+       {
+        "name": "Morgan Frost",
+        "jersey": 16,
+        "pos": "C",
+        "slot": null,
+        "player_id": 8480028,
+        "dfo_id": 2814,
+        "gtd": false,
+        "injury": null,
+        "pp": 1,
+        "pk": null,
+        "bias": "A",
+        "season": {
+         "a": 10,
+         "g": 5,
+         "gp": 26,
+         "p": 15,
+         "ppp": 6,
+         "sog": 37,
+         "toi_s": 23396
+        },
+        "last5": {
+         "a": 2,
+         "g": 0,
+         "gp": 5,
+         "p": 2,
+         "ppp": 0,
+         "sog": 5,
+         "toi_s": 4099
+        },
+        "l5_point_games": 2,
+        "gp": 26,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": true
         }
        },
        {
@@ -65740,123 +65862,7 @@
         "l5_point_games": 2,
         "gp": 27,
         "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       }
-      ],
-      [
-       {
-        "name": "Matvei Gridin",
-        "jersey": 92,
-        "pos": "LW",
-        "slot": null,
-        "player_id": 8484860,
-        "dfo_id": 36778,
-        "gtd": false,
-        "injury": null,
-        "pp": 1,
-        "pk": null,
-        "bias": "A",
-        "season": {
-         "a": 8,
-         "g": 6,
-         "gp": 27,
-         "p": 14,
-         "ppp": 5,
-         "sog": 53,
-         "toi_s": 25898
-        },
-        "last5": {
-         "a": 1,
-         "g": 0,
-         "gp": 5,
-         "p": 1,
-         "ppp": 0,
-         "sog": 7,
-         "toi_s": 4631
-        },
-        "l5_point_games": 1,
-        "gp": 27,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
-        "name": "Jonathan Castagna",
-        "jersey": 38,
-        "pos": "C",
-        "slot": null,
-        "player_id": 8484154,
-        "dfo_id": 35221,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": 2,
-        "bias": "G",
-        "season": {
-         "a": 3,
-         "g": 4,
-         "gp": 24,
-         "p": 7,
-         "ppp": 0,
-         "sog": 24,
-         "toi_s": 17887
-        },
-        "last5": {
-         "a": 0,
-         "g": 2,
-         "gp": 5,
-         "p": 2,
-         "ppp": 0,
-         "sog": 8,
-         "toi_s": 3650
-        },
-        "l5_point_games": 2,
-        "gp": 24,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
-        "name": "Aydar Suniev",
-        "jersey": 61,
-        "pos": "RW",
-        "slot": null,
-        "player_id": 8484234,
-        "dfo_id": 34016,
-        "gtd": false,
-        "injury": null,
-        "pp": 2,
-        "pk": null,
-        "bias": "A",
-        "season": {
-         "a": 4,
-         "g": 4,
-         "gp": 24,
-         "p": 8,
-         "ppp": 1,
-         "sog": 40,
-         "toi_s": 18485
-        },
-        "last5": {
-         "a": 1,
-         "g": 0,
-         "gp": 5,
-         "p": 1,
-         "ppp": 0,
-         "sog": 11,
-         "toi_s": 3885
-        },
-        "l5_point_games": 1,
-        "gp": 24,
-        "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -65902,79 +65908,79 @@
         }
        },
        {
-        "name": "Morgan Frost",
-        "jersey": 16,
+        "name": "Jonathan Castagna",
+        "jersey": 38,
         "pos": "C",
         "slot": null,
-        "player_id": 8480028,
-        "dfo_id": 2814,
+        "player_id": 8484154,
+        "dfo_id": 35221,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": 2,
+        "bias": "G",
+        "season": {
+         "a": 3,
+         "g": 4,
+         "gp": 24,
+         "p": 7,
+         "ppp": 0,
+         "sog": 24,
+         "toi_s": 17887
+        },
+        "last5": {
+         "a": 0,
+         "g": 2,
+         "gp": 5,
+         "p": 2,
+         "ppp": 0,
+         "sog": 8,
+         "toi_s": 3650
+        },
+        "l5_point_games": 2,
+        "gp": 24,
+        "move": {
+         "ev": -1,
+         "pp": 0,
+         "new": false
+        }
+       },
+       {
+        "name": "Matvei Gridin",
+        "jersey": 92,
+        "pos": "RW",
+        "slot": null,
+        "player_id": 8484860,
+        "dfo_id": 36778,
         "gtd": false,
         "injury": null,
         "pp": 1,
         "pk": null,
         "bias": "A",
         "season": {
-         "a": 10,
-         "g": 5,
-         "gp": 26,
-         "p": 15,
-         "ppp": 6,
-         "sog": 37,
-         "toi_s": 23396
+         "a": 8,
+         "g": 6,
+         "gp": 27,
+         "p": 14,
+         "ppp": 5,
+         "sog": 53,
+         "toi_s": 25898
         },
         "last5": {
-         "a": 2,
+         "a": 1,
          "g": 0,
          "gp": 5,
-         "p": 2,
+         "p": 1,
          "ppp": 0,
-         "sog": 5,
-         "toi_s": 4099
+         "sog": 7,
+         "toi_s": 4631
         },
-        "l5_point_games": 2,
-        "gp": 26,
+        "l5_point_games": 1,
+        "gp": 27,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
-         "new": true
-        }
-       },
-       {
-        "name": "Martin Pospisil",
-        "jersey": 76,
-        "pos": "RW",
-        "slot": null,
-        "player_id": 8481028,
-        "dfo_id": 28414,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": null,
-        "bias": "A",
-        "season": {
-         "a": 6,
-         "g": 4,
-         "gp": 24,
-         "p": 10,
-         "ppp": 0,
-         "sog": 36,
-         "toi_s": 18979
-        },
-        "last5": {
-         "a": 2,
-         "g": 1,
-         "gp": 5,
-         "p": 3,
-         "ppp": 0,
-         "sog": 8,
-         "toi_s": 3545
-        },
-        "l5_point_games": 2,
-        "gp": 24,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": true
+         "new": false
         }
        }
       ]
@@ -66452,7 +66458,7 @@
         "l5_point_games": 1,
         "gp": 27,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -66530,7 +66536,7 @@
         "l5_point_games": 2,
         "gp": 27,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -66878,7 +66884,7 @@
         "l5_point_games": 2,
         "gp": 24,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -67022,11 +67028,11 @@
        "rating": 73.27176076069297
       },
       "d2": {
-       "rank": 30,
+       "rank": 29,
        "rating": 72.07182121271711
       },
       "d3": {
-       "rank": 28,
+       "rank": 29,
        "rating": 0
       },
       "d4": {
@@ -67034,23 +67040,23 @@
        "rating": 0
       },
       "f1": {
-       "rank": 17,
+       "rank": 16,
        "rating": 75.52903686254702
       },
       "f2": {
-       "rank": 24,
+       "rank": 23,
        "rating": 73.45114427474822
       },
       "f3": {
-       "rank": 34,
-       "rating": 0
-      },
-      "f4": {
-       "rank": 13,
+       "rank": 24,
        "rating": 72.1745098520423
       },
+      "f4": {
+       "rank": 32,
+       "rating": 0
+      },
       "g": {
-       "rank": 28,
+       "rank": 27,
        "rating": 0
       },
       "pk1": {
@@ -76621,13 +76627,24 @@
     "goalie_source": "Lou Korac",
     "sv": "0.847",
     "gaa": "4.76",
-    "lineup_as_of": "2026-11-27T18:39:29.082Z",
-    "lineup_checked": "2026-11-28T14:47:25.893585+00:00",
+    "lineup_as_of": "2026-11-28T23:54:11.893Z",
+    "lineup_checked": "2026-11-28T23:54:59.617249+00:00",
     "lineup_stale": false,
     "ga_rk": 15,
     "gf_rk": 11,
     "ppga_rk": 26,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-11-28T23:54:59.624382+00:00",
+      "kind": "in",
+      "text": "IN: Ross Johnston \u2192 L4"
+     },
+     {
+      "at": "2026-11-28T23:54:59.624382+00:00",
+      "kind": "out",
+      "text": "OUT: Dalibor Dvorsky (was L4)"
+     }
+    ],
     "rates": {
      "gp": 26,
      "pp_gp": 26,
@@ -76670,7 +76687,7 @@
      "away": "+160",
      "home": "-192",
      "provider": "Daily Faceoff",
-     "as_of": "2026-11-27T18:39:29.082Z"
+     "as_of": "2026-11-28T23:54:11.893Z"
     },
     "total": {
      "line": 6.5,
@@ -77029,10 +77046,10 @@
       "prob": 0.387,
       "fair": "+158",
       "need": "+174",
-      "rationale": "L3 \u00b7 3 of L5 \u00b7 4 of L10 \u00b7 9 of 23 season \u00b7 B2B",
+      "rationale": "L3 \u00b7 PP2 \u00b7 3 of L5 \u00b7 4 of L10 \u00b7 9 of 23 season \u00b7 B2B",
       "player": "Jonatan Berggren",
       "team": "STL",
-      "pp": null,
+      "pp": 2,
       "line": 3,
       "players": [
        8481013
@@ -77106,10 +77123,10 @@
       "prob": 0.267,
       "fair": "+275",
       "need": "+298",
-      "rationale": "L3 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 6 of 23 season \u00b7 B2B",
+      "rationale": "L3 \u00b7 PP2 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 6 of 23 season \u00b7 B2B",
       "player": "Jonatan Berggren",
       "team": "STL",
-      "pp": null,
+      "pp": 2,
       "line": 3,
       "players": [
        8481013
@@ -78973,11 +78990,11 @@
     },
     "home": {
      "team": "STL",
-     "as_of": "2026-11-27T18:39:29.082Z",
-     "checked": "2026-11-28T14:47:25.893585+00:00",
+     "as_of": "2026-11-28T23:54:11.893Z",
+     "checked": "2026-11-28T23:54:59.617249+00:00",
      "stale": false,
-     "source": "Matthew DeFranks",
-     "updated_dfo": "2026-11-27T18:39:29.082Z",
+     "source": "Lou Korac",
+     "updated_dfo": "2026-11-28T23:54:11.893Z",
      "forwards": [
       [
        {
@@ -79297,7 +79314,7 @@
         "dfo_id": 29107,
         "gtd": false,
         "injury": null,
-        "pp": null,
+        "pp": 2,
         "pk": null,
         "bias": null,
         "season": {
@@ -79322,7 +79339,7 @@
         "gp": 23,
         "move": {
          "ev": 0,
-         "pp": -1,
+         "pp": 0,
          "new": false
         }
        }
@@ -79405,39 +79422,39 @@
         }
        },
        {
-        "name": "Dalibor Dvorsky",
-        "jersey": 15,
+        "name": "Ross Johnston",
+        "jersey": 49,
         "pos": "RW",
         "slot": null,
-        "player_id": 8484164,
-        "dfo_id": 35010,
+        "player_id": 8477527,
+        "dfo_id": 3759,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": null,
         "pk": null,
-        "bias": "G",
+        "bias": null,
         "season": {
-         "a": 2,
-         "g": 6,
-         "gp": 26,
-         "p": 8,
-         "ppp": 2,
-         "sog": 37,
-         "toi_s": 18588
+         "a": 1,
+         "g": 0,
+         "gp": 14,
+         "p": 1,
+         "ppp": 0,
+         "sog": 11,
+         "toi_s": 7494
         },
         "last5": {
          "a": 0,
-         "g": 1,
+         "g": 0,
          "gp": 5,
-         "p": 1,
+         "p": 0,
          "ppp": 0,
-         "sog": 5,
-         "toi_s": 3585
+         "sog": 3,
+         "toi_s": 2787
         },
-        "l5_point_games": 1,
-        "gp": 26,
+        "l5_point_games": 0,
+        "gp": 14,
         "move": {
-         "ev": -1,
+         "ev": 0,
          "pp": 0,
          "new": false
         }
@@ -80115,39 +80132,39 @@
         }
        },
        {
-        "name": "Dalibor Dvorsky",
-        "jersey": 15,
+        "name": "Jonatan Berggren",
+        "jersey": 29,
         "pos": null,
         "slot": 5,
-        "player_id": 8484164,
-        "dfo_id": 35010,
+        "player_id": 8481013,
+        "dfo_id": 29107,
         "gtd": false,
         "injury": null,
         "pp": 2,
         "pk": null,
-        "bias": "G",
+        "bias": null,
         "season": {
-         "a": 2,
-         "g": 6,
-         "gp": 26,
-         "p": 8,
+         "a": 6,
+         "g": 5,
+         "gp": 23,
+         "p": 11,
          "ppp": 2,
-         "sog": 37,
-         "toi_s": 18588
+         "sog": 36,
+         "toi_s": 19421
         },
         "last5": {
-         "a": 0,
-         "g": 1,
+         "a": 2,
+         "g": 2,
          "gp": 5,
-         "p": 1,
+         "p": 4,
          "ppp": 0,
-         "sog": 5,
-         "toi_s": 3585
+         "sog": 6,
+         "toi_s": 4123
         },
-        "l5_point_games": 1,
-        "gp": 26,
+        "l5_point_games": 3,
+        "gp": 23,
         "move": {
-         "ev": -1,
+         "ev": 0,
          "pp": 0,
          "new": false
         }
@@ -80488,7 +80505,7 @@
      ],
      "unit_ratings": {
       "d1": {
-       "rank": 36,
+       "rank": 35,
        "rating": 0
       },
       "d2": {
@@ -80496,7 +80513,7 @@
        "rating": 75.75315402752527
       },
       "d3": {
-       "rank": 27,
+       "rank": 29,
        "rating": 0
       },
       "d4": {
@@ -80508,16 +80525,16 @@
        "rating": 72.7230974244413
       },
       "f2": {
-       "rank": 35,
+       "rank": 34,
        "rating": 0
       },
       "f3": {
-       "rank": 14,
+       "rank": 12,
        "rating": 73.98693235638241
       },
       "f4": {
-       "rank": 31,
-       "rating": 0
+       "rank": 32,
+       "rating": 67.31580141901081
       },
       "g": {
        "rank": 7,
@@ -88573,9 +88590,9 @@
     "record": "15-7-3",
     "b2b": true,
     "goalie": "Scott Wedgewood",
-    "goalie_status": "Likely",
-    "goalie_news": "Wedgewood is expected to start vs. San Jose on Saturday.",
-    "goalie_source": "Aarif Deen",
+    "goalie_status": "Confirmed",
+    "goalie_news": "Wedgewood will start Saturday vs. the Sharks.",
+    "goalie_source": "Sheng Peng",
     "sv": "0.883",
     "gaa": "3.38",
     "lineup_as_of": "2026-11-28T16:37:56.172Z",
