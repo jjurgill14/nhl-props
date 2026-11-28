@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "generated_utc": "2026-11-28T21:31:29.690203+00:00",
+ "generated_utc": "2026-11-28T21:46:39.013344+00:00",
  "games": [
   {
    "game_id": 2026020415,
@@ -3989,12 +3989,12 @@
      "home": false,
      "b2b": true,
      "goalie": "Andrei Vasilevskiy",
-     "goalie_status": "",
-     "goalie_news": "",
-     "goalie_source": "",
+     "goalie_status": "Confirmed",
+     "goalie_news": "Vasilevskiy will start in Florida on Saturday.",
+     "goalie_source": "Diandra Loux",
      "sv": "0.897",
      "gaa": "2.56",
-     "ml": "215",
+     "ml": "230",
      "gp": 25,
      "gf": 3.48,
      "gf_rk": 8,
@@ -5979,7 +5979,7 @@
      "goalie_source": "Jameson Olive",
      "sv": "0.885",
      "gaa": "2.98",
-     "ml": "-265",
+     "ml": "-270",
      "gp": 26,
      "gf": 3.230769230769231,
      "gf_rk": 14,
@@ -22218,8 +22218,8 @@
      "ppga_rk": 28,
      "l5_gf": 2.8,
      "l5_ga": 3.8,
-     "lineup_as_of": "2026-11-28T16:47:06.541Z",
-     "lineup_checked": "2026-11-28T21:00:49.210896+00:00",
+     "lineup_as_of": "2026-11-28T21:33:37.709Z",
+     "lineup_checked": "2026-11-28T21:46:34.407591+00:00",
      "lineup_stale": false,
      "out": [
       {
@@ -22241,13 +22241,18 @@
        "player": "Nicholas Robertson",
        "status": "IR",
        "news": "Robertson (lower-body) has been placed on IR and will be re-evaluated in two weeks."
+      },
+      {
+       "player": "Rickard Rakell",
+       "status": "DTD",
+       "news": "Rakell (lower body) will not play on Saturday and is day-to-day."
       }
      ],
      "lines": {
       "1": [
        "Tommy Novak",
        "Sidney Crosby",
-       "Rickard Rakell"
+       "Ville Koivunen"
       ],
       "2": [
        "Evgeni Malkin",
@@ -22257,7 +22262,7 @@
       "3": [
        "Rutger McGroarty",
        "Hendrix Lapierre",
-       "Ville Koivunen"
+       "Justin Brazeau"
       ],
       "4": [
        "Connor Dewar",
@@ -22266,18 +22271,18 @@
       ]
      },
      "pp1": [
-      "Rickard Rakell",
+      "Ben Kindel",
       "Evgeni Malkin",
       "Tommy Novak",
       "Erik Karlsson",
       "Sidney Crosby"
      ],
      "pp2": [
-      "Ville Koivunen",
+      "Rutger McGroarty",
       "Hendrix Lapierre",
       "Avery Hayes",
-      "Kris Letang",
-      "Ben Kindel"
+      "Ville Koivunen",
+      "Kris Letang"
      ],
      "players": [
       {
@@ -22477,7 +22482,7 @@
         {
          "name": "Ben Kindel",
          "jersey": 81,
-         "pp": 2,
+         "pp": 1,
          "n": 4,
          "both": 2,
          "either": 2
@@ -22489,6 +22494,116 @@
          "n": 1,
          "both": 0,
          "either": 1
+        }
+       ]
+      },
+      {
+       "name": "Ben Kindel",
+       "jersey": 81,
+       "team": "PIT",
+       "opp": "TOR",
+       "section": "F",
+       "home": true,
+       "line": 2,
+       "pp": 1,
+       "sneaky": false,
+       "form": {
+        "points": {
+         "k": 10,
+         "k5": 3,
+         "n5": 5,
+         "k10": 6,
+         "n10": 10,
+         "p": 0.4338128516129032,
+         "p_hot": 0.5263286844319776,
+         "heater": true
+        },
+        "goals": {
+         "k": 5,
+         "k5": 1,
+         "n5": 5,
+         "k10": 2,
+         "n10": 10,
+         "p": 0.2193299612903226,
+         "p_hot": 0.20705422720897618,
+         "heater": false
+        },
+        "assists": {
+         "k": 8,
+         "k5": 3,
+         "n5": 5,
+         "k10": 5,
+         "n10": 10,
+         "p": 0.33687143225806454,
+         "p_hot": 0.43939752033660595,
+         "heater": true
+        }
+       },
+       "pos": "C",
+       "gtd": false,
+       "role": "pp1",
+       "bias": "A",
+       "gp": 22,
+       "pt_games": 10,
+       "l5": [
+        3,
+        5
+       ],
+       "ast_games": 8,
+       "goal_games": 5,
+       "two_games": 3,
+       "home_split": [
+        5,
+        9
+       ],
+       "away_split": [
+        5,
+        13
+       ],
+       "l5_venue": [
+        2,
+        5
+       ],
+       "l5_venue_two": 0,
+       "pp_toi": 1.4,
+       "toi": 18.4,
+       "p": 0.434,
+       "fair": "+131",
+       "min": "+144",
+       "p2": 0.126,
+       "fair2": "+691",
+       "min2": "+739",
+       "adj": [
+        [
+         "opp",
+         1.0567741935483872
+        ],
+        [
+         "b2b",
+         0.86
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 1,
+        "new": false
+       },
+       "partners": [
+        {
+         "name": "Evgeni Malkin",
+         "jersey": 71,
+         "pp": 1,
+         "n": 4,
+         "both": 2,
+         "either": 2
+        },
+        {
+         "name": "Avery Hayes",
+         "jersey": null,
+         "pp": 2,
+         "n": 3,
+         "both": 0,
+         "either": 2
         }
        ]
       },
@@ -22593,12 +22708,12 @@
          "either": 4
         },
         {
-         "name": "Rickard Rakell",
-         "jersey": 67,
-         "pp": 1,
-         "n": 9,
-         "both": 2,
-         "either": 5
+         "name": "Ville Koivunen",
+         "jersey": 41,
+         "pp": 2,
+         "n": 4,
+         "both": 1,
+         "either": 3
         }
        ]
       },
@@ -22703,45 +22818,45 @@
          "either": 4
         },
         {
-         "name": "Rickard Rakell",
-         "jersey": 67,
-         "pp": 1,
-         "n": 25,
-         "both": 6,
-         "either": 16
+         "name": "Ville Koivunen",
+         "jersey": 41,
+         "pp": 2,
+         "n": 0,
+         "both": 0,
+         "either": 0
         }
        ]
       },
       {
-       "name": "Rickard Rakell",
-       "jersey": 67,
+       "name": "Ville Koivunen",
+       "jersey": 41,
        "team": "PIT",
        "opp": "TOR",
        "section": "F",
        "home": true,
        "line": 1,
-       "pp": 1,
+       "pp": 2,
        "sneaky": false,
        "form": {
         "points": {
-         "k": 11,
-         "k5": 2,
+         "k": 8,
+         "k5": 1,
          "n5": 5,
-         "k10": 4,
+         "k10": 2,
          "n10": 10,
-         "p": 0.42191549560117303,
-         "p_hot": 0.4077861879382889,
+         "p": 0.3359521601779756,
+         "p_hot": 0.22602102664796636,
          "heater": false
         },
         "goals": {
-         "k": 8,
-         "k5": 2,
+         "k": 3,
+         "k5": 1,
          "n5": 5,
-         "k10": 3,
+         "k10": 1,
          "n10": 10,
-         "p": 0.2820114017595308,
-         "p_hot": 0.2860825582047686,
-         "heater": true
+         "p": 0.14165147052280308,
+         "p_hot": 0.13908986255259467,
+         "heater": false
         },
         "assists": {
          "k": 6,
@@ -22749,45 +22864,45 @@
          "n5": 5,
          "k10": 2,
          "n10": 10,
-         "p": 0.2511664046920821,
-         "p_hot": 0.24182669284712482,
+         "p": 0.2482034616240267,
+         "p_hot": 0.19440969424964938,
          "heater": false
         }
        },
        "pos": "RW",
        "gtd": false,
-       "role": "pp1",
-       "bias": "G",
-       "gp": 25,
-       "pt_games": 11,
+       "role": "top6",
+       "bias": "A",
+       "gp": 21,
+       "pt_games": 8,
        "l5": [
-        2,
+        1,
         5
        ],
        "ast_games": 6,
-       "goal_games": 8,
-       "two_games": 4,
+       "goal_games": 3,
+       "two_games": 1,
        "home_split": [
-        6,
-        11
+        3,
+        8
        ],
        "away_split": [
         5,
-        14
+        13
        ],
        "l5_venue": [
-        3,
+        0,
         5
        ],
-       "l5_venue_two": 2,
-       "pp_toi": 2.5,
-       "toi": 19.3,
-       "p": 0.422,
-       "fair": "+137",
-       "min": "+151",
-       "p2": 0.14,
-       "fair2": "+615",
-       "min2": "+658",
+       "l5_venue_two": 0,
+       "pp_toi": 0.7,
+       "toi": 14.3,
+       "p": 0.336,
+       "fair": "+198",
+       "min": "+216",
+       "p2": 0.047,
+       "fair2": "+2045",
+       "min2": "+2174",
        "adj": [
         [
          "opp",
@@ -22799,7 +22914,7 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": 1,
         "pp": 0,
         "new": false
        },
@@ -22808,127 +22923,17 @@
          "name": "Tommy Novak",
          "jersey": 18,
          "pp": 1,
-         "n": 9,
-         "both": 2,
-         "either": 5
+         "n": 4,
+         "both": 1,
+         "either": 3
         },
         {
          "name": "Sidney Crosby",
          "jersey": 87,
          "pp": 1,
-         "n": 25,
-         "both": 6,
-         "either": 16
-        }
-       ]
-      },
-      {
-       "name": "Ben Kindel",
-       "jersey": 81,
-       "team": "PIT",
-       "opp": "TOR",
-       "section": "F",
-       "home": true,
-       "line": 2,
-       "pp": 2,
-       "sneaky": false,
-       "form": {
-        "points": {
-         "k": 10,
-         "k5": 3,
-         "n5": 5,
-         "k10": 6,
-         "n10": 10,
-         "p": 0.38534214193548394,
-         "p_hot": 0.46310601963534365,
-         "heater": true
-        },
-        "goals": {
-         "k": 5,
-         "k5": 1,
-         "n5": 5,
-         "k10": 2,
-         "n10": 10,
-         "p": 0.19751814193548387,
-         "p_hot": 0.1786040280504909,
-         "heater": false
-        },
-        "assists": {
-         "k": 8,
-         "k5": 3,
-         "n5": 5,
-         "k10": 5,
-         "n10": 10,
-         "p": 0.3005184,
-         "p_hot": 0.39198052173913045,
-         "heater": true
-        }
-       },
-       "pos": "C",
-       "gtd": false,
-       "role": "top6",
-       "bias": "A",
-       "gp": 22,
-       "pt_games": 10,
-       "l5": [
-        3,
-        5
-       ],
-       "ast_games": 8,
-       "goal_games": 5,
-       "two_games": 3,
-       "home_split": [
-        5,
-        9
-       ],
-       "away_split": [
-        5,
-        13
-       ],
-       "l5_venue": [
-        2,
-        5
-       ],
-       "l5_venue_two": 0,
-       "pp_toi": 1.4,
-       "toi": 18.4,
-       "p": 0.385,
-       "fair": "+160",
-       "min": "+175",
-       "p2": 0.1,
-       "fair2": "+900",
-       "min2": "+960",
-       "adj": [
-        [
-         "opp",
-         1.0567741935483872
-        ],
-        [
-         "b2b",
-         0.86
-        ]
-       ],
-       "move": {
-        "ev": 0,
-        "pp": 0,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Evgeni Malkin",
-         "jersey": 71,
-         "pp": 1,
-         "n": 4,
-         "both": 2,
-         "either": 2
-        },
-        {
-         "name": "Avery Hayes",
-         "jersey": null,
-         "pp": 2,
-         "n": 3,
+         "n": 0,
          "both": 0,
-         "either": 2
+         "either": 0
         }
        ]
       },
@@ -23031,116 +23036,6 @@
          "n": 2,
          "both": 1,
          "either": 2
-        }
-       ]
-      },
-      {
-       "name": "Ville Koivunen",
-       "jersey": 41,
-       "team": "PIT",
-       "opp": "TOR",
-       "section": "F",
-       "home": true,
-       "line": 3,
-       "pp": 2,
-       "sneaky": true,
-       "form": {
-        "points": {
-         "k": 8,
-         "k5": 1,
-         "n5": 5,
-         "k10": 2,
-         "n10": 10,
-         "p": 0.3133882091212459,
-         "p_hot": 0.19757082748948107,
-         "heater": false
-        },
-        "goals": {
-         "k": 3,
-         "k5": 1,
-         "n5": 5,
-         "k10": 1,
-         "n10": 10,
-         "p": 0.12410173081201335,
-         "p_hot": 0.1169619298737728,
-         "heater": false
-        },
-        "assists": {
-         "k": 6,
-         "k5": 1,
-         "n5": 5,
-         "k10": 2,
-         "n10": 10,
-         "p": 0.225639510567297,
-         "p_hot": 0.1659594950911641,
-         "heater": false
-        }
-       },
-       "pos": "RW",
-       "gtd": false,
-       "role": "other",
-       "bias": "A",
-       "gp": 21,
-       "pt_games": 8,
-       "l5": [
-        1,
-        5
-       ],
-       "ast_games": 6,
-       "goal_games": 3,
-       "two_games": 1,
-       "home_split": [
-        3,
-        8
-       ],
-       "away_split": [
-        5,
-        13
-       ],
-       "l5_venue": [
-        0,
-        5
-       ],
-       "l5_venue_two": 0,
-       "pp_toi": 0.7,
-       "toi": 14.3,
-       "p": 0.313,
-       "fair": "+219",
-       "min": "+238",
-       "p2": 0.038,
-       "fair2": "+2565",
-       "min2": "+2725",
-       "adj": [
-        [
-         "opp",
-         1.0567741935483872
-        ],
-        [
-         "b2b",
-         0.86
-        ]
-       ],
-       "move": {
-        "ev": 0,
-        "pp": 0,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Rutger McGroarty",
-         "jersey": 2,
-         "pp": null,
-         "n": 5,
-         "both": 1,
-         "either": 2
-        },
-        {
-         "name": "Hendrix Lapierre",
-         "jersey": 22,
-         "pp": 2,
-         "n": 13,
-         "both": 3,
-         "either": 7
         }
        ]
       },
@@ -23447,18 +23342,18 @@
         {
          "name": "Rutger McGroarty",
          "jersey": 2,
-         "pp": null,
+         "pp": 2,
          "n": 5,
          "both": 1,
          "either": 2
         },
         {
-         "name": "Ville Koivunen",
-         "jersey": 41,
-         "pp": 2,
-         "n": 13,
-         "both": 3,
-         "either": 7
+         "name": "Justin Brazeau",
+         "jersey": 15,
+         "pp": null,
+         "n": 5,
+         "both": 1,
+         "either": 1
         }
        ]
       },
@@ -23902,7 +23797,7 @@
        "section": "F",
        "home": true,
        "line": 3,
-       "pp": null,
+       "pp": 2,
        "sneaky": true,
        "form": {
         "points": {
@@ -23986,7 +23881,7 @@
        ],
        "move": {
         "ev": 0,
-        "pp": 0,
+        "pp": 1,
         "new": false
        },
        "partners": [
@@ -23999,12 +23894,12 @@
          "either": 2
         },
         {
-         "name": "Ville Koivunen",
-         "jersey": 41,
-         "pp": 2,
-         "n": 5,
-         "both": 1,
-         "either": 2
+         "name": "Justin Brazeau",
+         "jersey": 15,
+         "pp": null,
+         "n": 0,
+         "both": 0,
+         "either": 0
         }
        ]
       },
@@ -24111,10 +24006,120 @@
         {
          "name": "Ben Kindel",
          "jersey": 81,
-         "pp": 2,
+         "pp": 1,
          "n": 3,
          "both": 0,
          "either": 2
+        }
+       ]
+      },
+      {
+       "name": "Justin Brazeau",
+       "jersey": 15,
+       "team": "PIT",
+       "opp": "TOR",
+       "section": "F",
+       "home": true,
+       "line": 3,
+       "pp": null,
+       "sneaky": true,
+       "form": {
+        "points": {
+         "k": 1,
+         "k5": 0,
+         "n5": 5,
+         "k10": 1,
+         "n10": 9,
+         "p": 0.1603810246679317,
+         "p_hot": 0.1239307917888563,
+         "heater": false
+        },
+        "goals": {
+         "k": 1,
+         "k5": 0,
+         "n5": 5,
+         "k10": 1,
+         "n10": 9,
+         "p": 0.10478226944971537,
+         "p_hot": 0.08096811730205279,
+         "heater": false
+        },
+        "assists": {
+         "k": 0,
+         "k5": 0,
+         "n5": 5,
+         "k10": 0,
+         "n10": 9,
+         "p": 0.06415240986717267,
+         "p_hot": 0.04957231671554252,
+         "heater": false
+        }
+       },
+       "pos": "RW",
+       "gtd": false,
+       "role": "other",
+       "bias": null,
+       "gp": 9,
+       "pt_games": 1,
+       "l5": [
+        0,
+        5
+       ],
+       "ast_games": 0,
+       "goal_games": 1,
+       "two_games": 0,
+       "home_split": [
+        1,
+        5
+       ],
+       "away_split": [
+        0,
+        4
+       ],
+       "l5_venue": [
+        1,
+        5
+       ],
+       "l5_venue_two": 0,
+       "pp_toi": 1.3,
+       "toi": 9.9,
+       "p": 0.16,
+       "fair": "+524",
+       "min": "+561",
+       "p2": 0.016,
+       "fair2": "+4900",
+       "min2": "+4900",
+       "adj": [
+        [
+         "opp",
+         1.0567741935483872
+        ],
+        [
+         "b2b",
+         0.86
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 0,
+        "new": true
+       },
+       "partners": [
+        {
+         "name": "Rutger McGroarty",
+         "jersey": 2,
+         "pp": 2,
+         "n": 0,
+         "both": 0,
+         "either": 0
+        },
+        {
+         "name": "Hendrix Lapierre",
+         "jersey": 22,
+         "pp": 2,
+         "n": 5,
+         "both": 1,
+         "either": 1
         }
        ]
       },
