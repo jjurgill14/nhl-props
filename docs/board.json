@@ -49232,7 +49232,7 @@
    ]
   }
  },
- "generated_utc": "2026-11-29T02:40:52.048281+00:00",
+ "generated_utc": "2026-11-29T02:45:58.630560+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -64818,7 +64818,7 @@
    "id": "05",
    "game_id": 2026020419,
    "start_utc": "2026-11-29T00:00:00Z",
-   "status": "CRIT",
+   "status": "FINAL",
    "venue": "Madison Square Garden",
    "away": {
     "abbr": "CGY",
@@ -96398,13 +96398,34 @@
     "goalie_source": "Jack Michaels",
     "sv": "0.889",
     "gaa": "2.92",
-    "lineup_as_of": "2026-11-28T16:49:50.583Z",
-    "lineup_checked": "2026-11-29T01:54:57.948041+00:00",
+    "lineup_as_of": "2026-11-29T02:45:51.799Z",
+    "lineup_checked": "2026-11-29T02:45:55.265455+00:00",
     "lineup_stale": false,
     "ga_rk": 20,
     "gf_rk": 3,
     "ppga_rk": 14,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-11-29T02:45:55.273615+00:00",
+      "kind": "in",
+      "text": "IN: Isaac Howard \u2192 L2, PP2"
+     },
+     {
+      "at": "2026-11-29T02:45:55.273615+00:00",
+      "kind": "in",
+      "text": "IN: Shakir Mukhamadullin \u2192 L3"
+     },
+     {
+      "at": "2026-11-29T02:45:55.273615+00:00",
+      "kind": "out",
+      "text": "OUT: Colton Dach (was L2)"
+     },
+     {
+      "at": "2026-11-29T02:45:55.273615+00:00",
+      "kind": "out",
+      "text": "OUT: Jake Walman (was L3)"
+     }
+    ],
     "rates": {
      "gp": 28,
      "pp_gp": 28,
@@ -96451,9 +96472,9 @@
     "record": "12-10-1",
     "b2b": true,
     "goalie": "Joey Daccord",
-    "goalie_status": "",
-    "goalie_news": "",
-    "goalie_source": "",
+    "goalie_status": "Confirmed",
+    "goalie_news": "Daccord will start vs. Edmonton on Saturday.",
+    "goalie_source": "Sound of Hockey",
     "sv": "0.881",
     "gaa": "3.57",
     "lineup_as_of": "2026-11-28T17:04:02.286Z",
@@ -96502,8 +96523,8 @@
    },
    "markets": {
     "moneyline": {
-     "away": "+145",
-     "home": "-175",
+     "away": "+154",
+     "home": "-185",
      "provider": "Daily Faceoff",
      "as_of": "2026-11-28T17:04:02.286Z"
     },
@@ -97156,11 +97177,11 @@
    "lineup": {
     "away": {
      "team": "EDM",
-     "as_of": "2026-11-28T16:49:50.583Z",
-     "checked": "2026-11-29T01:54:57.948041+00:00",
+     "as_of": "2026-11-29T02:45:51.799Z",
+     "checked": "2026-11-29T02:45:55.265455+00:00",
      "stale": false,
-     "source": "Last Game (2026-11-27)",
-     "updated_dfo": "2026-11-28T16:49:50.583Z",
+     "source": "Bob Stauffer",
+     "updated_dfo": "2026-11-29T02:45:51.799Z",
      "forwards": [
       [
        {
@@ -97280,41 +97301,41 @@
       ],
       [
        {
-        "name": "Colton Dach",
-        "jersey": 34,
+        "name": "Isaac Howard",
+        "jersey": 53,
         "pos": "LW",
         "slot": null,
-        "player_id": 8482703,
-        "dfo_id": 32903,
+        "player_id": 8483455,
+        "dfo_id": 33270,
         "gtd": false,
         "injury": null,
         "pp": 2,
         "pk": null,
-        "bias": "G",
+        "bias": null,
         "season": {
          "a": 2,
-         "g": 6,
-         "gp": 22,
-         "p": 8,
+         "g": 1,
+         "gp": 13,
+         "p": 3,
          "ppp": 1,
-         "sog": 41,
-         "toi_s": 18358
+         "sog": 12,
+         "toi_s": 6935
         },
         "last5": {
          "a": 0,
-         "g": 3,
+         "g": 1,
          "gp": 5,
-         "p": 3,
-         "ppp": 0,
-         "sog": 11,
-         "toi_s": 3805
+         "p": 1,
+         "ppp": 1,
+         "sog": 5,
+         "toi_s": 2242
         },
-        "l5_point_games": 3,
-        "gp": 22,
+        "l5_point_games": 1,
+        "gp": 13,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -97786,41 +97807,41 @@
       ],
       [
        {
-        "name": "Jake Walman",
-        "jersey": 96,
+        "name": "Shakir Mukhamadullin",
+        "jersey": 85,
         "pos": "LD",
         "slot": null,
-        "player_id": 8478013,
-        "dfo_id": 2859,
+        "player_id": 8482166,
+        "dfo_id": 33038,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": null,
         "pk": null,
         "bias": null,
         "season": {
          "a": 1,
-         "g": 0,
-         "gp": 14,
-         "p": 1,
+         "g": 1,
+         "gp": 22,
+         "p": 2,
          "ppp": 0,
-         "sog": 20,
-         "toi_s": 12127
+         "sog": 13,
+         "toi_s": 19605
         },
         "last5": {
-         "a": 0,
+         "a": 1,
          "g": 0,
          "gp": 5,
-         "p": 0,
+         "p": 1,
          "ppp": 0,
-         "sog": 10,
-         "toi_s": 4166
+         "sog": 3,
+         "toi_s": 4353
         },
-        "l5_point_games": 0,
-        "gp": 14,
+        "l5_point_games": 1,
+        "gp": 22,
         "move": {
          "ev": 0,
-         "pp": 1,
-         "new": false
+         "pp": 0,
+         "new": true
         }
        },
        {
@@ -97832,7 +97853,7 @@
         "dfo_id": 28812,
         "gtd": false,
         "injury": null,
-        "pp": null,
+        "pp": 2,
         "pk": 1,
         "bias": null,
         "season": {
@@ -97857,7 +97878,7 @@
         "gp": 22,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        }
@@ -98184,41 +98205,41 @@
         }
        },
        {
-        "name": "Colton Dach",
-        "jersey": 34,
+        "name": "Isaac Howard",
+        "jersey": 53,
         "pos": null,
         "slot": 2,
-        "player_id": 8482703,
-        "dfo_id": 32903,
+        "player_id": 8483455,
+        "dfo_id": 33270,
         "gtd": false,
         "injury": null,
         "pp": 2,
         "pk": null,
-        "bias": "G",
+        "bias": null,
         "season": {
          "a": 2,
-         "g": 6,
-         "gp": 22,
-         "p": 8,
+         "g": 1,
+         "gp": 13,
+         "p": 3,
          "ppp": 1,
-         "sog": 41,
-         "toi_s": 18358
+         "sog": 12,
+         "toi_s": 6935
         },
         "last5": {
          "a": 0,
-         "g": 3,
+         "g": 1,
          "gp": 5,
-         "p": 3,
-         "ppp": 0,
-         "sog": 11,
-         "toi_s": 3805
+         "p": 1,
+         "ppp": 1,
+         "sog": 5,
+         "toi_s": 2242
         },
-        "l5_point_games": 3,
-        "gp": 22,
+        "l5_point_games": 1,
+        "gp": 13,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -98260,25 +98281,25 @@
         }
        },
        {
-        "name": "Jake Walman",
-        "jersey": 96,
+        "name": "Ty Emberson",
+        "jersey": 49,
         "pos": null,
         "slot": 4,
-        "player_id": 8478013,
-        "dfo_id": 2859,
+        "player_id": 8480834,
+        "dfo_id": 28812,
         "gtd": false,
         "injury": null,
         "pp": 2,
-        "pk": null,
+        "pk": 1,
         "bias": null,
         "season": {
-         "a": 1,
+         "a": 2,
          "g": 0,
-         "gp": 14,
-         "p": 1,
+         "gp": 22,
+         "p": 2,
          "ppp": 0,
-         "sog": 20,
-         "toi_s": 12127
+         "sog": 14,
+         "toi_s": 16367
         },
         "last5": {
          "a": 0,
@@ -98286,11 +98307,11 @@
          "gp": 5,
          "p": 0,
          "ppp": 0,
-         "sog": 10,
-         "toi_s": 4166
+         "sog": 2,
+         "toi_s": 3743
         },
         "l5_point_games": 0,
-        "gp": 14,
+        "gp": 22,
         "move": {
          "ev": 0,
          "pp": 1,
@@ -98462,7 +98483,7 @@
         "dfo_id": 28812,
         "gtd": false,
         "injury": null,
-        "pp": null,
+        "pp": 2,
         "pk": 1,
         "bias": null,
         "season": {
@@ -98487,7 +98508,7 @@
         "gp": 22,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        }
@@ -98664,11 +98685,6 @@
        "news": "Janmark (undisclosed) has no timeline to return."
       },
       {
-       "player": "Matthew Savoie",
-       "status": "IR",
-       "news": "Savoie (undisclosed) has been activated from LTIR and loaned to Bakersfield (AHL)."
-      },
-      {
        "player": "Zach Hyman",
        "status": "DTD",
        "news": "Hyman (migraine) will not play Sunday in St. Louis."
@@ -98689,8 +98705,8 @@
        "rating": 72.51196628833281
       },
       "d3": {
-       "rank": 11,
-       "rating": 73.1340477966181
+       "rank": 28,
+       "rating": 0
       },
       "d4": {
        "rank": 6,
