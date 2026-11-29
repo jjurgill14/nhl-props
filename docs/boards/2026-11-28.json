@@ -49232,7 +49232,7 @@
    ]
   }
  },
- "generated_utc": "2026-11-29T00:51:33.721531+00:00",
+ "generated_utc": "2026-11-29T00:56:41.195272+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -84552,13 +84552,24 @@
     "goalie_source": "Catherine Bogart",
     "sv": "0.88",
     "gaa": "3.09",
-    "lineup_as_of": "2026-11-28T16:20:23.867Z",
-    "lineup_checked": "2026-11-28T22:01:44.175763+00:00",
+    "lineup_as_of": "2026-11-29T00:55:19.190Z",
+    "lineup_checked": "2026-11-29T00:56:36.335545+00:00",
     "lineup_stale": false,
     "ga_rk": 12,
     "gf_rk": 10,
     "ppga_rk": 5,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-11-29T00:56:36.344348+00:00",
+      "kind": "in",
+      "text": "IN: Yegor Borikov \u2192 L4"
+     },
+     {
+      "at": "2026-11-29T00:56:36.344348+00:00",
+      "kind": "out",
+      "text": "OUT: Liam O'Brien (was L4)"
+     }
+    ],
     "rates": {
      "gp": 27,
      "pp_gp": 27,
@@ -84984,11 +84995,11 @@
       "prob": 0.284,
       "fair": "+252",
       "need": "+273",
-      "rationale": "D2 \u00b7 3 of L5 \u00b7 4 of L10 \u00b7 10 of 27 season \u00b7 B2B",
+      "rationale": "D1 \u00b7 3 of L5 \u00b7 4 of L10 \u00b7 10 of 27 season \u00b7 B2B",
       "player": "Andrew Peeke",
       "team": "UTA",
       "pp": null,
-      "line": 2,
+      "line": 1,
       "players": [
        8479369
       ],
@@ -85046,11 +85057,11 @@
       "prob": 0.207,
       "fair": "+383",
       "need": "+411",
-      "rationale": "D3 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 5 of 27 season \u00b7 B2B",
+      "rationale": "D2 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 5 of 27 season \u00b7 B2B",
       "player": "MacKenzie Weegar",
       "team": "UTA",
       "pp": null,
-      "line": 3,
+      "line": 2,
       "players": [
        8477346
       ],
@@ -85108,11 +85119,11 @@
       "prob": 0.144,
       "fair": "+594",
       "need": "+635",
-      "rationale": "D2 \u00b7 2 of L5 \u00b7 2 of L10 \u00b7 4 of 27 season \u00b7 B2B",
+      "rationale": "D1 \u00b7 2 of L5 \u00b7 2 of L10 \u00b7 4 of 27 season \u00b7 B2B",
       "player": "Andrew Peeke",
       "team": "UTA",
       "pp": null,
-      "line": 2,
+      "line": 1,
       "players": [
        8479369
       ],
@@ -85353,11 +85364,11 @@
    "lineup": {
     "away": {
      "team": "UTA",
-     "as_of": "2026-11-28T16:20:23.867Z",
-     "checked": "2026-11-28T22:01:44.175763+00:00",
+     "as_of": "2026-11-29T00:55:19.190Z",
+     "checked": "2026-11-29T00:56:36.335545+00:00",
      "stale": false,
-     "source": "Last Game (2026-11-27)",
-     "updated_dfo": "2026-11-28T16:20:23.867Z",
+     "source": "Utah Mammoth",
+     "updated_dfo": "2026-11-29T00:55:19.190Z",
      "forwards": [
       [
        {
@@ -85709,12 +85720,12 @@
       ],
       [
        {
-        "name": "Liam O'Brien",
-        "jersey": 38,
+        "name": "Yegor Borikov",
+        "jersey": null,
         "pos": "LW",
         "slot": null,
-        "player_id": 8477070,
-        "dfo_id": 2377,
+        "player_id": null,
+        "dfo_id": 38905,
         "gtd": false,
         "injury": null,
         "pp": null,
@@ -85722,28 +85733,28 @@
         "bias": null,
         "season": {
          "a": 0,
-         "g": 1,
-         "gp": 14,
-         "p": 1,
+         "g": 0,
+         "gp": 0,
+         "p": 0,
          "ppp": 0,
-         "sog": 8,
-         "toi_s": 7018
+         "sog": 0,
+         "toi_s": 0
         },
         "last5": {
-         "a": 0,
+         "a": 1,
          "g": 1,
-         "gp": 5,
-         "p": 1,
+         "gp": 3,
+         "p": 2,
          "ppp": 0,
-         "sog": 2,
-         "toi_s": 2763
+         "sog": 6,
+         "toi_s": 2423
         },
-        "l5_point_games": 1,
-        "gp": 14,
+        "l5_point_games": 0,
+        "gp": 0,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -85865,41 +85876,41 @@
         }
        },
        {
-        "name": "Gregor Biber",
-        "jersey": 94,
+        "name": "Andrew Peeke",
+        "jersey": 20,
         "pos": "RD",
         "slot": null,
-        "player_id": 8485010,
-        "dfo_id": 38911,
+        "player_id": 8479369,
+        "dfo_id": 27242,
         "gtd": false,
         "injury": null,
         "pp": null,
-        "pk": null,
+        "pk": 2,
         "bias": null,
         "season": {
-         "a": 0,
-         "g": 0,
-         "gp": 1,
-         "p": 0,
+         "a": 7,
+         "g": 4,
+         "gp": 27,
+         "p": 11,
          "ppp": 0,
-         "sog": 2,
-         "toi_s": 573
+         "sog": 26,
+         "toi_s": 29991
         },
         "last5": {
-         "a": 0,
-         "g": 0,
-         "gp": 2,
-         "p": 0,
+         "a": 1,
+         "g": 2,
+         "gp": 5,
+         "p": 3,
          "ppp": 0,
-         "sog": 3,
-         "toi_s": 1471
+         "sog": 8,
+         "toi_s": 6237
         },
-        "l5_point_games": 0,
-        "gp": 1,
+        "l5_point_games": 3,
+        "gp": 27,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
-         "new": true
+         "new": false
         }
        }
       ],
@@ -85943,49 +85954,9 @@
         }
        },
        {
-        "name": "Andrew Peeke",
-        "jersey": 20,
-        "pos": "RD",
-        "slot": null,
-        "player_id": 8479369,
-        "dfo_id": 27242,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": 2,
-        "bias": null,
-        "season": {
-         "a": 7,
-         "g": 4,
-         "gp": 27,
-         "p": 11,
-         "ppp": 0,
-         "sog": 26,
-         "toi_s": 29991
-        },
-        "last5": {
-         "a": 1,
-         "g": 2,
-         "gp": 5,
-         "p": 3,
-         "ppp": 0,
-         "sog": 8,
-         "toi_s": 6237
-        },
-        "l5_point_games": 3,
-        "gp": 27,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       }
-      ],
-      [
-       {
         "name": "MacKenzie Weegar",
         "jersey": 52,
-        "pos": "LD",
+        "pos": "RD",
         "slot": null,
         "player_id": 8477346,
         "dfo_id": 2777,
@@ -86018,6 +85989,46 @@
          "ev": -1,
          "pp": 0,
          "new": false
+        }
+       }
+      ],
+      [
+       {
+        "name": "Gregor Biber",
+        "jersey": 94,
+        "pos": "LD",
+        "slot": null,
+        "player_id": 8485010,
+        "dfo_id": 38911,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": 0,
+         "g": 0,
+         "gp": 1,
+         "p": 0,
+         "ppp": 0,
+         "sog": 2,
+         "toi_s": 573
+        },
+        "last5": {
+         "a": 0,
+         "g": 0,
+         "gp": 2,
+         "p": 0,
+         "ppp": 0,
+         "sog": 3,
+         "toi_s": 1471
+        },
+        "l5_point_games": 0,
+        "gp": 1,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": true
         }
        },
        {
@@ -86837,7 +86848,7 @@
         "l5_point_games": 3,
         "gp": 27,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -86873,16 +86884,16 @@
      ],
      "unit_ratings": {
       "d1": {
-       "rank": 15,
-       "rating": 74.9227894568078
+       "rank": 22,
+       "rating": 73.7466537666546
       },
       "d2": {
-       "rank": 26,
-       "rating": 72.57051807650141
+       "rank": 20,
+       "rating": 73.3491047234105
       },
       "d3": {
-       "rank": 10,
-       "rating": 73.3491047234105
+       "rank": 29,
+       "rating": 0
       },
       "d4": {
        "rank": 6,
@@ -86893,19 +86904,19 @@
        "rating": 73.42955204638787
       },
       "f2": {
-       "rank": 13,
+       "rank": 12,
        "rating": 75.44358811055992
       },
       "f3": {
-       "rank": 20,
+       "rank": 21,
        "rating": 72.78468950711832
       },
       "f4": {
-       "rank": 16,
-       "rating": 71.91977873674156
+       "rank": 13,
+       "rating": 72.3262779450531
       },
       "g": {
-       "rank": 28,
+       "rank": 27,
        "rating": 0
       },
       "pk1": {
