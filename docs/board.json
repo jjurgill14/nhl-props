@@ -14368,7 +14368,7 @@
    ]
   }
  },
- "generated_utc": "2026-11-29T21:35:20.756959+00:00",
+ "generated_utc": "2026-11-29T21:40:27.212102+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -14391,7 +14391,7 @@
    "id": "01",
    "game_id": 2026020428,
    "start_utc": "2026-11-29T19:00:00Z",
-   "status": "CRIT",
+   "status": "FINAL",
    "venue": "United Center",
    "away": {
     "abbr": "MIN",
@@ -18273,8 +18273,8 @@
     "goalie_source": "Scott Powers",
     "sv": "0.883",
     "gaa": "3.6",
-    "lineup_as_of": "2026-11-29T13:45:26.956Z",
-    "lineup_checked": "2026-11-29T20:54:44.343348+00:00",
+    "lineup_as_of": "2026-11-29T21:40:03.567Z",
+    "lineup_checked": "2026-11-29T21:40:23.722307+00:00",
     "lineup_stale": false,
     "ga_rk": 1,
     "gf_rk": 26,
@@ -18828,19 +18828,19 @@
       ]
      },
      {
-      "selection": "Lekkerimaki + DeBrusk \u00b7 both 1+ point",
-      "prob": 0.322,
-      "fair": "+210",
-      "need": "+229",
-      "rationale": "Both scored 5 of 13 games together \u00b7 independent 19% \u00b7 correlated",
-      "team": "VAN",
-      "line": 2,
-      "read": "correlated",
-      "both": 5,
-      "n": 13,
+      "selection": "Geekie + Peterka \u00b7 both 1+ point",
+      "prob": 0.306,
+      "fair": "+226",
+      "need": "+246",
+      "rationale": "Both scored 0 of 1 games together \u00b7 independent 36% \u00b7 new pair",
+      "team": "BOS",
+      "line": 1,
+      "read": "new pair",
+      "both": 0,
+      "n": 1,
       "players": [
-       8483476,
-       8478498
+       8479987,
+       8482175
       ]
      }
     ],
@@ -18934,22 +18934,6 @@
       ]
      },
      {
-      "selection": "Lekkerimaki + DeBrusk \u00b7 PP1 mates \u00b7 both 1+ point",
-      "prob": 0.322,
-      "fair": "+210",
-      "need": "+229",
-      "rationale": "Both scored 5 of 13 games together \u00b7 independent 19% \u00b7 correlated",
-      "team": "VAN",
-      "line": 2,
-      "read": "correlated",
-      "both": 5,
-      "n": 13,
-      "players": [
-       8483476,
-       8478498
-      ]
-     },
-     {
       "selection": "Geekie + Peterka \u00b7 PP1 mates \u00b7 both 1+ point",
       "prob": 0.306,
       "fair": "+226",
@@ -18980,6 +18964,22 @@
        8478401,
        8482175
       ]
+     },
+     {
+      "selection": "Boeser + Rossi \u00b7 PP1 mates \u00b7 both 1+ point",
+      "prob": 0.246,
+      "fair": "+306",
+      "need": "+331",
+      "rationale": "Both scored 2 of 6 games together \u00b7 independent 16% \u00b7 correlated",
+      "team": "VAN",
+      "line": 1,
+      "read": "correlated",
+      "both": 2,
+      "n": 6,
+      "players": [
+       8478444,
+       8482079
+      ]
      }
     ],
     "btts2": [
@@ -18996,47 +18996,47 @@
    "lineup": {
     "away": {
      "team": "VAN",
-     "as_of": "2026-11-29T13:45:26.956Z",
-     "checked": "2026-11-29T20:54:44.343348+00:00",
+     "as_of": "2026-11-29T21:40:03.567Z",
+     "checked": "2026-11-29T21:40:23.722307+00:00",
      "stale": false,
-     "source": "Projected",
-     "updated_dfo": "2026-11-29T13:45:26.956Z",
+     "source": "Thomas Drance",
+     "updated_dfo": "2026-11-29T21:40:03.567Z",
      "forwards": [
       [
        {
-        "name": "Liam Ohgren",
-        "jersey": 92,
+        "name": "Jake DeBrusk",
+        "jersey": 74,
         "pos": "LW",
         "slot": null,
-        "player_id": 8483499,
-        "dfo_id": 36367,
+        "player_id": 8478498,
+        "dfo_id": 2490,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": 1,
         "pk": null,
-        "bias": null,
+        "bias": "G",
         "season": {
-         "a": 5,
-         "g": 6,
-         "gp": 27,
-         "p": 11,
-         "ppp": 1,
-         "sog": 45,
-         "toi_s": 22770
+         "a": 6,
+         "g": 9,
+         "gp": 26,
+         "p": 15,
+         "ppp": 6,
+         "sog": 61,
+         "toi_s": 26330
         },
         "last5": {
-         "a": 1,
-         "g": 0,
+         "a": 0,
+         "g": 3,
          "gp": 5,
-         "p": 1,
-         "ppp": 0,
-         "sog": 16,
-         "toi_s": 4310
+         "p": 3,
+         "ppp": 1,
+         "sog": 10,
+         "toi_s": 5323
         },
-        "l5_point_games": 1,
-        "gp": 27,
+        "l5_point_games": 3,
+        "gp": 26,
         "move": {
-         "ev": 1,
+         "ev": 0,
          "pp": 0,
          "new": false
         }
@@ -19120,39 +19120,39 @@
       ],
       [
        {
-        "name": "Jake DeBrusk",
-        "jersey": 74,
+        "name": "Liam Ohgren",
+        "jersey": 92,
         "pos": "LW",
         "slot": null,
-        "player_id": 8478498,
-        "dfo_id": 2490,
+        "player_id": 8483499,
+        "dfo_id": 36367,
         "gtd": false,
         "injury": null,
-        "pp": 1,
+        "pp": 2,
         "pk": null,
-        "bias": "G",
+        "bias": null,
         "season": {
-         "a": 6,
-         "g": 9,
-         "gp": 26,
-         "p": 15,
-         "ppp": 6,
-         "sog": 61,
-         "toi_s": 26330
+         "a": 5,
+         "g": 6,
+         "gp": 27,
+         "p": 11,
+         "ppp": 1,
+         "sog": 45,
+         "toi_s": 22770
         },
         "last5": {
-         "a": 0,
-         "g": 3,
+         "a": 1,
+         "g": 0,
          "gp": 5,
-         "p": 3,
-         "ppp": 1,
-         "sog": 10,
-         "toi_s": 5323
+         "p": 1,
+         "ppp": 0,
+         "sog": 16,
+         "toi_s": 4310
         },
-        "l5_point_games": 3,
-        "gp": 26,
+        "l5_point_games": 1,
+        "gp": 27,
         "move": {
-         "ev": -1,
+         "ev": 0,
          "pp": 0,
          "new": false
         }
@@ -19826,7 +19826,7 @@
         "l5_point_games": 3,
         "gp": 26,
         "move": {
-         "ev": -1,
+         "ev": 0,
          "pp": 0,
          "new": false
         }
@@ -20170,7 +20170,7 @@
         "l5_point_games": 1,
         "gp": 27,
         "move": {
-         "ev": 1,
+         "ev": 0,
          "pp": 0,
          "new": false
         }
@@ -20523,11 +20523,11 @@
       },
       "f1": {
        "rank": 25,
-       "rating": 74.0919728764977
+       "rating": 74.12315330525492
       },
       "f2": {
-       "rank": 16,
-       "rating": 74.15433373401211
+       "rank": 34,
+       "rating": 0
       },
       "f3": {
        "rank": 36,
