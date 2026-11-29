@@ -49232,7 +49232,7 @@
    ]
   }
  },
- "generated_utc": "2026-11-29T00:36:12.709879+00:00",
+ "generated_utc": "2026-11-29T00:41:20.349181+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -80564,7 +80564,7 @@
    "id": "09",
    "game_id": 2026020423,
    "start_utc": "2026-11-29T00:30:00Z",
-   "status": "PRE",
+   "status": "LIVE",
    "venue": "Xfinity Mobile Arena",
    "away": {
     "abbr": "NYI",
@@ -84547,8 +84547,8 @@
     "record": "14-10-3",
     "b2b": true,
     "goalie": "Sebastian Cossa",
-    "goalie_status": "Likely",
-    "goalie_news": "Cossa is expected to start in Dallas on Saturday.",
+    "goalie_status": "Confirmed",
+    "goalie_news": "Cossa will start in Dallas on Saturday.",
     "goalie_source": "Catherine Bogart",
     "sv": "0.88",
     "gaa": "3.09",
@@ -84610,13 +84610,24 @@
     "goalie_source": "Bruce LeVine",
     "sv": "0.912",
     "gaa": "2.07",
-    "lineup_as_of": "2026-11-27T18:56:21.820Z",
-    "lineup_checked": "2026-11-28T22:01:44.245177+00:00",
+    "lineup_as_of": "2026-11-29T00:37:49.414Z",
+    "lineup_checked": "2026-11-29T00:41:15.546825+00:00",
     "lineup_stale": false,
     "ga_rk": 30,
     "gf_rk": 26,
     "ppga_rk": 30,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-11-29T00:41:15.555269+00:00",
+      "kind": "in",
+      "text": "IN: Colin Blackwell \u2192 L4"
+     },
+     {
+      "at": "2026-11-29T00:41:15.555269+00:00",
+      "kind": "out",
+      "text": "OUT: David Perron (was L4)"
+     }
+    ],
     "rates": {
      "gp": 25,
      "pp_gp": 25,
@@ -84659,7 +84670,7 @@
      "away": "-205",
      "home": "+170",
      "provider": "Daily Faceoff",
-     "as_of": "2026-11-27T18:56:21.820Z"
+     "as_of": "2026-11-29T00:37:49.414Z"
     },
     "total": {
      "line": 5.5,
@@ -86913,11 +86924,11 @@
     },
     "home": {
      "team": "DAL",
-     "as_of": "2026-11-27T18:56:21.820Z",
-     "checked": "2026-11-28T22:01:44.245177+00:00",
+     "as_of": "2026-11-29T00:37:49.414Z",
+     "checked": "2026-11-29T00:41:15.546825+00:00",
      "stale": false,
-     "source": "Projected",
-     "updated_dfo": "2026-11-27T18:56:21.820Z",
+     "source": "Robert Tiffin",
+     "updated_dfo": "2026-11-29T00:37:49.414Z",
      "forwards": [
       [
        {
@@ -87121,7 +87132,7 @@
         "dfo_id": 38114,
         "gtd": false,
         "injury": null,
-        "pp": null,
+        "pp": 2,
         "pk": 1,
         "bias": null,
         "season": {
@@ -87146,7 +87157,7 @@
         "gp": 25,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        }
@@ -87345,25 +87356,25 @@
         }
        },
        {
-        "name": "David Perron",
-        "jersey": 16,
+        "name": "Colin Blackwell",
+        "jersey": 15,
         "pos": "RW",
         "slot": null,
-        "player_id": 8474102,
-        "dfo_id": 1338,
+        "player_id": 8476278,
+        "dfo_id": 4822,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": null,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 0,
-         "g": 1,
-         "gp": 12,
+         "a": 1,
+         "g": 0,
+         "gp": 15,
          "p": 1,
          "ppp": 0,
-         "sog": 12,
-         "toi_s": 7782
+         "sog": 16,
+         "toi_s": 9064
         },
         "last5": {
          "a": 0,
@@ -87371,15 +87382,15 @@
          "gp": 5,
          "p": 0,
          "ppp": 0,
-         "sog": 1,
-         "toi_s": 3179
+         "sog": 3,
+         "toi_s": 2976
         },
         "l5_point_games": 0,
-        "gp": 12,
+        "gp": 15,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        }
       ]
@@ -87979,40 +87990,40 @@
         }
        },
        {
-        "name": "David Perron",
-        "jersey": 16,
+        "name": "Arttu Hyry",
+        "jersey": 25,
         "pos": null,
         "slot": 3,
-        "player_id": 8474102,
-        "dfo_id": 1338,
+        "player_id": 8484938,
+        "dfo_id": 38114,
         "gtd": false,
         "injury": null,
         "pp": 2,
-        "pk": null,
+        "pk": 1,
         "bias": null,
         "season": {
-         "a": 0,
-         "g": 1,
-         "gp": 12,
-         "p": 1,
+         "a": 3,
+         "g": 5,
+         "gp": 25,
+         "p": 8,
          "ppp": 0,
-         "sog": 12,
-         "toi_s": 7782
+         "sog": 47,
+         "toi_s": 21791
         },
         "last5": {
-         "a": 0,
+         "a": 1,
          "g": 0,
          "gp": 5,
-         "p": 0,
+         "p": 1,
          "ppp": 0,
-         "sog": 1,
-         "toi_s": 3179
+         "sog": 8,
+         "toi_s": 4179
         },
-        "l5_point_games": 0,
-        "gp": 12,
+        "l5_point_games": 1,
+        "gp": 25,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        },
@@ -88105,7 +88116,7 @@
         "dfo_id": 38114,
         "gtd": false,
         "injury": null,
-        "pp": null,
+        "pp": 2,
         "pk": 1,
         "bias": null,
         "season": {
@@ -88130,7 +88141,7 @@
         "gp": 25,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        },
@@ -88451,8 +88462,8 @@
        "rating": 76.1303229605744
       },
       "f4": {
-       "rank": 10,
-       "rating": 72.93377227026666
+       "rank": 16,
+       "rating": 71.8707771183066
       },
       "g": {
        "rank": 1,
