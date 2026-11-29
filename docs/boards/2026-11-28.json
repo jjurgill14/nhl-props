@@ -49232,7 +49232,7 @@
    ]
   }
  },
- "generated_utc": "2026-11-29T01:39:40.886398+00:00",
+ "generated_utc": "2026-11-29T01:44:47.863486+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -92447,8 +92447,8 @@
     "goalie_source": "Zach Cavanagh",
     "sv": "0.857",
     "gaa": "3.87",
-    "lineup_as_of": "2026-11-28T16:40:14.148Z",
-    "lineup_checked": "2026-11-28T23:03:20.727255+00:00",
+    "lineup_as_of": "2026-11-29T01:40:33.673Z",
+    "lineup_checked": "2026-11-29T01:44:44.336564+00:00",
     "lineup_stale": false,
     "ga_rk": 4,
     "gf_rk": 5,
@@ -92458,6 +92458,21 @@
       "at": "2026-11-28T23:03:20.733134+00:00",
       "kind": "out",
       "text": "OUT: Nico Myatovic (was L4)"
+     },
+     {
+      "at": "2026-11-29T01:44:44.343138+00:00",
+      "kind": "in",
+      "text": "IN: Ryan Poehling (was IR) \u2192 L2, PP2"
+     },
+     {
+      "at": "2026-11-29T01:44:44.343138+00:00",
+      "kind": "in",
+      "text": "IN: Sam Colangelo \u2192 L4"
+     },
+     {
+      "at": "2026-11-29T01:44:44.343138+00:00",
+      "kind": "out",
+      "text": "OUT: Frank Vatrano (was L4)"
      }
     ],
     "rates": {
@@ -92659,7 +92674,7 @@
       "player": "Beckett Sennecke",
       "team": "ANA",
       "pp": 1,
-      "line": 2,
+      "line": 1,
       "bias": "A",
       "players": [
        8484762
@@ -92776,7 +92791,7 @@
       "player": "Beckett Sennecke",
       "team": "ANA",
       "pp": 1,
-      "line": 2,
+      "line": 1,
       "players": [
        8484762
       ]
@@ -92806,7 +92821,7 @@
       "player": "Beckett Sennecke",
       "team": "ANA",
       "pp": 1,
-      "line": 2,
+      "line": 1,
       "players": [
        8484762
       ]
@@ -92881,21 +92896,6 @@
       "line": 3,
       "players": [
        8479675
-      ],
-      "sneaky": true
-     },
-     {
-      "selection": "Frank Vatrano \u00b7 1+ point",
-      "prob": 0.387,
-      "fair": "+158",
-      "need": "+174",
-      "rationale": "L4 \u00b7 PP2 \u00b7 3 of L5 \u00b7 5 of L10 \u00b7 6 of 14 season \u00b7 B2B",
-      "player": "Frank Vatrano",
-      "team": "ANA",
-      "pp": 2,
-      "line": 4,
-      "players": [
-       8478366
       ],
       "sneaky": true
      },
@@ -92977,17 +92977,17 @@
       "sneaky": true
      },
      {
-      "selection": "Frank Vatrano \u00b7 1+ assist",
-      "prob": 0.24,
-      "fair": "+316",
-      "need": "+341",
-      "rationale": "L4 \u00b7 PP2 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 3 of 14 season \u00b7 B2B",
-      "player": "Frank Vatrano",
-      "team": "ANA",
+      "selection": "Drew Doughty \u00b7 1+ assist",
+      "prob": 0.23,
+      "fair": "+335",
+      "need": "+362",
+      "rationale": "D1 \u00b7 PP2 \u00b7 2 of L5 \u00b7 2 of L10 \u00b7 5 of 22 season \u00b7 B2B",
+      "player": "Drew Doughty",
+      "team": "LAK",
       "pp": 2,
-      "line": 4,
+      "line": 1,
       "players": [
-       8478366
+       8474563
       ],
       "sneaky": true
      }
@@ -93026,19 +93026,35 @@
     ],
     "pair": [
      {
-      "selection": "Gauthier + Sennecke \u00b7 both 1+ point",
-      "prob": 0.537,
-      "fair": "-116",
-      "need": "-103",
-      "rationale": "Both scored 6 of 9 games together \u00b7 independent 34% \u00b7 correlated",
+      "selection": "Sennecke + Granlund \u00b7 both 1+ point",
+      "prob": 0.52,
+      "fair": "-108",
+      "need": "+104",
+      "rationale": "Both scored 10 of 17 games together \u00b7 independent 33% \u00b7 correlated",
+      "team": "ANA",
+      "line": 1,
+      "read": "correlated",
+      "both": 10,
+      "n": 17,
+      "players": [
+       8484762,
+       8475798
+      ]
+     },
+     {
+      "selection": "Gauthier + Caulfield \u00b7 both 1+ point",
+      "prob": 0.411,
+      "fair": "+143",
+      "need": "+158",
+      "rationale": "Both scored 3 of 4 games together \u00b7 independent 18% \u00b7 new pair",
       "team": "ANA",
       "line": 2,
-      "read": "correlated",
-      "both": 6,
-      "n": 9,
+      "read": "new pair",
+      "both": 3,
+      "n": 4,
       "players": [
        8483445,
-       8484762
+       8481538
       ]
      },
      {
@@ -93088,22 +93104,6 @@
        8478550,
        8477960
       ]
-     },
-     {
-      "selection": "Laferriere + Kempe \u00b7 both 1+ point",
-      "prob": 0.319,
-      "fair": "+214",
-      "need": "+232",
-      "rationale": "Both scored 6 of 17 games together \u00b7 independent 22% \u00b7 correlated",
-      "team": "LAK",
-      "line": 1,
-      "read": "correlated",
-      "both": 6,
-      "n": 17,
-      "players": [
-       8482155,
-       8477960
-      ]
      }
     ],
     "two": [
@@ -93144,7 +93144,7 @@
       "player": "Beckett Sennecke",
       "team": "ANA",
       "pp": 1,
-      "line": 2,
+      "line": 1,
       "players": [
        8484762
       ]
@@ -93180,19 +93180,19 @@
     ],
     "pp1": [
      {
-      "selection": "Gauthier + Sennecke \u00b7 PP1 mates \u00b7 both 1+ point",
-      "prob": 0.537,
-      "fair": "-116",
-      "need": "-103",
-      "rationale": "Both scored 6 of 9 games together \u00b7 independent 34% \u00b7 correlated",
+      "selection": "Sennecke + Granlund \u00b7 PP1 mates \u00b7 both 1+ point",
+      "prob": 0.52,
+      "fair": "-108",
+      "need": "+104",
+      "rationale": "Both scored 10 of 17 games together \u00b7 independent 33% \u00b7 correlated",
       "team": "ANA",
-      "line": 2,
+      "line": 1,
       "read": "correlated",
-      "both": 6,
-      "n": 9,
+      "both": 10,
+      "n": 17,
       "players": [
-       8483445,
-       8484762
+       8484762,
+       8475798
       ]
      },
      {
@@ -93258,11 +93258,11 @@
    "lineup": {
     "away": {
      "team": "ANA",
-     "as_of": "2026-11-28T16:40:14.148Z",
-     "checked": "2026-11-28T23:03:20.727255+00:00",
+     "as_of": "2026-11-29T01:40:33.673Z",
+     "checked": "2026-11-29T01:44:44.336564+00:00",
      "stale": false,
-     "source": "Last Game (2026-11-27)",
-     "updated_dfo": "2026-11-28T16:40:14.148Z",
+     "source": "Zach Cavanagh",
+     "updated_dfo": "2026-11-29T01:40:33.673Z",
      "forwards": [
       [
        {
@@ -93342,39 +93342,39 @@
         }
        },
        {
-        "name": "Troy Terry",
-        "jersey": 19,
+        "name": "Beckett Sennecke",
+        "jersey": 45,
         "pos": "RW",
         "slot": null,
-        "player_id": 8478873,
-        "dfo_id": 4645,
+        "player_id": 8484762,
+        "dfo_id": 36637,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": 1,
         "pk": null,
-        "bias": null,
+        "bias": "A",
         "season": {
-         "a": 2,
-         "g": 0,
-         "gp": 9,
-         "p": 2,
-         "ppp": 0,
-         "sog": 13,
-         "toi_s": 8211
+         "a": 14,
+         "g": 13,
+         "gp": 23,
+         "p": 27,
+         "ppp": 12,
+         "sog": 54,
+         "toi_s": 27913
         },
         "last5": {
-         "a": 0,
-         "g": 0,
+         "a": 2,
+         "g": 3,
          "gp": 5,
-         "p": 0,
-         "ppp": 0,
+         "p": 5,
+         "ppp": 1,
          "sog": 9,
-         "toi_s": 4963
+         "toi_s": 5878
         },
-        "l5_point_games": 0,
-        "gp": 9,
+        "l5_point_games": 3,
+        "gp": 23,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -93382,9 +93382,85 @@
       ],
       [
        {
+        "name": "Judd Caulfield",
+        "jersey": 28,
+        "pos": "LW",
+        "slot": null,
+        "player_id": 8481538,
+        "dfo_id": 30440,
+        "gtd": false,
+        "injury": null,
+        "pp": 2,
+        "pk": 2,
+        "bias": "A",
+        "season": {
+         "a": 7,
+         "g": 5,
+         "gp": 25,
+         "p": 12,
+         "ppp": 3,
+         "sog": 28,
+         "toi_s": 21800
+        },
+        "last5": {
+         "a": 0,
+         "g": 1,
+         "gp": 5,
+         "p": 1,
+         "ppp": 0,
+         "sog": 6,
+         "toi_s": 4704
+        },
+        "l5_point_games": 1,
+        "gp": 25,
+        "move": {
+         "ev": 1,
+         "pp": 0,
+         "new": false
+        }
+       },
+       {
+        "name": "Ryan Poehling",
+        "jersey": 25,
+        "pos": "C",
+        "slot": null,
+        "player_id": 8480068,
+        "dfo_id": 2792,
+        "gtd": false,
+        "injury": null,
+        "pp": 2,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": 1,
+         "g": 1,
+         "gp": 5,
+         "p": 2,
+         "ppp": 0,
+         "sog": 6,
+         "toi_s": 4274
+        },
+        "last5": {
+         "a": 1,
+         "g": 1,
+         "gp": 5,
+         "p": 2,
+         "ppp": 0,
+         "sog": 6,
+         "toi_s": 4274
+        },
+        "l5_point_games": 1,
+        "gp": 5,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": true
+        }
+       },
+       {
         "name": "Cutter Gauthier",
         "jersey": 61,
-        "pos": "LW",
+        "pos": "RW",
         "slot": null,
         "player_id": 8483445,
         "dfo_id": 33248,
@@ -93415,6 +93491,46 @@
         "gp": 26,
         "move": {
          "ev": 0,
+         "pp": 0,
+         "new": false
+        }
+       }
+      ],
+      [
+       {
+        "name": "Nikita Nesterenko",
+        "jersey": 13,
+        "pos": "LW",
+        "slot": null,
+        "player_id": 8481754,
+        "dfo_id": 30726,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": 2,
+        "bias": null,
+        "season": {
+         "a": 2,
+         "g": 4,
+         "gp": 25,
+         "p": 6,
+         "ppp": 1,
+         "sog": 28,
+         "toi_s": 16329
+        },
+        "last5": {
+         "a": 0,
+         "g": 0,
+         "gp": 5,
+         "p": 0,
+         "ppp": 0,
+         "sog": 8,
+         "toi_s": 2951
+        },
+        "l5_point_games": 0,
+        "gp": 25,
+        "move": {
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -93452,45 +93568,45 @@
         "l5_point_games": 2,
         "gp": 22,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
        },
        {
-        "name": "Beckett Sennecke",
-        "jersey": 45,
+        "name": "Troy Terry",
+        "jersey": 19,
         "pos": "RW",
         "slot": null,
-        "player_id": 8484762,
-        "dfo_id": 36637,
+        "player_id": 8478873,
+        "dfo_id": 4645,
         "gtd": false,
         "injury": null,
-        "pp": 1,
+        "pp": 2,
         "pk": null,
-        "bias": "A",
+        "bias": null,
         "season": {
-         "a": 14,
-         "g": 13,
-         "gp": 23,
-         "p": 27,
-         "ppp": 12,
-         "sog": 54,
-         "toi_s": 27913
+         "a": 2,
+         "g": 0,
+         "gp": 9,
+         "p": 2,
+         "ppp": 0,
+         "sog": 13,
+         "toi_s": 8211
         },
         "last5": {
-         "a": 2,
-         "g": 3,
+         "a": 0,
+         "g": 0,
          "gp": 5,
-         "p": 5,
-         "ppp": 1,
+         "p": 0,
+         "ppp": 0,
          "sog": 9,
-         "toi_s": 5878
+         "toi_s": 4963
         },
-        "l5_point_games": 3,
-        "gp": 23,
+        "l5_point_games": 0,
+        "gp": 9,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -93530,7 +93646,7 @@
         "l5_point_games": 1,
         "gp": 26,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -93568,125 +93684,47 @@
         "l5_point_games": 1,
         "gp": 27,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
        },
        {
-        "name": "Judd Caulfield",
-        "jersey": 28,
+        "name": "Sam Colangelo",
+        "jersey": 12,
         "pos": "RW",
         "slot": null,
-        "player_id": 8481538,
-        "dfo_id": 30440,
-        "gtd": false,
-        "injury": null,
-        "pp": 2,
-        "pk": 2,
-        "bias": "A",
-        "season": {
-         "a": 7,
-         "g": 5,
-         "gp": 25,
-         "p": 12,
-         "ppp": 3,
-         "sog": 28,
-         "toi_s": 21800
-        },
-        "last5": {
-         "a": 0,
-         "g": 1,
-         "gp": 5,
-         "p": 1,
-         "ppp": 0,
-         "sog": 6,
-         "toi_s": 4704
-        },
-        "l5_point_games": 1,
-        "gp": 25,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       }
-      ],
-      [
-       {
-        "name": "Frank Vatrano",
-        "jersey": 77,
-        "pos": "LW",
-        "slot": null,
-        "player_id": 8478366,
-        "dfo_id": 2545,
-        "gtd": false,
-        "injury": null,
-        "pp": 2,
-        "pk": null,
-        "bias": null,
-        "season": {
-         "a": 3,
-         "g": 3,
-         "gp": 14,
-         "p": 6,
-         "ppp": 0,
-         "sog": 15,
-         "toi_s": 9432
-        },
-        "last5": {
-         "a": 2,
-         "g": 1,
-         "gp": 5,
-         "p": 3,
-         "ppp": 0,
-         "sog": 6,
-         "toi_s": 3204
-        },
-        "l5_point_games": 3,
-        "gp": 14,
-        "move": {
-         "ev": 0,
-         "pp": 1,
-         "new": false
-        }
-       },
-       {
-        "name": "Nikita Nesterenko",
-        "jersey": 13,
-        "pos": "C",
-        "slot": null,
-        "player_id": 8481754,
-        "dfo_id": 30726,
+        "player_id": 8482118,
+        "dfo_id": 32857,
         "gtd": false,
         "injury": null,
         "pp": null,
-        "pk": 2,
-        "bias": null,
+        "pk": null,
+        "bias": "A",
         "season": {
-         "a": 2,
-         "g": 4,
-         "gp": 25,
-         "p": 6,
-         "ppp": 1,
-         "sog": 28,
-         "toi_s": 16329
+         "a": 5,
+         "g": 2,
+         "gp": 18,
+         "p": 7,
+         "ppp": 0,
+         "sog": 22,
+         "toi_s": 11334
         },
         "last5": {
-         "a": 0,
-         "g": 0,
+         "a": 1,
+         "g": 1,
          "gp": 5,
-         "p": 0,
+         "p": 2,
          "ppp": 0,
          "sog": 8,
-         "toi_s": 2951
+         "toi_s": 3102
         },
-        "l5_point_games": 0,
-        "gp": 25,
+        "l5_point_games": 2,
+        "gp": 18,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        }
       ]
@@ -94126,7 +94164,7 @@
         "l5_point_games": 3,
         "gp": 23,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -94242,7 +94280,7 @@
         "l5_point_games": 1,
         "gp": 25,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -94280,47 +94318,47 @@
         "l5_point_games": 2,
         "gp": 22,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
        },
        {
-        "name": "Frank Vatrano",
-        "jersey": 77,
+        "name": "Ryan Poehling",
+        "jersey": 25,
         "pos": null,
         "slot": 3,
-        "player_id": 8478366,
-        "dfo_id": 2545,
+        "player_id": 8480068,
+        "dfo_id": 2792,
         "gtd": false,
         "injury": null,
         "pp": 2,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 3,
-         "g": 3,
-         "gp": 14,
-         "p": 6,
-         "ppp": 0,
-         "sog": 15,
-         "toi_s": 9432
-        },
-        "last5": {
-         "a": 2,
+         "a": 1,
          "g": 1,
          "gp": 5,
-         "p": 3,
+         "p": 2,
          "ppp": 0,
          "sog": 6,
-         "toi_s": 3204
+         "toi_s": 4274
         },
-        "l5_point_games": 3,
-        "gp": 14,
+        "last5": {
+         "a": 1,
+         "g": 1,
+         "gp": 5,
+         "p": 2,
+         "ppp": 0,
+         "sog": 6,
+         "toi_s": 4274
+        },
+        "l5_point_games": 1,
+        "gp": 5,
         "move": {
          "ev": 0,
-         "pp": 1,
-         "new": false
+         "pp": 0,
+         "new": true
         }
        },
        {
@@ -94356,7 +94394,7 @@
         "l5_point_games": 0,
         "gp": 9,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -94436,7 +94474,7 @@
         "l5_point_games": 1,
         "gp": 27,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -94590,7 +94628,7 @@
         "l5_point_games": 0,
         "gp": 25,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -94628,7 +94666,7 @@
         "l5_point_games": 1,
         "gp": 25,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -94713,11 +94751,6 @@
      ],
      "injuries": [
       {
-       "player": "Ryan Poehling",
-       "status": "IR",
-       "news": "Poehling (MCL Sprain) has been activated from LTIR."
-      },
-      {
        "player": "A.J. Greer",
        "status": "IR",
        "news": "Greer has been placed on IR with an upper-body injury."
@@ -94730,7 +94763,7 @@
      ],
      "unit_ratings": {
       "d1": {
-       "rank": 35,
+       "rank": 34,
        "rating": 0
       },
       "d2": {
@@ -94746,20 +94779,20 @@
        "rating": 0
       },
       "f1": {
-       "rank": 33,
-       "rating": 72.75110841697156
+       "rank": 27,
+       "rating": 73.62896874124655
       },
       "f2": {
-       "rank": 35,
-       "rating": 0
+       "rank": 26,
+       "rating": 72.81359360009601
       },
       "f3": {
        "rank": 34,
-       "rating": 0
+       "rating": 70.9953877684216
       },
       "f4": {
-       "rank": 12,
-       "rating": 72.42018116594211
+       "rank": 32,
+       "rating": 0
       },
       "g": {
        "rank": 27,
