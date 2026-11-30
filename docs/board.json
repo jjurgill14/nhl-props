@@ -27144,7 +27144,7 @@
    ]
   }
  },
- "generated_utc": "2026-11-30T23:25:58.391609+00:00",
+ "generated_utc": "2026-11-30T23:31:11.603012+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -31031,7 +31031,7 @@
    "id": "02",
    "game_id": 2026020431,
    "start_utc": "2026-12-01T00:00:00Z",
-   "status": "FUT",
+   "status": "PRE",
    "venue": "Madison Square Garden",
    "away": {
     "abbr": "CAR",
@@ -34876,7 +34876,7 @@
    "id": "03",
    "game_id": 2026020432,
    "start_utc": "2026-12-01T00:00:00Z",
-   "status": "FUT",
+   "status": "PRE",
    "venue": "PPG Paints Arena",
    "away": {
     "abbr": "CBJ",
@@ -46588,13 +46588,24 @@
     "goalie_source": "Renaud Lavoie",
     "sv": "0.911",
     "gaa": "2.54",
-    "lineup_as_of": "2026-11-29T15:20:05.995Z",
-    "lineup_checked": "2026-11-30T09:39:34.542578+00:00",
+    "lineup_as_of": "2026-11-30T19:20:15.111Z",
+    "lineup_checked": "2026-11-30T23:31:01.399999+00:00",
     "lineup_stale": false,
     "ga_rk": 15,
     "gf_rk": 22,
     "ppga_rk": 7,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-11-30T23:31:01.402026+00:00",
+      "kind": "in",
+      "text": "IN: Ivan Demidov (was IR) \u2192 L1, PP2"
+     },
+     {
+      "at": "2026-11-30T23:31:01.402026+00:00",
+      "kind": "out",
+      "text": "OUT: Zack Bolduc (was L3) \u2192 DTD"
+     }
+    ],
     "rates": {
      "gp": 27,
      "pp_gp": 27,
@@ -46646,13 +46657,44 @@
     "goalie_source": "Cole Bagley",
     "sv": "0.865",
     "gaa": "3.23",
-    "lineup_as_of": "2026-11-29T15:38:15.503Z",
-    "lineup_checked": "2026-11-30T09:39:35.154588+00:00",
+    "lineup_as_of": "2026-11-30T18:17:04.568Z",
+    "lineup_checked": "2026-11-30T23:31:01.477208+00:00",
     "lineup_stale": false,
     "ga_rk": 7,
     "gf_rk": 11,
     "ppga_rk": 4,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-11-30T23:31:01.479332+00:00",
+      "kind": "in",
+      "text": "IN: Liam O'Brien \u2192 L4"
+     },
+     {
+      "at": "2026-11-30T23:31:01.479332+00:00",
+      "kind": "in",
+      "text": "IN: Nick DeSimone \u2192 L3"
+     },
+     {
+      "at": "2026-11-30T23:31:01.479332+00:00",
+      "kind": "out",
+      "text": "OUT: Logan Cooley (was L2) \u2192 DTD"
+     },
+     {
+      "at": "2026-11-30T23:31:01.479332+00:00",
+      "kind": "out",
+      "text": "OUT: Mikhail Sergachev (was L1) \u2192 DTD"
+     },
+     {
+      "at": "2026-11-30T23:31:01.479332+00:00",
+      "kind": "move",
+      "text": "Anders Lee: PP2\u2192PP1"
+     },
+     {
+      "at": "2026-11-30T23:31:01.479332+00:00",
+      "kind": "move",
+      "text": "Zac Jones: L3\u2192L1, PP2\u2192PP1"
+     }
+    ],
     "rates": {
      "gp": 28,
      "pp_gp": 28,
@@ -46695,7 +46737,7 @@
      "away": "+210",
      "home": "-258",
      "provider": "Daily Faceoff",
-     "as_of": "2026-11-29T15:38:15.503Z"
+     "as_of": "2026-11-30T18:17:04.568Z"
     },
     "total": {
      "line": null,
@@ -46717,21 +46759,6 @@
    },
    "lenses": {
     "point": [
-     {
-      "selection": "Logan Cooley \u00b7 1+ point",
-      "prob": 0.718,
-      "fair": "-255",
-      "need": "-210",
-      "rationale": "Point in 19 of 25 this season \u00b7 5 of L5 \u00b7 4 of L5 home",
-      "player": "Logan Cooley",
-      "team": "UTA",
-      "pp": 1,
-      "line": 2,
-      "bias": null,
-      "players": [
-       8483431
-      ]
-     },
      {
       "selection": "Clayton Keller \u00b7 1+ point",
       "prob": 0.706,
@@ -46763,21 +46790,6 @@
       ]
      },
      {
-      "selection": "Mikhail Sergachev \u00b7 1+ point",
-      "prob": 0.632,
-      "fair": "-172",
-      "need": "-148",
-      "rationale": "Point in 18 of 28 this season \u00b7 3 of L5 \u00b7 1 of L5 home",
-      "player": "Mikhail Sergachev",
-      "team": "UTA",
-      "pp": 1,
-      "line": 1,
-      "bias": "A",
-      "players": [
-       8479410
-      ]
-     },
-     {
       "selection": "Dylan Larkin \u00b7 1+ point",
       "prob": 0.631,
       "fair": "-171",
@@ -46806,6 +46818,36 @@
       "players": [
        8483457
       ]
+     },
+     {
+      "selection": "Cole Caufield \u00b7 1+ point",
+      "prob": 0.575,
+      "fair": "-135",
+      "need": "-119",
+      "rationale": "Point in 14 of 27 this season \u00b7 2 of L5 \u00b7 2 of L5 away",
+      "player": "Cole Caufield",
+      "team": "MTL",
+      "pp": 1,
+      "line": 2,
+      "bias": "A",
+      "players": [
+       8481540
+      ]
+     },
+     {
+      "selection": "Vincent Trocheck \u00b7 1+ point",
+      "prob": 0.545,
+      "fair": "-120",
+      "need": "-106",
+      "rationale": "Point in 15 of 28 this season \u00b7 4 of L5 \u00b7 3 of L5 home",
+      "player": "Vincent Trocheck",
+      "team": "UTA",
+      "pp": 1,
+      "line": 1,
+      "bias": null,
+      "players": [
+       8476389
+      ]
      }
     ],
     "assist": [
@@ -46821,34 +46863,6 @@
       "line": 1,
       "players": [
        8479343
-      ]
-     },
-     {
-      "selection": "Logan Cooley \u00b7 1+ assist",
-      "prob": 0.558,
-      "fair": "-126",
-      "need": "-111",
-      "rationale": "Assist in 15 of 25 this season \u00b7 4 of L5",
-      "player": "Logan Cooley",
-      "team": "UTA",
-      "pp": 1,
-      "line": 2,
-      "players": [
-       8483431
-      ]
-     },
-     {
-      "selection": "Mikhail Sergachev \u00b7 1+ assist",
-      "prob": 0.531,
-      "fair": "-113",
-      "need": "-101",
-      "rationale": "Assist in 15 of 28 this season \u00b7 3 of L5",
-      "player": "Mikhail Sergachev",
-      "team": "UTA",
-      "pp": 1,
-      "line": 1,
-      "players": [
-       8479410
       ]
      },
      {
@@ -46892,6 +46906,34 @@
       "players": [
        8480018
       ]
+     },
+     {
+      "selection": "Juraj Slafkovsky \u00b7 1+ assist",
+      "prob": 0.38,
+      "fair": "+163",
+      "need": "+179",
+      "rationale": "Assist in 9 of 27 this season \u00b7 0 of L5",
+      "player": "Juraj Slafkovsky",
+      "team": "MTL",
+      "pp": 1,
+      "line": 2,
+      "players": [
+       8483515
+      ]
+     },
+     {
+      "selection": "Dylan Guenther \u00b7 1+ assist",
+      "prob": 0.376,
+      "fair": "+166",
+      "need": "+182",
+      "rationale": "Assist in 8 of 22 this season \u00b7 3 of L5",
+      "player": "Dylan Guenther",
+      "team": "UTA",
+      "pp": 1,
+      "line": 2,
+      "players": [
+       8482699
+      ]
      }
     ],
     "goal": [
@@ -46907,20 +46949,6 @@
       "line": 1,
       "players": [
        8480018
-      ]
-     },
-     {
-      "selection": "Logan Cooley \u00b7 1+ goal",
-      "prob": 0.346,
-      "fair": "+189",
-      "need": "+206",
-      "rationale": "Goal in 9 of 25 this season \u00b7 3 of L5",
-      "player": "Logan Cooley",
-      "team": "UTA",
-      "pp": 1,
-      "line": 2,
-      "players": [
-       8483431
       ]
      },
      {
@@ -46952,6 +46980,20 @@
       ]
      },
      {
+      "selection": "Ivan Demidov \u00b7 1+ goal",
+      "prob": 0.277,
+      "fair": "+261",
+      "need": "+283",
+      "rationale": "Goal in 1 of 2 this season \u00b7 1 of L2",
+      "player": "Ivan Demidov",
+      "team": "MTL",
+      "pp": 2,
+      "line": 1,
+      "players": [
+       8484984
+      ]
+     },
+     {
       "selection": "Vincent Trocheck \u00b7 1+ goal",
       "prob": 0.232,
       "fair": "+330",
@@ -46966,17 +47008,17 @@
       ]
      },
      {
-      "selection": "Mikhail Sergachev \u00b7 1+ goal",
-      "prob": 0.231,
-      "fair": "+332",
-      "need": "+358",
-      "rationale": "Goal in 7 of 28 this season \u00b7 1 of L5",
-      "player": "Mikhail Sergachev",
-      "team": "UTA",
+      "selection": "Dylan Larkin \u00b7 1+ goal",
+      "prob": 0.224,
+      "fair": "+347",
+      "need": "+374",
+      "rationale": "Goal in 0 of 3 this season \u00b7 0 of L3",
+      "player": "Dylan Larkin",
+      "team": "MTL",
       "pp": 1,
-      "line": 1,
+      "line": 2,
       "players": [
-       8479410
+       8477946
       ]
      }
     ],
@@ -46986,11 +47028,11 @@
       "prob": 0.479,
       "fair": "+109",
       "need": "+121",
-      "rationale": "D1 \u00b7 4 of L5 \u00b7 5 of L10 \u00b7 11 of 28 season",
+      "rationale": "D2 \u00b7 4 of L5 \u00b7 5 of L10 \u00b7 11 of 28 season",
       "player": "Andrew Peeke",
       "team": "UTA",
       "pp": null,
-      "line": 1,
+      "line": 2,
       "players": [
        8479369
       ],
@@ -47001,10 +47043,10 @@
       "prob": 0.434,
       "fair": "+130",
       "need": "+144",
-      "rationale": "D2 \u00b7 3 of L5 \u00b7 5 of L10 \u00b7 9 of 28 season",
+      "rationale": "D2 \u00b7 PP2 \u00b7 3 of L5 \u00b7 5 of L10 \u00b7 9 of 28 season",
       "player": "Dmitri Simashev",
       "team": "UTA",
-      "pp": null,
+      "pp": 2,
       "line": 2,
       "players": [
        8484386
@@ -47044,15 +47086,30 @@
       "sneaky": true
      },
      {
+      "selection": "Jake Evans \u00b7 1+ assist",
+      "prob": 0.296,
+      "fair": "+238",
+      "need": "+258",
+      "rationale": "L3 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 7 of 27 season",
+      "player": "Jake Evans",
+      "team": "MTL",
+      "pp": null,
+      "line": 3,
+      "players": [
+       8478133
+      ],
+      "sneaky": true
+     },
+     {
       "selection": "Andrew Peeke \u00b7 1+ assist",
       "prob": 0.284,
       "fair": "+252",
       "need": "+273",
-      "rationale": "D1 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 7 of 28 season",
+      "rationale": "D2 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 7 of 28 season",
       "player": "Andrew Peeke",
       "team": "UTA",
       "pp": null,
-      "line": 1,
+      "line": 2,
       "players": [
        8479369
       ],
@@ -47063,10 +47120,10 @@
       "prob": 0.24,
       "fair": "+316",
       "need": "+341",
-      "rationale": "D2 \u00b7 2 of L5 \u00b7 2 of L10 \u00b7 4 of 28 season",
+      "rationale": "D2 \u00b7 PP2 \u00b7 2 of L5 \u00b7 2 of L10 \u00b7 4 of 28 season",
       "player": "Dmitri Simashev",
       "team": "UTA",
-      "pp": null,
+      "pp": 2,
       "line": 2,
       "players": [
        8484386
@@ -47080,11 +47137,11 @@
       "prob": 0.198,
       "fair": "+406",
       "need": "+436",
-      "rationale": "D1 \u00b7 2 of L5 \u00b7 2 of L10 \u00b7 4 of 28 season",
+      "rationale": "D2 \u00b7 2 of L5 \u00b7 2 of L10 \u00b7 4 of 28 season",
       "player": "Andrew Peeke",
       "team": "UTA",
       "pp": null,
-      "line": 1,
+      "line": 2,
       "players": [
        8479369
       ],
@@ -47093,43 +47150,11 @@
     ],
     "pair": [
      {
-      "selection": "Cooley + Guenther \u00b7 both 1+ point",
-      "prob": 0.487,
-      "fair": "+105",
-      "need": "+117",
-      "rationale": "Both scored 8 of 15 games together \u00b7 independent 37% \u00b7 correlated",
-      "team": "UTA",
-      "line": 2,
-      "read": "correlated",
-      "both": 8,
-      "n": 15,
-      "players": [
-       8483431,
-       8482699
-      ]
-     },
-     {
-      "selection": "Cooley + Lee \u00b7 both 1+ point",
-      "prob": 0.485,
-      "fair": "+106",
-      "need": "+119",
-      "rationale": "Both scored 5 of 8 games together \u00b7 independent 30% \u00b7 correlated",
-      "team": "UTA",
-      "line": 2,
-      "read": "correlated",
-      "both": 5,
-      "n": 8,
-      "players": [
-       8483431,
-       8475314
-      ]
-     },
-     {
       "selection": "Guenther + Lee \u00b7 both 1+ point",
-      "prob": 0.484,
-      "fair": "+107",
-      "need": "+119",
-      "rationale": "Both scored 5 of 7 games together \u00b7 independent 22% \u00b7 correlated",
+      "prob": 0.495,
+      "fair": "+102",
+      "need": "+114",
+      "rationale": "Both scored 5 of 7 games together \u00b7 independent 24% \u00b7 correlated",
       "team": "UTA",
       "line": 2,
       "read": "correlated",
@@ -47171,6 +47196,38 @@
        8479343,
        8476389
       ]
+     },
+     {
+      "selection": "Trocheck + Crouse \u00b7 both 1+ point",
+      "prob": 0.339,
+      "fair": "+195",
+      "need": "+213",
+      "rationale": "Both scored 4 of 9 games together \u00b7 independent 18% \u00b7 correlated",
+      "team": "UTA",
+      "line": 1,
+      "read": "correlated",
+      "both": 4,
+      "n": 9,
+      "players": [
+       8476389,
+       8478474
+      ]
+     },
+     {
+      "selection": "Keller + Crouse \u00b7 both 1+ point",
+      "prob": 0.314,
+      "fair": "+218",
+      "need": "+237",
+      "rationale": "Both scored 3 of 8 games together \u00b7 independent 23% \u00b7 correlated",
+      "team": "UTA",
+      "line": 1,
+      "read": "correlated",
+      "both": 3,
+      "n": 8,
+      "players": [
+       8479343,
+       8478474
+      ]
      }
     ],
     "two": [
@@ -47186,20 +47243,6 @@
       "line": 1,
       "players": [
        8479343
-      ]
-     },
-     {
-      "selection": "Logan Cooley \u00b7 2+ points",
-      "prob": 0.326,
-      "fair": "+207",
-      "need": "+225",
-      "rationale": "2+ in 9 of 25 this season \u00b7 1 of L5 home",
-      "player": "Logan Cooley",
-      "team": "UTA",
-      "pp": 1,
-      "line": 2,
-      "players": [
-       8483431
       ]
      },
      {
@@ -47243,23 +47286,37 @@
       "players": [
        8483457
       ]
+     },
+     {
+      "selection": "Dylan Guenther \u00b7 2+ points",
+      "prob": 0.19,
+      "fair": "+426",
+      "need": "+458",
+      "rationale": "2+ in 4 of 22 this season \u00b7 1 of L5 home",
+      "player": "Dylan Guenther",
+      "team": "UTA",
+      "pp": 1,
+      "line": 2,
+      "players": [
+       8482699
+      ]
      }
     ],
     "pp1": [
      {
-      "selection": "Cooley + Guenther \u00b7 PP1 mates \u00b7 both 1+ point",
-      "prob": 0.487,
-      "fair": "+105",
-      "need": "+117",
-      "rationale": "Both scored 8 of 15 games together \u00b7 independent 37% \u00b7 correlated",
+      "selection": "Guenther + Lee \u00b7 PP1 mates \u00b7 both 1+ point",
+      "prob": 0.495,
+      "fair": "+102",
+      "need": "+114",
+      "rationale": "Both scored 5 of 7 games together \u00b7 independent 24% \u00b7 correlated",
       "team": "UTA",
       "line": 2,
       "read": "correlated",
-      "both": 8,
-      "n": 15,
+      "both": 5,
+      "n": 7,
       "players": [
-       8483431,
-       8482699
+       8482699,
+       8475314
       ]
      },
      {
@@ -47309,11 +47366,11 @@
    "lineup": {
     "away": {
      "team": "MTL",
-     "as_of": "2026-11-29T15:20:05.995Z",
-     "checked": "2026-11-30T09:39:34.542578+00:00",
+     "as_of": "2026-11-30T19:20:15.111Z",
+     "checked": "2026-11-30T23:31:01.399999+00:00",
      "stale": false,
-     "source": "Last Game (2026-11-28)",
-     "updated_dfo": "2026-11-29T15:20:05.995Z",
+     "source": "Projected",
+     "updated_dfo": "2026-11-30T19:20:15.111Z",
      "forwards": [
       [
        {
@@ -47393,41 +47450,41 @@
         }
        },
        {
-        "name": "Jake Evans",
-        "jersey": 71,
+        "name": "Ivan Demidov",
+        "jersey": 93,
         "pos": "RW",
         "slot": null,
-        "player_id": 8478133,
-        "dfo_id": 4708,
+        "player_id": 8484984,
+        "dfo_id": 38445,
         "gtd": false,
         "injury": null,
-        "pp": null,
-        "pk": 1,
+        "pp": 2,
+        "pk": null,
         "bias": null,
         "season": {
-         "a": 7,
-         "g": 4,
-         "gp": 27,
-         "p": 11,
-         "ppp": 0,
-         "sog": 23,
-         "toi_s": 25750
-        },
-        "last5": {
-         "a": 2,
-         "g": 0,
-         "gp": 5,
+         "a": 1,
+         "g": 1,
+         "gp": 2,
          "p": 2,
          "ppp": 0,
-         "sog": 5,
-         "toi_s": 5364
+         "sog": 4,
+         "toi_s": 1874
         },
-        "l5_point_games": 2,
-        "gp": 27,
+        "last5": {
+         "a": 1,
+         "g": 2,
+         "gp": 5,
+         "p": 3,
+         "ppp": 1,
+         "sog": 9,
+         "toi_s": 5244
+        },
+        "l5_point_games": 1,
+        "gp": 2,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        }
       ],
@@ -47549,37 +47606,37 @@
       ],
       [
        {
-        "name": "Zack Bolduc",
-        "jersey": 76,
+        "name": "Alexandre Texier",
+        "jersey": 85,
         "pos": "LW",
         "slot": null,
-        "player_id": null,
-        "dfo_id": 31240,
+        "player_id": 8480074,
+        "dfo_id": 4759,
         "gtd": false,
         "injury": null,
         "pp": 2,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 3,
-         "g": 7,
-         "gp": 26,
-         "p": 10,
-         "ppp": 4,
-         "sog": 41,
-         "toi_s": 22466
+         "a": 4,
+         "g": 2,
+         "gp": 27,
+         "p": 6,
+         "ppp": 1,
+         "sog": 52,
+         "toi_s": 22634
         },
         "last5": {
-         "a": 0,
-         "g": 1,
+         "a": 1,
+         "g": 0,
          "gp": 5,
          "p": 1,
-         "ppp": 1,
-         "sog": 8,
-         "toi_s": 4136
+         "ppp": 0,
+         "sog": 13,
+         "toi_s": 4448
         },
-        "l5_point_games": 0,
-        "gp": 0,
+        "l5_point_games": 1,
+        "gp": 27,
         "move": {
          "ev": 0,
          "pp": 0,
@@ -47625,39 +47682,39 @@
         }
        },
        {
-        "name": "Alexandre Texier",
-        "jersey": 85,
+        "name": "Jake Evans",
+        "jersey": 71,
         "pos": "RW",
         "slot": null,
-        "player_id": 8480074,
-        "dfo_id": 4759,
+        "player_id": 8478133,
+        "dfo_id": 4708,
         "gtd": false,
         "injury": null,
-        "pp": 2,
-        "pk": null,
+        "pp": null,
+        "pk": 1,
         "bias": null,
         "season": {
-         "a": 4,
-         "g": 2,
+         "a": 7,
+         "g": 4,
          "gp": 27,
-         "p": 6,
-         "ppp": 1,
-         "sog": 52,
-         "toi_s": 22634
+         "p": 11,
+         "ppp": 0,
+         "sog": 23,
+         "toi_s": 25750
         },
         "last5": {
-         "a": 1,
+         "a": 2,
          "g": 0,
          "gp": 5,
-         "p": 1,
+         "p": 2,
          "ppp": 0,
-         "sog": 13,
-         "toi_s": 4448
+         "sog": 5,
+         "toi_s": 5364
         },
-        "l5_point_games": 1,
+        "l5_point_games": 2,
         "gp": 27,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -48451,41 +48508,41 @@
         }
        },
        {
-        "name": "Zack Bolduc",
-        "jersey": 76,
+        "name": "Ivan Demidov",
+        "jersey": 93,
         "pos": null,
         "slot": 5,
-        "player_id": null,
-        "dfo_id": 31240,
+        "player_id": 8484984,
+        "dfo_id": 38445,
         "gtd": false,
         "injury": null,
         "pp": 2,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 3,
-         "g": 7,
-         "gp": 26,
-         "p": 10,
-         "ppp": 4,
-         "sog": 41,
-         "toi_s": 22466
+         "a": 1,
+         "g": 1,
+         "gp": 2,
+         "p": 2,
+         "ppp": 0,
+         "sog": 4,
+         "toi_s": 1874
         },
         "last5": {
-         "a": 0,
-         "g": 1,
+         "a": 1,
+         "g": 2,
          "gp": 5,
-         "p": 1,
+         "p": 3,
          "ppp": 1,
-         "sog": 8,
-         "toi_s": 4136
+         "sog": 9,
+         "toi_s": 5244
         },
-        "l5_point_games": 0,
-        "gp": 0,
+        "l5_point_games": 1,
+        "gp": 2,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        }
       ]
@@ -48563,7 +48620,7 @@
         "l5_point_games": 2,
         "gp": 27,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -48802,16 +48859,6 @@
      ],
      "injuries": [
       {
-       "player": "Ivan Demidov",
-       "status": "IR",
-       "news": "Demidov (lower body) was a full participant at practice on Sunday."
-      },
-      {
-       "player": "Josh Anderson",
-       "status": "IR",
-       "news": "Anderson (lower-body) will be out for approximately 3-4 weeks."
-      },
-      {
        "player": "Josh Anderson",
        "status": "IR",
        "news": "Anderson (lower-body) will be out for approximately 3-4 weeks."
@@ -48825,6 +48872,11 @@
        "player": "Kaiden Guhle",
        "status": "OUT",
        "news": "Guhle (lower-body) is out vs. Vegas on Saturday and is considered day-to-day."
+      },
+      {
+       "player": "Zack Bolduc",
+       "status": "DTD",
+       "news": "Bolduc (undisclosed) will not play on Monday."
       }
      ],
      "unit_ratings": {
@@ -48833,11 +48885,11 @@
        "rating": 0
       },
       "d2": {
-       "rank": 32,
+       "rank": 34,
        "rating": 71.5857849960372
       },
       "d3": {
-       "rank": 8,
+       "rank": 9,
        "rating": 73.39911168240361
       },
       "d4": {
@@ -48845,11 +48897,11 @@
        "rating": 0
       },
       "f1": {
-       "rank": 42,
+       "rank": 41,
        "rating": 0
       },
       "f2": {
-       "rank": 8,
+       "rank": 10,
        "rating": 76.43950170343481
       },
       "f3": {
@@ -48857,7 +48909,7 @@
        "rating": 74.075950818218
       },
       "f4": {
-       "rank": 32,
+       "rank": 31,
        "rating": 0
       },
       "g": {
@@ -48884,11 +48936,11 @@
     },
     "home": {
      "team": "UTA",
-     "as_of": "2026-11-29T15:38:15.503Z",
-     "checked": "2026-11-30T09:39:35.154588+00:00",
+     "as_of": "2026-11-30T18:17:04.568Z",
+     "checked": "2026-11-30T23:31:01.477208+00:00",
      "stale": false,
-     "source": "Last Game (2026-11-28)",
-     "updated_dfo": "2026-11-29T15:38:15.503Z",
+     "source": "Cole Bagley",
+     "updated_dfo": "2026-11-30T18:17:04.568Z",
      "forwards": [
       [
        {
@@ -49016,7 +49068,7 @@
         "dfo_id": 2071,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": 1,
         "pk": null,
         "bias": "A",
         "season": {
@@ -49041,44 +49093,44 @@
         "gp": 28,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        },
        {
-        "name": "Logan Cooley",
-        "jersey": 92,
+        "name": "Barrett Hayton",
+        "jersey": 27,
         "pos": "C",
         "slot": null,
-        "player_id": 8483431,
-        "dfo_id": 33387,
+        "player_id": 8480849,
+        "dfo_id": 4796,
         "gtd": false,
         "injury": null,
-        "pp": 1,
+        "pp": 2,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 16,
-         "g": 15,
-         "gp": 25,
-         "p": 31,
-         "ppp": 15,
-         "sog": 43,
-         "toi_s": 28331
+         "a": 10,
+         "g": 4,
+         "gp": 28,
+         "p": 14,
+         "ppp": 3,
+         "sog": 59,
+         "toi_s": 24800
         },
         "last5": {
-         "a": 4,
-         "g": 4,
+         "a": 1,
+         "g": 0,
          "gp": 5,
-         "p": 8,
-         "ppp": 1,
-         "sog": 9,
-         "toi_s": 5705
+         "p": 1,
+         "ppp": 0,
+         "sog": 15,
+         "toi_s": 4515
         },
-        "l5_point_games": 5,
-        "gp": 25,
+        "l5_point_games": 1,
+        "gp": 28,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -49124,9 +49176,47 @@
       ],
       [
        {
+        "name": "Kailer Yamamoto",
+        "jersey": 56,
+        "pos": "LW",
+        "slot": null,
+        "player_id": 8479977,
+        "dfo_id": 2796,
+        "gtd": false,
+        "injury": null,
+        "pp": 2,
+        "pk": null,
+        "bias": "A",
+        "season": {
+         "a": 10,
+         "g": 3,
+         "gp": 19,
+         "p": 13,
+         "ppp": 4,
+         "sog": 32,
+         "toi_s": 17994
+        },
+        "last5": {
+         "a": 1,
+         "g": 0,
+         "gp": 5,
+         "p": 1,
+         "ppp": 0,
+         "sog": 2,
+         "toi_s": 4563
+        },
+        "l5_point_games": 1,
+        "gp": 19,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": false
+        }
+       },
+       {
         "name": "Jack McBain",
         "jersey": 22,
-        "pos": "LW",
+        "pos": "C",
         "slot": null,
         "player_id": 8480855,
         "dfo_id": 28796,
@@ -49162,87 +49252,9 @@
         }
        },
        {
-        "name": "Barrett Hayton",
-        "jersey": 27,
-        "pos": "C",
-        "slot": null,
-        "player_id": 8480849,
-        "dfo_id": 4796,
-        "gtd": false,
-        "injury": null,
-        "pp": 2,
-        "pk": null,
-        "bias": null,
-        "season": {
-         "a": 10,
-         "g": 4,
-         "gp": 28,
-         "p": 14,
-         "ppp": 3,
-         "sog": 59,
-         "toi_s": 24800
-        },
-        "last5": {
-         "a": 1,
-         "g": 0,
-         "gp": 5,
-         "p": 1,
-         "ppp": 0,
-         "sog": 15,
-         "toi_s": 4515
-        },
-        "l5_point_games": 1,
-        "gp": 28,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
-        "name": "Kailer Yamamoto",
-        "jersey": 56,
-        "pos": "RW",
-        "slot": null,
-        "player_id": 8479977,
-        "dfo_id": 2796,
-        "gtd": false,
-        "injury": null,
-        "pp": 2,
-        "pk": null,
-        "bias": "A",
-        "season": {
-         "a": 10,
-         "g": 3,
-         "gp": 19,
-         "p": 13,
-         "ppp": 4,
-         "sog": 32,
-         "toi_s": 17994
-        },
-        "last5": {
-         "a": 1,
-         "g": 0,
-         "gp": 5,
-         "p": 1,
-         "ppp": 0,
-         "sog": 2,
-         "toi_s": 4563
-        },
-        "l5_point_games": 1,
-        "gp": 19,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       }
-      ],
-      [
-       {
         "name": "Yegor Borikov",
         "jersey": 65,
-        "pos": "LW",
+        "pos": "RW",
         "slot": null,
         "player_id": 8485594,
         "dfo_id": 38905,
@@ -49272,9 +49284,49 @@
         "l5_point_games": 1,
         "gp": 1,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
+        }
+       }
+      ],
+      [
+       {
+        "name": "Liam O'Brien",
+        "jersey": 38,
+        "pos": "LW",
+        "slot": null,
+        "player_id": 8477070,
+        "dfo_id": 2377,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": 0,
+         "g": 1,
+         "gp": 14,
+         "p": 1,
+         "ppp": 0,
+         "sog": 8,
+         "toi_s": 7018
+        },
+        "last5": {
+         "a": 0,
+         "g": 1,
+         "gp": 5,
+         "p": 1,
+         "ppp": 0,
+         "sog": 2,
+         "toi_s": 2763
+        },
+        "l5_point_games": 1,
+        "gp": 14,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": true
         }
        },
        {
@@ -49322,7 +49374,7 @@
         "slot": null,
         "player_id": 8484388,
         "dfo_id": 38459,
-        "gtd": false,
+        "gtd": true,
         "injury": null,
         "pp": 2,
         "pk": null,
@@ -49358,40 +49410,118 @@
      "defense": [
       [
        {
-        "name": "Mikhail Sergachev",
-        "jersey": 98,
+        "name": "Zac Jones",
+        "jersey": 15,
         "pos": "LD",
         "slot": null,
-        "player_id": 8479410,
-        "dfo_id": 2639,
-        "gtd": true,
+        "player_id": 8481708,
+        "dfo_id": 30457,
+        "gtd": false,
         "injury": null,
         "pp": 1,
+        "pk": null,
+        "bias": "G",
+        "season": {
+         "a": 1,
+         "g": 2,
+         "gp": 9,
+         "p": 3,
+         "ppp": 0,
+         "sog": 14,
+         "toi_s": 8369
+        },
+        "last5": {
+         "a": 1,
+         "g": 0,
+         "gp": 5,
+         "p": 1,
+         "ppp": 0,
+         "sog": 4,
+         "toi_s": 4867
+        },
+        "l5_point_games": 1,
+        "gp": 9,
+        "move": {
+         "ev": 1,
+         "pp": 1,
+         "new": false
+        }
+       },
+       {
+        "name": "MacKenzie Weegar",
+        "jersey": 52,
+        "pos": "RD",
+        "slot": null,
+        "player_id": 8477346,
+        "dfo_id": 2777,
+        "gtd": false,
+        "injury": null,
+        "pp": 2,
         "pk": 1,
         "bias": "A",
         "season": {
-         "a": 19,
-         "g": 7,
+         "a": 7,
+         "g": 2,
          "gp": 28,
-         "p": 26,
-         "ppp": 13,
-         "sog": 69,
-         "toi_s": 40720
+         "p": 9,
+         "ppp": 0,
+         "sog": 52,
+         "toi_s": 37418
         },
         "last5": {
          "a": 3,
+         "g": 0,
+         "gp": 5,
+         "p": 3,
+         "ppp": 0,
+         "sog": 12,
+         "toi_s": 6971
+        },
+        "l5_point_games": 1,
+        "gp": 28,
+        "move": {
+         "ev": 1,
+         "pp": 1,
+         "new": false
+        }
+       }
+      ],
+      [
+       {
+        "name": "Dmitri Simashev",
+        "jersey": 26,
+        "pos": "LD",
+        "slot": null,
+        "player_id": 8484386,
+        "dfo_id": 38458,
+        "gtd": false,
+        "injury": null,
+        "pp": 2,
+        "pk": 1,
+        "bias": "G",
+        "season": {
+         "a": 4,
+         "g": 6,
+         "gp": 28,
+         "p": 10,
+         "ppp": 0,
+         "sog": 29,
+         "toi_s": 28961
+        },
+        "last5": {
+         "a": 2,
          "g": 1,
          "gp": 5,
-         "p": 4,
-         "ppp": 1,
-         "sog": 9,
-         "toi_s": 6787
+         "p": 3,
+         "ppp": 0,
+         "sog": 5,
+         "toi_s": 6519
         },
         "l5_point_games": 3,
         "gp": 28,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        },
@@ -49428,85 +49558,7 @@
         "l5_point_games": 4,
         "gp": 28,
         "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       }
-      ],
-      [
-       {
-        "name": "Dmitri Simashev",
-        "jersey": 26,
-        "pos": "LD",
-        "slot": null,
-        "player_id": 8484386,
-        "dfo_id": 38458,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": 2,
-        "bias": "G",
-        "season": {
-         "a": 4,
-         "g": 6,
-         "gp": 28,
-         "p": 10,
-         "ppp": 0,
-         "sog": 29,
-         "toi_s": 28961
-        },
-        "last5": {
-         "a": 2,
-         "g": 1,
-         "gp": 5,
-         "p": 3,
-         "ppp": 0,
-         "sog": 5,
-         "toi_s": 6519
-        },
-        "l5_point_games": 3,
-        "gp": 28,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
-        "name": "MacKenzie Weegar",
-        "jersey": 52,
-        "pos": "RD",
-        "slot": null,
-        "player_id": 8477346,
-        "dfo_id": 2777,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": 1,
-        "bias": "A",
-        "season": {
-         "a": 7,
-         "g": 2,
-         "gp": 28,
-         "p": 9,
-         "ppp": 0,
-         "sog": 52,
-         "toi_s": 37418
-        },
-        "last5": {
-         "a": 3,
-         "g": 0,
-         "gp": 5,
-         "p": 3,
-         "ppp": 0,
-         "sog": 12,
-         "toi_s": 6971
-        },
-        "l5_point_games": 1,
-        "gp": 28,
-        "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -49552,41 +49604,41 @@
         }
        },
        {
-        "name": "Zac Jones",
-        "jersey": 15,
+        "name": "Nick DeSimone",
+        "jersey": 57,
         "pos": "RD",
         "slot": null,
-        "player_id": 8481708,
-        "dfo_id": 30457,
+        "player_id": 8480084,
+        "dfo_id": 2886,
         "gtd": false,
         "injury": null,
-        "pp": 2,
-        "pk": null,
-        "bias": "G",
+        "pp": null,
+        "pk": 2,
+        "bias": null,
         "season": {
-         "a": 1,
-         "g": 2,
-         "gp": 9,
-         "p": 3,
+         "a": 0,
+         "g": 0,
+         "gp": 13,
+         "p": 0,
          "ppp": 0,
-         "sog": 14,
-         "toi_s": 8369
+         "sog": 8,
+         "toi_s": 10367
         },
         "last5": {
-         "a": 1,
+         "a": 0,
          "g": 0,
          "gp": 5,
-         "p": 1,
+         "p": 0,
          "ppp": 0,
-         "sog": 4,
-         "toi_s": 4867
+         "sog": 3,
+         "toi_s": 3663
         },
-        "l5_point_games": 1,
-        "gp": 9,
+        "l5_point_games": 0,
+        "gp": 13,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        }
       ]
@@ -49682,40 +49734,40 @@
      "pp": [
       [
        {
-        "name": "Logan Cooley",
-        "jersey": 92,
+        "name": "Anders Lee",
+        "jersey": 72,
         "pos": null,
         "slot": 1,
-        "player_id": 8483431,
-        "dfo_id": 33387,
+        "player_id": 8475314,
+        "dfo_id": 2071,
         "gtd": false,
         "injury": null,
         "pp": 1,
         "pk": null,
-        "bias": null,
+        "bias": "A",
         "season": {
-         "a": 16,
-         "g": 15,
-         "gp": 25,
-         "p": 31,
-         "ppp": 15,
-         "sog": 43,
-         "toi_s": 28331
+         "a": 9,
+         "g": 5,
+         "gp": 28,
+         "p": 14,
+         "ppp": 1,
+         "sog": 61,
+         "toi_s": 23797
         },
         "last5": {
-         "a": 4,
-         "g": 4,
+         "a": 2,
+         "g": 2,
          "gp": 5,
-         "p": 8,
-         "ppp": 1,
-         "sog": 9,
-         "toi_s": 5705
+         "p": 4,
+         "ppp": 0,
+         "sog": 19,
+         "toi_s": 4517
         },
-        "l5_point_games": 5,
-        "gp": 25,
+        "l5_point_games": 3,
+        "gp": 28,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        },
@@ -49758,10 +49810,48 @@
         }
        },
        {
+        "name": "Dylan Guenther",
+        "jersey": 11,
+        "pos": null,
+        "slot": 3,
+        "player_id": 8482699,
+        "dfo_id": 34613,
+        "gtd": false,
+        "injury": null,
+        "pp": 1,
+        "pk": null,
+        "bias": "A",
+        "season": {
+         "a": 9,
+         "g": 7,
+         "gp": 22,
+         "p": 16,
+         "ppp": 10,
+         "sog": 55,
+         "toi_s": 22825
+        },
+        "last5": {
+         "a": 3,
+         "g": 1,
+         "gp": 5,
+         "p": 4,
+         "ppp": 1,
+         "sog": 9,
+         "toi_s": 5193
+        },
+        "l5_point_games": 3,
+        "gp": 22,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": false
+        }
+       },
+       {
         "name": "Clayton Keller",
         "jersey": 9,
         "pos": null,
-        "slot": 3,
+        "slot": 4,
         "player_id": 8479343,
         "dfo_id": 2642,
         "gtd": false,
@@ -49796,115 +49886,77 @@
         }
        },
        {
-        "name": "Mikhail Sergachev",
-        "jersey": 98,
-        "pos": null,
-        "slot": 4,
-        "player_id": 8479410,
-        "dfo_id": 2639,
-        "gtd": true,
-        "injury": null,
-        "pp": 1,
-        "pk": 1,
-        "bias": "A",
-        "season": {
-         "a": 19,
-         "g": 7,
-         "gp": 28,
-         "p": 26,
-         "ppp": 13,
-         "sog": 69,
-         "toi_s": 40720
-        },
-        "last5": {
-         "a": 3,
-         "g": 1,
-         "gp": 5,
-         "p": 4,
-         "ppp": 1,
-         "sog": 9,
-         "toi_s": 6787
-        },
-        "l5_point_games": 3,
-        "gp": 28,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
-        "name": "Dylan Guenther",
-        "jersey": 11,
+        "name": "Zac Jones",
+        "jersey": 15,
         "pos": null,
         "slot": 5,
-        "player_id": 8482699,
-        "dfo_id": 34613,
+        "player_id": 8481708,
+        "dfo_id": 30457,
         "gtd": false,
         "injury": null,
         "pp": 1,
         "pk": null,
-        "bias": "A",
+        "bias": "G",
         "season": {
-         "a": 9,
-         "g": 7,
-         "gp": 22,
-         "p": 16,
-         "ppp": 10,
-         "sog": 55,
-         "toi_s": 22825
+         "a": 1,
+         "g": 2,
+         "gp": 9,
+         "p": 3,
+         "ppp": 0,
+         "sog": 14,
+         "toi_s": 8369
         },
         "last5": {
-         "a": 3,
-         "g": 1,
+         "a": 1,
+         "g": 0,
          "gp": 5,
-         "p": 4,
-         "ppp": 1,
-         "sog": 9,
-         "toi_s": 5193
+         "p": 1,
+         "ppp": 0,
+         "sog": 4,
+         "toi_s": 4867
         },
-        "l5_point_games": 3,
-        "gp": 22,
+        "l5_point_games": 1,
+        "gp": 9,
         "move": {
-         "ev": 0,
-         "pp": 0,
+         "ev": 1,
+         "pp": 1,
          "new": false
         }
        }
       ],
       [
        {
-        "name": "Anders Lee",
-        "jersey": 72,
+        "name": "Daniil But",
+        "jersey": 50,
         "pos": null,
         "slot": 1,
-        "player_id": 8475314,
-        "dfo_id": 2071,
+        "player_id": 8484388,
+        "dfo_id": 38459,
         "gtd": false,
         "injury": null,
         "pp": 2,
         "pk": null,
         "bias": "A",
         "season": {
-         "a": 9,
-         "g": 5,
-         "gp": 28,
-         "p": 14,
-         "ppp": 1,
-         "sog": 61,
-         "toi_s": 23797
+         "a": 5,
+         "g": 2,
+         "gp": 23,
+         "p": 7,
+         "ppp": 0,
+         "sog": 28,
+         "toi_s": 14285
         },
         "last5": {
-         "a": 2,
-         "g": 2,
+         "a": 3,
+         "g": 0,
          "gp": 5,
-         "p": 4,
+         "p": 3,
          "ppp": 0,
-         "sog": 19,
-         "toi_s": 4517
+         "sog": 10,
+         "toi_s": 3300
         },
         "l5_point_games": 3,
-        "gp": 28,
+        "gp": 23,
         "move": {
          "ev": 0,
          "pp": 0,
@@ -49944,7 +49996,7 @@
         "l5_point_games": 1,
         "gp": 28,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -49988,63 +50040,63 @@
         }
        },
        {
-        "name": "Zac Jones",
-        "jersey": 15,
+        "name": "Dmitri Simashev",
+        "jersey": 26,
         "pos": null,
         "slot": 4,
-        "player_id": 8481708,
-        "dfo_id": 30457,
+        "player_id": 8484386,
+        "dfo_id": 38458,
         "gtd": false,
         "injury": null,
         "pp": 2,
-        "pk": null,
+        "pk": 1,
         "bias": "G",
         "season": {
-         "a": 1,
-         "g": 2,
-         "gp": 9,
-         "p": 3,
+         "a": 4,
+         "g": 6,
+         "gp": 28,
+         "p": 10,
          "ppp": 0,
-         "sog": 14,
-         "toi_s": 8369
+         "sog": 29,
+         "toi_s": 28961
         },
         "last5": {
-         "a": 1,
-         "g": 0,
+         "a": 2,
+         "g": 1,
          "gp": 5,
-         "p": 1,
+         "p": 3,
          "ppp": 0,
-         "sog": 4,
-         "toi_s": 4867
+         "sog": 5,
+         "toi_s": 6519
         },
-        "l5_point_games": 1,
-        "gp": 9,
+        "l5_point_games": 3,
+        "gp": 28,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        },
        {
-        "name": "Daniil But",
-        "jersey": 50,
+        "name": "MacKenzie Weegar",
+        "jersey": 52,
         "pos": null,
         "slot": 5,
-        "player_id": 8484388,
-        "dfo_id": 38459,
+        "player_id": 8477346,
+        "dfo_id": 2777,
         "gtd": false,
         "injury": null,
         "pp": 2,
-        "pk": null,
+        "pk": 1,
         "bias": "A",
         "season": {
-         "a": 5,
+         "a": 7,
          "g": 2,
-         "gp": 23,
-         "p": 7,
+         "gp": 28,
+         "p": 9,
          "ppp": 0,
-         "sog": 28,
-         "toi_s": 14285
+         "sog": 52,
+         "toi_s": 37418
         },
         "last5": {
          "a": 3,
@@ -50052,14 +50104,14 @@
          "gp": 5,
          "p": 3,
          "ppp": 0,
-         "sog": 10,
-         "toi_s": 3300
+         "sog": 12,
+         "toi_s": 6971
         },
-        "l5_point_games": 3,
-        "gp": 23,
+        "l5_point_games": 1,
+        "gp": 28,
         "move": {
-         "ev": 0,
-         "pp": 0,
+         "ev": 1,
+         "pp": 1,
          "new": false
         }
        }
@@ -50144,40 +50196,40 @@
         }
        },
        {
-        "name": "Mikhail Sergachev",
-        "jersey": 98,
+        "name": "Dmitri Simashev",
+        "jersey": 26,
         "pos": null,
         "slot": 3,
-        "player_id": 8479410,
-        "dfo_id": 2639,
-        "gtd": true,
+        "player_id": 8484386,
+        "dfo_id": 38458,
+        "gtd": false,
         "injury": null,
-        "pp": 1,
+        "pp": 2,
         "pk": 1,
-        "bias": "A",
+        "bias": "G",
         "season": {
-         "a": 19,
-         "g": 7,
+         "a": 4,
+         "g": 6,
          "gp": 28,
-         "p": 26,
-         "ppp": 13,
-         "sog": 69,
-         "toi_s": 40720
+         "p": 10,
+         "ppp": 0,
+         "sog": 29,
+         "toi_s": 28961
         },
         "last5": {
-         "a": 3,
+         "a": 2,
          "g": 1,
          "gp": 5,
-         "p": 4,
-         "ppp": 1,
-         "sog": 9,
-         "toi_s": 6787
+         "p": 3,
+         "ppp": 0,
+         "sog": 5,
+         "toi_s": 6519
         },
         "l5_point_games": 3,
         "gp": 28,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        },
@@ -50190,7 +50242,7 @@
         "dfo_id": 2777,
         "gtd": false,
         "injury": null,
-        "pp": null,
+        "pp": 2,
         "pk": 1,
         "bias": "A",
         "season": {
@@ -50214,8 +50266,8 @@
         "l5_point_games": 1,
         "gp": 28,
         "move": {
-         "ev": 0,
-         "pp": 0,
+         "ev": 1,
+         "pp": 1,
          "new": false
         }
        }
@@ -50298,41 +50350,41 @@
         }
        },
        {
-        "name": "Dmitri Simashev",
-        "jersey": 26,
+        "name": "Nick DeSimone",
+        "jersey": 57,
         "pos": null,
         "slot": 3,
-        "player_id": 8484386,
-        "dfo_id": 38458,
+        "player_id": 8480084,
+        "dfo_id": 2886,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": 2,
-        "bias": "G",
+        "bias": null,
         "season": {
-         "a": 4,
-         "g": 6,
-         "gp": 28,
-         "p": 10,
+         "a": 0,
+         "g": 0,
+         "gp": 13,
+         "p": 0,
          "ppp": 0,
-         "sog": 29,
-         "toi_s": 28961
+         "sog": 8,
+         "toi_s": 10367
         },
         "last5": {
-         "a": 2,
-         "g": 1,
+         "a": 0,
+         "g": 0,
          "gp": 5,
-         "p": 3,
+         "p": 0,
          "ppp": 0,
-         "sog": 5,
-         "toi_s": 6519
+         "sog": 3,
+         "toi_s": 3663
         },
-        "l5_point_games": 3,
-        "gp": 28,
+        "l5_point_games": 0,
+        "gp": 13,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -50368,7 +50420,7 @@
         "l5_point_games": 4,
         "gp": 28,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -50384,12 +50436,12 @@
       {
        "player": "Nate Schmidt",
        "status": "IR",
-       "news": "Schmidt (upper-body) is considered week-to-week."
+       "news": "Schmidt (upper-body) returned to practice in a full contact jersey on Monday."
       },
       {
        "player": "Artem Duda",
        "status": "IR",
-       "news": "Duda (lower-body) has been placed on IR."
+       "news": "Duda (lower-body) returned to practice in a full contact jersey on Monday."
       },
       {
        "player": "Nick Schmaltz",
@@ -50404,17 +50456,27 @@
       {
        "player": "Mikhail Sergachev",
        "status": "DTD",
-       "news": "Sergachev (lower-body) is questionable to return vs. Dallas on Saturday."
+       "news": "Sergachev (lower-body) is considered week-to-week."
+      },
+      {
+       "player": "Logan Cooley",
+       "status": "DTD",
+       "news": "Cooley (undisclosed) is expected to be out vs. Montreal on Monday and is considered day-to-day."
+      },
+      {
+       "player": "Daniil But",
+       "status": "DTD",
+       "news": "The Mammoth have recalled Daniil But from Tucson (AHL)."
       }
      ],
      "unit_ratings": {
       "d1": {
-       "rank": 22,
-       "rating": 73.7466537666546
+       "rank": 24,
+       "rating": 73.3491047234105
       },
       "d2": {
-       "rank": 20,
-       "rating": 73.3491047234105
+       "rank": 27,
+       "rating": 72.57051807650141
       },
       "d3": {
        "rank": 28,
@@ -50429,16 +50491,16 @@
        "rating": 73.42955204638787
       },
       "f2": {
-       "rank": 11,
-       "rating": 75.44358811055992
+       "rank": 18,
+       "rating": 73.76400789740217
       },
       "f3": {
-       "rank": 19,
-       "rating": 72.78468950711832
+       "rank": 14,
+       "rating": 73.48495132999221
       },
       "f4": {
-       "rank": 11,
-       "rating": 72.3262779450531
+       "rank": 14,
+       "rating": 71.91977873674156
       },
       "g": {
        "rank": 27,
