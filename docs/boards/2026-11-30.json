@@ -27144,7 +27144,7 @@
    ]
   }
  },
- "generated_utc": "2026-11-30T23:36:19.012936+00:00",
+ "generated_utc": "2026-11-30T23:41:25.584565+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -31047,13 +31047,24 @@
     "goalie_source": "Stephen Whyno",
     "sv": "0.891",
     "gaa": "2.66",
-    "lineup_as_of": "2026-11-29T15:32:54.572Z",
-    "lineup_checked": "2026-11-30T17:53:02.244080+00:00",
+    "lineup_as_of": "2026-11-30T23:39:43.984Z",
+    "lineup_checked": "2026-11-30T23:41:21.443835+00:00",
     "lineup_stale": false,
     "ga_rk": 32,
     "gf_rk": 1,
     "ppga_rk": 23,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-11-30T23:41:21.445829+00:00",
+      "kind": "in",
+      "text": "IN: Jesperi Kotkaniemi \u2192 L4, PP2"
+     },
+     {
+      "at": "2026-11-30T23:41:21.445829+00:00",
+      "kind": "out",
+      "text": "OUT: Logan Stankoven (was L2) \u2192 DTD"
+     }
+    ],
     "rates": {
      "gp": 26,
      "pp_gp": 26,
@@ -31105,8 +31116,8 @@
     "goalie_source": "Mollie Walker",
     "sv": "0.93",
     "gaa": "2.01",
-    "lineup_as_of": "2026-11-30T15:45:16.312Z",
-    "lineup_checked": "2026-11-30T17:53:02.566311+00:00",
+    "lineup_as_of": "2026-11-30T23:37:13.183Z",
+    "lineup_checked": "2026-11-30T23:41:21.524379+00:00",
     "lineup_stale": false,
     "ga_rk": 29,
     "gf_rk": 25,
@@ -31154,7 +31165,7 @@
      "away": "+124",
      "home": "-148",
      "provider": "Daily Faceoff",
-     "as_of": "2026-11-30T15:45:16.312Z"
+     "as_of": "2026-11-30T23:37:13.183Z"
     },
     "total": {
      "line": null,
@@ -31237,21 +31248,6 @@
       ]
      },
      {
-      "selection": "Logan Stankoven \u00b7 1+ point",
-      "prob": 0.48,
-      "fair": "+108",
-      "need": "+121",
-      "rationale": "Point in 16 of 26 this season \u00b7 3 of L5 \u00b7 4 of L5 away",
-      "player": "Logan Stankoven",
-      "team": "CAR",
-      "pp": 2,
-      "line": 2,
-      "bias": "A",
-      "players": [
-       8482702
-      ]
-     },
-     {
       "selection": "Mika Zibanejad \u00b7 1+ point",
       "prob": 0.477,
       "fair": "+110",
@@ -31264,6 +31260,21 @@
       "bias": null,
       "players": [
        8476459
+      ]
+     },
+     {
+      "selection": "J.T. Miller \u00b7 1+ point",
+      "prob": 0.477,
+      "fair": "+110",
+      "need": "+122",
+      "rationale": "Point in 15 of 26 this season \u00b7 3 of L5 \u00b7 4 of L5 home",
+      "player": "J.T. Miller",
+      "team": "NYR",
+      "pp": 1,
+      "line": 2,
+      "bias": "A",
+      "players": [
+       8476468
       ]
      }
     ],
@@ -31370,14 +31381,14 @@
      },
      {
       "selection": "Mark Jankowski \u00b7 1+ goal",
-      "prob": 0.289,
-      "fair": "+246",
-      "need": "+267",
+      "prob": 0.305,
+      "fair": "+227",
+      "need": "+247",
       "rationale": "Goal in 9 of 22 this season \u00b7 0 of L5",
       "player": "Mark Jankowski",
       "team": "CAR",
       "pp": 2,
-      "line": 4,
+      "line": 2,
       "players": [
        8476873
       ]
@@ -31411,20 +31422,6 @@
       ]
      },
      {
-      "selection": "Logan Stankoven \u00b7 1+ goal",
-      "prob": 0.244,
-      "fair": "+310",
-      "need": "+335",
-      "rationale": "Goal in 8 of 26 this season \u00b7 0 of L5",
-      "player": "Logan Stankoven",
-      "team": "CAR",
-      "pp": 2,
-      "line": 2,
-      "players": [
-       8482702
-      ]
-     },
-     {
       "selection": "Pavel Dorofeyev \u00b7 1+ goal",
       "prob": 0.239,
       "fair": "+319",
@@ -31436,6 +31433,20 @@
       "line": 1,
       "players": [
        8481604
+      ]
+     },
+     {
+      "selection": "Alexis Lafreni\u00e8re \u00b7 1+ goal",
+      "prob": 0.228,
+      "fair": "+338",
+      "need": "+364",
+      "rationale": "Goal in 7 of 26 this season \u00b7 0 of L5",
+      "player": "Alexis Lafreni\u00e8re",
+      "team": "NYR",
+      "pp": 1,
+      "line": 2,
+      "players": [
+       8482109
       ]
      }
     ],
@@ -31484,6 +31495,21 @@
       "line": 3,
       "players": [
        8473533
+      ],
+      "sneaky": true
+     },
+     {
+      "selection": "Jesperi Kotkaniemi \u00b7 1+ assist",
+      "prob": 0.197,
+      "fair": "+408",
+      "need": "+438",
+      "rationale": "L4 \u00b7 PP2 \u00b7 2 of L5 \u00b7 2 of L10 \u00b7 5 of 21 season",
+      "player": "Jesperi Kotkaniemi",
+      "team": "CAR",
+      "pp": 2,
+      "line": 4,
+      "players": [
+       8480829
       ],
       "sneaky": true
      }
@@ -31553,22 +31579,6 @@
       ]
      },
      {
-      "selection": "Blake + Stankoven \u00b7 both 1+ point",
-      "prob": 0.48,
-      "fair": "+108",
-      "need": "+121",
-      "rationale": "Both scored 13 of 25 games together \u00b7 independent 31% \u00b7 correlated",
-      "team": "CAR",
-      "line": 2,
-      "read": "correlated",
-      "both": 13,
-      "n": 25,
-      "players": [
-       8482809,
-       8482702
-      ]
-     },
-     {
       "selection": "Blake + Hall \u00b7 both 1+ point",
       "prob": 0.403,
       "fair": "+148",
@@ -31614,6 +31624,22 @@
       "players": [
        8476906,
        8482100
+      ]
+     },
+     {
+      "selection": "Svechnikov + Carrier \u00b7 both 1+ point",
+      "prob": 0.337,
+      "fair": "+196",
+      "need": "+214",
+      "rationale": "Both scored 9 of 24 games together \u00b7 independent 19% \u00b7 correlated",
+      "team": "CAR",
+      "line": 1,
+      "read": "correlated",
+      "both": 9,
+      "n": 24,
+      "players": [
+       8480830,
+       8477478
       ]
      }
     ],
@@ -31737,11 +31763,11 @@
    "lineup": {
     "away": {
      "team": "CAR",
-     "as_of": "2026-11-29T15:32:54.572Z",
-     "checked": "2026-11-30T17:53:02.244080+00:00",
+     "as_of": "2026-11-30T23:39:43.984Z",
+     "checked": "2026-11-30T23:41:21.443835+00:00",
      "stale": false,
-     "source": "Last Game (2026-11-28)",
-     "updated_dfo": "2026-11-29T15:32:54.572Z",
+     "source": "Projected",
+     "updated_dfo": "2026-11-30T23:39:43.984Z",
      "forwards": [
       [
        {
@@ -31899,39 +31925,39 @@
         }
        },
        {
-        "name": "Logan Stankoven",
-        "jersey": 22,
+        "name": "Mark Jankowski",
+        "jersey": 77,
         "pos": "C",
         "slot": null,
-        "player_id": 8482702,
-        "dfo_id": 34617,
-        "gtd": true,
+        "player_id": 8476873,
+        "dfo_id": 2711,
+        "gtd": false,
         "injury": null,
         "pp": 2,
-        "pk": null,
-        "bias": "A",
+        "pk": 2,
+        "bias": "G",
         "season": {
-         "a": 13,
-         "g": 11,
-         "gp": 26,
-         "p": 24,
+         "a": 2,
+         "g": 10,
+         "gp": 22,
+         "p": 12,
          "ppp": 3,
-         "sog": 73,
-         "toi_s": 26024
+         "sog": 43,
+         "toi_s": 18418
         },
         "last5": {
-         "a": 4,
+         "a": 1,
          "g": 0,
          "gp": 5,
-         "p": 4,
-         "ppp": 0,
-         "sog": 14,
-         "toi_s": 4949
+         "p": 1,
+         "ppp": 1,
+         "sog": 7,
+         "toi_s": 3430
         },
-        "l5_point_games": 3,
-        "gp": 26,
+        "l5_point_games": 1,
+        "gp": 22,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -32131,41 +32157,41 @@
         }
        },
        {
-        "name": "Mark Jankowski",
-        "jersey": 77,
+        "name": "Jesperi Kotkaniemi",
+        "jersey": 82,
         "pos": "C",
         "slot": null,
-        "player_id": 8476873,
-        "dfo_id": 2711,
+        "player_id": 8480829,
+        "dfo_id": 4788,
         "gtd": false,
         "injury": null,
         "pp": 2,
-        "pk": 2,
-        "bias": "G",
+        "pk": null,
+        "bias": null,
         "season": {
-         "a": 2,
-         "g": 10,
-         "gp": 22,
-         "p": 12,
-         "ppp": 3,
-         "sog": 43,
-         "toi_s": 18418
+         "a": 6,
+         "g": 5,
+         "gp": 21,
+         "p": 11,
+         "ppp": 0,
+         "sog": 20,
+         "toi_s": 14582
         },
         "last5": {
-         "a": 1,
+         "a": 3,
          "g": 0,
          "gp": 5,
-         "p": 1,
-         "ppp": 1,
-         "sog": 7,
-         "toi_s": 3430
+         "p": 3,
+         "ppp": 0,
+         "sog": 3,
+         "toi_s": 3403
         },
-        "l5_point_games": 1,
-        "gp": 22,
+        "l5_point_games": 2,
+        "gp": 21,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -32765,41 +32791,41 @@
         }
        },
        {
-        "name": "Logan Stankoven",
-        "jersey": 22,
+        "name": "Jesperi Kotkaniemi",
+        "jersey": 82,
         "pos": null,
         "slot": 2,
-        "player_id": 8482702,
-        "dfo_id": 34617,
-        "gtd": true,
+        "player_id": 8480829,
+        "dfo_id": 4788,
+        "gtd": false,
         "injury": null,
         "pp": 2,
         "pk": null,
-        "bias": "A",
+        "bias": null,
         "season": {
-         "a": 13,
-         "g": 11,
-         "gp": 26,
-         "p": 24,
-         "ppp": 3,
-         "sog": 73,
-         "toi_s": 26024
+         "a": 6,
+         "g": 5,
+         "gp": 21,
+         "p": 11,
+         "ppp": 0,
+         "sog": 20,
+         "toi_s": 14582
         },
         "last5": {
-         "a": 4,
+         "a": 3,
          "g": 0,
          "gp": 5,
-         "p": 4,
+         "p": 3,
          "ppp": 0,
-         "sog": 14,
-         "toi_s": 4949
+         "sog": 3,
+         "toi_s": 3403
         },
-        "l5_point_games": 3,
-        "gp": 26,
+        "l5_point_games": 2,
+        "gp": 21,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -32835,7 +32861,7 @@
         "l5_point_games": 1,
         "gp": 22,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -33107,7 +33133,7 @@
         "l5_point_games": 1,
         "gp": 22,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -33233,6 +33259,11 @@
        "player": "Nikolaj Ehlers",
        "status": "OUT",
        "news": "Ehlers (lower-body) will remain out on Wednesday vs. Tampa Bay."
+      },
+      {
+       "player": "Logan Stankoven",
+       "status": "DTD",
+       "news": "Stankoven (undisclosed) will be a game-time decision vs. New York on Monday."
       }
      ],
      "unit_ratings": {
@@ -33241,7 +33272,7 @@
        "rating": 76.93449431282481
       },
       "d2": {
-       "rank": 32,
+       "rank": 33,
        "rating": 71.8299700179437
       },
       "d3": {
@@ -33257,16 +33288,16 @@
        "rating": 74.83626534473586
       },
       "f2": {
-       "rank": 11,
-       "rating": 76.4162068471096
+       "rank": 28,
+       "rating": 72.5450889719044
       },
       "f3": {
-       "rank": 24,
+       "rank": 23,
        "rating": 71.83561829928627
       },
       "f4": {
        "rank": 29,
-       "rating": 69.24802758280651
+       "rating": 69.88013645476254
       },
       "g": {
        "rank": 27,
@@ -33292,11 +33323,11 @@
     },
     "home": {
      "team": "NYR",
-     "as_of": "2026-11-30T15:45:16.312Z",
-     "checked": "2026-11-30T17:53:02.566311+00:00",
+     "as_of": "2026-11-30T23:37:13.183Z",
+     "checked": "2026-11-30T23:41:21.524379+00:00",
      "stale": false,
-     "source": "Vince Mercogliano",
-     "updated_dfo": "2026-11-30T15:45:16.312Z",
+     "source": "Mollie Walker",
+     "updated_dfo": "2026-11-30T23:37:13.183Z",
      "forwards": [
       [
        {
@@ -33382,7 +33413,7 @@
         "slot": null,
         "player_id": 8481604,
         "dfo_id": 30622,
-        "gtd": true,
+        "gtd": false,
         "injury": null,
         "pp": 1,
         "pk": null,
@@ -33922,47 +33953,9 @@
       ],
       [
        {
-        "name": "Braden Schneider",
-        "jersey": 4,
-        "pos": "LD",
-        "slot": null,
-        "player_id": 8482073,
-        "dfo_id": 29483,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": null,
-        "bias": null,
-        "season": {
-         "a": 2,
-         "g": 0,
-         "gp": 26,
-         "p": 2,
-         "ppp": 0,
-         "sog": 37,
-         "toi_s": 28297
-        },
-        "last5": {
-         "a": 0,
-         "g": 0,
-         "gp": 5,
-         "p": 0,
-         "ppp": 0,
-         "sog": 7,
-         "toi_s": 4890
-        },
-        "l5_point_games": 0,
-        "gp": 26,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
         "name": "Scott Morrow",
         "jersey": 60,
-        "pos": "RD",
+        "pos": "LD",
         "slot": null,
         "player_id": 8482666,
         "dfo_id": 34620,
@@ -33991,6 +33984,44 @@
         },
         "l5_point_games": 1,
         "gp": 12,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": false
+        }
+       },
+       {
+        "name": "Braden Schneider",
+        "jersey": 4,
+        "pos": "RD",
+        "slot": null,
+        "player_id": 8482073,
+        "dfo_id": 29483,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": 2,
+         "g": 0,
+         "gp": 26,
+         "p": 2,
+         "ppp": 0,
+         "sog": 37,
+         "toi_s": 28297
+        },
+        "last5": {
+         "a": 0,
+         "g": 0,
+         "gp": 5,
+         "p": 0,
+         "ppp": 0,
+         "sog": 7,
+         "toi_s": 4890
+        },
+        "l5_point_games": 0,
+        "gp": 26,
         "move": {
          "ev": 0,
          "pp": 0,
@@ -34172,7 +34203,7 @@
         "slot": 3,
         "player_id": 8481604,
         "dfo_id": 30622,
-        "gtd": true,
+        "gtd": false,
         "injury": null,
         "pp": 1,
         "pk": null,
@@ -34817,11 +34848,11 @@
      ],
      "unit_ratings": {
       "d1": {
-       "rank": 25,
+       "rank": 23,
        "rating": 73.4497210895543
       },
       "d2": {
-       "rank": 15,
+       "rank": 14,
        "rating": 73.64999425719571
       },
       "d3": {
@@ -34841,7 +34872,7 @@
        "rating": 78.49069970196581
       },
       "f3": {
-       "rank": 16,
+       "rank": 17,
        "rating": 73.17265152625231
       },
       "f4": {
