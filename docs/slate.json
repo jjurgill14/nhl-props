@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "generated_utc": "2026-12-02T23:20:17.684929+00:00",
+ "generated_utc": "2026-12-02T23:35:26.843214+00:00",
  "games": [
   {
    "game_id": 2026020445,
@@ -3937,7 +3937,7 @@
      "goalie_source": "Josh Getzoff",
      "sv": "0.874",
      "gaa": "3.28",
-     "ml": "-218",
+     "ml": "-205",
      "gp": 27,
      "gf": 2.962962962962963,
      "gf_rk": 20,
@@ -5883,7 +5883,7 @@
      "goalie_source": "Lou Korac",
      "sv": "0.919",
      "gaa": "2.35",
-     "ml": "180",
+     "ml": "170",
      "gp": 27,
      "gf": 3.259259259259259,
      "gf_rk": 12,
@@ -9798,8 +9798,8 @@
      "ppga_rk": 5,
      "l5_gf": 3.2,
      "l5_ga": 3.8,
-     "lineup_as_of": "2026-12-01T14:46:51.119Z",
-     "lineup_checked": "2026-12-02T09:40:26.607001+00:00",
+     "lineup_as_of": "2026-12-02T17:47:34.178Z",
+     "lineup_checked": "2026-12-02T23:35:21.579908+00:00",
      "lineup_stale": false,
      "out": [
       {
@@ -9826,16 +9826,6 @@
        "player": "Mikhail Sergachev",
        "status": "DTD",
        "news": "The Mammoth have placed Mikhail Sergachev (lower-body) on IR."
-      },
-      {
-       "player": "Logan Cooley",
-       "status": "DTD",
-       "news": "Cooley (undisclosed) is expected to be out vs. Montreal on Monday and is considered day-to-day."
-      },
-      {
-       "player": "Daniil But",
-       "status": "DTD",
-       "news": "The Mammoth have recalled Daniil But from Tucson (AHL)."
       }
      ],
      "lines": {
@@ -9846,34 +9836,141 @@
       ],
       "2": [
        "Anders Lee",
-       "Barrett Hayton",
+       "Logan Cooley",
        "Dylan Guenther"
       ],
       "3": [
-       "Yegor Borikov",
        "Jack McBain",
-       "Kailer Yamamoto"
+       "Barrett Hayton",
+       "Daniil But"
       ],
       "4": [
+       "Liam O'Brien",
        "Kevin Stenlund",
-       "Liam O'Brien"
+       "Yegor Borikov"
       ]
      },
      "pp1": [
-      "Anders Lee",
-      "Vincent Trocheck",
       "Dylan Guenther",
+      "Logan Cooley",
+      "Vincent Trocheck",
       "Clayton Keller",
       "Zac Jones"
      ],
      "pp2": [
       "Yegor Borikov",
       "Barrett Hayton",
-      "Kailer Yamamoto",
+      "Anders Lee",
       "Dmitri Simashev",
       "MacKenzie Weegar"
      ],
      "players": [
+      {
+       "name": "Logan Cooley",
+       "jersey": 92,
+       "team": "UTA",
+       "opp": "WPG",
+       "section": "F",
+       "home": true,
+       "line": 2,
+       "pp": 1,
+       "sneaky": false,
+       "form": {
+        "points": {
+         "k": 19,
+         "k5": 5,
+         "n5": 5,
+         "k10": 8,
+         "n10": 10,
+         "p": 0.7176086021505376,
+         "p_hot": 0.7647035063113604,
+         "heater": true
+        },
+        "goals": {
+         "k": 9,
+         "k5": 3,
+         "n5": 5,
+         "k10": 4,
+         "n10": 10,
+         "p": 0.3458799608993157,
+         "p_hot": 0.4079596072931276,
+         "heater": true
+        },
+        "assists": {
+         "k": 15,
+         "k5": 4,
+         "n5": 5,
+         "k10": 7,
+         "n10": 10,
+         "p": 0.5575929618768328,
+         "p_hot": 0.623418793828892,
+         "heater": true
+        }
+       },
+       "pos": "C",
+       "gtd": true,
+       "role": "pp1",
+       "bias": null,
+       "gp": 25,
+       "pt_games": 19,
+       "l5": [
+        5,
+        5
+       ],
+       "ast_games": 15,
+       "goal_games": 9,
+       "two_games": 9,
+       "home_split": [
+        7,
+        9
+       ],
+       "away_split": [
+        12,
+        16
+       ],
+       "l5_venue": [
+        4,
+        5
+       ],
+       "l5_venue_two": 1,
+       "pp_toi": 2.3,
+       "toi": 19.0,
+       "p": 0.718,
+       "fair": "-254",
+       "min": "-210",
+       "p2": 0.326,
+       "fair2": "+207",
+       "min2": "+225",
+       "adj": [
+        [
+         "opp",
+         1.0154838709677418
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 0,
+        "new": true
+       },
+       "partners": [
+        {
+         "name": "Anders Lee",
+         "jersey": 72,
+         "pp": 2,
+         "n": 8,
+         "both": 5,
+         "either": 7
+        },
+        {
+         "name": "Dylan Guenther",
+         "jersey": 11,
+         "pp": 1,
+         "n": 15,
+         "both": 8,
+         "either": 12
+        }
+       ]
+      },
       {
        "name": "Clayton Keller",
        "jersey": 9,
@@ -10177,230 +10274,18 @@
         {
          "name": "Anders Lee",
          "jersey": 72,
-         "pp": 1,
+         "pp": 2,
          "n": 8,
          "both": 5,
          "either": 8
         },
         {
-         "name": "Barrett Hayton",
-         "jersey": 27,
-         "pp": 2,
-         "n": 1,
-         "both": 0,
-         "either": 1
-        }
-       ]
-      },
-      {
-       "name": "Anders Lee",
-       "jersey": 72,
-       "team": "UTA",
-       "opp": "WPG",
-       "section": "F",
-       "home": true,
-       "line": 2,
-       "pp": 1,
-       "sneaky": false,
-       "form": {
-        "points": {
-         "k": 12,
-         "k5": 3,
-         "n5": 5,
-         "k10": 5,
-         "n10": 10,
-         "p": 0.44791072362685264,
-         "p_hot": 0.5439461430575036,
-         "heater": true
-        },
-        "goals": {
-         "k": 4,
-         "k5": 1,
-         "n5": 5,
-         "k10": 1,
-         "n10": 10,
-         "p": 0.17125998256320835,
-         "p_hot": 0.18720224403927066,
-         "heater": false
-        },
-        "assists": {
-         "k": 9,
-         "k5": 2,
-         "n5": 5,
-         "k10": 4,
-         "n10": 10,
-         "p": 0.3326395815170009,
-         "p_hot": 0.40266143057503506,
-         "heater": true
-        }
-       },
-       "pos": "LW",
-       "gtd": false,
-       "role": "pp1",
-       "bias": "A",
-       "gp": 29,
-       "pt_games": 12,
-       "l5": [
-        3,
-        5
-       ],
-       "ast_games": 9,
-       "goal_games": 4,
-       "two_games": 2,
-       "home_split": [
-        4,
-        12
-       ],
-       "away_split": [
-        8,
-        17
-       ],
-       "l5_venue": [
-        2,
-        5
-       ],
-       "l5_venue_two": 0,
-       "pp_toi": 0.7,
-       "toi": 15.4,
-       "p": 0.448,
-       "fair": "+123",
-       "min": "+137",
-       "p2": 0.099,
-       "fair2": "+912",
-       "min2": "+973",
-       "adj": [
-        [
-         "opp",
-         1.0154838709677418
-        ]
-       ],
-       "move": {
-        "ev": 0,
-        "pp": 0,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Barrett Hayton",
-         "jersey": 27,
-         "pp": 2,
-         "n": 19,
-         "both": 4,
-         "either": 10
-        },
-        {
-         "name": "Dylan Guenther",
-         "jersey": 11,
+         "name": "Logan Cooley",
+         "jersey": 92,
          "pp": 1,
-         "n": 8,
-         "both": 5,
-         "either": 8
-        }
-       ]
-      },
-      {
-       "name": "Kailer Yamamoto",
-       "jersey": 56,
-       "team": "UTA",
-       "opp": "WPG",
-       "section": "F",
-       "home": true,
-       "line": 3,
-       "pp": 2,
-       "sneaky": true,
-       "form": {
-        "points": {
-         "k": 10,
-         "k5": 1,
-         "n5": 5,
-         "k10": 4,
-         "n10": 10,
-         "p": 0.43520737327188935,
-         "p_hot": 0.30906030855539973,
-         "heater": false
-        },
-        "goals": {
-         "k": 3,
-         "k5": 0,
-         "n5": 5,
-         "k10": 0,
-         "n10": 10,
-         "p": 0.1436184331797235,
-         "p_hot": 0.04238541374474052,
-         "heater": false
-        },
-        "assists": {
-         "k": 8,
-         "k5": 1,
-         "n5": 5,
-         "k10": 4,
-         "n10": 10,
-         "p": 0.3336589861751152,
-         "p_hot": 0.2737391304347826,
-         "heater": false
-        }
-       },
-       "pos": "RW",
-       "gtd": false,
-       "role": "other",
-       "bias": "A",
-       "gp": 20,
-       "pt_games": 10,
-       "l5": [
-        1,
-        5
-       ],
-       "ast_games": 8,
-       "goal_games": 3,
-       "two_games": 2,
-       "home_split": [
-        6,
-        11
-       ],
-       "away_split": [
-        4,
-        9
-       ],
-       "l5_venue": [
-        3,
-        5
-       ],
-       "l5_venue_two": 1,
-       "pp_toi": 0.5,
-       "toi": 15.2,
-       "p": 0.435,
-       "fair": "+130",
-       "min": "+144",
-       "p2": 0.084,
-       "fair2": "+1088",
-       "min2": "+1160",
-       "adj": [
-        [
-         "opp",
-         1.0154838709677418
-        ]
-       ],
-       "move": {
-        "ev": 0,
-        "pp": 0,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Yegor Borikov",
-         "jersey": null,
-         "pp": 2,
-         "n": 1,
-         "both": 0,
-         "either": 0
-        },
-        {
-         "name": "Jack McBain",
-         "jersey": 22,
-         "pp": null,
-         "n": 4,
-         "both": 1,
-         "either": 1
+         "n": 15,
+         "both": 8,
+         "either": 12
         }
        ]
       },
@@ -10411,9 +10296,9 @@
        "opp": "WPG",
        "section": "F",
        "home": true,
-       "line": 2,
+       "line": 3,
        "pp": 2,
-       "sneaky": false,
+       "sneaky": true,
        "form": {
         "points": {
          "k": 13,
@@ -10421,8 +10306,8 @@
          "n5": 5,
          "k10": 4,
          "n10": 10,
-         "p": 0.4314434176111595,
-         "p_hot": 0.3408493688639551,
+         "p": 0.4116826503923278,
+         "p_hot": 0.30906030855539973,
          "heater": false
         },
         "goals": {
@@ -10431,8 +10316,8 @@
          "n5": 5,
          "k10": 2,
          "n10": 10,
-         "p": 0.1514992153443766,
-         "p_hot": 0.15541318373071528,
+         "p": 0.1361297297297297,
+         "p_hot": 0.1306883590462833,
          "heater": false
         },
         "assists": {
@@ -10441,14 +10326,14 @@
          "n5": 5,
          "k10": 2,
          "n10": 10,
-         "p": 0.2997049694856146,
-         "p_hot": 0.21722524544179522,
+         "p": 0.27994420226678285,
+         "p_hot": 0.1854361851332398,
          "heater": false
         }
        },
        "pos": "C",
        "gtd": false,
-       "role": "top6",
+       "role": "other",
        "bias": null,
        "gp": 29,
        "pt_games": 13,
@@ -10474,12 +10359,118 @@
        "l5_venue_two": 0,
        "pp_toi": 0.5,
        "toi": 14.9,
-       "p": 0.431,
-       "fair": "+132",
-       "min": "+146",
-       "p2": 0.045,
-       "fair2": "+2122",
-       "min2": "+2255",
+       "p": 0.412,
+       "fair": "+143",
+       "min": "+157",
+       "p2": 0.036,
+       "fair2": "+2660",
+       "min2": "+2826",
+       "adj": [
+        [
+         "opp",
+         1.0154838709677418
+        ]
+       ],
+       "move": {
+        "ev": -1,
+        "pp": 0,
+        "new": false
+       },
+       "partners": [
+        {
+         "name": "Jack McBain",
+         "jersey": 22,
+         "pp": null,
+         "n": 8,
+         "both": 2,
+         "either": 3
+        },
+        {
+         "name": "Daniil But",
+         "jersey": 50,
+         "pp": null,
+         "n": 2,
+         "both": 0,
+         "either": 1
+        }
+       ]
+      },
+      {
+       "name": "Anders Lee",
+       "jersey": 72,
+       "team": "UTA",
+       "opp": "WPG",
+       "section": "F",
+       "home": true,
+       "line": 2,
+       "pp": 2,
+       "sneaky": false,
+       "form": {
+        "points": {
+         "k": 12,
+         "k5": 3,
+         "n5": 5,
+         "k10": 5,
+         "n10": 10,
+         "p": 0.40399790758500437,
+         "p_hot": 0.4733037868162693,
+         "heater": true
+        },
+        "goals": {
+         "k": 4,
+         "k5": 1,
+         "n5": 5,
+         "k10": 1,
+         "n10": 10,
+         "p": 0.1514992153443766,
+         "p_hot": 0.15541318373071528,
+         "heater": false
+        },
+        "assists": {
+         "k": 9,
+         "k5": 2,
+         "n5": 5,
+         "k10": 4,
+         "n10": 10,
+         "p": 0.2997049694856146,
+         "p_hot": 0.3496796633941094,
+         "heater": true
+        }
+       },
+       "pos": "LW",
+       "gtd": false,
+       "role": "top6",
+       "bias": "A",
+       "gp": 29,
+       "pt_games": 12,
+       "l5": [
+        3,
+        5
+       ],
+       "ast_games": 9,
+       "goal_games": 4,
+       "two_games": 2,
+       "home_split": [
+        4,
+        12
+       ],
+       "away_split": [
+        8,
+        17
+       ],
+       "l5_venue": [
+        2,
+        5
+       ],
+       "l5_venue_two": 0,
+       "pp_toi": 0.7,
+       "toi": 15.4,
+       "p": 0.404,
+       "fair": "+148",
+       "min": "+162",
+       "p2": 0.072,
+       "fair2": "+1280",
+       "min2": "+1363",
        "adj": [
         [
          "opp",
@@ -10488,25 +10479,25 @@
        ],
        "move": {
         "ev": 0,
-        "pp": 0,
+        "pp": -1,
         "new": false
        },
        "partners": [
         {
-         "name": "Anders Lee",
-         "jersey": 72,
+         "name": "Logan Cooley",
+         "jersey": 92,
          "pp": 1,
-         "n": 19,
-         "both": 4,
-         "either": 10
+         "n": 8,
+         "both": 5,
+         "either": 7
         },
         {
          "name": "Dylan Guenther",
          "jersey": 11,
          "pp": 1,
-         "n": 1,
-         "both": 0,
-         "either": 1
+         "n": 8,
+         "both": 5,
+         "either": 8
         }
        ]
       },
@@ -10814,12 +10805,12 @@
       },
       {
        "name": "Yegor Borikov",
-       "jersey": null,
+       "jersey": 65,
        "team": "UTA",
        "opp": "WPG",
        "section": "F",
        "home": true,
-       "line": 3,
+       "line": 4,
        "pp": 2,
        "sneaky": true,
        "form": {
@@ -10854,7 +10845,7 @@
          "heater": false
         }
        },
-       "pos": "LW",
+       "pos": "RW",
        "gtd": false,
        "role": "other",
        "bias": null,
@@ -10895,26 +10886,26 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": -1,
         "pp": 1,
         "new": false
        },
        "partners": [
         {
-         "name": "Jack McBain",
-         "jersey": 22,
+         "name": "Liam O'Brien",
+         "jersey": 38,
          "pp": null,
-         "n": 1,
+         "n": 0,
          "both": 0,
          "either": 0
         },
         {
-         "name": "Kailer Yamamoto",
-         "jersey": 56,
-         "pp": 2,
+         "name": "Kevin Stenlund",
+         "jersey": 82,
+         "pp": null,
          "n": 1,
          "both": 0,
-         "either": 0
+         "either": 1
         }
        ]
       },
@@ -11013,6 +11004,112 @@
          "n": 8,
          "both": 1,
          "either": 2
+        }
+       ]
+      },
+      {
+       "name": "Daniil But",
+       "jersey": 50,
+       "team": "UTA",
+       "opp": "WPG",
+       "section": "F",
+       "home": true,
+       "line": 3,
+       "pp": null,
+       "sneaky": true,
+       "form": {
+        "points": {
+         "k": 7,
+         "k5": 3,
+         "n5": 5,
+         "k10": 3,
+         "n10": 10,
+         "p": 0.2948178980228928,
+         "p_hot": 0.3532117812061711,
+         "heater": true
+        },
+        "goals": {
+         "k": 2,
+         "k5": 0,
+         "n5": 5,
+         "k10": 0,
+         "n10": 10,
+         "p": 0.09696233090530697,
+         "p_hot": 0.04238541374474052,
+         "heater": false
+        },
+        "assists": {
+         "k": 5,
+         "k5": 3,
+         "n5": 5,
+         "k10": 3,
+         "n10": 10,
+         "p": 0.20309677419354838,
+         "p_hot": 0.317890603085554,
+         "heater": true
+        }
+       },
+       "pos": "RW",
+       "gtd": true,
+       "role": "other",
+       "bias": "A",
+       "gp": 23,
+       "pt_games": 7,
+       "l5": [
+        3,
+        5
+       ],
+       "ast_games": 5,
+       "goal_games": 2,
+       "two_games": 0,
+       "home_split": [
+        5,
+        10
+       ],
+       "away_split": [
+        2,
+        13
+       ],
+       "l5_venue": [
+        1,
+        5
+       ],
+       "l5_venue_two": 0,
+       "pp_toi": 0.2,
+       "toi": 11.0,
+       "p": 0.295,
+       "fair": "+239",
+       "min": "+260",
+       "p2": 0.01,
+       "fair2": "+4900",
+       "min2": "+4900",
+       "adj": [
+        [
+         "opp",
+         1.0154838709677418
+        ]
+       ],
+       "move": {
+        "ev": 1,
+        "pp": -1,
+        "new": false
+       },
+       "partners": [
+        {
+         "name": "Jack McBain",
+         "jersey": 22,
+         "pp": null,
+         "n": 8,
+         "both": 2,
+         "either": 3
+        },
+        {
+         "name": "Barrett Hayton",
+         "jersey": 27,
+         "pp": 2,
+         "n": 2,
+         "both": 0,
+         "either": 1
         }
        ]
       },
@@ -11213,6 +11310,14 @@
          "n": 14,
          "both": 1,
          "either": 2
+        },
+        {
+         "name": "Yegor Borikov",
+         "jersey": 65,
+         "pp": 2,
+         "n": 1,
+         "both": 0,
+         "either": 1
         }
        ]
       },
@@ -11258,7 +11363,7 @@
          "heater": false
         }
        },
-       "pos": "C",
+       "pos": "LW",
        "gtd": false,
        "role": "other",
        "bias": null,
@@ -11305,26 +11410,26 @@
        },
        "partners": [
         {
-         "name": "Yegor Borikov",
-         "jersey": null,
+         "name": "Barrett Hayton",
+         "jersey": 27,
          "pp": 2,
-         "n": 1,
-         "both": 0,
-         "either": 0
+         "n": 8,
+         "both": 2,
+         "either": 3
         },
         {
-         "name": "Kailer Yamamoto",
-         "jersey": 56,
-         "pp": 2,
-         "n": 4,
-         "both": 1,
-         "either": 1
+         "name": "Daniil But",
+         "jersey": 50,
+         "pp": null,
+         "n": 8,
+         "both": 2,
+         "either": 3
         }
        ]
       },
       {
        "name": "Gregor Biber",
-       "jersey": null,
+       "jersey": 94,
        "team": "UTA",
        "opp": "WPG",
        "section": "D",
@@ -11462,7 +11567,7 @@
          "heater": false
         }
        },
-       "pos": "RW",
+       "pos": "LW",
        "gtd": false,
        "role": "other",
        "bias": null,
@@ -11515,97 +11620,16 @@
          "n": 14,
          "both": 1,
          "either": 2
+        },
+        {
+         "name": "Yegor Borikov",
+         "jersey": 65,
+         "pp": 2,
+         "n": 0,
+         "both": 0,
+         "either": 0
         }
        ]
-      },
-      {
-       "name": "Artem Duda",
-       "jersey": null,
-       "team": "UTA",
-       "opp": "WPG",
-       "section": "D",
-       "home": true,
-       "line": 4,
-       "pp": null,
-       "sneaky": true,
-       "form": {
-        "points": {
-         "k": 0,
-         "k5": 0,
-         "n5": 5,
-         "k10": 0,
-         "n10": 7,
-         "p": 0.12456602150537634,
-         "p_hot": 0.09342451612903224,
-         "heater": false
-        },
-        "goals": {
-         "k": 0,
-         "k5": 0,
-         "n5": 5,
-         "k10": 0,
-         "n10": 7,
-         "p": 0.03249548387096774,
-         "p_hot": 0.024371612903225804,
-         "heater": false
-        },
-        "assists": {
-         "k": 0,
-         "k5": 0,
-         "n5": 5,
-         "k10": 0,
-         "n10": 7,
-         "p": 0.09748645161290322,
-         "p_hot": 0.0731148387096774,
-         "heater": false
-        }
-       },
-       "pos": "LD",
-       "gtd": false,
-       "role": "d",
-       "bias": null,
-       "gp": 7,
-       "pt_games": 0,
-       "l5": [
-        0,
-        5
-       ],
-       "ast_games": 0,
-       "goal_games": 0,
-       "two_games": 0,
-       "home_split": [
-        0,
-        3
-       ],
-       "away_split": [
-        0,
-        4
-       ],
-       "l5_venue": [
-        0,
-        3
-       ],
-       "l5_venue_two": 0,
-       "pp_toi": 0.1,
-       "toi": 14.3,
-       "p": 0.125,
-       "fair": "+703",
-       "min": "+751",
-       "p2": 0.016,
-       "fair2": "+4900",
-       "min2": "+4900",
-       "adj": [
-        [
-         "opp",
-         1.0154838709677418
-        ]
-       ],
-       "move": {
-        "ev": 0,
-        "pp": 0,
-        "new": true
-       },
-       "partners": []
       },
       {
        "name": "Nick DeSimone",
@@ -11697,7 +11721,7 @@
        "partners": [
         {
          "name": "Gregor Biber",
-         "jersey": null,
+         "jersey": 94,
          "pp": null,
          "n": 1,
          "both": 0,
