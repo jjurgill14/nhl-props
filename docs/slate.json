@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "generated_utc": "2026-12-02T21:16:25.541517+00:00",
+ "generated_utc": "2026-12-02T21:31:48.977218+00:00",
  "games": [
   {
    "game_id": 2026020445,
@@ -34,8 +34,8 @@
      "ppga_rk": 19,
      "l5_gf": 2.0,
      "l5_ga": 3.4,
-     "lineup_as_of": "2026-12-02T03:10:41.271Z",
-     "lineup_checked": "2026-12-02T09:40:26.544298+00:00",
+     "lineup_as_of": "2026-12-02T17:16:42.370Z",
+     "lineup_checked": "2026-12-02T21:31:29.836072+00:00",
      "lineup_stale": false,
      "out": [
       {
@@ -50,28 +50,28 @@
       },
       {
        "player": "Erik Cernak",
-       "status": "DTD",
-       "news": "Cernak (illness) is unlikely to play on Wednesday vs. Montreal."
+       "status": "IR",
+       "news": "Cernak (illness) has been placed on IR."
       },
       {
        "player": "Victor Hedman",
-       "status": "DTD",
-       "news": "Hedman (undisclosed) will likely remain out on Wednesday vs. Montreal."
+       "status": "IR",
+       "news": "Hedman (undisclosed) has been placed on IR."
       },
       {
        "player": "Brandon Hagel",
        "status": "DTD",
-       "news": "Hagel (lower-body) will likely remain out for Wednesday's game vs. Montreal."
+       "news": "Hagel (lower-body) will remain out in Montreal on Wednesday."
       },
       {
        "player": "Nikita Kucherov",
        "status": "DTD",
-       "news": "Kucherov (undisclosed) will likely miss Wednesday's game vs. Montreal."
+       "news": "Kucherov (undisclosed)  is out vs. Montreal on Wednesday."
       },
       {
        "player": "Anthony Cirelli",
        "status": "DTD",
-       "news": "Cirelli (undisclosed) left practice early on Tuesday and is questionable for Wednesday vs. Montreal."
+       "news": "Cirelli (undisclosed) will be a game-time decision in Montreal on Wednesday."
       }
      ],
      "lines": {
@@ -86,8 +86,9 @@
        "Zemgus Girgensons"
       ],
       "3": [
-       "Gage Goncalves",
-       "Sam O'Reilly"
+       "Dominic James",
+       "Sam O'Reilly",
+       "Gage Goncalves"
       ],
       "4": [
        "Jeffrey Viel",
@@ -666,7 +667,7 @@
          "heater": false
         }
        },
-       "pos": "LW",
+       "pos": "RW",
        "gtd": false,
        "role": "pp1",
        "bias": null,
@@ -712,6 +713,14 @@
         "new": false
        },
        "partners": [
+        {
+         "name": "Dominic James",
+         "jersey": 17,
+         "pp": null,
+         "n": 2,
+         "both": 1,
+         "either": 1
+        },
         {
          "name": "Sam O'Reilly",
          "jersey": 23,
@@ -811,12 +820,126 @@
        },
        "partners": [
         {
+         "name": "Dominic James",
+         "jersey": 17,
+         "pp": null,
+         "n": 0,
+         "both": 0,
+         "either": 0
+        },
+        {
          "name": "Gage Goncalves",
          "jersey": 93,
          "pp": 1,
          "n": 6,
          "both": 0,
          "either": 2
+        }
+       ]
+      },
+      {
+       "name": "Dominic James",
+       "jersey": 17,
+       "team": "TBL",
+       "opp": "MTL",
+       "section": "F",
+       "home": false,
+       "line": 3,
+       "pp": null,
+       "sneaky": true,
+       "form": {
+        "points": {
+         "k": 2,
+         "k5": 1,
+         "n5": 5,
+         "k10": 2,
+         "n10": 6,
+         "p": 0.2842396313364055,
+         "p_hot": 0.26179966044142616,
+         "heater": false
+        },
+        "goals": {
+         "k": 0,
+         "k5": 0,
+         "n5": 5,
+         "k10": 0,
+         "n10": 6,
+         "p": 0.06821751152073734,
+         "p_hot": 0.05026553480475382,
+         "heater": false
+        },
+        "assists": {
+         "k": 2,
+         "k5": 1,
+         "n5": 5,
+         "k10": 2,
+         "n10": 6,
+         "p": 0.22739170506912446,
+         "p_hot": 0.219911714770798,
+         "heater": false
+        }
+       },
+       "pos": "LW",
+       "gtd": false,
+       "role": "other",
+       "bias": null,
+       "gp": 6,
+       "pt_games": 2,
+       "l5": [
+        1,
+        5
+       ],
+       "ast_games": 2,
+       "goal_games": 0,
+       "two_games": 0,
+       "home_split": [
+        2,
+        4
+       ],
+       "away_split": [
+        0,
+        2
+       ],
+       "l5_venue": [
+        0,
+        2
+       ],
+       "l5_venue_two": 0,
+       "pp_toi": 0.3,
+       "toi": 11.4,
+       "p": 0.284,
+       "fair": "+252",
+       "min": "+273",
+       "p2": 0.023,
+       "fair2": "+4298",
+       "min2": "+4562",
+       "adj": [
+        [
+         "opp",
+         0.9948387096774194
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 0,
+        "new": true
+       },
+       "partners": [
+        {
+         "name": "Sam O'Reilly",
+         "jersey": 23,
+         "pp": 2,
+         "n": 0,
+         "both": 0,
+         "either": 0
+        },
+        {
+         "name": "Gage Goncalves",
+         "jersey": 93,
+         "pp": 1,
+         "n": 2,
+         "both": 1,
+         "either": 1
         }
        ]
       },
@@ -1122,7 +1245,7 @@
        "partners": [
         {
          "name": "Lucas Mercuri",
-         "jersey": null,
+         "jersey": 75,
          "pp": null,
          "n": 0,
          "both": 0,
@@ -1442,7 +1565,7 @@
       },
       {
        "name": "Lucas Mercuri",
-       "jersey": null,
+       "jersey": 75,
        "team": "TBL",
        "opp": "MTL",
        "section": "F",
@@ -1644,7 +1767,7 @@
         },
         {
          "name": "Lucas Mercuri",
-         "jersey": null,
+         "jersey": 75,
          "pp": null,
          "n": 1,
          "both": 0,
@@ -1873,15 +1996,10 @@
      "ppga_rk": 7,
      "l5_gf": 1.2,
      "l5_ga": 3.8,
-     "lineup_as_of": "2026-12-01T14:46:15.204Z",
-     "lineup_checked": "2026-12-02T09:40:26.302845+00:00",
+     "lineup_as_of": "2026-12-02T16:27:24.760Z",
+     "lineup_checked": "2026-12-02T21:31:29.890718+00:00",
      "lineup_stale": false,
      "out": [
-      {
-       "player": "Josh Anderson",
-       "status": "IR",
-       "news": "Anderson (lower-body) will be out for approximately 3-4 weeks."
-      },
       {
        "player": "Mike Matheson",
        "status": "OUT",
@@ -1895,7 +2013,7 @@
       {
        "player": "Zack Bolduc",
        "status": "DTD",
-       "news": "Bolduc (undisclosed) will not play on Monday."
+       "news": "Bolduc (undisclosed) will remain out vs. Tampa Bay on Wednesday."
       }
      ],
      "lines": {
@@ -1917,7 +2035,7 @@
       "4": [
        "Florian Xhekaj",
        "Oliver Kapanen",
-       "Owen Beck"
+       "Josh Anderson"
       ]
      },
      "pp1": [
@@ -2670,8 +2788,8 @@
        ]
       },
       {
-       "name": "Owen Beck",
-       "jersey": null,
+       "name": "Josh Anderson",
+       "jersey": 17,
        "team": "MTL",
        "opp": "TBL",
        "section": "F",
@@ -2681,101 +2799,97 @@
        "sneaky": true,
        "form": {
         "points": {
+         "k": 7,
+         "k5": 2,
+         "n5": 5,
+         "k10": 3,
+         "n10": 10,
+         "p": 0.3247311827956989,
+         "p_hot": 0.2964936886395512,
+         "heater": false
+        },
+        "goals": {
+         "k": 6,
+         "k5": 2,
+         "n5": 5,
+         "k10": 3,
+         "n10": 10,
+         "p": 0.2511254480286738,
+         "p_hot": 0.25244319775596075,
+         "heater": true
+        },
+        "assists": {
          "k": 4,
          "k5": 1,
          "n5": 5,
          "k10": 2,
          "n10": 10,
-         "p": 0.29225806451612907,
-         "p_hot": 0.23295932678821882,
-         "heater": false
-        },
-        "goals": {
-         "k": 2,
-         "k5": 1,
-         "n5": 5,
-         "k10": 2,
-         "n10": 10,
-         "p": 0.14418064516129034,
-         "p_hot": 0.1845037868162693,
-         "heater": false
-        },
-        "assists": {
-         "k": 2,
-         "k5": 0,
-         "n5": 5,
-         "k10": 0,
-         "n10": 10,
-         "p": 0.15587096774193554,
-         "p_hot": 0.05591023842917252,
+         "p": 0.18762246117084827,
+         "p_hot": 0.17789621318373072,
          "heater": false
         }
        },
        "pos": "RW",
        "gtd": false,
        "role": "other",
-       "bias": null,
-       "gp": 14,
-       "pt_games": 4,
+       "bias": "G",
+       "gp": 19,
+       "pt_games": 7,
        "l5": [
-        1,
+        2,
         5
        ],
-       "ast_games": 2,
-       "goal_games": 2,
-       "two_games": 0,
+       "ast_games": 4,
+       "goal_games": 6,
+       "two_games": 4,
        "home_split": [
-        3,
-        5
+        4,
+        11
        ],
        "away_split": [
-        1,
-        9
+        3,
+        8
        ],
        "l5_venue": [
-        3,
+        2,
         5
        ],
-       "l5_venue_two": 0,
-       "pp_toi": 0.0,
-       "toi": 8.7,
-       "p": 0.292,
-       "fair": "+242",
-       "min": "+263",
-       "p2": 0.016,
-       "fair2": "+4900",
-       "min2": "+4900",
+       "l5_venue_two": 1,
+       "pp_toi": 0.1,
+       "toi": 13.2,
+       "p": 0.325,
+       "fair": "+208",
+       "min": "+226",
+       "p2": 0.156,
+       "fair2": "+542",
+       "min2": "+580",
        "adj": [
         [
          "opp",
          0.9741935483870968
-        ],
-        [
-         "venue",
-         1.1
         ]
        ],
        "move": {
         "ev": 0,
         "pp": 0,
-        "new": false
+        "new": true
        },
        "partners": [
         {
          "name": "Florian Xhekaj",
          "jersey": 63,
          "pp": null,
-         "n": 7,
-         "both": 2,
-         "either": 2
+         "n": 2,
+         "both": 0,
+         "either": 0
         },
         {
          "name": "Oliver Kapanen",
          "jersey": null,
          "pp": 2,
-         "n": 8,
-         "both": 2,
-         "either": 4
+         "n": 0,
+         "both": 0,
+         "either": 0
         }
        ]
       },
@@ -3186,12 +3300,12 @@
          "either": 2
         },
         {
-         "name": "Owen Beck",
-         "jersey": null,
+         "name": "Josh Anderson",
+         "jersey": 17,
          "pp": null,
-         "n": 7,
-         "both": 2,
-         "either": 2
+         "n": 2,
+         "both": 0,
+         "either": 0
         }
        ]
       },
@@ -3390,12 +3504,12 @@
          "either": 2
         },
         {
-         "name": "Owen Beck",
-         "jersey": null,
+         "name": "Josh Anderson",
+         "jersey": 17,
          "pp": null,
-         "n": 8,
-         "both": 2,
-         "either": 4
+         "n": 0,
+         "both": 0,
+         "either": 0
         }
        ]
       },

@@ -17607,7 +17607,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-02T21:16:26.413321+00:00",
+ "generated_utc": "2026-12-02T21:31:49.818956+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -17646,13 +17646,19 @@
     "goalie_source": "Renaud Lavoie",
     "sv": "0.899",
     "gaa": "2.48",
-    "lineup_as_of": "2026-12-02T03:10:41.271Z",
-    "lineup_checked": "2026-12-02T09:40:26.544298+00:00",
+    "lineup_as_of": "2026-12-02T17:16:42.370Z",
+    "lineup_checked": "2026-12-02T21:31:29.836072+00:00",
     "lineup_stale": false,
     "ga_rk": 19,
     "gf_rk": 8,
     "ppga_rk": 19,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-02T21:31:29.838204+00:00",
+      "kind": "in",
+      "text": "IN: Dominic James \u2192 L3"
+     }
+    ],
     "rates": {
      "gp": 26,
      "pp_gp": 26,
@@ -17704,13 +17710,24 @@
     "goalie_source": "Renaud Lavoie",
     "sv": "0.913",
     "gaa": "2.44",
-    "lineup_as_of": "2026-12-01T14:46:15.204Z",
-    "lineup_checked": "2026-12-02T09:40:26.302845+00:00",
+    "lineup_as_of": "2026-12-02T16:27:24.760Z",
+    "lineup_checked": "2026-12-02T21:31:29.890718+00:00",
     "lineup_stale": false,
     "ga_rk": 17,
     "gf_rk": 24,
     "ppga_rk": 7,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-02T21:31:29.892869+00:00",
+      "kind": "in",
+      "text": "IN: Josh Anderson (was IR) \u2192 L4"
+     },
+     {
+      "at": "2026-12-02T21:31:29.892869+00:00",
+      "kind": "out",
+      "text": "OUT: Owen Beck (was L4)"
+     }
+    ],
     "rates": {
      "gp": 28,
      "pp_gp": 28,
@@ -17753,7 +17770,7 @@
      "away": "-225",
      "home": "+185",
      "provider": "Daily Faceoff",
-     "as_of": "2026-12-01T14:46:15.204Z"
+     "as_of": "2026-12-02T16:27:24.760Z"
     },
     "total": {
      "line": null,
@@ -18010,6 +18027,20 @@
       ]
      },
      {
+      "selection": "Josh Anderson \u00b7 1+ goal",
+      "prob": 0.251,
+      "fair": "+298",
+      "need": "+322",
+      "rationale": "Goal in 6 of 19 this season \u00b7 2 of L5",
+      "player": "Josh Anderson",
+      "team": "MTL",
+      "pp": null,
+      "line": 4,
+      "players": [
+       8476981
+      ]
+     },
+     {
       "selection": "Anthony Cirelli \u00b7 1+ goal",
       "prob": 0.234,
       "fair": "+328",
@@ -18021,20 +18052,6 @@
       "line": 1,
       "players": [
        8478519
-      ]
-     },
-     {
-      "selection": "John Carlson \u00b7 1+ goal",
-      "prob": 0.211,
-      "fair": "+375",
-      "need": "+403",
-      "rationale": "Goal in 6 of 26 this season \u00b7 1 of L5",
-      "player": "John Carlson",
-      "team": "TBL",
-      "pp": 1,
-      "line": 1,
-      "players": [
-       8474590
       ]
      }
     ],
@@ -18056,7 +18073,23 @@
       "sneaky": true
      }
     ],
-    "sneaky_goal": [],
+    "sneaky_goal": [
+     {
+      "selection": "Josh Anderson \u00b7 1+ goal",
+      "prob": 0.252,
+      "fair": "+296",
+      "need": "+320",
+      "rationale": "L4 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 6 of 19 season",
+      "player": "Josh Anderson",
+      "team": "MTL",
+      "pp": null,
+      "line": 4,
+      "players": [
+       8476981
+      ],
+      "sneaky": true
+     }
+    ],
     "pair": [
      {
       "selection": "Guentzel + Point \u00b7 both 1+ point",
@@ -18291,11 +18324,11 @@
    "lineup": {
     "away": {
      "team": "TBL",
-     "as_of": "2026-12-02T03:10:41.271Z",
-     "checked": "2026-12-02T09:40:26.544298+00:00",
+     "as_of": "2026-12-02T17:16:42.370Z",
+     "checked": "2026-12-02T21:31:29.836072+00:00",
      "stale": false,
-     "source": "Eduardo Encina",
-     "updated_dfo": "2026-12-02T03:10:41.271Z",
+     "source": "Projected",
+     "updated_dfo": "2026-12-02T17:16:42.370Z",
      "forwards": [
       [
        {
@@ -18531,41 +18564,41 @@
       ],
       [
        {
-        "name": "Gage Goncalves",
-        "jersey": 93,
+        "name": "Dominic James",
+        "jersey": 17,
         "pos": "LW",
         "slot": null,
-        "player_id": 8482201,
-        "dfo_id": 32521,
+        "player_id": 8483752,
+        "dfo_id": 32816,
         "gtd": false,
         "injury": null,
-        "pp": 1,
+        "pp": null,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 3,
-         "g": 2,
-         "gp": 23,
-         "p": 5,
-         "ppp": 1,
-         "sog": 23,
-         "toi_s": 20451
-        },
-        "last5": {
-         "a": 0,
-         "g": 2,
-         "gp": 5,
+         "a": 2,
+         "g": 0,
+         "gp": 6,
          "p": 2,
          "ppp": 0,
-         "sog": 7,
-         "toi_s": 4024
+         "sog": 6,
+         "toi_s": 4347
         },
-        "l5_point_games": 2,
-        "gp": 23,
+        "last5": {
+         "a": 1,
+         "g": 0,
+         "gp": 5,
+         "p": 1,
+         "ppp": 0,
+         "sog": 5,
+         "toi_s": 3422
+        },
+        "l5_point_games": 1,
+        "gp": 6,
         "move": {
-         "ev": -1,
-         "pp": 1,
-         "new": false
+         "ev": 0,
+         "pp": 0,
+         "new": true
         }
        },
        {
@@ -18603,6 +18636,44 @@
         "move": {
          "ev": -1,
          "pp": -1,
+         "new": false
+        }
+       },
+       {
+        "name": "Gage Goncalves",
+        "jersey": 93,
+        "pos": "RW",
+        "slot": null,
+        "player_id": 8482201,
+        "dfo_id": 32521,
+        "gtd": false,
+        "injury": null,
+        "pp": 1,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": 3,
+         "g": 2,
+         "gp": 23,
+         "p": 5,
+         "ppp": 1,
+         "sog": 23,
+         "toi_s": 20451
+        },
+        "last5": {
+         "a": 0,
+         "g": 2,
+         "gp": 5,
+         "p": 2,
+         "ppp": 0,
+         "sog": 7,
+         "toi_s": 4024
+        },
+        "l5_point_games": 2,
+        "gp": 23,
+        "move": {
+         "ev": -1,
+         "pp": 1,
          "new": false
         }
        }
@@ -19757,28 +19828,28 @@
       },
       {
        "player": "Erik Cernak",
-       "status": "DTD",
-       "news": "Cernak (illness) is unlikely to play on Wednesday vs. Montreal."
+       "status": "IR",
+       "news": "Cernak (illness) has been placed on IR."
       },
       {
        "player": "Victor Hedman",
-       "status": "DTD",
-       "news": "Hedman (undisclosed) will likely remain out on Wednesday vs. Montreal."
+       "status": "IR",
+       "news": "Hedman (undisclosed) has been placed on IR."
       },
       {
        "player": "Brandon Hagel",
        "status": "DTD",
-       "news": "Hagel (lower-body) will likely remain out for Wednesday's game vs. Montreal."
+       "news": "Hagel (lower-body) will remain out in Montreal on Wednesday."
       },
       {
        "player": "Nikita Kucherov",
        "status": "DTD",
-       "news": "Kucherov (undisclosed) will likely miss Wednesday's game vs. Montreal."
+       "news": "Kucherov (undisclosed)  is out vs. Montreal on Wednesday."
       },
       {
        "player": "Anthony Cirelli",
        "status": "DTD",
-       "news": "Cirelli (undisclosed) left practice early on Tuesday and is questionable for Wednesday vs. Montreal."
+       "news": "Cirelli (undisclosed) will be a game-time decision in Montreal on Wednesday."
       }
      ],
      "unit_ratings": {
@@ -19787,11 +19858,11 @@
        "rating": 77.1718582585227
       },
       "d2": {
-       "rank": 14,
+       "rank": 11,
        "rating": 73.9001316032933
       },
       "d3": {
-       "rank": 28,
+       "rank": 29,
        "rating": 0
       },
       "d4": {
@@ -19803,7 +19874,7 @@
        "rating": 77.18168646243888
       },
       "f2": {
-       "rank": 30,
+       "rank": 31,
        "rating": 72.25861434426167
       },
       "f3": {
@@ -19811,7 +19882,7 @@
        "rating": 0
       },
       "f4": {
-       "rank": 22,
+       "rank": 23,
        "rating": 71.63615523893601
       },
       "g": {
@@ -19838,11 +19909,11 @@
     },
     "home": {
      "team": "MTL",
-     "as_of": "2026-12-01T14:46:15.204Z",
-     "checked": "2026-12-02T09:40:26.302845+00:00",
+     "as_of": "2026-12-02T16:27:24.760Z",
+     "checked": "2026-12-02T21:31:29.890718+00:00",
      "stale": false,
-     "source": "Last Game (2026-11-30)",
-     "updated_dfo": "2026-12-01T14:46:15.204Z",
+     "source": "Projected",
+     "updated_dfo": "2026-12-02T16:27:24.760Z",
      "forwards": [
       [
        {
@@ -20270,41 +20341,41 @@
         }
        },
        {
-        "name": "Owen Beck",
-        "jersey": 62,
+        "name": "Josh Anderson",
+        "jersey": 17,
         "pos": "RW",
         "slot": null,
-        "player_id": 8483424,
-        "dfo_id": 33212,
+        "player_id": 8476981,
+        "dfo_id": 21932,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": null,
-        "bias": null,
+        "bias": "G",
         "season": {
-         "a": 2,
-         "g": 2,
-         "gp": 14,
-         "p": 4,
+         "a": 4,
+         "g": 8,
+         "gp": 19,
+         "p": 12,
          "ppp": 0,
-         "sog": 14,
-         "toi_s": 7456
+         "sog": 35,
+         "toi_s": 16048
         },
         "last5": {
-         "a": 0,
-         "g": 1,
+         "a": 1,
+         "g": 2,
          "gp": 5,
-         "p": 1,
+         "p": 3,
          "ppp": 0,
-         "sog": 8,
-         "toi_s": 2613
+         "sog": 5,
+         "toi_s": 3975
         },
-        "l5_point_games": 1,
-        "gp": 14,
+        "l5_point_games": 2,
+        "gp": 19,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        }
       ]
@@ -21331,11 +21402,6 @@
      ],
      "injuries": [
       {
-       "player": "Josh Anderson",
-       "status": "IR",
-       "news": "Anderson (lower-body) will be out for approximately 3-4 weeks."
-      },
-      {
        "player": "Mike Matheson",
        "status": "OUT",
        "news": "Matheson (lower-body) is expected to be out for 2-3 weeks."
@@ -21348,7 +21414,7 @@
       {
        "player": "Zack Bolduc",
        "status": "DTD",
-       "news": "Bolduc (undisclosed) will not play on Monday."
+       "news": "Bolduc (undisclosed) will remain out vs. Tampa Bay on Wednesday."
       }
      ],
      "unit_ratings": {
@@ -21357,11 +21423,11 @@
        "rating": 0
       },
       "d2": {
-       "rank": 33,
+       "rank": 32,
        "rating": 71.5857849960372
       },
       "d3": {
-       "rank": 8,
+       "rank": 10,
        "rating": 73.39911168240361
       },
       "d4": {
@@ -21369,7 +21435,7 @@
        "rating": 0
       },
       "f1": {
-       "rank": 41,
+       "rank": 40,
        "rating": 0
       },
       "f2": {
@@ -21377,12 +21443,12 @@
        "rating": 76.43950170343481
       },
       "f3": {
-       "rank": 10,
+       "rank": 11,
        "rating": 74.075950818218
       },
       "f4": {
-       "rank": 32,
-       "rating": 0
+       "rank": 5,
+       "rating": 73.3582089013433
       },
       "g": {
        "rank": 28,
