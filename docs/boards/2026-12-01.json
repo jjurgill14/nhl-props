@@ -36699,7 +36699,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-02T00:33:10.090127+00:00",
+ "generated_utc": "2026-12-02T00:38:17.212105+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -48436,7 +48436,7 @@
    "id": "04",
    "game_id": 2026020437,
    "start_utc": "2026-12-02T00:30:00Z",
-   "status": "PRE",
+   "status": "LIVE",
    "venue": "Prudential Center",
    "away": {
     "abbr": "SJS",
@@ -56238,9 +56238,9 @@
     "record": "11-11-4",
     "b2b": false,
     "goalie": "Colten Ellis",
-    "goalie_status": "Likely",
-    "goalie_news": "Ellis is expected to start Tuesday in Edmonton.",
-    "goalie_source": "Paul Hamilton",
+    "goalie_status": "Confirmed",
+    "goalie_news": "Ellis will start Tuesday in Edmonton.",
+    "goalie_source": "Mike Harrington",
     "sv": "0.873",
     "gaa": "3.38",
     "lineup_as_of": "2026-11-30T18:12:00.497Z",
@@ -56301,13 +56301,34 @@
     "goalie_source": "Jason Gregor",
     "sv": "0.89",
     "gaa": "2.87",
-    "lineup_as_of": "2026-11-30T18:13:02.328Z",
-    "lineup_checked": "2026-12-01T09:39:37.648792+00:00",
+    "lineup_as_of": "2026-12-02T00:37:07.991Z",
+    "lineup_checked": "2026-12-02T00:38:13.561680+00:00",
     "lineup_stale": false,
     "ga_rk": 19,
     "gf_rk": 3,
     "ppga_rk": 14,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-02T00:38:13.564514+00:00",
+      "kind": "in",
+      "text": "IN: Colton Dach \u2192 L2"
+     },
+     {
+      "at": "2026-12-02T00:38:13.564514+00:00",
+      "kind": "in",
+      "text": "IN: Jake Walman \u2192 L4"
+     },
+     {
+      "at": "2026-12-02T00:38:13.564514+00:00",
+      "kind": "out",
+      "text": "OUT: Jason Dickinson (was L3)"
+     },
+     {
+      "at": "2026-12-02T00:38:13.564514+00:00",
+      "kind": "out",
+      "text": "OUT: Max Jones (was L4)"
+     }
+    ],
     "rates": {
      "gp": 29,
      "pp_gp": 29,
@@ -56350,7 +56371,7 @@
      "away": "-205",
      "home": "+170",
      "provider": "Daily Faceoff",
-     "as_of": "2026-11-30T18:13:02.328Z"
+     "as_of": "2026-12-02T00:37:07.991Z"
     },
     "total": {
      "line": null,
@@ -58523,11 +58544,11 @@
     },
     "home": {
      "team": "EDM",
-     "as_of": "2026-11-30T18:13:02.328Z",
-     "checked": "2026-12-01T09:39:37.648792+00:00",
+     "as_of": "2026-12-02T00:37:07.991Z",
+     "checked": "2026-12-02T00:38:13.561680+00:00",
      "stale": false,
      "source": "Bob Stauffer",
-     "updated_dfo": "2026-11-30T18:13:02.328Z",
+     "updated_dfo": "2026-12-02T00:37:07.991Z",
      "forwards": [
       [
        {
@@ -58647,41 +58668,41 @@
       ],
       [
        {
-        "name": "Isaac Howard",
-        "jersey": 53,
+        "name": "Colton Dach",
+        "jersey": 34,
         "pos": "LW",
         "slot": null,
-        "player_id": 8483455,
-        "dfo_id": 33270,
+        "player_id": 8482703,
+        "dfo_id": 32903,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": null,
         "pk": null,
-        "bias": null,
+        "bias": "G",
         "season": {
          "a": 2,
-         "g": 1,
-         "gp": 14,
-         "p": 3,
+         "g": 6,
+         "gp": 22,
+         "p": 8,
          "ppp": 1,
-         "sog": 13,
-         "toi_s": 7567
+         "sog": 41,
+         "toi_s": 18358
         },
         "last5": {
          "a": 0,
-         "g": 1,
+         "g": 3,
          "gp": 5,
-         "p": 1,
-         "ppp": 1,
-         "sog": 4,
-         "toi_s": 2413
+         "p": 3,
+         "ppp": 0,
+         "sog": 11,
+         "toi_s": 3805
         },
-        "l5_point_games": 1,
-        "gp": 14,
+        "l5_point_games": 3,
+        "gp": 22,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -58801,39 +58822,39 @@
         }
        },
        {
-        "name": "Jason Dickinson",
-        "jersey": 16,
+        "name": "Owen Michaels",
+        "jersey": 43,
         "pos": "C",
         "slot": null,
-        "player_id": 8477450,
-        "dfo_id": 2160,
+        "player_id": 8486161,
+        "dfo_id": 32239,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 4,
-         "g": 2,
-         "gp": 20,
-         "p": 6,
+         "a": 2,
+         "g": 3,
+         "gp": 29,
+         "p": 5,
          "ppp": 0,
-         "sog": 19,
-         "toi_s": 15399
+         "sog": 17,
+         "toi_s": 19136
         },
         "last5": {
-         "a": 1,
-         "g": 0,
+         "a": 0,
+         "g": 1,
          "gp": 5,
          "p": 1,
          "ppp": 0,
-         "sog": 7,
-         "toi_s": 3872
+         "sog": 2,
+         "toi_s": 2545
         },
         "l5_point_games": 1,
-        "gp": 20,
+        "gp": 29,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -58879,77 +58900,39 @@
       ],
       [
        {
-        "name": "Max Jones",
-        "jersey": 46,
+        "name": "Isaac Howard",
+        "jersey": 53,
         "pos": "LW",
         "slot": null,
-        "player_id": 8479368,
-        "dfo_id": 2657,
+        "player_id": 8483455,
+        "dfo_id": 33270,
         "gtd": false,
         "injury": null,
-        "pp": null,
-        "pk": null,
-        "bias": null,
-        "season": {
-         "a": 0,
-         "g": 0,
-         "gp": 13,
-         "p": 0,
-         "ppp": 0,
-         "sog": 8,
-         "toi_s": 6291
-        },
-        "last5": {
-         "a": 0,
-         "g": 0,
-         "gp": 5,
-         "p": 0,
-         "ppp": 0,
-         "sog": 2,
-         "toi_s": 1730
-        },
-        "l5_point_games": 0,
-        "gp": 13,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
-        "name": "Owen Michaels",
-        "jersey": 43,
-        "pos": "C",
-        "slot": null,
-        "player_id": 8486161,
-        "dfo_id": 32239,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
+        "pp": 2,
         "pk": null,
         "bias": null,
         "season": {
          "a": 2,
-         "g": 3,
-         "gp": 29,
-         "p": 5,
-         "ppp": 0,
-         "sog": 17,
-         "toi_s": 19136
+         "g": 1,
+         "gp": 14,
+         "p": 3,
+         "ppp": 1,
+         "sog": 13,
+         "toi_s": 7567
         },
         "last5": {
          "a": 0,
          "g": 1,
          "gp": 5,
          "p": 1,
-         "ppp": 0,
-         "sog": 2,
-         "toi_s": 2545
+         "ppp": 1,
+         "sog": 4,
+         "toi_s": 2413
         },
         "l5_point_games": 1,
-        "gp": 29,
+        "gp": 14,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -58957,7 +58940,7 @@
        {
         "name": "Trent Frederic",
         "jersey": 10,
-        "pos": "RW",
+        "pos": "C",
         "slot": null,
         "player_id": 8479365,
         "dfo_id": 2662,
@@ -59583,7 +59566,7 @@
         "l5_point_games": 1,
         "gp": 14,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -60043,11 +60026,11 @@
      ],
      "unit_ratings": {
       "d1": {
-       "rank": 26,
+       "rank": 27,
        "rating": 73.27457196022117
       },
       "d2": {
-       "rank": 28,
+       "rank": 27,
        "rating": 72.51196628833281
       },
       "d3": {
@@ -60056,23 +60039,23 @@
       },
       "d4": {
        "rank": 6,
-       "rating": 0
+       "rating": 73.1340477966181
       },
       "f1": {
        "rank": 2,
        "rating": 84.3760359183493
       },
       "f2": {
-       "rank": 15,
+       "rank": 16,
        "rating": 74.4591132432952
       },
       "f3": {
-       "rank": 31,
-       "rating": 71.01741967415295
+       "rank": 30,
+       "rating": 71.28214988005341
       },
       "f4": {
-       "rank": 28,
-       "rating": 70.63585149902231
+       "rank": 18,
+       "rating": 71.72264737199471
       },
       "g": {
        "rank": 18,
