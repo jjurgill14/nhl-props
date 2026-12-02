@@ -36699,7 +36699,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-01T23:57:12.701096+00:00",
+ "generated_utc": "2026-12-02T00:02:29.754145+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -48436,7 +48436,7 @@
    "id": "04",
    "game_id": 2026020437,
    "start_utc": "2026-12-02T00:30:00Z",
-   "status": "FUT",
+   "status": "PRE",
    "venue": "Prudential Center",
    "away": {
     "abbr": "SJS",
@@ -63950,7 +63950,7 @@
     "sv": "0.919",
     "gaa": "2.11",
     "lineup_as_of": "2026-11-30T15:14:08.921Z",
-    "lineup_checked": "2026-12-01T09:39:37.819513+00:00",
+    "lineup_checked": "2026-12-02T00:02:16.578419+00:00",
     "lineup_stale": false,
     "ga_rk": 31,
     "gf_rk": 6,
@@ -64007,13 +64007,24 @@
     "goalie_source": "Derek Lee",
     "sv": "0.877",
     "gaa": "3.02",
-    "lineup_as_of": "2026-12-01T02:22:02.497Z",
-    "lineup_checked": "2026-12-01T09:39:37.219633+00:00",
+    "lineup_as_of": "2026-12-01T18:29:33.543Z",
+    "lineup_checked": "2026-12-02T00:02:16.650358+00:00",
     "lineup_stale": false,
     "ga_rk": 3,
     "gf_rk": 4,
     "ppga_rk": 8,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-02T00:02:16.652656+00:00",
+      "kind": "in",
+      "text": "IN: Sam Colangelo \u2192 L4"
+     },
+     {
+      "at": "2026-12-02T00:02:16.652656+00:00",
+      "kind": "out",
+      "text": "OUT: Roger McQueen (was L4) \u2192 DTD"
+     }
+    ],
     "rates": {
      "gp": 28,
      "pp_gp": 28,
@@ -64056,7 +64067,7 @@
      "away": "+150",
      "home": "-180",
      "provider": "Daily Faceoff",
-     "as_of": "2026-12-01T02:22:02.497Z"
+     "as_of": "2026-12-01T18:29:33.543Z"
     },
     "total": {
      "line": null,
@@ -64362,10 +64373,10 @@
       "prob": 0.37,
       "fair": "+170",
       "need": "+187",
-      "rationale": "L4 \u00b7 3 of L5 \u00b7 5 of L10 \u00b7 6 of 14 season",
+      "rationale": "L4 \u00b7 PP2 \u00b7 3 of L5 \u00b7 5 of L10 \u00b7 6 of 14 season",
       "player": "Frank Vatrano",
       "team": "ANA",
-      "pp": null,
+      "pp": 2,
       "line": 4,
       "players": [
        8478366
@@ -64717,7 +64728,7 @@
     "away": {
      "team": "MIN",
      "as_of": "2026-11-30T15:14:08.921Z",
-     "checked": "2026-12-01T09:39:37.819513+00:00",
+     "checked": "2026-12-02T00:02:16.578419+00:00",
      "stale": false,
      "source": "Last Game (2026-11-29)",
      "updated_dfo": "2026-11-30T15:14:08.921Z",
@@ -66216,7 +66227,7 @@
       {
        "player": "Quinn Hughes",
        "status": "IR",
-       "news": "Hughes (upper body) will not play on Sunday."
+       "news": "Hughes (upper-body) is close to returning but will remain out on Tuesday in Anaheim."
       }
      ],
      "unit_ratings": {
@@ -66225,11 +66236,11 @@
        "rating": 73.65198042712801
       },
       "d2": {
-       "rank": 5,
+       "rank": 6,
        "rating": 76.12930885362101
       },
       "d3": {
-       "rank": 20,
+       "rank": 21,
        "rating": 71.4469042877604
       },
       "d4": {
@@ -66249,7 +66260,7 @@
        "rating": 71.83086717076232
       },
       "f4": {
-       "rank": 12,
+       "rank": 13,
        "rating": 72.32301433121464
       },
       "g": {
@@ -66276,11 +66287,11 @@
     },
     "home": {
      "team": "ANA",
-     "as_of": "2026-12-01T02:22:02.497Z",
-     "checked": "2026-12-01T09:39:37.219633+00:00",
+     "as_of": "2026-12-01T18:29:33.543Z",
+     "checked": "2026-12-02T00:02:16.650358+00:00",
      "stale": false,
-     "source": "Derek Lee",
-     "updated_dfo": "2026-12-01T02:22:02.497Z",
+     "source": "Zach Cavanagh",
+     "updated_dfo": "2026-12-01T18:29:33.543Z",
      "forwards": [
       [
        {
@@ -66301,7 +66312,7 @@
          "gp": 28,
          "p": 12,
          "ppp": 1,
-         "sog": 39,
+         "sog": 40,
          "toi_s": 27897
         },
         "last5": {
@@ -66310,7 +66321,7 @@
          "gp": 5,
          "p": 3,
          "ppp": 0,
-         "sog": 7,
+         "sog": 8,
          "toi_s": 5464
         },
         "l5_point_games": 2,
@@ -66632,9 +66643,47 @@
       ],
       [
        {
+        "name": "Frank Vatrano",
+        "jersey": 77,
+        "pos": "LW",
+        "slot": null,
+        "player_id": 8478366,
+        "dfo_id": 2545,
+        "gtd": false,
+        "injury": null,
+        "pp": 2,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": 3,
+         "g": 3,
+         "gp": 14,
+         "p": 6,
+         "ppp": 0,
+         "sog": 15,
+         "toi_s": 9432
+        },
+        "last5": {
+         "a": 2,
+         "g": 1,
+         "gp": 5,
+         "p": 3,
+         "ppp": 0,
+         "sog": 6,
+         "toi_s": 3204
+        },
+        "l5_point_games": 3,
+        "gp": 14,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": true
+        }
+       },
+       {
         "name": "Nikita Nesterenko",
         "jersey": 13,
-        "pos": "LW",
+        "pos": "C",
         "slot": null,
         "player_id": 8481754,
         "dfo_id": 30726,
@@ -66670,25 +66719,25 @@
         }
        },
        {
-        "name": "Roger McQueen",
-        "jersey": 95,
-        "pos": "C",
+        "name": "Sam Colangelo",
+        "jersey": 12,
+        "pos": "RW",
         "slot": null,
-        "player_id": 8485400,
-        "dfo_id": 37324,
+        "player_id": 8482118,
+        "dfo_id": 32857,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": null,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 2,
-         "g": 3,
-         "gp": 23,
-         "p": 5,
-         "ppp": 2,
-         "sog": 29,
-         "toi_s": 17274
+         "a": 5,
+         "g": 2,
+         "gp": 19,
+         "p": 7,
+         "ppp": 0,
+         "sog": 24,
+         "toi_s": 11969
         },
         "last5": {
          "a": 1,
@@ -66696,53 +66745,15 @@
          "gp": 5,
          "p": 2,
          "ppp": 0,
-         "sog": 6,
-         "toi_s": 4386
+         "sog": 7,
+         "toi_s": 3153
         },
         "l5_point_games": 2,
-        "gp": 23,
-        "move": {
-         "ev": -1,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
-        "name": "Frank Vatrano",
-        "jersey": 77,
-        "pos": "RW",
-        "slot": null,
-        "player_id": 8478366,
-        "dfo_id": 2545,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": null,
-        "bias": null,
-        "season": {
-         "a": 3,
-         "g": 3,
-         "gp": 14,
-         "p": 6,
-         "ppp": 0,
-         "sog": 15,
-         "toi_s": 9432
-        },
-        "last5": {
-         "a": 2,
-         "g": 1,
-         "gp": 5,
-         "p": 3,
-         "ppp": 0,
-         "sog": 6,
-         "toi_s": 3204
-        },
-        "l5_point_games": 3,
-        "gp": 14,
+        "gp": 19,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": true
+         "new": false
         }
        }
       ]
@@ -67091,7 +67102,7 @@
          "gp": 28,
          "p": 12,
          "ppp": 1,
-         "sog": 39,
+         "sog": 40,
          "toi_s": 27897
         },
         "last5": {
@@ -67100,7 +67111,7 @@
          "gp": 5,
          "p": 3,
          "ppp": 0,
-         "sog": 7,
+         "sog": 8,
          "toi_s": 5464
         },
         "l5_point_games": 2,
@@ -67304,48 +67315,10 @@
         }
        },
        {
-        "name": "Roger McQueen",
-        "jersey": 95,
-        "pos": null,
-        "slot": 2,
-        "player_id": 8485400,
-        "dfo_id": 37324,
-        "gtd": false,
-        "injury": null,
-        "pp": 2,
-        "pk": null,
-        "bias": null,
-        "season": {
-         "a": 2,
-         "g": 3,
-         "gp": 23,
-         "p": 5,
-         "ppp": 2,
-         "sog": 29,
-         "toi_s": 17274
-        },
-        "last5": {
-         "a": 1,
-         "g": 1,
-         "gp": 5,
-         "p": 2,
-         "ppp": 0,
-         "sog": 6,
-         "toi_s": 4386
-        },
-        "l5_point_games": 2,
-        "gp": 23,
-        "move": {
-         "ev": -1,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
         "name": "Ryan Poehling",
         "jersey": 25,
         "pos": null,
-        "slot": 3,
+        "slot": 2,
         "player_id": 8480068,
         "dfo_id": 2792,
         "gtd": false,
@@ -67377,6 +67350,44 @@
          "ev": 0,
          "pp": 0,
          "new": false
+        }
+       },
+       {
+        "name": "Frank Vatrano",
+        "jersey": 77,
+        "pos": null,
+        "slot": 3,
+        "player_id": 8478366,
+        "dfo_id": 2545,
+        "gtd": false,
+        "injury": null,
+        "pp": 2,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": 3,
+         "g": 3,
+         "gp": 14,
+         "p": 6,
+         "ppp": 0,
+         "sog": 15,
+         "toi_s": 9432
+        },
+        "last5": {
+         "a": 2,
+         "g": 1,
+         "gp": 5,
+         "p": 3,
+         "ppp": 0,
+         "sog": 6,
+         "toi_s": 3204
+        },
+        "l5_point_games": 3,
+        "gp": 14,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": true
         }
        },
        {
@@ -67515,7 +67526,7 @@
          "gp": 28,
          "p": 12,
          "ppp": 1,
-         "sog": 39,
+         "sog": 40,
          "toi_s": 27897
         },
         "last5": {
@@ -67524,7 +67535,7 @@
          "gp": 5,
          "p": 3,
          "ppp": 0,
-         "sog": 7,
+         "sog": 8,
          "toi_s": 5464
         },
         "l5_point_games": 2,
@@ -67771,12 +67782,17 @@
       {
        "player": "A.J. Greer",
        "status": "IR",
-       "news": "Greer has been placed on IR with an upper-body injury."
+       "news": "Greer (upper-body) returned to practice in a non-contact jersey on Tuesday."
       },
       {
        "player": "Leo Carlsson",
        "status": "DTD",
        "news": "Carlsson (upper-body) has been placed on IR."
+      },
+      {
+       "player": "Roger McQueen",
+       "status": "DTD",
+       "news": "McQueen (illness) is out vs. Minnesota on Tuesday."
       }
      ],
      "unit_ratings": {
@@ -67785,11 +67801,11 @@
        "rating": 0
       },
       "d2": {
-       "rank": 38,
+       "rank": 37,
        "rating": 0
       },
       "d3": {
-       "rank": 28,
+       "rank": 29,
        "rating": 0
       },
       "d4": {
@@ -67797,7 +67813,7 @@
        "rating": 0
       },
       "f1": {
-       "rank": 28,
+       "rank": 27,
        "rating": 73.62896874124655
       },
       "f2": {
@@ -67805,11 +67821,11 @@
        "rating": 71.9044906842588
       },
       "f3": {
-       "rank": 35,
+       "rank": 36,
        "rating": 0
       },
       "f4": {
-       "rank": 11,
+       "rank": 12,
        "rating": 72.42018116594211
       },
       "g": {
@@ -67857,7 +67873,7 @@
     "sv": "0.887",
     "gaa": "2.85",
     "lineup_as_of": "2026-12-01T02:23:01.112Z",
-    "lineup_checked": "2026-12-01T09:39:38.169781+00:00",
+    "lineup_checked": "2026-12-02T00:02:16.713353+00:00",
     "lineup_stale": false,
     "ga_rk": 21,
     "gf_rk": 10,
@@ -67914,13 +67930,24 @@
     "goalie_source": "Zach Dooley",
     "sv": "0.891",
     "gaa": "3.05",
-    "lineup_as_of": "2026-11-29T15:42:31.903Z",
-    "lineup_checked": "2026-12-01T09:39:37.759219+00:00",
+    "lineup_as_of": "2026-12-01T19:33:25.559Z",
+    "lineup_checked": "2026-12-02T00:02:16.834955+00:00",
     "lineup_stale": false,
     "ga_rk": 13,
     "gf_rk": 22,
     "ppga_rk": 3,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-02T00:02:16.837280+00:00",
+      "kind": "in",
+      "text": "IN: Scott Laughton \u2192 L4"
+     },
+     {
+      "at": "2026-12-02T00:02:16.837280+00:00",
+      "kind": "out",
+      "text": "OUT: Alex Turcotte (was L4)"
+     }
+    ],
     "rates": {
      "gp": 24,
      "pp_gp": 24,
@@ -67963,7 +67990,7 @@
      "away": "+195",
      "home": "-238",
      "provider": "Daily Faceoff",
-     "as_of": "2026-11-29T15:42:31.903Z"
+     "as_of": "2026-12-01T19:33:25.559Z"
     },
     "total": {
      "line": null,
@@ -68639,7 +68666,7 @@
     "away": {
      "team": "VGK",
      "as_of": "2026-12-01T02:23:01.112Z",
-     "checked": "2026-12-01T09:39:38.169781+00:00",
+     "checked": "2026-12-02T00:02:16.713353+00:00",
      "stale": false,
      "source": "@SinBinVegas",
      "updated_dfo": "2026-12-01T02:23:01.112Z",
@@ -69348,53 +69375,10 @@
      "goalies": [
       [
        {
-        "name": "Adin Hill",
-        "jersey": 33,
-        "pos": "G",
-        "slot": 1,
-        "player_id": 8478499,
-        "dfo_id": 2906,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": null,
-        "bias": null,
-        "season": {
-         "a": null,
-         "g": null,
-         "gp": 14,
-         "p": null,
-         "ppp": null,
-         "sog": null,
-         "toi_s": 0
-        },
-        "last5": {
-         "a": null,
-         "g": null,
-         "gp": 5,
-         "p": null,
-         "ppp": null,
-         "sog": null,
-         "toi_s": 0
-        },
-        "l5_point_games": 0,
-        "gp": 0,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        },
-        "record": "8-2-3",
-        "sv_pct": "0.899",
-        "starts": 13
-       }
-      ],
-      [
-       {
         "name": "Carter Hart",
         "jersey": 79,
         "pos": "G",
-        "slot": 2,
+        "slot": 1,
         "player_id": 8479394,
         "dfo_id": 3874,
         "gtd": false,
@@ -69430,6 +69414,49 @@
         "record": "7-5-2",
         "sv_pct": "0.884",
         "starts": 14
+       }
+      ],
+      [
+       {
+        "name": "Adin Hill",
+        "jersey": 33,
+        "pos": "G",
+        "slot": 2,
+        "player_id": 8478499,
+        "dfo_id": 2906,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": null,
+         "g": null,
+         "gp": 14,
+         "p": null,
+         "ppp": null,
+         "sog": null,
+         "toi_s": 0
+        },
+        "last5": {
+         "a": null,
+         "g": null,
+         "gp": 5,
+         "p": null,
+         "ppp": null,
+         "sog": null,
+         "toi_s": 0
+        },
+        "l5_point_games": 0,
+        "gp": 0,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": false
+        },
+        "record": "8-2-3",
+        "sv_pct": "0.899",
+        "starts": 13
        }
       ]
      ],
@@ -70143,11 +70170,11 @@
      ],
      "unit_ratings": {
       "d1": {
-       "rank": 11,
+       "rank": 10,
        "rating": 75.67780830809967
       },
       "d2": {
-       "rank": 18,
+       "rank": 19,
        "rating": 73.4734428552408
       },
       "d3": {
@@ -70163,7 +70190,7 @@
        "rating": 75.42280401122515
       },
       "f2": {
-       "rank": 9,
+       "rank": 10,
        "rating": 76.61314578299421
       },
       "f3": {
@@ -70198,11 +70225,11 @@
     },
     "home": {
      "team": "LAK",
-     "as_of": "2026-11-29T15:42:31.903Z",
-     "checked": "2026-12-01T09:39:37.759219+00:00",
+     "as_of": "2026-12-01T19:33:25.559Z",
+     "checked": "2026-12-02T00:02:16.834955+00:00",
      "stale": false,
-     "source": "Last Game (2026-11-28)",
-     "updated_dfo": "2026-11-29T15:42:31.903Z",
+     "source": "Zach Dooley",
+     "updated_dfo": "2026-12-01T19:33:25.559Z",
      "forwards": [
       [
        {
@@ -70592,41 +70619,41 @@
         }
        },
        {
-        "name": "Alex Turcotte",
-        "jersey": 15,
+        "name": "Scott Laughton",
+        "jersey": 21,
         "pos": "C",
         "slot": null,
-        "player_id": 8481532,
-        "dfo_id": 30420,
+        "player_id": 8476872,
+        "dfo_id": 2018,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 2,
-         "g": 1,
-         "gp": 11,
-         "p": 3,
+         "a": 4,
+         "g": 2,
+         "gp": 21,
+         "p": 6,
          "ppp": 0,
-         "sog": 11,
-         "toi_s": 7642
+         "sog": 25,
+         "toi_s": 17095
         },
         "last5": {
          "a": 1,
-         "g": 1,
+         "g": 0,
          "gp": 5,
-         "p": 2,
+         "p": 1,
          "ppp": 0,
-         "sog": 8,
-         "toi_s": 2836
+         "sog": 6,
+         "toi_s": 3503
         },
-        "l5_point_games": 2,
-        "gp": 11,
+        "l5_point_games": 1,
+        "gp": 21,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -71702,7 +71729,7 @@
        "rating": 73.7584246421038
       },
       "d2": {
-       "rank": 13,
+       "rank": 15,
        "rating": 73.8823101159445
       },
       "d3": {
@@ -71718,7 +71745,7 @@
        "rating": 76.3627668181256
       },
       "f2": {
-       "rank": 12,
+       "rank": 13,
        "rating": 75.02746990116675
       },
       "f3": {
@@ -71726,8 +71753,8 @@
        "rating": 71.73977015218512
       },
       "f4": {
-       "rank": 25,
-       "rating": 70.8289477596359
+       "rank": 19,
+       "rating": 71.6859154416015
       },
       "g": {
        "rank": 13,
