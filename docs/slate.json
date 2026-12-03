@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "generated_utc": "2026-12-03T00:21:13.502167+00:00",
+ "generated_utc": "2026-12-03T00:26:19.243054+00:00",
  "games": [
   {
    "game_id": 2026020445,
@@ -17,9 +17,9 @@
      "home": false,
      "b2b": false,
      "goalie": "Andrei Vasilevskiy",
-     "goalie_status": "Likely",
-     "goalie_news": "Vasilevskiy is expected to start in Montreal on Wednesday.",
-     "goalie_source": "Renaud Lavoie",
+     "goalie_status": "Confirmed",
+     "goalie_news": "Vasilevskiy led the Lightning onto the ice for warmups.",
+     "goalie_source": "@BoltReport_TB",
      "sv": "0.899",
      "gaa": "2.48",
      "ml": "-225",
@@ -34,8 +34,8 @@
      "ppga_rk": 19,
      "l5_gf": 2.0,
      "l5_ga": 3.4,
-     "lineup_as_of": "2026-12-02T17:16:42.370Z",
-     "lineup_checked": "2026-12-02T21:49:43.569592+00:00",
+     "lineup_as_of": "2026-12-03T00:21:54.060Z",
+     "lineup_checked": "2026-12-03T00:26:16.597004+00:00",
      "lineup_stale": false,
      "out": [
       {
@@ -71,14 +71,14 @@
       {
        "player": "Anthony Cirelli",
        "status": "DTD",
-       "news": "Cirelli (undisclosed) will be a game-time decision in Montreal on Wednesday."
+       "news": "Cirelli (undisclosed) will not play Wednesday in Montreal."
       }
      ],
      "lines": {
       "1": [
-       "Anthony Cirelli",
+       "Jake Guentzel",
        "Brayden Point",
-       "Jake Guentzel"
+       "Gage Goncalves"
       ],
       "2": [
        "Ilya Mikheyev",
@@ -86,9 +86,9 @@
        "Zemgus Girgensons"
       ],
       "3": [
+       "Nick Abruzzese",
        "Dominic James",
-       "Sam O'Reilly",
-       "Gage Goncalves"
+       "Sam O'Reilly"
       ],
       "4": [
        "Jeffrey Viel",
@@ -105,8 +105,8 @@
      ],
      "pp2": [
       "Ilya Mikheyev",
-      "Anthony Cirelli",
       "Yanni Gourde",
+      "Nick Abruzzese",
       "Sam O'Reilly",
       "J.J. Moser"
      ],
@@ -153,7 +153,7 @@
          "heater": true
         }
        },
-       "pos": "RW",
+       "pos": "LW",
        "gtd": false,
        "role": "pp1",
        "bias": null,
@@ -200,20 +200,20 @@
        },
        "partners": [
         {
-         "name": "Anthony Cirelli",
-         "jersey": 71,
-         "pp": 2,
-         "n": 7,
-         "both": 2,
-         "either": 6
-        },
-        {
          "name": "Brayden Point",
          "jersey": 21,
          "pp": 1,
          "n": 15,
          "both": 9,
          "either": 13
+        },
+        {
+         "name": "Gage Goncalves",
+         "jersey": 93,
+         "pp": 1,
+         "n": 2,
+         "both": 1,
+         "either": 2
         }
        ]
       },
@@ -306,20 +306,20 @@
        },
        "partners": [
         {
-         "name": "Anthony Cirelli",
-         "jersey": 71,
-         "pp": 2,
-         "n": 0,
-         "both": 0,
-         "either": 0
-        },
-        {
          "name": "Jake Guentzel",
          "jersey": 59,
          "pp": 1,
          "n": 15,
          "both": 9,
          "either": 13
+        },
+        {
+         "name": "Gage Goncalves",
+         "jersey": 93,
+         "pp": 1,
+         "n": 6,
+         "both": 0,
+         "either": 4
         }
        ]
       },
@@ -520,119 +520,13 @@
        ]
       },
       {
-       "name": "Anthony Cirelli",
-       "jersey": 71,
-       "team": "TBL",
-       "opp": "MTL",
-       "section": "F",
-       "home": false,
-       "line": 1,
-       "pp": 2,
-       "sneaky": false,
-       "form": {
-        "points": {
-         "k": 11,
-         "k5": 1,
-         "n5": 5,
-         "k10": 5,
-         "n10": 10,
-         "p": 0.4265370967741936,
-         "p_hot": 0.37717363253856945,
-         "heater": false
-        },
-        "goals": {
-         "k": 6,
-         "k5": 1,
-         "n5": 5,
-         "k10": 2,
-         "n10": 10,
-         "p": 0.23378709677419354,
-         "p_hot": 0.19550743338008414,
-         "heater": false
-        },
-        "assists": {
-         "k": 6,
-         "k5": 0,
-         "n5": 5,
-         "k10": 3,
-         "n10": 10,
-         "p": 0.2462225806451613,
-         "p_hot": 0.21280897615708275,
-         "heater": false
-        }
-       },
-       "pos": "LW",
-       "gtd": true,
-       "role": "top6",
-       "bias": "A",
-       "gp": 24,
-       "pt_games": 11,
-       "l5": [
-        1,
-        5
-       ],
-       "ast_games": 6,
-       "goal_games": 6,
-       "two_games": 3,
-       "home_split": [
-        7,
-        13
-       ],
-       "away_split": [
-        4,
-        11
-       ],
-       "l5_venue": [
-        2,
-        5
-       ],
-       "l5_venue_two": 1,
-       "pp_toi": 1.7,
-       "toi": 18.5,
-       "p": 0.427,
-       "fair": "+134",
-       "min": "+149",
-       "p2": 0.113,
-       "fair2": "+784",
-       "min2": "+837",
-       "adj": [
-        [
-         "opp",
-         0.9948387096774194
-        ]
-       ],
-       "move": {
-        "ev": 1,
-        "pp": 0,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Brayden Point",
-         "jersey": 21,
-         "pp": 1,
-         "n": 0,
-         "both": 0,
-         "either": 0
-        },
-        {
-         "name": "Jake Guentzel",
-         "jersey": 59,
-         "pp": 1,
-         "n": 7,
-         "both": 2,
-         "either": 6
-        }
-       ]
-      },
-      {
        "name": "Gage Goncalves",
        "jersey": 93,
        "team": "TBL",
        "opp": "MTL",
        "section": "F",
        "home": false,
-       "line": 3,
+       "line": 1,
        "pp": 1,
        "sneaky": false,
        "form": {
@@ -708,26 +602,26 @@
         ]
        ],
        "move": {
-        "ev": -1,
+        "ev": 1,
         "pp": 1,
         "new": false
        },
        "partners": [
         {
-         "name": "Dominic James",
-         "jersey": 17,
-         "pp": null,
+         "name": "Jake Guentzel",
+         "jersey": 59,
+         "pp": 1,
          "n": 2,
          "both": 1,
-         "either": 1
+         "either": 2
         },
         {
-         "name": "Sam O'Reilly",
-         "jersey": 23,
-         "pp": 2,
+         "name": "Brayden Point",
+         "jersey": 21,
+         "pp": 1,
          "n": 6,
          "both": 0,
-         "either": 2
+         "either": 4
         }
        ]
       },
@@ -773,7 +667,7 @@
          "heater": false
         }
        },
-       "pos": "C",
+       "pos": "RW",
        "gtd": false,
        "role": "other",
        "bias": "G",
@@ -820,20 +714,20 @@
        },
        "partners": [
         {
+         "name": "Nick Abruzzese",
+         "jersey": null,
+         "pp": 2,
+         "n": 0,
+         "both": 0,
+         "either": 0
+        },
+        {
          "name": "Dominic James",
          "jersey": 17,
          "pp": null,
          "n": 0,
          "both": 0,
          "either": 0
-        },
-        {
-         "name": "Gage Goncalves",
-         "jersey": 93,
-         "pp": 1,
-         "n": 6,
-         "both": 0,
-         "either": 2
         }
        ]
       },
@@ -879,7 +773,7 @@
          "heater": false
         }
        },
-       "pos": "LW",
+       "pos": "C",
        "gtd": false,
        "role": "other",
        "bias": null,
@@ -926,20 +820,20 @@
        },
        "partners": [
         {
-         "name": "Sam O'Reilly",
-         "jersey": 23,
+         "name": "Nick Abruzzese",
+         "jersey": null,
          "pp": 2,
          "n": 0,
          "both": 0,
          "either": 0
         },
         {
-         "name": "Gage Goncalves",
-         "jersey": 93,
-         "pp": 1,
-         "n": 2,
-         "both": 1,
-         "either": 1
+         "name": "Sam O'Reilly",
+         "jersey": 23,
+         "pp": 2,
+         "n": 0,
+         "both": 0,
+         "either": 0
         }
        ]
       },
@@ -1152,6 +1046,112 @@
          "n": 19,
          "both": 3,
          "either": 5
+        }
+       ]
+      },
+      {
+       "name": "Nick Abruzzese",
+       "jersey": null,
+       "team": "TBL",
+       "opp": "MTL",
+       "section": "F",
+       "home": false,
+       "line": 3,
+       "pp": 2,
+       "sneaky": true,
+       "form": {
+        "points": {
+         "k": 0,
+         "k5": 0,
+         "n5": 0,
+         "k10": 0,
+         "n10": 0,
+         "p": 0.24870967741935485,
+         "p_hot": 0.24870967741935485,
+         "heater": false
+        },
+        "goals": {
+         "k": 0,
+         "k5": 0,
+         "n5": 0,
+         "k10": 0,
+         "n10": 0,
+         "p": 0.11938064516129032,
+         "p_hot": 0.11938064516129032,
+         "heater": false
+        },
+        "assists": {
+         "k": 0,
+         "k5": 0,
+         "n5": 0,
+         "k10": 0,
+         "n10": 0,
+         "p": 0.1492258064516129,
+         "p_hot": 0.1492258064516129,
+         "heater": false
+        }
+       },
+       "pos": "LW",
+       "gtd": false,
+       "role": "other",
+       "bias": null,
+       "gp": 0,
+       "pt_games": 0,
+       "l5": [
+        0,
+        0
+       ],
+       "ast_games": 0,
+       "goal_games": 0,
+       "two_games": 0,
+       "home_split": [
+        0,
+        0
+       ],
+       "away_split": [
+        0,
+        0
+       ],
+       "l5_venue": [
+        0,
+        0
+       ],
+       "l5_venue_two": 0,
+       "pp_toi": 0.0,
+       "toi": 0.0,
+       "p": 0.249,
+       "fair": "+302",
+       "min": "+326",
+       "p2": 0.04,
+       "fair2": "+2413",
+       "min2": "+2564",
+       "adj": [
+        [
+         "opp",
+         0.9948387096774194
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 0,
+        "new": true
+       },
+       "partners": [
+        {
+         "name": "Dominic James",
+         "jersey": 17,
+         "pp": null,
+         "n": 0,
+         "both": 0,
+         "either": 0
+        },
+        {
+         "name": "Sam O'Reilly",
+         "jersey": 23,
+         "pp": 2,
+         "n": 0,
+         "both": 0,
+         "either": 0
         }
        ]
       },
