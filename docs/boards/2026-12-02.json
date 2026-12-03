@@ -17607,7 +17607,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-03T00:26:19.943494+00:00",
+ "generated_utc": "2026-12-03T00:31:26.193906+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -17646,8 +17646,8 @@
     "goalie_source": "@BoltReport_TB",
     "sv": "0.899",
     "gaa": "2.48",
-    "lineup_as_of": "2026-12-03T00:21:54.060Z",
-    "lineup_checked": "2026-12-03T00:26:16.597004+00:00",
+    "lineup_as_of": "2026-12-03T00:27:35.838Z",
+    "lineup_checked": "2026-12-03T00:31:22.600394+00:00",
     "lineup_stale": false,
     "ga_rk": 19,
     "gf_rk": 8,
@@ -18118,6 +18118,22 @@
       ]
      },
      {
+      "selection": "Guentzel + O'Reilly \u00b7 both 1+ point",
+      "prob": 0.339,
+      "fair": "+195",
+      "need": "+213",
+      "rationale": "Both scored 1 of 1 games together \u00b7 independent 23% \u00b7 new pair",
+      "team": "TBL",
+      "line": 1,
+      "read": "new pair",
+      "both": 1,
+      "n": 1,
+      "players": [
+       8477404,
+       8484770
+      ]
+     },
+     {
       "selection": "Larkin + Caufield \u00b7 both 1+ point",
       "prob": 0.316,
       "fair": "+217",
@@ -18150,35 +18166,19 @@
       ]
      },
      {
-      "selection": "Guentzel + Goncalves \u00b7 both 1+ point",
-      "prob": 0.278,
-      "fair": "+260",
-      "need": "+281",
-      "rationale": "Both scored 1 of 2 games together \u00b7 independent 20% \u00b7 new pair",
+      "selection": "Point + O'Reilly \u00b7 both 1+ point",
+      "prob": 0.281,
+      "fair": "+256",
+      "need": "+278",
+      "rationale": "Both scored 1 of 2 games together \u00b7 independent 21% \u00b7 new pair",
       "team": "TBL",
       "line": 1,
       "read": "new pair",
       "both": 1,
       "n": 2,
       "players": [
-       8477404,
-       8482201
-      ]
-     },
-     {
-      "selection": "Suzuki + Demidov \u00b7 both 1+ point",
-      "prob": 0.227,
-      "fair": "+341",
-      "need": "+367",
-      "rationale": "Both scored 0 of 1 games together \u00b7 independent 26% \u00b7 new pair",
-      "team": "MTL",
-      "line": 1,
-      "read": "new pair",
-      "both": 0,
-      "n": 1,
-      "players": [
-       8480018,
-       8484984
+       8478010,
+       8484770
       ]
      }
     ],
@@ -18304,19 +18304,19 @@
       ]
      },
      {
-      "selection": "Guentzel + Goncalves \u00b7 PP1 mates \u00b7 both 1+ point",
-      "prob": 0.278,
-      "fair": "+260",
-      "need": "+281",
-      "rationale": "Both scored 1 of 2 games together \u00b7 independent 20% \u00b7 new pair",
-      "team": "TBL",
+      "selection": "Suzuki + Demidov \u00b7 PP1 mates \u00b7 both 1+ point",
+      "prob": 0.227,
+      "fair": "+341",
+      "need": "+367",
+      "rationale": "Both scored 0 of 1 games together \u00b7 independent 26% \u00b7 new pair",
+      "team": "MTL",
       "line": 1,
       "read": "new pair",
-      "both": 1,
-      "n": 2,
+      "both": 0,
+      "n": 1,
       "players": [
-       8477404,
-       8482201
+       8480018,
+       8484984
       ]
      }
     ],
@@ -18334,11 +18334,11 @@
    "lineup": {
     "away": {
      "team": "TBL",
-     "as_of": "2026-12-03T00:21:54.060Z",
-     "checked": "2026-12-03T00:26:16.597004+00:00",
+     "as_of": "2026-12-03T00:27:35.838Z",
+     "checked": "2026-12-03T00:31:22.600394+00:00",
      "stale": false,
-     "source": "Projected",
-     "updated_dfo": "2026-12-03T00:21:54.060Z",
+     "source": "Tampa Bay Lightning",
+     "updated_dfo": "2026-12-03T00:27:35.838Z",
      "forwards": [
       [
        {
@@ -18380,9 +18380,47 @@
         }
        },
        {
+        "name": "Sam O'Reilly",
+        "jersey": 23,
+        "pos": "C",
+        "slot": null,
+        "player_id": 8484770,
+        "dfo_id": 36872,
+        "gtd": false,
+        "injury": null,
+        "pp": 2,
+        "pk": null,
+        "bias": "G",
+        "season": {
+         "a": 1,
+         "g": 2,
+         "gp": 9,
+         "p": 3,
+         "ppp": 0,
+         "sog": 7,
+         "toi_s": 7216
+        },
+        "last5": {
+         "a": 0,
+         "g": 1,
+         "gp": 5,
+         "p": 1,
+         "ppp": 0,
+         "sog": 3,
+         "toi_s": 4044
+        },
+        "l5_point_games": 1,
+        "gp": 9,
+        "move": {
+         "ev": 0,
+         "pp": -1,
+         "new": false
+        }
+       },
+       {
         "name": "Brayden Point",
         "jersey": 21,
-        "pos": "C",
+        "pos": "RW",
         "slot": null,
         "player_id": 8478010,
         "dfo_id": 2456,
@@ -18414,44 +18452,6 @@
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
-        }
-       },
-       {
-        "name": "Gage Goncalves",
-        "jersey": 93,
-        "pos": "RW",
-        "slot": null,
-        "player_id": 8482201,
-        "dfo_id": 32521,
-        "gtd": false,
-        "injury": null,
-        "pp": 1,
-        "pk": null,
-        "bias": null,
-        "season": {
-         "a": 3,
-         "g": 2,
-         "gp": 23,
-         "p": 5,
-         "ppp": 1,
-         "sog": 23,
-         "toi_s": 20451
-        },
-        "last5": {
-         "a": 0,
-         "g": 2,
-         "gp": 5,
-         "p": 2,
-         "ppp": 0,
-         "sog": 7,
-         "toi_s": 4024
-        },
-        "l5_point_games": 2,
-        "gp": 23,
-        "move": {
-         "ev": 1,
-         "pp": 1,
          "new": false
         }
        }
@@ -18496,47 +18496,9 @@
         }
        },
        {
-        "name": "Yanni Gourde",
-        "jersey": 37,
-        "pos": "C",
-        "slot": null,
-        "player_id": 8476826,
-        "dfo_id": 2566,
-        "gtd": false,
-        "injury": null,
-        "pp": 2,
-        "pk": 2,
-        "bias": null,
-        "season": {
-         "a": 1,
-         "g": 1,
-         "gp": 9,
-         "p": 2,
-         "ppp": 0,
-         "sog": 11,
-         "toi_s": 7808
-        },
-        "last5": {
-         "a": 1,
-         "g": 0,
-         "gp": 5,
-         "p": 1,
-         "ppp": 0,
-         "sog": 8,
-         "toi_s": 4073
-        },
-        "l5_point_games": 1,
-        "gp": 9,
-        "move": {
-         "ev": 1,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
         "name": "Zemgus Girgensons",
         "jersey": 28,
-        "pos": "RW",
+        "pos": "C",
         "slot": null,
         "player_id": 8476878,
         "dfo_id": 1953,
@@ -18565,6 +18527,44 @@
         },
         "l5_point_games": 0,
         "gp": 21,
+        "move": {
+         "ev": 1,
+         "pp": 0,
+         "new": false
+        }
+       },
+       {
+        "name": "Yanni Gourde",
+        "jersey": 37,
+        "pos": "RW",
+        "slot": null,
+        "player_id": 8476826,
+        "dfo_id": 2566,
+        "gtd": false,
+        "injury": null,
+        "pp": 2,
+        "pk": 2,
+        "bias": null,
+        "season": {
+         "a": 1,
+         "g": 1,
+         "gp": 9,
+         "p": 2,
+         "ppp": 0,
+         "sog": 11,
+         "toi_s": 7808
+        },
+        "last5": {
+         "a": 1,
+         "g": 0,
+         "gp": 5,
+         "p": 1,
+         "ppp": 0,
+         "sog": 8,
+         "toi_s": 4073
+        },
+        "l5_point_games": 1,
+        "gp": 9,
         "move": {
          "ev": 1,
          "pp": 0,
@@ -18650,40 +18650,40 @@
         }
        },
        {
-        "name": "Sam O'Reilly",
-        "jersey": 23,
+        "name": "Gage Goncalves",
+        "jersey": 93,
         "pos": "RW",
         "slot": null,
-        "player_id": 8484770,
-        "dfo_id": 36872,
+        "player_id": 8482201,
+        "dfo_id": 32521,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": 1,
         "pk": null,
-        "bias": "G",
+        "bias": null,
         "season": {
-         "a": 1,
+         "a": 3,
          "g": 2,
-         "gp": 9,
-         "p": 3,
-         "ppp": 0,
-         "sog": 7,
-         "toi_s": 7216
+         "gp": 23,
+         "p": 5,
+         "ppp": 1,
+         "sog": 23,
+         "toi_s": 20451
         },
         "last5": {
          "a": 0,
-         "g": 1,
+         "g": 2,
          "gp": 5,
-         "p": 1,
+         "p": 2,
          "ppp": 0,
-         "sog": 3,
-         "toi_s": 4044
+         "sog": 7,
+         "toi_s": 4024
         },
-        "l5_point_games": 1,
-        "gp": 9,
+        "l5_point_games": 2,
+        "gp": 23,
         "move": {
          "ev": -1,
-         "pp": -1,
+         "pp": 1,
          "new": false
         }
        }
@@ -18924,39 +18924,39 @@
         }
        },
        {
-        "name": "Maxwell Crozier",
-        "jersey": 24,
+        "name": "Emil Lilleberg",
+        "jersey": 78,
         "pos": "RD",
         "slot": null,
-        "player_id": null,
-        "dfo_id": 28863,
+        "player_id": 8482929,
+        "dfo_id": 37940,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": 2,
         "bias": null,
         "season": {
-         "a": 4,
+         "a": 0,
          "g": 0,
-         "gp": 15,
-         "p": 4,
+         "gp": 11,
+         "p": 0,
          "ppp": 0,
-         "sog": 25,
-         "toi_s": 15778
+         "sog": 3,
+         "toi_s": 9183
         },
         "last5": {
-         "a": 1,
+         "a": 0,
          "g": 0,
          "gp": 5,
-         "p": 1,
+         "p": 0,
          "ppp": 0,
-         "sog": 8,
-         "toi_s": 5432
+         "sog": 1,
+         "toi_s": 4610
         },
         "l5_point_games": 0,
-        "gp": 0,
+        "gp": 11,
         "move": {
-         "ev": 1,
+         "ev": 0,
          "pp": 0,
          "new": false
         }
@@ -19002,39 +19002,39 @@
         }
        },
        {
-        "name": "Emil Lilleberg",
-        "jersey": 78,
+        "name": "Maxwell Crozier",
+        "jersey": 24,
         "pos": "RD",
         "slot": null,
-        "player_id": 8482929,
-        "dfo_id": 37940,
+        "player_id": null,
+        "dfo_id": 28863,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": 2,
         "bias": null,
         "season": {
-         "a": 0,
+         "a": 4,
          "g": 0,
-         "gp": 11,
-         "p": 0,
+         "gp": 15,
+         "p": 4,
          "ppp": 0,
-         "sog": 3,
-         "toi_s": 9183
+         "sog": 25,
+         "toi_s": 15778
         },
         "last5": {
-         "a": 0,
+         "a": 1,
          "g": 0,
          "gp": 5,
-         "p": 0,
+         "p": 1,
          "ppp": 0,
-         "sog": 1,
-         "toi_s": 4610
+         "sog": 8,
+         "toi_s": 5432
         },
         "l5_point_games": 0,
-        "gp": 11,
+        "gp": 0,
         "move": {
-         "ev": -1,
+         "ev": 0,
          "pp": 0,
          "new": false
         }
@@ -19240,7 +19240,7 @@
         "l5_point_games": 2,
         "gp": 23,
         "move": {
-         "ev": 1,
+         "ev": -1,
          "pp": 1,
          "new": false
         }
@@ -19470,7 +19470,7 @@
         "l5_point_games": 1,
         "gp": 9,
         "move": {
-         "ev": -1,
+         "ev": 0,
          "pp": -1,
          "new": false
         }
@@ -19780,7 +19780,7 @@
         "l5_point_games": 0,
         "gp": 11,
         "move": {
-         "ev": -1,
+         "ev": 0,
          "pp": 0,
          "new": false
         }
@@ -19818,7 +19818,7 @@
         "l5_point_games": 0,
         "gp": 0,
         "move": {
-         "ev": 1,
+         "ev": 0,
          "pp": 0,
          "new": false
         }
@@ -21488,7 +21488,7 @@
    "id": "02",
    "game_id": 2026020446,
    "start_utc": "2026-12-03T01:00:00Z",
-   "status": "FUT",
+   "status": "PRE",
    "venue": "Enterprise Center",
    "away": {
     "abbr": "PIT",

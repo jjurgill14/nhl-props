@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "generated_utc": "2026-12-03T00:26:19.243054+00:00",
+ "generated_utc": "2026-12-03T00:31:25.555988+00:00",
  "games": [
   {
    "game_id": 2026020445,
@@ -34,8 +34,8 @@
      "ppga_rk": 19,
      "l5_gf": 2.0,
      "l5_ga": 3.4,
-     "lineup_as_of": "2026-12-03T00:21:54.060Z",
-     "lineup_checked": "2026-12-03T00:26:16.597004+00:00",
+     "lineup_as_of": "2026-12-03T00:27:35.838Z",
+     "lineup_checked": "2026-12-03T00:31:22.600394+00:00",
      "lineup_stale": false,
      "out": [
       {
@@ -77,18 +77,18 @@
      "lines": {
       "1": [
        "Jake Guentzel",
-       "Brayden Point",
-       "Gage Goncalves"
+       "Sam O'Reilly",
+       "Brayden Point"
       ],
       "2": [
        "Ilya Mikheyev",
-       "Yanni Gourde",
-       "Zemgus Girgensons"
+       "Zemgus Girgensons",
+       "Yanni Gourde"
       ],
       "3": [
        "Nick Abruzzese",
        "Dominic James",
-       "Sam O'Reilly"
+       "Gage Goncalves"
       ],
       "4": [
        "Jeffrey Viel",
@@ -200,20 +200,20 @@
        },
        "partners": [
         {
+         "name": "Sam O'Reilly",
+         "jersey": 23,
+         "pp": 2,
+         "n": 1,
+         "both": 1,
+         "either": 1
+        },
+        {
          "name": "Brayden Point",
          "jersey": 21,
          "pp": 1,
          "n": 15,
          "both": 9,
          "either": 13
-        },
-        {
-         "name": "Gage Goncalves",
-         "jersey": 93,
-         "pp": 1,
-         "n": 2,
-         "both": 1,
-         "either": 2
         }
        ]
       },
@@ -259,7 +259,7 @@
          "heater": false
         }
        },
-       "pos": "C",
+       "pos": "RW",
        "gtd": false,
        "role": "pp1",
        "bias": "A",
@@ -314,12 +314,12 @@
          "either": 13
         },
         {
-         "name": "Gage Goncalves",
-         "jersey": 93,
-         "pp": 1,
-         "n": 6,
-         "both": 0,
-         "either": 4
+         "name": "Sam O'Reilly",
+         "jersey": 23,
+         "pp": 2,
+         "n": 2,
+         "both": 1,
+         "either": 1
         }
        ]
       },
@@ -520,13 +520,119 @@
        ]
       },
       {
+       "name": "Sam O'Reilly",
+       "jersey": 23,
+       "team": "TBL",
+       "opp": "MTL",
+       "section": "F",
+       "home": false,
+       "line": 1,
+       "pp": 2,
+       "sneaky": false,
+       "form": {
+        "points": {
+         "k": 3,
+         "k5": 1,
+         "n5": 5,
+         "k10": 3,
+         "n10": 9,
+         "p": 0.3347339658444023,
+         "p_hot": 0.30387800586510266,
+         "heater": false
+        },
+        "goals": {
+         "k": 2,
+         "k5": 1,
+         "n5": 5,
+         "k10": 2,
+         "n10": 9,
+         "p": 0.20599013282732448,
+         "p_hot": 0.2043941348973607,
+         "heater": false
+        },
+        "assists": {
+         "k": 1,
+         "k5": 0,
+         "n5": 5,
+         "k10": 1,
+         "n10": 9,
+         "p": 0.17087817836812144,
+         "p_hot": 0.13204222873900293,
+         "heater": false
+        }
+       },
+       "pos": "C",
+       "gtd": false,
+       "role": "top6",
+       "bias": "G",
+       "gp": 9,
+       "pt_games": 3,
+       "l5": [
+        1,
+        5
+       ],
+       "ast_games": 1,
+       "goal_games": 2,
+       "two_games": 0,
+       "home_split": [
+        1,
+        6
+       ],
+       "away_split": [
+        2,
+        3
+       ],
+       "l5_venue": [
+        2,
+        3
+       ],
+       "l5_venue_two": 0,
+       "pp_toi": 2.9,
+       "toi": 13.5,
+       "p": 0.335,
+       "fair": "+199",
+       "min": "+217",
+       "p2": 0.037,
+       "fair2": "+2570",
+       "min2": "+2730",
+       "adj": [
+        [
+         "opp",
+         0.9948387096774194
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": -1,
+        "new": false
+       },
+       "partners": [
+        {
+         "name": "Jake Guentzel",
+         "jersey": 59,
+         "pp": 1,
+         "n": 1,
+         "both": 1,
+         "either": 1
+        },
+        {
+         "name": "Brayden Point",
+         "jersey": 21,
+         "pp": 1,
+         "n": 2,
+         "both": 1,
+         "either": 1
+        }
+       ]
+      },
+      {
        "name": "Gage Goncalves",
        "jersey": 93,
        "team": "TBL",
        "opp": "MTL",
        "section": "F",
        "home": false,
-       "line": 1,
+       "line": 3,
        "pp": 1,
        "sneaky": false,
        "form": {
@@ -602,114 +708,8 @@
         ]
        ],
        "move": {
-        "ev": 1,
-        "pp": 1,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Jake Guentzel",
-         "jersey": 59,
-         "pp": 1,
-         "n": 2,
-         "both": 1,
-         "either": 2
-        },
-        {
-         "name": "Brayden Point",
-         "jersey": 21,
-         "pp": 1,
-         "n": 6,
-         "both": 0,
-         "either": 4
-        }
-       ]
-      },
-      {
-       "name": "Sam O'Reilly",
-       "jersey": 23,
-       "team": "TBL",
-       "opp": "MTL",
-       "section": "F",
-       "home": false,
-       "line": 3,
-       "pp": 2,
-       "sneaky": true,
-       "form": {
-        "points": {
-         "k": 3,
-         "k5": 1,
-         "n5": 5,
-         "k10": 3,
-         "n10": 9,
-         "p": 0.29259962049335864,
-         "p_hot": 0.2713196480938416,
-         "heater": false
-        },
-        "goals": {
-         "k": 2,
-         "k5": 1,
-         "n5": 5,
-         "k10": 2,
-         "n10": 9,
-         "p": 0.17321897533206831,
-         "p_hot": 0.17907096774193548,
-         "heater": false
-        },
-        "assists": {
-         "k": 1,
-         "k5": 0,
-         "n5": 5,
-         "k10": 1,
-         "n10": 9,
-         "p": 0.1287438330170778,
-         "p_hot": 0.09948387096774194,
-         "heater": false
-        }
-       },
-       "pos": "RW",
-       "gtd": false,
-       "role": "other",
-       "bias": "G",
-       "gp": 9,
-       "pt_games": 3,
-       "l5": [
-        1,
-        5
-       ],
-       "ast_games": 1,
-       "goal_games": 2,
-       "two_games": 0,
-       "home_split": [
-        1,
-        6
-       ],
-       "away_split": [
-        2,
-        3
-       ],
-       "l5_venue": [
-        2,
-        3
-       ],
-       "l5_venue_two": 0,
-       "pp_toi": 2.9,
-       "toi": 13.5,
-       "p": 0.293,
-       "fair": "+242",
-       "min": "+262",
-       "p2": 0.019,
-       "fair2": "+4900",
-       "min2": "+4900",
-       "adj": [
-        [
-         "opp",
-         0.9948387096774194
-        ]
-       ],
-       "move": {
         "ev": -1,
-        "pp": -1,
+        "pp": 1,
         "new": false
        },
        "partners": [
@@ -725,9 +725,9 @@
          "name": "Dominic James",
          "jersey": 17,
          "pp": null,
-         "n": 0,
-         "both": 0,
-         "either": 0
+         "n": 2,
+         "both": 1,
+         "either": 1
         }
        ]
       },
@@ -828,12 +828,12 @@
          "either": 0
         },
         {
-         "name": "Sam O'Reilly",
-         "jersey": 23,
-         "pp": 2,
-         "n": 0,
-         "both": 0,
-         "either": 0
+         "name": "Gage Goncalves",
+         "jersey": 93,
+         "pp": 1,
+         "n": 2,
+         "both": 1,
+         "either": 1
         }
        ]
       },
@@ -879,7 +879,7 @@
          "heater": false
         }
        },
-       "pos": "C",
+       "pos": "RW",
        "gtd": false,
        "role": "top6",
        "bias": null,
@@ -1032,20 +1032,20 @@
        },
        "partners": [
         {
-         "name": "Yanni Gourde",
-         "jersey": 37,
-         "pp": 2,
-         "n": 3,
-         "both": 0,
-         "either": 0
-        },
-        {
          "name": "Zemgus Girgensons",
          "jersey": 28,
          "pp": null,
          "n": 19,
          "both": 3,
          "either": 5
+        },
+        {
+         "name": "Yanni Gourde",
+         "jersey": 37,
+         "pp": 2,
+         "n": 3,
+         "both": 0,
+         "either": 0
         }
        ]
       },
@@ -1146,9 +1146,9 @@
          "either": 0
         },
         {
-         "name": "Sam O'Reilly",
-         "jersey": 23,
-         "pp": 2,
+         "name": "Gage Goncalves",
+         "jersey": 93,
+         "pp": 1,
          "n": 0,
          "both": 0,
          "either": 0
@@ -1303,7 +1303,7 @@
          "heater": false
         }
        },
-       "pos": "RW",
+       "pos": "C",
        "gtd": false,
        "role": "top6",
        "bias": null,
@@ -1456,12 +1456,12 @@
        },
        "partners": [
         {
-         "name": "Maxwell Crozier",
-         "jersey": 24,
+         "name": "Emil Lilleberg",
+         "jersey": null,
          "pp": null,
-         "n": 0,
+         "n": 3,
          "both": 0,
-         "either": 0
+         "either": 1
         }
        ]
       },
@@ -1472,7 +1472,7 @@
        "opp": "MTL",
        "section": "D",
        "home": false,
-       "line": 2,
+       "line": 3,
        "pp": null,
        "sneaky": true,
        "form": {
@@ -1548,15 +1548,15 @@
         ]
        ],
        "move": {
-        "ev": 1,
+        "ev": 0,
         "pp": 0,
         "new": false
        },
        "partners": [
         {
-         "name": "Ryan McDonagh",
-         "jersey": 27,
-         "pp": null,
+         "name": "J.J. Moser",
+         "jersey": 90,
+         "pp": 2,
          "n": 0,
          "both": 0,
          "either": 0
@@ -1782,7 +1782,7 @@
        "opp": "MTL",
        "section": "D",
        "home": false,
-       "line": 3,
+       "line": 2,
        "pp": null,
        "sneaky": true,
        "form": {
@@ -1858,18 +1858,18 @@
         ]
        ],
        "move": {
-        "ev": -1,
+        "ev": 0,
         "pp": 0,
         "new": false
        },
        "partners": [
         {
-         "name": "J.J. Moser",
-         "jersey": 90,
-         "pp": 2,
-         "n": 0,
+         "name": "Ryan McDonagh",
+         "jersey": 27,
+         "pp": null,
+         "n": 3,
          "both": 0,
-         "either": 0
+         "either": 1
         }
        ]
       },
@@ -1962,8 +1962,8 @@
        },
        "partners": [
         {
-         "name": "Emil Lilleberg",
-         "jersey": null,
+         "name": "Maxwell Crozier",
+         "jersey": 24,
          "pp": null,
          "n": 0,
          "both": 0,
@@ -3923,7 +3923,7 @@
    "start_et": "8:00 PM",
    "away": "PIT",
    "home": "STL",
-   "state": "FUT",
+   "state": "PRE",
    "venue": "Enterprise Center",
    "teams": {
     "away": {
