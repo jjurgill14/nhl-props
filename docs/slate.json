@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generated_utc": "2026-12-04T23:52:18.473311+00:00",
+ "generated_utc": "2026-12-04T23:57:26.728124+00:00",
  "games": [
   {
    "game_id": 2026020460,
@@ -6092,7 +6092,7 @@
      "l5_gf": 2.8,
      "l5_ga": 3.2,
      "lineup_as_of": "2026-12-04T18:12:53.453Z",
-     "lineup_checked": "2026-12-04T22:10:45.507782+00:00",
+     "lineup_checked": "2026-12-04T23:57:23.006512+00:00",
      "lineup_stale": false,
      "out": [
       {
@@ -6104,6 +6104,11 @@
        "player": "Tyler Tucker",
        "status": "IR",
        "news": "Tucker underwent a successful arthroscopic procedure on his right knee and will be re-evaluated in six weeks."
+      },
+      {
+       "player": "Pavel Buchnevich",
+       "status": "NONE",
+       "news": "Buchnevich (upper-body) will not play on Friday."
       }
      ],
      "lines": {
@@ -6119,7 +6124,7 @@
       ],
       "3": [
        "Aleksanteri Kaskimaki",
-       "Pavel Buchnevich",
+       "Dalibor Dvorsky",
        "Jonatan Berggren"
       ],
       "4": [
@@ -6137,8 +6142,8 @@
      ],
      "pp2": [
       "Dylan Holloway",
-      "Pavel Buchnevich",
-      "Otto Stenberg",
+      "Dalibor Dvorsky",
+      "Jonatan Berggren",
       "Logan Mailloux",
       "Cam Fowler"
      ],
@@ -6552,7 +6557,7 @@
         {
          "name": "Otto Stenberg",
          "jersey": 28,
-         "pp": 2,
+         "pp": null,
          "n": 0,
          "both": 0,
          "either": 0
@@ -6764,116 +6769,10 @@
         {
          "name": "Otto Stenberg",
          "jersey": 28,
-         "pp": 2,
+         "pp": null,
          "n": 3,
          "both": 1,
          "either": 1
-        }
-       ]
-      },
-      {
-       "name": "Pavel Buchnevich",
-       "jersey": 89,
-       "team": "STL",
-       "opp": "CHI",
-       "section": "F",
-       "home": true,
-       "line": 3,
-       "pp": 2,
-       "sneaky": true,
-       "form": {
-        "points": {
-         "k": 12,
-         "k5": 5,
-         "n5": 5,
-         "k10": 7,
-         "n10": 10,
-         "p": 0.46489563567362424,
-         "p_hot": 0.6872370266479663,
-         "heater": true
-        },
-        "goals": {
-         "k": 7,
-         "k5": 3,
-         "n5": 5,
-         "k10": 4,
-         "n10": 10,
-         "p": 0.2643263757115749,
-         "p_hot": 0.39074333800841515,
-         "heater": true
-        },
-        "assists": {
-         "k": 5,
-         "k5": 2,
-         "n5": 5,
-         "k10": 3,
-         "n10": 10,
-         "p": 0.20588235294117646,
-         "p_hot": 0.3043478260869565,
-         "heater": true
-        }
-       },
-       "pos": "C",
-       "gtd": false,
-       "role": "other",
-       "bias": null,
-       "gp": 26,
-       "pt_games": 12,
-       "l5": [
-        5,
-        5
-       ],
-       "ast_games": 5,
-       "goal_games": 7,
-       "two_games": 2,
-       "home_split": [
-        8,
-        15
-       ],
-       "away_split": [
-        4,
-        11
-       ],
-       "l5_venue": [
-        5,
-        5
-       ],
-       "l5_venue_two": 1,
-       "pp_toi": 0.6,
-       "toi": 16.0,
-       "p": 0.465,
-       "fair": "+115",
-       "min": "+128",
-       "p2": 0.077,
-       "fair2": "+1198",
-       "min2": "+1276",
-       "adj": [
-        [
-         "opp",
-         1.129032258064516
-        ]
-       ],
-       "move": {
-        "ev": 0,
-        "pp": 0,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Aleksanteri Kaskimaki",
-         "jersey": null,
-         "pp": null,
-         "n": 7,
-         "both": 4,
-         "either": 6
-        },
-        {
-         "name": "Jonatan Berggren",
-         "jersey": 29,
-         "pp": null,
-         "n": 8,
-         "both": 5,
-         "either": 7
         }
        ]
       },
@@ -6885,7 +6784,7 @@
        "section": "F",
        "home": true,
        "line": 3,
-       "pp": null,
+       "pp": 2,
        "sneaky": true,
        "form": {
         "points": {
@@ -6961,7 +6860,7 @@
        ],
        "move": {
         "ev": 0,
-        "pp": 0,
+        "pp": 1,
         "new": false
        },
        "partners": [
@@ -6974,12 +6873,12 @@
          "either": 5
         },
         {
-         "name": "Pavel Buchnevich",
-         "jersey": 89,
+         "name": "Dalibor Dvorsky",
+         "jersey": 15,
          "pp": 2,
-         "n": 8,
-         "both": 5,
-         "either": 7
+         "n": 2,
+         "both": 0,
+         "either": 2
         }
        ]
       },
@@ -7187,7 +7086,7 @@
        "section": "F",
        "home": true,
        "line": 2,
-       "pp": 2,
+       "pp": null,
        "sneaky": false,
        "form": {
         "points": {
@@ -7374,20 +7273,126 @@
        },
        "partners": [
         {
-         "name": "Pavel Buchnevich",
-         "jersey": 89,
+         "name": "Dalibor Dvorsky",
+         "jersey": 15,
          "pp": 2,
-         "n": 7,
-         "both": 4,
-         "either": 6
+         "n": 1,
+         "both": 0,
+         "either": 1
         },
         {
          "name": "Jonatan Berggren",
          "jersey": 29,
-         "pp": null,
+         "pp": 2,
          "n": 7,
          "both": 3,
          "either": 5
+        }
+       ]
+      },
+      {
+       "name": "Dalibor Dvorsky",
+       "jersey": 15,
+       "team": "STL",
+       "opp": "CHI",
+       "section": "F",
+       "home": true,
+       "line": 3,
+       "pp": 2,
+       "sneaky": true,
+       "form": {
+        "points": {
+         "k": 8,
+         "k5": 1,
+         "n5": 5,
+         "k10": 3,
+         "n10": 10,
+         "p": 0.32258064516129026,
+         "p_hot": 0.2945301542776998,
+         "heater": false
+        },
+        "goals": {
+         "k": 6,
+         "k5": 1,
+         "n5": 5,
+         "k10": 2,
+         "n10": 10,
+         "p": 0.22451612903225804,
+         "p_hot": 0.1943899018232819,
+         "heater": false
+        },
+        "assists": {
+         "k": 2,
+         "k5": 0,
+         "n5": 5,
+         "k10": 1,
+         "n10": 10,
+         "p": 0.10322580645161289,
+         "p_hot": 0.10799438990182328,
+         "heater": false
+        }
+       },
+       "pos": "C",
+       "gtd": false,
+       "role": "other",
+       "bias": "G",
+       "gp": 27,
+       "pt_games": 8,
+       "l5": [
+        1,
+        5
+       ],
+       "ast_games": 2,
+       "goal_games": 6,
+       "two_games": 0,
+       "home_split": [
+        3,
+        14
+       ],
+       "away_split": [
+        5,
+        13
+       ],
+       "l5_venue": [
+        2,
+        5
+       ],
+       "l5_venue_two": 0,
+       "pp_toi": 0.7,
+       "toi": 11.6,
+       "p": 0.323,
+       "fair": "+210",
+       "min": "+229",
+       "p2": 0.01,
+       "fair2": "+4900",
+       "min2": "+4900",
+       "adj": [
+        [
+         "opp",
+         1.129032258064516
+        ]
+       ],
+       "move": {
+        "ev": 1,
+        "pp": 0,
+        "new": false
+       },
+       "partners": [
+        {
+         "name": "Aleksanteri Kaskimaki",
+         "jersey": null,
+         "pp": null,
+         "n": 1,
+         "both": 0,
+         "either": 1
+        },
+        {
+         "name": "Jonatan Berggren",
+         "jersey": 29,
+         "pp": 2,
+         "n": 2,
+         "both": 0,
+         "either": 2
         }
        ]
       },

@@ -20882,7 +20882,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-04T23:52:19.655704+00:00",
+ "generated_utc": "2026-12-04T23:57:27.891757+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -24795,7 +24795,7 @@
     "sv": "0.918",
     "gaa": "2.39",
     "lineup_as_of": "2026-12-04T18:12:53.453Z",
-    "lineup_checked": "2026-12-04T22:10:45.507782+00:00",
+    "lineup_checked": "2026-12-04T23:57:23.006512+00:00",
     "lineup_stale": false,
     "ga_rk": 15,
     "gf_rk": 12,
@@ -24810,6 +24810,16 @@
       "at": "2026-12-04T22:10:45.510491+00:00",
       "kind": "out",
       "text": "OUT: Dalibor Dvorsky (was L4)"
+     },
+     {
+      "at": "2026-12-04T23:57:23.009634+00:00",
+      "kind": "in",
+      "text": "IN: Dalibor Dvorsky \u2192 L3, PP2"
+     },
+     {
+      "at": "2026-12-04T23:57:23.009634+00:00",
+      "kind": "out",
+      "text": "OUT: Pavel Buchnevich (was L3) \u2192 NONE"
      }
     ],
     "rates": {
@@ -25125,45 +25135,30 @@
       ]
      },
      {
-      "selection": "Pavel Buchnevich \u00b7 1+ goal",
-      "prob": 0.264,
-      "fair": "+278",
-      "need": "+301",
-      "rationale": "Goal in 7 of 26 this season \u00b7 3 of L5",
-      "player": "Pavel Buchnevich",
+      "selection": "Robert Thomas \u00b7 1+ goal",
+      "prob": 0.258,
+      "fair": "+287",
+      "need": "+310",
+      "rationale": "Goal in 6 of 28 this season \u00b7 1 of L5",
+      "player": "Robert Thomas",
       "team": "STL",
-      "pp": 2,
-      "line": 3,
+      "pp": 1,
+      "line": 1,
       "players": [
-       8477402
+       8480023
       ]
      }
     ],
     "sneaky_point": [
      {
-      "selection": "Pavel Buchnevich \u00b7 1+ point",
-      "prob": 0.687,
-      "fair": "-220",
-      "need": "-184",
-      "rationale": "L3 \u00b7 PP2 \u00b7 5 of L5 \u00b7 7 of L10 \u00b7 12 of 26 season",
-      "player": "Pavel Buchnevich",
-      "team": "STL",
-      "pp": 2,
-      "line": 3,
-      "players": [
-       8477402
-      ],
-      "sneaky": true
-     },
-     {
       "selection": "Jonatan Berggren \u00b7 1+ point",
       "prob": 0.491,
       "fair": "+104",
       "need": "+116",
-      "rationale": "L3 \u00b7 3 of L5 \u00b7 5 of L10 \u00b7 10 of 25 season",
+      "rationale": "L3 \u00b7 PP2 \u00b7 3 of L5 \u00b7 5 of L10 \u00b7 10 of 25 season",
       "player": "Jonatan Berggren",
       "team": "STL",
-      "pp": null,
+      "pp": 2,
       "line": 3,
       "players": [
        8481013
@@ -25207,10 +25202,10 @@
       "prob": 0.403,
       "fair": "+148",
       "need": "+163",
-      "rationale": "L3 \u00b7 3 of L5 \u00b7 4 of L10 \u00b7 7 of 25 season",
+      "rationale": "L3 \u00b7 PP2 \u00b7 3 of L5 \u00b7 4 of L10 \u00b7 7 of 25 season",
       "player": "Jonatan Berggren",
       "team": "STL",
-      "pp": null,
+      "pp": 2,
       "line": 3,
       "players": [
        8481013
@@ -25229,21 +25224,6 @@
       "line": 3,
       "players": [
        8483463
-      ],
-      "sneaky": true
-     },
-     {
-      "selection": "Pavel Buchnevich \u00b7 1+ assist",
-      "prob": 0.304,
-      "fair": "+229",
-      "need": "+248",
-      "rationale": "L3 \u00b7 PP2 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 5 of 26 season",
-      "player": "Pavel Buchnevich",
-      "team": "STL",
-      "pp": 2,
-      "line": 3,
-      "players": [
-       8477402
       ],
       "sneaky": true
      },
@@ -25279,21 +25259,6 @@
      }
     ],
     "sneaky_goal": [
-     {
-      "selection": "Pavel Buchnevich \u00b7 1+ goal",
-      "prob": 0.391,
-      "fair": "+156",
-      "need": "+171",
-      "rationale": "L3 \u00b7 PP2 \u00b7 3 of L5 \u00b7 4 of L10 \u00b7 7 of 26 season",
-      "player": "Pavel Buchnevich",
-      "team": "STL",
-      "pp": 2,
-      "line": 3,
-      "players": [
-       8477402
-      ],
-      "sneaky": true
-     },
      {
       "selection": "Andrew Mangiapane \u00b7 1+ goal",
       "prob": 0.188,
@@ -25359,22 +25324,6 @@
       ]
      },
      {
-      "selection": "Buchnevich + Berggren \u00b7 both 1+ point",
-      "prob": 0.439,
-      "fair": "+128",
-      "need": "+141",
-      "rationale": "Both scored 5 of 8 games together \u00b7 independent 19% \u00b7 correlated",
-      "team": "STL",
-      "line": 3,
-      "read": "correlated",
-      "both": 5,
-      "n": 8,
-      "players": [
-       8477402,
-       8481013
-      ]
-     },
-     {
       "selection": "Thomas + Snuggerud \u00b7 both 1+ point",
       "prob": 0.432,
       "fair": "+131",
@@ -25391,19 +25340,35 @@
       ]
      },
      {
-      "selection": "Buchnevich + Kaskimaki \u00b7 both 1+ point",
-      "prob": 0.385,
-      "fair": "+160",
-      "need": "+175",
-      "rationale": "Both scored 4 of 7 games together \u00b7 independent 17% \u00b7 correlated",
+      "selection": "Berggren + Kaskimaki \u00b7 both 1+ point",
+      "prob": 0.299,
+      "fair": "+234",
+      "need": "+254",
+      "rationale": "Both scored 3 of 7 games together \u00b7 independent 15% \u00b7 correlated",
       "team": "STL",
       "line": 3,
       "read": "correlated",
-      "both": 4,
+      "both": 3,
       "n": 7,
       "players": [
-       8477402,
+       8481013,
        8483463
+      ]
+     },
+     {
+      "selection": "Holloway + McTavish \u00b7 both 1+ point",
+      "prob": 0.271,
+      "fair": "+269",
+      "need": "+291",
+      "rationale": "Both scored 1 of 4 games together \u00b7 independent 28% \u00b7 new pair",
+      "team": "STL",
+      "line": 2,
+      "read": "new pair",
+      "both": 1,
+      "n": 4,
+      "players": [
+       8482077,
+       8482745
       ]
      }
     ],
@@ -27125,7 +27090,7 @@
     "home": {
      "team": "STL",
      "as_of": "2026-12-04T18:12:53.453Z",
-     "checked": "2026-12-04T22:10:45.507782+00:00",
+     "checked": "2026-12-04T23:57:23.006512+00:00",
      "stale": false,
      "source": "St. Louis Blues",
      "updated_dfo": "2026-12-04T18:12:53.453Z",
@@ -27332,7 +27297,7 @@
         "dfo_id": 38119,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": null,
         "pk": null,
         "bias": null,
         "season": {
@@ -27402,39 +27367,39 @@
         }
        },
        {
-        "name": "Pavel Buchnevich",
-        "jersey": 89,
+        "name": "Dalibor Dvorsky",
+        "jersey": 15,
         "pos": "C",
         "slot": null,
-        "player_id": 8477402,
-        "dfo_id": 2673,
+        "player_id": 8484164,
+        "dfo_id": 35010,
         "gtd": false,
         "injury": null,
         "pp": 2,
-        "pk": 1,
-        "bias": null,
+        "pk": null,
+        "bias": "G",
         "season": {
-         "a": 8,
-         "g": 7,
-         "gp": 26,
-         "p": 15,
-         "ppp": 3,
-         "sog": 39,
-         "toi_s": 26837
+         "a": 2,
+         "g": 6,
+         "gp": 27,
+         "p": 8,
+         "ppp": 2,
+         "sog": 38,
+         "toi_s": 19258
         },
         "last5": {
-         "a": 3,
-         "g": 3,
+         "a": 0,
+         "g": 1,
          "gp": 5,
-         "p": 6,
+         "p": 1,
          "ppp": 0,
-         "sog": 3,
-         "toi_s": 4799
+         "sog": 5,
+         "toi_s": 3494
         },
-        "l5_point_games": 5,
-        "gp": 26,
+        "l5_point_games": 1,
+        "gp": 27,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -27448,7 +27413,7 @@
         "dfo_id": 29107,
         "gtd": false,
         "injury": null,
-        "pp": null,
+        "pp": 2,
         "pk": null,
         "bias": null,
         "season": {
@@ -27473,7 +27438,7 @@
         "gp": 25,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        }
@@ -27489,7 +27454,7 @@
         "gtd": false,
         "injury": null,
         "pp": null,
-        "pk": null,
+        "pk": 1,
         "bias": null,
         "season": {
          "a": 3,
@@ -28152,79 +28117,79 @@
         }
        },
        {
-        "name": "Pavel Buchnevich",
-        "jersey": 89,
+        "name": "Dalibor Dvorsky",
+        "jersey": 15,
         "pos": null,
         "slot": 2,
-        "player_id": 8477402,
-        "dfo_id": 2673,
+        "player_id": 8484164,
+        "dfo_id": 35010,
         "gtd": false,
         "injury": null,
         "pp": 2,
-        "pk": 1,
-        "bias": null,
+        "pk": null,
+        "bias": "G",
         "season": {
-         "a": 8,
-         "g": 7,
-         "gp": 26,
-         "p": 15,
-         "ppp": 3,
-         "sog": 39,
-         "toi_s": 26837
+         "a": 2,
+         "g": 6,
+         "gp": 27,
+         "p": 8,
+         "ppp": 2,
+         "sog": 38,
+         "toi_s": 19258
         },
         "last5": {
-         "a": 3,
-         "g": 3,
+         "a": 0,
+         "g": 1,
          "gp": 5,
-         "p": 6,
+         "p": 1,
          "ppp": 0,
-         "sog": 3,
-         "toi_s": 4799
+         "sog": 5,
+         "toi_s": 3494
         },
-        "l5_point_games": 5,
-        "gp": 26,
+        "l5_point_games": 1,
+        "gp": 27,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
        },
        {
-        "name": "Otto Stenberg",
-        "jersey": 28,
+        "name": "Jonatan Berggren",
+        "jersey": 29,
         "pos": null,
         "slot": 3,
-        "player_id": 8484230,
-        "dfo_id": 38119,
+        "player_id": 8481013,
+        "dfo_id": 29107,
         "gtd": false,
         "injury": null,
         "pp": 2,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 2,
-         "g": 0,
-         "gp": 6,
-         "p": 2,
-         "ppp": 0,
-         "sog": 5,
-         "toi_s": 4058
+         "a": 7,
+         "g": 5,
+         "gp": 25,
+         "p": 12,
+         "ppp": 2,
+         "sog": 37,
+         "toi_s": 21007
         },
         "last5": {
-         "a": 2,
+         "a": 3,
          "g": 0,
          "gp": 5,
-         "p": 2,
+         "p": 3,
          "ppp": 0,
-         "sog": 4,
-         "toi_s": 3510
+         "sog": 3,
+         "toi_s": 4090
         },
-        "l5_point_games": 2,
-        "gp": 6,
+        "l5_point_games": 3,
+        "gp": 25,
         "move": {
          "ev": 0,
-         "pp": 0,
-         "new": true
+         "pp": 1,
+         "new": false
         }
        },
        {
@@ -28346,37 +28311,37 @@
         }
        },
        {
-        "name": "Pavel Buchnevich",
-        "jersey": 89,
+        "name": "Alexey Toropchenko",
+        "jersey": 13,
         "pos": null,
         "slot": 2,
-        "player_id": 8477402,
-        "dfo_id": 2673,
+        "player_id": 8480281,
+        "dfo_id": 28113,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": null,
         "pk": 1,
         "bias": null,
         "season": {
-         "a": 8,
-         "g": 7,
-         "gp": 26,
-         "p": 15,
-         "ppp": 3,
-         "sog": 39,
-         "toi_s": 26837
+         "a": 3,
+         "g": 0,
+         "gp": 18,
+         "p": 3,
+         "ppp": 0,
+         "sog": 18,
+         "toi_s": 13077
         },
         "last5": {
-         "a": 3,
-         "g": 3,
+         "a": 0,
+         "g": 0,
          "gp": 5,
-         "p": 6,
+         "p": 0,
          "ppp": 0,
-         "sog": 3,
-         "toi_s": 4799
+         "sog": 5,
+         "toi_s": 3789
         },
-        "l5_point_games": 5,
-        "gp": 26,
+        "l5_point_games": 0,
+        "gp": 18,
         "move": {
          "ev": 0,
          "pp": 0,
@@ -28625,6 +28590,11 @@
        "player": "Tyler Tucker",
        "status": "IR",
        "news": "Tucker underwent a successful arthroscopic procedure on his right knee and will be re-evaluated in six weeks."
+      },
+      {
+       "player": "Pavel Buchnevich",
+       "status": "NONE",
+       "news": "Buchnevich (upper-body) will not play on Friday."
       }
      ],
      "unit_ratings": {
@@ -28653,8 +28623,8 @@
        "rating": 0
       },
       "f3": {
-       "rank": 14,
-       "rating": 73.98693235638241
+       "rank": 33,
+       "rating": 0
       },
       "f4": {
        "rank": 31,
