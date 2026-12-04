@@ -20882,7 +20882,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-04T21:40:15.389957+00:00",
+ "generated_utc": "2026-12-04T21:55:41.812136+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -20916,18 +20916,49 @@
     "record": "12-17-2",
     "b2b": true,
     "goalie": "Yaroslav Askarov",
-    "goalie_status": "",
-    "goalie_news": "",
-    "goalie_source": "",
+    "goalie_status": "Confirmed",
+    "goalie_news": "Askarov will start on Long Island on Friday.",
+    "goalie_source": "Sheng Peng",
     "sv": "0.888",
     "gaa": "3.29",
-    "lineup_as_of": "2026-12-04T15:16:57.669Z",
-    "lineup_checked": "2026-12-04T21:09:58.322797+00:00",
+    "lineup_as_of": "2026-12-04T21:44:50.428Z",
+    "lineup_checked": "2026-12-04T21:55:18.513834+00:00",
     "lineup_stale": false,
     "ga_rk": 2,
     "gf_rk": 29,
     "ppga_rk": 2,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-04T21:55:18.516409+00:00",
+      "kind": "in",
+      "text": "IN: Kiefer Sherwood (was IR) \u2192 L3, PP2"
+     },
+     {
+      "at": "2026-12-04T21:55:18.516409+00:00",
+      "kind": "in",
+      "text": "IN: Cameron Lund \u2192 L4"
+     },
+     {
+      "at": "2026-12-04T21:55:18.516409+00:00",
+      "kind": "in",
+      "text": "IN: Sam Dickinson \u2192 L2"
+     },
+     {
+      "at": "2026-12-04T21:55:18.516409+00:00",
+      "kind": "out",
+      "text": "OUT: Zack Ostapchuk (was L4)"
+     },
+     {
+      "at": "2026-12-04T21:55:18.516409+00:00",
+      "kind": "out",
+      "text": "OUT: Adam Gaudette (was L4)"
+     },
+     {
+      "at": "2026-12-04T21:55:18.516409+00:00",
+      "kind": "out",
+      "text": "OUT: Nolan Allan (was L2)"
+     }
+    ],
     "rates": {
      "gp": 31,
      "pp_gp": 31,
@@ -21329,21 +21360,6 @@
        8482516
       ],
       "sneaky": true
-     },
-     {
-      "selection": "Adam Gaudette \u00b7 1+ assist",
-      "prob": 0.175,
-      "fair": "+470",
-      "need": "+504",
-      "rationale": "L4 \u00b7 PP2 \u00b7 2 of L5 \u00b7 2 of L10 \u00b7 2 of 16 season \u00b7 B2B",
-      "player": "Adam Gaudette",
-      "team": "SJS",
-      "pp": 2,
-      "line": 4,
-      "players": [
-       8478874
-      ],
-      "sneaky": true
      }
     ],
     "sneaky_goal": [],
@@ -21413,19 +21429,19 @@
       ]
      },
      {
-      "selection": "Toffoli + Wennberg \u00b7 both 1+ point",
-      "prob": 0.275,
-      "fair": "+264",
-      "need": "+286",
-      "rationale": "Both scored 4 of 11 games together \u00b7 independent 11% \u00b7 correlated",
+      "selection": "Misa + Sherwood \u00b7 both 1+ point",
+      "prob": 0.28,
+      "fair": "+257",
+      "need": "+279",
+      "rationale": "Both scored 4 of 10 games together \u00b7 independent 8% \u00b7 correlated",
       "team": "SJS",
-      "line": 2,
+      "line": 3,
       "read": "correlated",
       "both": 4,
-      "n": 11,
+      "n": 10,
       "players": [
-       8475726,
-       8477505
+       8485402,
+       8480748
       ]
      }
     ],
@@ -21565,11 +21581,11 @@
    "lineup": {
     "away": {
      "team": "SJS",
-     "as_of": "2026-12-04T15:16:57.669Z",
-     "checked": "2026-12-04T21:09:58.322797+00:00",
+     "as_of": "2026-12-04T21:44:50.428Z",
+     "checked": "2026-12-04T21:55:18.513834+00:00",
      "stale": false,
-     "source": "Last Game (2026-12-03)",
-     "updated_dfo": "2026-12-04T15:16:57.669Z",
+     "source": "Projected",
+     "updated_dfo": "2026-12-04T21:44:50.428Z",
      "forwards": [
       [
        {
@@ -21774,7 +21790,7 @@
         "gtd": false,
         "injury": null,
         "pp": null,
-        "pk": 2,
+        "pk": 1,
         "bias": "A",
         "season": {
          "a": 5,
@@ -21881,41 +21897,41 @@
         }
        },
        {
-        "name": "Ty Dellandrea",
-        "jersey": 10,
+        "name": "Kiefer Sherwood",
+        "jersey": 44,
         "pos": "RW",
         "slot": null,
-        "player_id": 8480848,
-        "dfo_id": 4813,
+        "player_id": 8480748,
+        "dfo_id": 4675,
         "gtd": false,
         "injury": null,
-        "pp": null,
-        "pk": 1,
-        "bias": null,
+        "pp": 2,
+        "pk": 2,
+        "bias": "A",
         "season": {
-         "a": 3,
-         "g": 0,
+         "a": 6,
+         "g": 2,
          "gp": 23,
-         "p": 3,
-         "ppp": 0,
-         "sog": 22,
-         "toi_s": 18197
+         "p": 8,
+         "ppp": 1,
+         "sog": 40,
+         "toi_s": 21602
         },
         "last5": {
-         "a": 1,
+         "a": 0,
          "g": 0,
          "gp": 5,
-         "p": 1,
+         "p": 0,
          "ppp": 0,
-         "sog": 6,
-         "toi_s": 4390
+         "sog": 8,
+         "toi_s": 4514
         },
-        "l5_point_games": 1,
+        "l5_point_games": 0,
         "gp": 23,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        }
       ],
@@ -21959,12 +21975,50 @@
         }
        },
        {
-        "name": "Zack Ostapchuk",
-        "jersey": 63,
+        "name": "Ty Dellandrea",
+        "jersey": 10,
         "pos": "C",
         "slot": null,
-        "player_id": 8482859,
-        "dfo_id": 34545,
+        "player_id": 8480848,
+        "dfo_id": 4813,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": 2,
+        "bias": null,
+        "season": {
+         "a": 3,
+         "g": 0,
+         "gp": 23,
+         "p": 3,
+         "ppp": 0,
+         "sog": 22,
+         "toi_s": 18197
+        },
+        "last5": {
+         "a": 1,
+         "g": 0,
+         "gp": 5,
+         "p": 1,
+         "ppp": 0,
+         "sog": 6,
+         "toi_s": 4390
+        },
+        "l5_point_games": 1,
+        "gp": 23,
+        "move": {
+         "ev": -1,
+         "pp": 0,
+         "new": false
+        }
+       },
+       {
+        "name": "Cameron Lund",
+        "jersey": 46,
+        "pos": "RW",
+        "slot": null,
+        "player_id": null,
+        "dfo_id": 33773,
         "gtd": false,
         "injury": null,
         "pp": null,
@@ -21972,66 +22026,28 @@
         "bias": null,
         "season": {
          "a": 0,
-         "g": 3,
-         "gp": 29,
-         "p": 3,
+         "g": 0,
+         "gp": 1,
+         "p": 0,
          "ppp": 0,
-         "sog": 25,
-         "toi_s": 18225
+         "sog": 0,
+         "toi_s": 469
         },
         "last5": {
          "a": 0,
-         "g": 1,
+         "g": 0,
          "gp": 5,
-         "p": 1,
+         "p": 0,
          "ppp": 0,
-         "sog": 2,
-         "toi_s": 3076
+         "sog": 1,
+         "toi_s": 3392
         },
-        "l5_point_games": 1,
-        "gp": 29,
+        "l5_point_games": 0,
+        "gp": 0,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
-        }
-       },
-       {
-        "name": "Adam Gaudette",
-        "jersey": 81,
-        "pos": "RW",
-        "slot": null,
-        "player_id": 8478874,
-        "dfo_id": 4646,
-        "gtd": false,
-        "injury": null,
-        "pp": 2,
-        "pk": 2,
-        "bias": "G",
-        "season": {
-         "a": 2,
-         "g": 3,
-         "gp": 16,
-         "p": 5,
-         "ppp": 1,
-         "sog": 14,
-         "toi_s": 10792
-        },
-        "last5": {
-         "a": 2,
-         "g": 1,
-         "gp": 5,
-         "p": 3,
-         "ppp": 0,
-         "sog": 5,
-         "toi_s": 4033
-        },
-        "l5_point_games": 2,
-        "gp": 16,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
+         "new": true
         }
        }
       ]
@@ -22117,25 +22133,25 @@
       ],
       [
        {
-        "name": "Nolan Allan",
-        "jersey": 5,
+        "name": "Sam Dickinson",
+        "jersey": 6,
         "pos": "LD",
         "slot": null,
-        "player_id": 8482700,
-        "dfo_id": 32541,
+        "player_id": 8484806,
+        "dfo_id": 37090,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": 2,
         "bias": null,
         "season": {
-         "a": 1,
-         "g": 3,
-         "gp": 17,
+         "a": 3,
+         "g": 1,
+         "gp": 27,
          "p": 4,
          "ppp": 0,
-         "sog": 16,
-         "toi_s": 16714
+         "sog": 23,
+         "toi_s": 30371
         },
         "last5": {
          "a": 0,
@@ -22143,15 +22159,15 @@
          "gp": 5,
          "p": 0,
          "ppp": 0,
-         "sog": 4,
-         "toi_s": 5626
+         "sog": 5,
+         "toi_s": 5158
         },
         "l5_point_games": 0,
-        "gp": 17,
+        "gp": 27,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -22631,41 +22647,41 @@
         }
        },
        {
-        "name": "Adam Gaudette",
-        "jersey": 81,
+        "name": "Kiefer Sherwood",
+        "jersey": 44,
         "pos": null,
         "slot": 3,
-        "player_id": 8478874,
-        "dfo_id": 4646,
+        "player_id": 8480748,
+        "dfo_id": 4675,
         "gtd": false,
         "injury": null,
         "pp": 2,
         "pk": 2,
-        "bias": "G",
+        "bias": "A",
         "season": {
-         "a": 2,
-         "g": 3,
-         "gp": 16,
-         "p": 5,
+         "a": 6,
+         "g": 2,
+         "gp": 23,
+         "p": 8,
          "ppp": 1,
-         "sog": 14,
-         "toi_s": 10792
+         "sog": 40,
+         "toi_s": 21602
         },
         "last5": {
-         "a": 2,
-         "g": 1,
+         "a": 0,
+         "g": 0,
          "gp": 5,
-         "p": 3,
+         "p": 0,
          "ppp": 0,
-         "sog": 5,
-         "toi_s": 4033
+         "sog": 8,
+         "toi_s": 4514
         },
-        "l5_point_games": 2,
-        "gp": 16,
+        "l5_point_games": 0,
+        "gp": 23,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -22787,37 +22803,37 @@
         }
        },
        {
-        "name": "Ty Dellandrea",
-        "jersey": 10,
+        "name": "Collin Graf",
+        "jersey": 51,
         "pos": null,
         "slot": 2,
-        "player_id": 8480848,
-        "dfo_id": 4813,
+        "player_id": 8484911,
+        "dfo_id": 38105,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": 1,
-        "bias": null,
+        "bias": "A",
         "season": {
-         "a": 3,
-         "g": 0,
-         "gp": 23,
-         "p": 3,
+         "a": 5,
+         "g": 3,
+         "gp": 29,
+         "p": 8,
          "ppp": 0,
-         "sog": 22,
-         "toi_s": 18197
+         "sog": 32,
+         "toi_s": 27418
         },
         "last5": {
-         "a": 1,
+         "a": 3,
          "g": 0,
          "gp": 5,
-         "p": 1,
+         "p": 3,
          "ppp": 0,
-         "sog": 6,
-         "toi_s": 4390
+         "sog": 8,
+         "toi_s": 4913
         },
-        "l5_point_games": 1,
-        "gp": 23,
+        "l5_point_games": 3,
+        "gp": 29,
         "move": {
          "ev": 0,
          "pp": 0,
@@ -22903,86 +22919,124 @@
       ],
       [
        {
-        "name": "Adam Gaudette",
-        "jersey": 81,
+        "name": "Ty Dellandrea",
+        "jersey": 10,
         "pos": null,
         "slot": 1,
-        "player_id": 8478874,
-        "dfo_id": 4646,
+        "player_id": 8480848,
+        "dfo_id": 4813,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": null,
         "pk": 2,
-        "bias": "G",
+        "bias": null,
         "season": {
-         "a": 2,
-         "g": 3,
-         "gp": 16,
-         "p": 5,
-         "ppp": 1,
-         "sog": 14,
-         "toi_s": 10792
-        },
-        "last5": {
-         "a": 2,
-         "g": 1,
-         "gp": 5,
+         "a": 3,
+         "g": 0,
+         "gp": 23,
          "p": 3,
          "ppp": 0,
-         "sog": 5,
-         "toi_s": 4033
+         "sog": 22,
+         "toi_s": 18197
         },
-        "l5_point_games": 2,
-        "gp": 16,
+        "last5": {
+         "a": 1,
+         "g": 0,
+         "gp": 5,
+         "p": 1,
+         "ppp": 0,
+         "sog": 6,
+         "toi_s": 4390
+        },
+        "l5_point_games": 1,
+        "gp": 23,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
        },
        {
-        "name": "Collin Graf",
-        "jersey": 51,
+        "name": "Kiefer Sherwood",
+        "jersey": 44,
         "pos": null,
         "slot": 2,
-        "player_id": 8484911,
-        "dfo_id": 38105,
+        "player_id": 8480748,
+        "dfo_id": 4675,
+        "gtd": false,
+        "injury": null,
+        "pp": 2,
+        "pk": 2,
+        "bias": "A",
+        "season": {
+         "a": 6,
+         "g": 2,
+         "gp": 23,
+         "p": 8,
+         "ppp": 1,
+         "sog": 40,
+         "toi_s": 21602
+        },
+        "last5": {
+         "a": 0,
+         "g": 0,
+         "gp": 5,
+         "p": 0,
+         "ppp": 0,
+         "sog": 8,
+         "toi_s": 4514
+        },
+        "l5_point_games": 0,
+        "gp": 23,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": true
+        }
+       },
+       {
+        "name": "Sam Dickinson",
+        "jersey": 6,
+        "pos": null,
+        "slot": 3,
+        "player_id": 8484806,
+        "dfo_id": 37090,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": 2,
-        "bias": "A",
+        "bias": null,
         "season": {
-         "a": 5,
-         "g": 3,
-         "gp": 29,
-         "p": 8,
+         "a": 3,
+         "g": 1,
+         "gp": 27,
+         "p": 4,
          "ppp": 0,
-         "sog": 32,
-         "toi_s": 27418
+         "sog": 23,
+         "toi_s": 30371
         },
         "last5": {
-         "a": 3,
+         "a": 0,
          "g": 0,
          "gp": 5,
-         "p": 3,
+         "p": 0,
          "ppp": 0,
-         "sog": 8,
-         "toi_s": 4913
+         "sog": 5,
+         "toi_s": 5158
         },
-        "l5_point_games": 3,
-        "gp": 29,
+        "l5_point_games": 0,
+        "gp": 27,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
         "name": "Michael Kesselring",
         "jersey": 7,
         "pos": null,
-        "slot": 3,
+        "slot": 4,
         "player_id": 8480891,
         "dfo_id": 29644,
         "gtd": false,
@@ -23015,44 +23069,6 @@
          "pp": 0,
          "new": false
         }
-       },
-       {
-        "name": "Nolan Allan",
-        "jersey": 5,
-        "pos": null,
-        "slot": 4,
-        "player_id": 8482700,
-        "dfo_id": 32541,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": 2,
-        "bias": null,
-        "season": {
-         "a": 1,
-         "g": 3,
-         "gp": 17,
-         "p": 4,
-         "ppp": 0,
-         "sog": 16,
-         "toi_s": 16714
-        },
-        "last5": {
-         "a": 0,
-         "g": 0,
-         "gp": 5,
-         "p": 0,
-         "ppp": 0,
-         "sog": 4,
-         "toi_s": 5626
-        },
-        "l5_point_games": 0,
-        "gp": 17,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
        }
       ]
      ],
@@ -23066,11 +23082,6 @@
        "player": "Quentin Musty",
        "status": "IR",
        "news": "Musty (upper-body) is expected to be out long-term."
-      },
-      {
-       "player": "Kiefer Sherwood",
-       "status": "IR",
-       "news": "Sherwood (upper-body) has been activated off injured reserve."
       }
      ],
      "unit_ratings": {
@@ -23099,12 +23110,12 @@
        "rating": 72.80624706470401
       },
       "f3": {
-       "rank": 17,
-       "rating": 73.36006573595802
+       "rank": 26,
+       "rating": 71.3912942974932
       },
       "f4": {
-       "rank": 29,
-       "rating": 70.43165534476402
+       "rank": 28,
+       "rating": 70.6967731079804
       },
       "g": {
        "rank": 23,

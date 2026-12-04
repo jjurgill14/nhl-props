@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generated_utc": "2026-12-04T21:40:14.194451+00:00",
+ "generated_utc": "2026-12-04T21:55:40.619722+00:00",
  "games": [
   {
    "game_id": 2026020460,
@@ -17,9 +17,9 @@
      "home": false,
      "b2b": true,
      "goalie": "Yaroslav Askarov",
-     "goalie_status": "",
-     "goalie_news": "",
-     "goalie_source": "",
+     "goalie_status": "Confirmed",
+     "goalie_news": "Askarov will start on Long Island on Friday.",
+     "goalie_source": "Sheng Peng",
      "sv": "0.888",
      "gaa": "3.29",
      "ml": "-170",
@@ -34,8 +34,8 @@
      "ppga_rk": 2,
      "l5_gf": 2.4,
      "l5_ga": 5.8,
-     "lineup_as_of": "2026-12-04T15:16:57.669Z",
-     "lineup_checked": "2026-12-04T21:09:58.322797+00:00",
+     "lineup_as_of": "2026-12-04T21:44:50.428Z",
+     "lineup_checked": "2026-12-04T21:55:18.513834+00:00",
      "lineup_stale": false,
      "out": [
       {
@@ -47,11 +47,6 @@
        "player": "Quentin Musty",
        "status": "IR",
        "news": "Musty (upper-body) is expected to be out long-term."
-      },
-      {
-       "player": "Kiefer Sherwood",
-       "status": "IR",
-       "news": "Sherwood (upper-body) has been activated off injured reserve."
       }
      ],
      "lines": {
@@ -68,12 +63,12 @@
       "3": [
        "Mason Marchment",
        "Michael Misa",
-       "Ty Dellandrea"
+       "Kiefer Sherwood"
       ],
       "4": [
        "Barclay Goodrow",
-       "Zack Ostapchuk",
-       "Adam Gaudette"
+       "Ty Dellandrea",
+       "Cameron Lund"
       ]
      },
      "pp1": [
@@ -86,7 +81,7 @@
      "pp2": [
       "Mason Marchment",
       "Michael Misa",
-      "Adam Gaudette",
+      "Kiefer Sherwood",
       "Dmitry Orlov",
       "Will Smith"
      ],
@@ -742,12 +737,12 @@
          "either": 6
         },
         {
-         "name": "Ty Dellandrea",
-         "jersey": 10,
-         "pp": null,
-         "n": 1,
-         "both": 0,
-         "either": 0
+         "name": "Kiefer Sherwood",
+         "jersey": 44,
+         "pp": 2,
+         "n": 10,
+         "both": 4,
+         "either": 7
         }
        ]
       },
@@ -852,12 +847,12 @@
          "either": 6
         },
         {
-         "name": "Ty Dellandrea",
-         "jersey": 10,
-         "pp": null,
-         "n": 8,
-         "both": 1,
-         "either": 4
+         "name": "Kiefer Sherwood",
+         "jersey": 44,
+         "pp": 2,
+         "n": 6,
+         "both": 0,
+         "either": 3
         }
        ]
       },
@@ -964,6 +959,116 @@
        ]
       },
       {
+       "name": "Kiefer Sherwood",
+       "jersey": 44,
+       "team": "SJS",
+       "opp": "NYI",
+       "section": "F",
+       "home": false,
+       "line": 3,
+       "pp": 2,
+       "sneaky": true,
+       "form": {
+        "points": {
+         "k": 8,
+         "k5": 0,
+         "n5": 5,
+         "k10": 3,
+         "n10": 10,
+         "p": 0.25021436004162334,
+         "p_hot": 0.1686227208976157,
+         "heater": false
+        },
+        "goals": {
+         "k": 2,
+         "k5": 0,
+         "n5": 5,
+         "k10": 0,
+         "n10": 10,
+         "p": 0.07406345057232051,
+         "p_hot": 0.03237556241234221,
+         "heater": false
+        },
+        "assists": {
+         "k": 6,
+         "k5": 0,
+         "n5": 5,
+         "k10": 3,
+         "n10": 10,
+         "p": 0.1801543392299688,
+         "p_hot": 0.1416430855539972,
+         "heater": false
+        }
+       },
+       "pos": "RW",
+       "gtd": false,
+       "role": "other",
+       "bias": "A",
+       "gp": 23,
+       "pt_games": 8,
+       "l5": [
+        0,
+        5
+       ],
+       "ast_games": 6,
+       "goal_games": 2,
+       "two_games": 1,
+       "home_split": [
+        5,
+        11
+       ],
+       "away_split": [
+        3,
+        12
+       ],
+       "l5_venue": [
+        1,
+        5
+       ],
+       "l5_venue_two": 0,
+       "pp_toi": 1.8,
+       "toi": 15.0,
+       "p": 0.25,
+       "fair": "+300",
+       "min": "+324",
+       "p2": 0.03,
+       "fair2": "+3238",
+       "min2": "+3439",
+       "adj": [
+        [
+         "opp",
+         0.9019354838709678
+        ],
+        [
+         "b2b",
+         0.86
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 0,
+        "new": true
+       },
+       "partners": [
+        {
+         "name": "Mason Marchment",
+         "jersey": 27,
+         "pp": 2,
+         "n": 6,
+         "both": 0,
+         "either": 3
+        },
+        {
+         "name": "Michael Misa",
+         "jersey": 77,
+         "pp": 2,
+         "n": 10,
+         "both": 4,
+         "either": 7
+        }
+       ]
+      },
+      {
        "name": "Jacob Trouba",
        "jersey": 65,
        "team": "SJS",
@@ -1056,12 +1161,12 @@
        },
        "partners": [
         {
-         "name": "Nolan Allan",
-         "jersey": 5,
+         "name": "Sam Dickinson",
+         "jersey": null,
          "pp": null,
-         "n": 4,
-         "both": 1,
-         "either": 1
+         "n": 21,
+         "both": 3,
+         "either": 9
         }
        ]
       },
@@ -1278,81 +1383,81 @@
        ]
       },
       {
-       "name": "Adam Gaudette",
-       "jersey": 81,
+       "name": "Cameron Lund",
+       "jersey": 46,
        "team": "SJS",
        "opp": "NYI",
        "section": "F",
        "home": false,
        "line": 4,
-       "pp": 2,
+       "pp": null,
        "sneaky": true,
        "form": {
         "points": {
-         "k": 4,
-         "k5": 2,
-         "n5": 5,
-         "k10": 4,
-         "n10": 10,
+         "k": 0,
+         "k5": 0,
+         "n5": 0,
+         "k10": 0,
+         "n10": 0,
          "p": 0.19391612903225808,
-         "p_hot": 0.26979635343618513,
+         "p_hot": 0.19391612903225808,
          "heater": false
         },
         "goals": {
-         "k": 3,
-         "k5": 1,
-         "n5": 5,
-         "k10": 3,
-         "n10": 10,
-         "p": 0.12798464516129035,
-         "p_hot": 0.1672737391304348,
+         "k": 0,
+         "k5": 0,
+         "n5": 0,
+         "k10": 0,
+         "n10": 0,
+         "p": 0.09307974193548388,
+         "p_hot": 0.09307974193548388,
          "heater": false
         },
         "assists": {
-         "k": 2,
-         "k5": 2,
-         "n5": 5,
-         "k10": 2,
-         "n10": 10,
-         "p": 0.10342193548387098,
-         "p_hot": 0.17536762973352035,
-         "heater": true
+         "k": 0,
+         "k5": 0,
+         "n5": 0,
+         "k10": 0,
+         "n10": 0,
+         "p": 0.11634967741935484,
+         "p_hot": 0.11634967741935484,
+         "heater": false
         }
        },
        "pos": "RW",
        "gtd": false,
        "role": "other",
-       "bias": "G",
-       "gp": 16,
-       "pt_games": 4,
+       "bias": null,
+       "gp": 0,
+       "pt_games": 0,
        "l5": [
-        2,
-        5
+        0,
+        0
        ],
-       "ast_games": 2,
-       "goal_games": 3,
-       "two_games": 1,
+       "ast_games": 0,
+       "goal_games": 0,
+       "two_games": 0,
        "home_split": [
-        2,
-        8
+        0,
+        0
        ],
        "away_split": [
-        2,
-        8
+        0,
+        0
        ],
        "l5_venue": [
-        2,
-        5
+        0,
+        0
        ],
        "l5_venue_two": 0,
-       "pp_toi": 1.2,
-       "toi": 13.4,
+       "pp_toi": 0.0,
+       "toi": 0.0,
        "p": 0.194,
        "fair": "+416",
        "min": "+447",
-       "p2": 0.039,
-       "fair2": "+2484",
-       "min2": "+2640",
+       "p2": 0.028,
+       "fair2": "+3454",
+       "min2": "+3667",
        "adj": [
         [
          "opp",
@@ -1366,126 +1471,24 @@
        "move": {
         "ev": 0,
         "pp": 0,
-        "new": false
+        "new": true
        },
        "partners": [
         {
          "name": "Barclay Goodrow",
          "jersey": 23,
          "pp": null,
-         "n": 11,
+         "n": 0,
          "both": 0,
-         "either": 2
+         "either": 0
         },
         {
-         "name": "Zack Ostapchuk",
-         "jersey": 63,
+         "name": "Ty Dellandrea",
+         "jersey": 10,
          "pp": null,
-         "n": 10,
-         "both": 1,
-         "either": 2
-        }
-       ]
-      },
-      {
-       "name": "Nolan Allan",
-       "jersey": 5,
-       "team": "SJS",
-       "opp": "NYI",
-       "section": "D",
-       "home": false,
-       "line": 2,
-       "pp": null,
-       "sneaky": true,
-       "form": {
-        "points": {
-         "k": 4,
-         "k5": 0,
-         "n5": 5,
-         "k10": 2,
-         "n10": 10,
-         "p": 0.18119523096774195,
-         "p_hot": 0.12950224964936885,
-         "heater": false
-        },
-        "goals": {
-         "k": 3,
-         "k5": 0,
-         "n5": 5,
-         "k10": 1,
-         "n10": 10,
-         "p": 0.10797250064516128,
-         "p_hot": 0.049912325385694255,
-         "heater": false
-        },
-        "assists": {
-         "k": 1,
-         "k5": 0,
-         "n5": 5,
-         "k10": 1,
-         "n10": 10,
-         "p": 0.07570485677419354,
-         "p_hot": 0.08228788779803647,
-         "heater": false
-        }
-       },
-       "pos": "LD",
-       "gtd": false,
-       "role": "d",
-       "bias": null,
-       "gp": 17,
-       "pt_games": 4,
-       "l5": [
-        0,
-        5
-       ],
-       "ast_games": 1,
-       "goal_games": 3,
-       "two_games": 0,
-       "home_split": [
-        3,
-        8
-       ],
-       "away_split": [
-        1,
-        9
-       ],
-       "l5_venue": [
-        0,
-        5
-       ],
-       "l5_venue_two": 0,
-       "pp_toi": 0.0,
-       "toi": 18.8,
-       "p": 0.181,
-       "fair": "+452",
-       "min": "+485",
-       "p2": 0.007,
-       "fair2": "+4900",
-       "min2": "+4900",
-       "adj": [
-        [
-         "opp",
-         0.9019354838709678
-        ],
-        [
-         "b2b",
-         0.86
-        ]
-       ],
-       "move": {
-        "ev": 0,
-        "pp": 0,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Jacob Trouba",
-         "jersey": 65,
-         "pp": null,
-         "n": 4,
-         "both": 1,
-         "either": 1
+         "n": 0,
+         "both": 0,
+         "either": 0
         }
        ]
       },
@@ -1592,13 +1595,115 @@
        ]
       },
       {
+       "name": "Sam Dickinson",
+       "jersey": null,
+       "team": "SJS",
+       "opp": "NYI",
+       "section": "D",
+       "home": false,
+       "line": 2,
+       "pp": null,
+       "sneaky": true,
+       "form": {
+        "points": {
+         "k": 4,
+         "k5": 0,
+         "n5": 5,
+         "k10": 1,
+         "n10": 10,
+         "p": 0.12942516497695852,
+         "p_hot": 0.09577770546984572,
+         "heater": false
+        },
+        "goals": {
+         "k": 1,
+         "k5": 0,
+         "n5": 5,
+         "k10": 0,
+         "n10": 10,
+         "p": 0.03279952811059908,
+         "p_hot": 0.016187781206171106,
+         "heater": false
+        },
+        "assists": {
+         "k": 3,
+         "k5": 0,
+         "n5": 5,
+         "k10": 1,
+         "n10": 10,
+         "p": 0.09839858433179723,
+         "p_hot": 0.08228788779803647,
+         "heater": false
+        }
+       },
+       "pos": "LD",
+       "gtd": false,
+       "role": "d",
+       "bias": null,
+       "gp": 27,
+       "pt_games": 4,
+       "l5": [
+        0,
+        5
+       ],
+       "ast_games": 3,
+       "goal_games": 1,
+       "two_games": 0,
+       "home_split": [
+        2,
+        13
+       ],
+       "away_split": [
+        2,
+        14
+       ],
+       "l5_venue": [
+        0,
+        5
+       ],
+       "l5_venue_two": 0,
+       "pp_toi": 0.0,
+       "toi": 17.2,
+       "p": 0.129,
+       "fair": "+673",
+       "min": "+719",
+       "p2": 0.005,
+       "fair2": "+4900",
+       "min2": "+4900",
+       "adj": [
+        [
+         "opp",
+         0.9019354838709678
+        ],
+        [
+         "b2b",
+         0.86
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 0,
+        "new": true
+       },
+       "partners": [
+        {
+         "name": "Jacob Trouba",
+         "jersey": 65,
+         "pp": null,
+         "n": 21,
+         "both": 3,
+         "either": 9
+        }
+       ]
+      },
+      {
        "name": "Ty Dellandrea",
        "jersey": 10,
        "team": "SJS",
        "opp": "NYI",
        "section": "F",
        "home": false,
-       "line": 3,
+       "line": 4,
        "pp": null,
        "sneaky": true,
        "form": {
@@ -1633,7 +1738,7 @@
          "heater": false
         }
        },
-       "pos": "RW",
+       "pos": "C",
        "gtd": false,
        "role": "other",
        "bias": null,
@@ -1678,117 +1783,7 @@
         ]
        ],
        "move": {
-        "ev": 0,
-        "pp": 0,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Mason Marchment",
-         "jersey": 27,
-         "pp": 2,
-         "n": 8,
-         "both": 1,
-         "either": 4
-        },
-        {
-         "name": "Michael Misa",
-         "jersey": 77,
-         "pp": 2,
-         "n": 1,
-         "both": 0,
-         "either": 0
-        }
-       ]
-      },
-      {
-       "name": "Zack Ostapchuk",
-       "jersey": 63,
-       "team": "SJS",
-       "opp": "NYI",
-       "section": "F",
-       "home": false,
-       "line": 4,
-       "pp": null,
-       "sneaky": true,
-       "form": {
-        "points": {
-         "k": 3,
-         "k5": 1,
-         "n5": 5,
-         "k10": 2,
-         "n10": 10,
-         "p": 0.10481952920662599,
-         "p_hot": 0.1686227208976157,
-         "heater": false
-        },
-        "goals": {
-         "k": 3,
-         "k5": 1,
-         "n5": 5,
-         "k10": 2,
-         "n10": 10,
-         "p": 0.08301706713164779,
-         "p_hot": 0.13354919495091164,
-         "heater": false
-        },
-        "assists": {
-         "k": 0,
-         "k5": 0,
-         "n5": 5,
-         "k10": 0,
-         "n10": 10,
-         "p": 0.02515668700959024,
-         "p_hot": 0.04046945301542777,
-         "heater": false
-        }
-       },
-       "pos": "C",
-       "gtd": false,
-       "role": "other",
-       "bias": null,
-       "gp": 29,
-       "pt_games": 3,
-       "l5": [
-        1,
-        5
-       ],
-       "ast_games": 0,
-       "goal_games": 3,
-       "two_games": 0,
-       "home_split": [
-        1,
-        14
-       ],
-       "away_split": [
-        2,
-        15
-       ],
-       "l5_venue": [
-        1,
-        5
-       ],
-       "l5_venue_two": 0,
-       "pp_toi": 0.1,
-       "toi": 10.3,
-       "p": 0.105,
-       "fair": "+854",
-       "min": "+911",
-       "p2": 0.006,
-       "fair2": "+4900",
-       "min2": "+4900",
-       "adj": [
-        [
-         "opp",
-         0.9019354838709678
-        ],
-        [
-         "b2b",
-         0.86
-        ]
-       ],
-       "move": {
-        "ev": 0,
+        "ev": -1,
         "pp": 0,
         "new": false
        },
@@ -1797,17 +1792,17 @@
          "name": "Barclay Goodrow",
          "jersey": 23,
          "pp": null,
-         "n": 28,
-         "both": 2,
-         "either": 3
+         "n": 6,
+         "both": 1,
+         "either": 1
         },
         {
-         "name": "Adam Gaudette",
-         "jersey": 81,
-         "pp": 2,
-         "n": 10,
-         "both": 1,
-         "either": 2
+         "name": "Cameron Lund",
+         "jersey": 46,
+         "pp": null,
+         "n": 0,
+         "both": 0,
+         "either": 0
         }
        ]
       },
@@ -2006,20 +2001,20 @@
        },
        "partners": [
         {
-         "name": "Zack Ostapchuk",
-         "jersey": 63,
+         "name": "Ty Dellandrea",
+         "jersey": 10,
          "pp": null,
-         "n": 28,
-         "both": 2,
-         "either": 3
+         "n": 6,
+         "both": 1,
+         "either": 1
         },
         {
-         "name": "Adam Gaudette",
-         "jersey": 81,
-         "pp": 2,
-         "n": 11,
+         "name": "Cameron Lund",
+         "jersey": 46,
+         "pp": null,
+         "n": 0,
          "both": 0,
-         "either": 2
+         "either": 0
         }
        ]
       }
