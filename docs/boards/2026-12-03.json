@@ -46458,7 +46458,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-04T02:33:56.524773+00:00",
+ "generated_utc": "2026-12-04T02:39:05.113101+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -46481,7 +46481,7 @@
    "id": "01",
    "game_id": 2026020448,
    "start_utc": "2026-12-04T00:00:00Z",
-   "status": "CRIT",
+   "status": "FINAL",
    "venue": "Scotiabank Arena",
    "away": {
     "abbr": "FLA",
@@ -62123,7 +62123,7 @@
    "id": "05",
    "game_id": 2026020453,
    "start_utc": "2026-12-04T00:00:00Z",
-   "status": "LIVE",
+   "status": "CRIT",
    "venue": "Lenovo Center",
    "away": {
     "abbr": "CBJ",
@@ -81917,9 +81917,9 @@
     "record": "12-11-2",
     "b2b": false,
     "goalie": "Nikke Kokko",
-    "goalie_status": "Likely",
-    "goalie_news": "Kokko is in the starter's crease at Seattle's morning skate.",
-    "goalie_source": "Mike Harrington",
+    "goalie_status": "Confirmed",
+    "goalie_news": "Kokko led the Kraken onto the ice for warmups.",
+    "goalie_source": "@sound_hockey",
     "sv": "0.0",
     "gaa": "0.0",
     "lineup_as_of": "2026-12-03T18:31:38.479Z",
@@ -85706,9 +85706,9 @@
     "record": "16-11-3",
     "b2b": true,
     "goalie": "Sebastian Cossa",
-    "goalie_status": "",
-    "goalie_news": "",
-    "goalie_source": "",
+    "goalie_status": "Confirmed",
+    "goalie_news": "Cossa led the Mammoth onto the ice for warmups.",
+    "goalie_source": "Jesse Granger",
     "sv": "0.871",
     "gaa": "3.37",
     "lineup_as_of": "2026-12-03T14:59:16.580Z",
@@ -89535,8 +89535,8 @@
     "goalie_source": "Joe Smith",
     "sv": "0.916",
     "gaa": "2.18",
-    "lineup_as_of": "2026-12-03T20:20:49.098Z",
-    "lineup_checked": "2026-12-04T00:01:10.177136+00:00",
+    "lineup_as_of": "2026-12-04T02:38:18.718Z",
+    "lineup_checked": "2026-12-04T02:38:59.372108+00:00",
     "lineup_stale": false,
     "ga_rk": 31,
     "gf_rk": 6,
@@ -89604,8 +89604,8 @@
     "record": "11-12-2",
     "b2b": false,
     "goalie": "Darcy Kuemper",
-    "goalie_status": "Likely",
-    "goalie_news": "Kuemper is expected to start vs. Minnesota on Thursday.",
+    "goalie_status": "Confirmed",
+    "goalie_news": "Kuemper led the Kings onto the ice for warmups.",
     "goalie_source": "Zach Dooley",
     "sv": "0.891",
     "gaa": "3.03",
@@ -89964,11 +89964,11 @@
       "prob": 0.463,
       "fair": "+116",
       "need": "+129",
-      "rationale": "D2 \u00b7 PP2 \u00b7 3 of L5 \u00b7 5 of L10 \u00b7 5 of 9 season",
+      "rationale": "D1 \u00b7 PP2 \u00b7 3 of L5 \u00b7 5 of L10 \u00b7 5 of 9 season",
       "player": "Brock Faber",
       "team": "MIN",
       "pp": 2,
-      "line": 2,
+      "line": 1,
       "players": [
        8482122
       ],
@@ -90041,11 +90041,11 @@
       "prob": 0.303,
       "fair": "+230",
       "need": "+249",
-      "rationale": "D2 \u00b7 PP2 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 3 of 9 season",
+      "rationale": "D1 \u00b7 PP2 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 3 of 9 season",
       "player": "Brock Faber",
       "team": "MIN",
       "pp": 2,
-      "line": 2,
+      "line": 1,
       "players": [
        8482122
       ],
@@ -90163,22 +90163,6 @@
       ]
      },
      {
-      "selection": "Hughes + Spurgeon \u00b7 both 1+ point",
-      "prob": 0.528,
-      "fair": "-112",
-      "need": "+101",
-      "rationale": "Both scored 7 of 11 games together \u00b7 independent 33% \u00b7 correlated",
-      "team": "MIN",
-      "line": 1,
-      "read": "correlated",
-      "both": 7,
-      "n": 11,
-      "players": [
-       8480800,
-       8474716
-      ]
-     },
-     {
       "selection": "Boldy + Ek \u00b7 both 1+ point",
       "prob": 0.481,
       "fair": "+108",
@@ -90192,6 +90176,22 @@
       "players": [
        8481557,
        8478493
+      ]
+     },
+     {
+      "selection": "Hughes + Faber \u00b7 both 1+ point",
+      "prob": 0.447,
+      "fair": "+124",
+      "need": "+137",
+      "rationale": "Both scored 1 of 1 games together \u00b7 independent 35% \u00b7 new pair",
+      "team": "MIN",
+      "line": 1,
+      "read": "new pair",
+      "both": 1,
+      "n": 1,
+      "players": [
+       8480800,
+       8482122
       ]
      },
      {
@@ -90363,11 +90363,11 @@
    "lineup": {
     "away": {
      "team": "MIN",
-     "as_of": "2026-12-03T20:20:49.098Z",
-     "checked": "2026-12-04T00:01:10.177136+00:00",
+     "as_of": "2026-12-04T02:38:18.718Z",
+     "checked": "2026-12-04T02:38:59.372108+00:00",
      "stale": false,
-     "source": "Joe Smith",
-     "updated_dfo": "2026-12-03T20:20:49.098Z",
+     "source": "Anthony LaPanta",
+     "updated_dfo": "2026-12-04T02:38:18.718Z",
      "forwards": [
       [
        {
@@ -90603,37 +90603,37 @@
       ],
       [
        {
-        "name": "Marcus Foligno",
-        "jersey": 17,
+        "name": "Yakov Trenin",
+        "jersey": 13,
         "pos": "LW",
         "slot": null,
-        "player_id": 8475220,
-        "dfo_id": 1689,
+        "player_id": 8478508,
+        "dfo_id": 3775,
         "gtd": false,
         "injury": null,
         "pp": null,
-        "pk": null,
-        "bias": null,
+        "pk": 1,
+        "bias": "A",
         "season": {
-         "a": 1,
-         "g": 1,
-         "gp": 16,
-         "p": 2,
+         "a": 5,
+         "g": 0,
+         "gp": 29,
+         "p": 5,
          "ppp": 0,
-         "sog": 13,
-         "toi_s": 9978
+         "sog": 26,
+         "toi_s": 22438
         },
         "last5": {
-         "a": 0,
+         "a": 1,
          "g": 0,
          "gp": 5,
-         "p": 0,
+         "p": 1,
          "ppp": 0,
-         "sog": 6,
-         "toi_s": 3045
+         "sog": 2,
+         "toi_s": 3675
         },
-        "l5_point_games": 0,
-        "gp": 16,
+        "l5_point_games": 1,
+        "gp": 29,
         "move": {
          "ev": 1,
          "pp": 0,
@@ -90719,37 +90719,37 @@
       ],
       [
        {
-        "name": "Yakov Trenin",
-        "jersey": 13,
+        "name": "Marcus Foligno",
+        "jersey": 17,
         "pos": "LW",
         "slot": null,
-        "player_id": 8478508,
-        "dfo_id": 3775,
+        "player_id": 8475220,
+        "dfo_id": 1689,
         "gtd": false,
         "injury": null,
         "pp": null,
-        "pk": 1,
-        "bias": "A",
+        "pk": null,
+        "bias": null,
         "season": {
-         "a": 5,
-         "g": 0,
-         "gp": 29,
-         "p": 5,
+         "a": 1,
+         "g": 1,
+         "gp": 16,
+         "p": 2,
          "ppp": 0,
-         "sog": 26,
-         "toi_s": 22438
+         "sog": 13,
+         "toi_s": 9978
         },
         "last5": {
-         "a": 1,
+         "a": 0,
          "g": 0,
          "gp": 5,
-         "p": 1,
+         "p": 0,
          "ppp": 0,
-         "sog": 2,
-         "toi_s": 3675
+         "sog": 6,
+         "toi_s": 3045
         },
-        "l5_point_games": 1,
-        "gp": 29,
+        "l5_point_games": 0,
+        "gp": 16,
         "move": {
          "ev": 0,
          "pp": 0,
@@ -90875,39 +90875,39 @@
         }
        },
        {
-        "name": "Jared Spurgeon",
-        "jersey": 46,
+        "name": "Brock Faber",
+        "jersey": 7,
         "pos": "RD",
         "slot": null,
-        "player_id": 8474716,
-        "dfo_id": 1557,
+        "player_id": 8482122,
+        "dfo_id": 30792,
         "gtd": false,
         "injury": null,
-        "pp": null,
-        "pk": 1,
-        "bias": "A",
+        "pp": 2,
+        "pk": 2,
+        "bias": null,
         "season": {
-         "a": 8,
+         "a": 3,
          "g": 2,
-         "gp": 21,
-         "p": 10,
-         "ppp": 1,
-         "sog": 24,
-         "toi_s": 25606
+         "gp": 9,
+         "p": 5,
+         "ppp": 0,
+         "sog": 14,
+         "toi_s": 14293
         },
         "last5": {
-         "a": 1,
-         "g": 0,
+         "a": 2,
+         "g": 1,
          "gp": 5,
-         "p": 1,
+         "p": 3,
          "ppp": 0,
-         "sog": 3,
-         "toi_s": 6348
+         "sog": 7,
+         "toi_s": 8153
         },
-        "l5_point_games": 1,
-        "gp": 21,
+        "l5_point_games": 3,
+        "gp": 9,
         "move": {
-         "ev": 1,
+         "ev": 0,
          "pp": -1,
          "new": false
         }
@@ -90953,39 +90953,39 @@
         }
        },
        {
-        "name": "Brock Faber",
-        "jersey": 7,
+        "name": "Jared Spurgeon",
+        "jersey": 46,
         "pos": "RD",
         "slot": null,
-        "player_id": 8482122,
-        "dfo_id": 30792,
+        "player_id": 8474716,
+        "dfo_id": 1557,
         "gtd": false,
         "injury": null,
-        "pp": 2,
-        "pk": 2,
-        "bias": null,
+        "pp": null,
+        "pk": 1,
+        "bias": "A",
         "season": {
-         "a": 3,
+         "a": 8,
          "g": 2,
-         "gp": 9,
-         "p": 5,
-         "ppp": 0,
-         "sog": 14,
-         "toi_s": 14293
+         "gp": 21,
+         "p": 10,
+         "ppp": 1,
+         "sog": 24,
+         "toi_s": 25606
         },
         "last5": {
-         "a": 2,
-         "g": 1,
+         "a": 1,
+         "g": 0,
          "gp": 5,
-         "p": 3,
+         "p": 1,
          "ppp": 0,
-         "sog": 7,
-         "toi_s": 8153
+         "sog": 3,
+         "toi_s": 6348
         },
-        "l5_point_games": 3,
-        "gp": 9,
+        "l5_point_games": 1,
+        "gp": 21,
         "move": {
-         "ev": -1,
+         "ev": 0,
          "pp": -1,
          "new": false
         }
@@ -91537,7 +91537,7 @@
         "l5_point_games": 3,
         "gp": 9,
         "move": {
-         "ev": -1,
+         "ev": 0,
          "pp": -1,
          "new": false
         }
@@ -91617,7 +91617,7 @@
         "l5_point_games": 1,
         "gp": 29,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -91693,7 +91693,7 @@
         "l5_point_games": 1,
         "gp": 21,
         "move": {
-         "ev": 1,
+         "ev": 0,
          "pp": -1,
          "new": false
         }
@@ -91809,7 +91809,7 @@
         "l5_point_games": 3,
         "gp": 9,
         "move": {
-         "ev": -1,
+         "ev": 0,
          "pp": -1,
          "new": false
         }
@@ -91864,14 +91864,14 @@
      "unit_ratings": {
       "d1": {
        "rank": 13,
-       "rating": 75.66983706046227
+       "rating": 75.21036526730352
       },
       "d2": {
-       "rank": 14,
-       "rating": 73.65198042712801
+       "rank": 9,
+       "rating": 74.8906446403745
       },
       "d3": {
-       "rank": 22,
+       "rank": 21,
        "rating": 71.4469042877604
       },
       "d4": {
@@ -91879,20 +91879,20 @@
        "rating": 0
       },
       "f1": {
-       "rank": 34,
+       "rank": 33,
        "rating": 71.5629880288299
       },
       "f2": {
-       "rank": 30,
+       "rank": 31,
        "rating": 72.19322908399022
       },
       "f3": {
-       "rank": 32,
-       "rating": 69.72127174936315
+       "rank": 31,
+       "rating": 69.90433268659805
       },
       "f4": {
-       "rank": 12,
-       "rating": 72.58275136254883
+       "rank": 13,
+       "rating": 72.46071073772558
       },
       "g": {
        "rank": 28,
