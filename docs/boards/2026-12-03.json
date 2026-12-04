@@ -46458,7 +46458,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-04T02:49:16.285990+00:00",
+ "generated_utc": "2026-12-04T02:54:23.301998+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -85711,8 +85711,8 @@
     "goalie_source": "Jesse Granger",
     "sv": "0.871",
     "gaa": "3.37",
-    "lineup_as_of": "2026-12-03T14:59:16.580Z",
-    "lineup_checked": "2026-12-04T00:01:09.959860+00:00",
+    "lineup_as_of": "2026-12-04T02:50:58.574Z",
+    "lineup_checked": "2026-12-04T02:54:19.367284+00:00",
     "lineup_stale": false,
     "ga_rk": 7,
     "gf_rk": 11,
@@ -85747,6 +85747,26 @@
       "at": "2026-12-04T00:01:09.962510+00:00",
       "kind": "out",
       "text": "OUT: Gregor Biber (was L3)"
+     },
+     {
+      "at": "2026-12-04T02:54:19.371786+00:00",
+      "kind": "in",
+      "text": "IN: Daniil But \u2192 L3, PP2"
+     },
+     {
+      "at": "2026-12-04T02:54:19.371786+00:00",
+      "kind": "in",
+      "text": "IN: Liam O'Brien \u2192 L4"
+     },
+     {
+      "at": "2026-12-04T02:54:19.371786+00:00",
+      "kind": "out",
+      "text": "OUT: Kailer Yamamoto (was L3)"
+     },
+     {
+      "at": "2026-12-04T02:54:19.371786+00:00",
+      "kind": "out",
+      "text": "OUT: Nick DeSimone (was L3)"
      }
     ],
     "rates": {
@@ -86149,6 +86169,21 @@
        8484386
       ],
       "sneaky": true
+     },
+     {
+      "selection": "Daniil But \u00b7 1+ point",
+      "prob": 0.288,
+      "fair": "+247",
+      "need": "+268",
+      "rationale": "L3 \u00b7 PP2 \u00b7 3 of L5 \u00b7 3 of L10 \u00b7 7 of 23 season \u00b7 B2B",
+      "player": "Daniil But",
+      "team": "UTA",
+      "pp": 2,
+      "line": 3,
+      "players": [
+       8484388
+      ],
+      "sneaky": true
      }
     ],
     "sneaky_assist": [
@@ -86164,6 +86199,21 @@
       "line": 2,
       "players": [
        8478397
+      ],
+      "sneaky": true
+     },
+     {
+      "selection": "Daniil But \u00b7 1+ assist",
+      "prob": 0.259,
+      "fair": "+285",
+      "need": "+308",
+      "rationale": "L3 \u00b7 PP2 \u00b7 3 of L5 \u00b7 3 of L10 \u00b7 5 of 23 season \u00b7 B2B",
+      "player": "Daniil But",
+      "team": "UTA",
+      "pp": 2,
+      "line": 3,
+      "players": [
+       8484388
       ],
       "sneaky": true
      },
@@ -86417,11 +86467,11 @@
    "lineup": {
     "away": {
      "team": "UTA",
-     "as_of": "2026-12-03T14:59:16.580Z",
-     "checked": "2026-12-04T00:01:09.959860+00:00",
+     "as_of": "2026-12-04T02:50:58.574Z",
+     "checked": "2026-12-04T02:54:19.367284+00:00",
      "stale": false,
-     "source": "Last Game (2026-12-02)",
-     "updated_dfo": "2026-12-03T14:59:16.580Z",
+     "source": "@VGK_PR",
+     "updated_dfo": "2026-12-04T02:50:58.574Z",
      "forwards": [
       [
        {
@@ -86657,41 +86707,41 @@
       ],
       [
        {
-        "name": "Kailer Yamamoto",
-        "jersey": 56,
+        "name": "Jack McBain",
+        "jersey": 22,
         "pos": "LW",
         "slot": null,
-        "player_id": 8479977,
-        "dfo_id": 2796,
+        "player_id": 8480855,
+        "dfo_id": 28796,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": null,
         "pk": 2,
-        "bias": "A",
+        "bias": null,
         "season": {
-         "a": 10,
-         "g": 3,
-         "gp": 21,
-         "p": 13,
-         "ppp": 4,
-         "sog": 33,
-         "toi_s": 20030
+         "a": 6,
+         "g": 4,
+         "gp": 30,
+         "p": 10,
+         "ppp": 0,
+         "sog": 28,
+         "toi_s": 23326
         },
         "last5": {
-         "a": 1,
-         "g": 0,
+         "a": 2,
+         "g": 1,
          "gp": 5,
-         "p": 1,
+         "p": 3,
          "ppp": 0,
-         "sog": 1,
-         "toi_s": 4521
+         "sog": 4,
+         "toi_s": 4082
         },
-        "l5_point_games": 1,
-        "gp": 21,
+        "l5_point_games": 2,
+        "gp": 30,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": true
+         "new": false
         }
        },
        {
@@ -86733,9 +86783,49 @@
         }
        },
        {
+        "name": "Daniil But",
+        "jersey": 50,
+        "pos": "RW",
+        "slot": null,
+        "player_id": 8484388,
+        "dfo_id": 38459,
+        "gtd": false,
+        "injury": null,
+        "pp": 2,
+        "pk": null,
+        "bias": "A",
+        "season": {
+         "a": 5,
+         "g": 2,
+         "gp": 23,
+         "p": 7,
+         "ppp": 0,
+         "sog": 28,
+         "toi_s": 14285
+        },
+        "last5": {
+         "a": 3,
+         "g": 0,
+         "gp": 5,
+         "p": 3,
+         "ppp": 0,
+         "sog": 10,
+         "toi_s": 3300
+        },
+        "l5_point_games": 3,
+        "gp": 23,
+        "move": {
+         "ev": 0,
+         "pp": 1,
+         "new": false
+        }
+       }
+      ],
+      [
+       {
         "name": "Yegor Borikov",
         "jersey": 65,
-        "pos": "RW",
+        "pos": "LW",
         "slot": null,
         "player_id": 8485594,
         "dfo_id": 38905,
@@ -86765,13 +86855,11 @@
         "l5_point_games": 1,
         "gp": 3,
         "move": {
-         "ev": 1,
+         "ev": 0,
          "pp": 0,
          "new": false
         }
-       }
-      ],
-      [
+       },
        {
         "name": "Kevin Stenlund",
         "jersey": 82,
@@ -86811,39 +86899,39 @@
         }
        },
        {
-        "name": "Jack McBain",
-        "jersey": 22,
+        "name": "Liam O'Brien",
+        "jersey": 38,
         "pos": "RW",
         "slot": null,
-        "player_id": 8480855,
-        "dfo_id": 28796,
+        "player_id": 8477070,
+        "dfo_id": 2377,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 6,
-         "g": 4,
-         "gp": 30,
-         "p": 10,
+         "a": 0,
+         "g": 1,
+         "gp": 15,
+         "p": 1,
          "ppp": 0,
-         "sog": 28,
-         "toi_s": 23326
+         "sog": 11,
+         "toi_s": 7735
         },
         "last5": {
-         "a": 2,
-         "g": 1,
+         "a": 0,
+         "g": 0,
          "gp": 5,
-         "p": 3,
+         "p": 0,
          "ppp": 0,
          "sog": 4,
-         "toi_s": 4082
+         "toi_s": 3073
         },
-        "l5_point_games": 2,
-        "gp": 30,
+        "l5_point_games": 0,
+        "gp": 15,
         "move": {
-         "ev": -1,
+         "ev": 0,
          "pp": 0,
          "new": false
         }
@@ -87018,7 +87106,7 @@
         "gtd": false,
         "injury": null,
         "pp": null,
-        "pk": null,
+        "pk": 2,
         "bias": null,
         "season": {
          "a": 0,
@@ -87047,41 +87135,41 @@
         }
        },
        {
-        "name": "Nick DeSimone",
-        "jersey": 57,
+        "name": "Tomas Lavoie",
+        "jersey": null,
         "pos": "RD",
         "slot": null,
-        "player_id": 8480084,
-        "dfo_id": 2886,
+        "player_id": null,
+        "dfo_id": 36879,
         "gtd": false,
         "injury": null,
         "pp": null,
-        "pk": 2,
+        "pk": null,
         "bias": null,
         "season": {
          "a": 0,
          "g": 0,
-         "gp": 15,
+         "gp": 0,
          "p": 0,
          "ppp": 0,
-         "sog": 10,
-         "toi_s": 12045
+         "sog": 0,
+         "toi_s": 0
         },
         "last5": {
          "a": 0,
-         "g": 0,
-         "gp": 5,
-         "p": 0,
+         "g": 1,
+         "gp": 3,
+         "p": 1,
          "ppp": 0,
-         "sog": 4,
-         "toi_s": 3765
+         "sog": 3,
+         "toi_s": 2468
         },
         "l5_point_games": 0,
-        "gp": 15,
+        "gp": 0,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        }
       ]
@@ -87401,7 +87489,7 @@
         "l5_point_games": 1,
         "gp": 3,
         "move": {
-         "ev": 1,
+         "ev": 0,
          "pp": 0,
          "new": false
         }
@@ -87483,41 +87571,41 @@
         }
        },
        {
-        "name": "Kailer Yamamoto",
-        "jersey": 56,
+        "name": "Daniil But",
+        "jersey": 50,
         "pos": null,
         "slot": 4,
-        "player_id": 8479977,
-        "dfo_id": 2796,
+        "player_id": 8484388,
+        "dfo_id": 38459,
         "gtd": false,
         "injury": null,
         "pp": 2,
-        "pk": 2,
+        "pk": null,
         "bias": "A",
         "season": {
-         "a": 10,
-         "g": 3,
-         "gp": 21,
-         "p": 13,
-         "ppp": 4,
-         "sog": 33,
-         "toi_s": 20030
+         "a": 5,
+         "g": 2,
+         "gp": 23,
+         "p": 7,
+         "ppp": 0,
+         "sog": 28,
+         "toi_s": 14285
         },
         "last5": {
-         "a": 1,
+         "a": 3,
          "g": 0,
          "gp": 5,
-         "p": 1,
+         "p": 3,
          "ppp": 0,
-         "sog": 1,
-         "toi_s": 4521
+         "sog": 10,
+         "toi_s": 3300
         },
-        "l5_point_games": 1,
-        "gp": 21,
+        "l5_point_games": 3,
+        "gp": 23,
         "move": {
          "ev": 0,
-         "pp": 0,
-         "new": true
+         "pp": 1,
+         "new": false
         }
        },
        {
@@ -87755,50 +87843,50 @@
         }
        },
        {
-        "name": "Kailer Yamamoto",
-        "jersey": 56,
+        "name": "Jack McBain",
+        "jersey": 22,
         "pos": null,
         "slot": 2,
-        "player_id": 8479977,
-        "dfo_id": 2796,
+        "player_id": 8480855,
+        "dfo_id": 28796,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": null,
         "pk": 2,
-        "bias": "A",
+        "bias": null,
         "season": {
-         "a": 10,
-         "g": 3,
-         "gp": 21,
-         "p": 13,
-         "ppp": 4,
-         "sog": 33,
-         "toi_s": 20030
+         "a": 6,
+         "g": 4,
+         "gp": 30,
+         "p": 10,
+         "ppp": 0,
+         "sog": 28,
+         "toi_s": 23326
         },
         "last5": {
-         "a": 1,
-         "g": 0,
+         "a": 2,
+         "g": 1,
          "gp": 5,
-         "p": 1,
+         "p": 3,
          "ppp": 0,
-         "sog": 1,
-         "toi_s": 4521
+         "sog": 4,
+         "toi_s": 4082
         },
-        "l5_point_games": 1,
-        "gp": 21,
+        "l5_point_games": 2,
+        "gp": 30,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": true
+         "new": false
         }
        },
        {
-        "name": "Nick DeSimone",
-        "jersey": 57,
+        "name": "Artem Duda",
+        "jersey": 84,
         "pos": null,
         "slot": 3,
-        "player_id": 8480084,
-        "dfo_id": 2886,
+        "player_id": 8483436,
+        "dfo_id": 36382,
         "gtd": false,
         "injury": null,
         "pp": null,
@@ -87807,11 +87895,11 @@
         "season": {
          "a": 0,
          "g": 0,
-         "gp": 15,
+         "gp": 8,
          "p": 0,
          "ppp": 0,
-         "sog": 10,
-         "toi_s": 12045
+         "sog": 7,
+         "toi_s": 6811
         },
         "last5": {
          "a": 0,
@@ -87819,15 +87907,15 @@
          "gp": 5,
          "p": 0,
          "ppp": 0,
-         "sog": 4,
-         "toi_s": 3765
+         "sog": 1,
+         "toi_s": 4163
         },
         "l5_point_games": 0,
-        "gp": 15,
+        "gp": 8,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -87915,20 +88003,20 @@
        "rating": 0
       },
       "f1": {
-       "rank": 30,
+       "rank": 28,
        "rating": 73.42955204638787
       },
       "f2": {
-       "rank": 13,
+       "rank": 14,
        "rating": 75.44358811055992
       },
       "f3": {
-       "rank": 20,
-       "rating": 72.78468950711832
+       "rank": 24,
+       "rating": 72.0844276842444
       },
       "f4": {
-       "rank": 14,
-       "rating": 72.3262779450531
+       "rank": 17,
+       "rating": 71.91977873674156
       },
       "g": {
        "rank": 28,
