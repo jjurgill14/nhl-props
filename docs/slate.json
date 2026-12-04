@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "generated_utc": "2026-12-04T00:37:12.384971+00:00",
+ "generated_utc": "2026-12-04T00:42:20.222868+00:00",
  "games": [
   {
    "game_id": 2026020448,
@@ -19495,7 +19495,7 @@
    "start_et": "7:30 PM",
    "away": "NYI",
    "home": "PHI",
-   "state": "PRE",
+   "state": "LIVE",
    "venue": "Xfinity Mobile Arena",
    "teams": {
     "away": {
@@ -27306,8 +27306,8 @@
      "ppga_rk": 6,
      "l5_gf": 3.8,
      "l5_ga": 3.0,
-     "lineup_as_of": "2026-12-03T18:08:20.757Z",
-     "lineup_checked": "2026-12-03T23:35:11.144470+00:00",
+     "lineup_as_of": "2026-12-04T00:40:06.229Z",
+     "lineup_checked": "2026-12-04T00:42:16.323403+00:00",
      "lineup_stale": false,
      "out": [
       {
@@ -27321,11 +27321,6 @@
        "news": "Kozak (undisclosed) has been placed on IR."
       },
       {
-       "player": "Zach Benson",
-       "status": "DTD",
-       "news": "Benson (upper-body) is a game-time decision in Calgary on Thursday."
-      },
-      {
        "player": "Noah Ostlund",
        "status": "DTD",
        "news": "Ostlund (undisclosed) is expected to miss at least a month."
@@ -27333,28 +27328,28 @@
      ],
      "lines": {
       "1": [
-       "Peyton Krebs",
+       "Zach Benson",
        "Jiri Kulich",
        "Tage Thompson"
       ],
       "2": [
+       "Peyton Krebs",
        "Josh Norris",
-       "Konsta Helenius",
        "Jack Quinn"
       ],
       "3": [
        "Jason Zucker",
-       "Ryan McLeod",
+       "Konsta Helenius",
        "Josh Doan"
       ],
       "4": [
        "Beck Malenstyn",
-       "Justin Danforth",
+       "Ryan McLeod",
        "Sam Carrick"
       ]
      },
      "pp1": [
-      "Josh Doan",
+      "Zach Benson",
       "Jiri Kulich",
       "Jack Quinn",
       "Tage Thompson",
@@ -27362,12 +27357,122 @@
      ],
      "pp2": [
       "Jason Zucker",
-      "Ryan McLeod",
       "Konsta Helenius",
+      "Josh Doan",
       "Owen Power",
       "Josh Norris"
      ],
      "players": [
+      {
+       "name": "Zach Benson",
+       "jersey": 6,
+       "team": "BUF",
+       "opp": "CGY",
+       "section": "F",
+       "home": false,
+       "line": 1,
+       "pp": 1,
+       "sneaky": false,
+       "form": {
+        "points": {
+         "k": 16,
+         "k5": 5,
+         "n5": 5,
+         "k10": 6,
+         "n10": 10,
+         "p": 0.708796559139785,
+         "p_hot": 0.7667305469845723,
+         "heater": true
+        },
+        "goals": {
+         "k": 5,
+         "k5": 3,
+         "n5": 5,
+         "k10": 3,
+         "n10": 10,
+         "p": 0.25254365591397854,
+         "p_hot": 0.4123929312762974,
+         "heater": true
+        },
+        "assists": {
+         "k": 14,
+         "k5": 4,
+         "n5": 5,
+         "k10": 5,
+         "n10": 10,
+         "p": 0.5971750537634409,
+         "p_hot": 0.6065779523141656,
+         "heater": true
+        }
+       },
+       "pos": "LW",
+       "gtd": false,
+       "role": "pp1",
+       "bias": "A",
+       "gp": 25,
+       "pt_games": 16,
+       "l5": [
+        5,
+        5
+       ],
+       "ast_games": 14,
+       "goal_games": 5,
+       "two_games": 5,
+       "home_split": [
+        4,
+        11
+       ],
+       "away_split": [
+        12,
+        14
+       ],
+       "l5_venue": [
+        4,
+        5
+       ],
+       "l5_venue_two": 1,
+       "pp_toi": 2.4,
+       "toi": 20.9,
+       "p": 0.709,
+       "fair": "-243",
+       "min": "-202",
+       "p2": 0.23,
+       "fair2": "+334",
+       "min2": "+360",
+       "adj": [
+        [
+         "opp",
+         1.0464516129032257
+        ],
+        [
+         "venue",
+         1.1
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 0,
+        "new": true
+       },
+       "partners": [
+        {
+         "name": "Jiri Kulich",
+         "jersey": 20,
+         "pp": 1,
+         "n": 5,
+         "both": 4,
+         "either": 5
+        },
+        {
+         "name": "Tage Thompson",
+         "jersey": 72,
+         "pp": 1,
+         "n": 14,
+         "both": 10,
+         "either": 12
+        }
+       ]
+      },
       {
        "name": "Tage Thompson",
        "jersey": 72,
@@ -27457,12 +27562,12 @@
        },
        "partners": [
         {
-         "name": "Peyton Krebs",
-         "jersey": 19,
-         "pp": null,
-         "n": 13,
-         "both": 6,
-         "either": 8
+         "name": "Zach Benson",
+         "jersey": 6,
+         "pp": 1,
+         "n": 14,
+         "both": 10,
+         "either": 12
         },
         {
          "name": "Jiri Kulich",
@@ -27563,18 +27668,18 @@
        },
        "partners": [
         {
+         "name": "Peyton Krebs",
+         "jersey": 19,
+         "pp": null,
+         "n": 5,
+         "both": 3,
+         "either": 5
+        },
+        {
          "name": "Josh Norris",
          "jersey": 9,
          "pp": 2,
          "n": 2,
-         "both": 0,
-         "either": 1
-        },
-        {
-         "name": "Konsta Helenius",
-         "jersey": 94,
-         "pp": 2,
-         "n": 1,
          "both": 0,
          "either": 1
         }
@@ -27767,12 +27872,12 @@
        },
        "partners": [
         {
-         "name": "Peyton Krebs",
-         "jersey": 19,
-         "pp": null,
-         "n": 2,
-         "both": 1,
-         "either": 1
+         "name": "Zach Benson",
+         "jersey": 6,
+         "pp": 1,
+         "n": 5,
+         "both": 4,
+         "either": 5
         },
         {
          "name": "Tage Thompson",
@@ -27781,112 +27886,6 @@
          "n": 8,
          "both": 5,
          "either": 6
-        }
-       ]
-      },
-      {
-       "name": "Josh Doan",
-       "jersey": 91,
-       "team": "BUF",
-       "opp": "CGY",
-       "section": "F",
-       "home": false,
-       "line": 3,
-       "pp": 1,
-       "sneaky": false,
-       "form": {
-        "points": {
-         "k": 10,
-         "k5": 3,
-         "n5": 5,
-         "k10": 6,
-         "n10": 10,
-         "p": 0.42814820276497695,
-         "p_hot": 0.6060319775596072,
-         "heater": true
-        },
-        "goals": {
-         "k": 5,
-         "k5": 1,
-         "n5": 5,
-         "k10": 2,
-         "n10": 10,
-         "p": 0.2164659907834101,
-         "p_hot": 0.23840897615708276,
-         "heater": false
-        },
-        "assists": {
-         "k": 5,
-         "k5": 2,
-         "n5": 5,
-         "k10": 4,
-         "n10": 10,
-         "p": 0.24277677419354843,
-         "p_hot": 0.4149408134642356,
-         "heater": true
-        }
-       },
-       "pos": "RW",
-       "gtd": false,
-       "role": "pp1",
-       "bias": "A",
-       "gp": 27,
-       "pt_games": 10,
-       "l5": [
-        3,
-        5
-       ],
-       "ast_games": 5,
-       "goal_games": 5,
-       "two_games": 0,
-       "home_split": [
-        5,
-        12
-       ],
-       "away_split": [
-        5,
-        15
-       ],
-       "l5_venue": [
-        3,
-        5
-       ],
-       "l5_venue_two": 0,
-       "pp_toi": 2.4,
-       "toi": 15.0,
-       "p": 0.428,
-       "fair": "+134",
-       "min": "+148",
-       "p2": 0.048,
-       "fair2": "+1990",
-       "min2": "+2116",
-       "adj": [
-        [
-         "opp",
-         1.0464516129032257
-        ]
-       ],
-       "move": {
-        "ev": 0,
-        "pp": 0,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Jason Zucker",
-         "jersey": 17,
-         "pp": 2,
-         "n": 6,
-         "both": 3,
-         "either": 4
-        },
-        {
-         "name": "Ryan McLeod",
-         "jersey": 71,
-         "pp": 2,
-         "n": 4,
-         "both": 2,
-         "either": 3
         }
        ]
       },
@@ -27985,116 +27984,6 @@
          "n": 22,
          "both": 5,
          "either": 17
-        }
-       ]
-      },
-      {
-       "name": "Konsta Helenius",
-       "jersey": 94,
-       "team": "BUF",
-       "opp": "CGY",
-       "section": "F",
-       "home": false,
-       "line": 2,
-       "pp": 2,
-       "sneaky": false,
-       "form": {
-        "points": {
-         "k": 4,
-         "k5": 3,
-         "n5": 5,
-         "k10": 3,
-         "n10": 10,
-         "p": 0.38676851612903235,
-         "p_hot": 0.4364158204768584,
-         "heater": true
-        },
-        "goals": {
-         "k": 1,
-         "k5": 0,
-         "n5": 5,
-         "k10": 0,
-         "n10": 10,
-         "p": 0.14503819354838712,
-         "p_hot": 0.0760724824684432,
-         "heater": false
-        },
-        "assists": {
-         "k": 3,
-         "k5": 3,
-         "n5": 5,
-         "k10": 3,
-         "n10": 10,
-         "p": 0.28316980645161294,
-         "p_hot": 0.3963776718092567,
-         "heater": true
-        }
-       },
-       "pos": "C",
-       "gtd": false,
-       "role": "top6",
-       "bias": "A",
-       "gp": 12,
-       "pt_games": 4,
-       "l5": [
-        3,
-        5
-       ],
-       "ast_games": 3,
-       "goal_games": 1,
-       "two_games": 0,
-       "home_split": [
-        0,
-        5
-       ],
-       "away_split": [
-        4,
-        7
-       ],
-       "l5_venue": [
-        3,
-        5
-       ],
-       "l5_venue_two": 0,
-       "pp_toi": 0.2,
-       "toi": 11.9,
-       "p": 0.387,
-       "fair": "+159",
-       "min": "+174",
-       "p2": 0.037,
-       "fair2": "+2615",
-       "min2": "+2778",
-       "adj": [
-        [
-         "opp",
-         1.0464516129032257
-        ],
-        [
-         "venue",
-         1.1
-        ]
-       ],
-       "move": {
-        "ev": 0,
-        "pp": 0,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Josh Norris",
-         "jersey": 9,
-         "pp": 2,
-         "n": 5,
-         "both": 2,
-         "either": 2
-        },
-        {
-         "name": "Jack Quinn",
-         "jersey": 22,
-         "pp": 1,
-         "n": 1,
-         "both": 0,
-         "either": 1
         }
        ]
       },
@@ -28203,7 +28092,7 @@
        "opp": "CGY",
        "section": "F",
        "home": false,
-       "line": 1,
+       "line": 2,
        "pp": null,
        "sneaky": false,
        "form": {
@@ -28279,26 +28168,132 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": -1,
         "pp": 0,
         "new": false
        },
        "partners": [
         {
-         "name": "Jiri Kulich",
-         "jersey": 20,
-         "pp": 1,
+         "name": "Josh Norris",
+         "jersey": 9,
+         "pp": 2,
          "n": 2,
-         "both": 1,
-         "either": 1
+         "both": 0,
+         "either": 0
         },
         {
-         "name": "Tage Thompson",
-         "jersey": 72,
+         "name": "Jack Quinn",
+         "jersey": 22,
          "pp": 1,
-         "n": 13,
-         "both": 6,
-         "either": 8
+         "n": 5,
+         "both": 3,
+         "either": 5
+        }
+       ]
+      },
+      {
+       "name": "Josh Doan",
+       "jersey": 91,
+       "team": "BUF",
+       "opp": "CGY",
+       "section": "F",
+       "home": false,
+       "line": 3,
+       "pp": 2,
+       "sneaky": true,
+       "form": {
+        "points": {
+         "k": 10,
+         "k5": 3,
+         "n5": 5,
+         "k10": 6,
+         "n10": 10,
+         "p": 0.3587834101382488,
+         "p_hot": 0.500476858345021,
+         "heater": true
+        },
+        "goals": {
+         "k": 5,
+         "k5": 1,
+         "n5": 5,
+         "k10": 2,
+         "n10": 10,
+         "p": 0.17819576036866358,
+         "p_hot": 0.18017166900420756,
+         "heater": false
+        },
+        "assists": {
+         "k": 5,
+         "k5": 2,
+         "n5": 5,
+         "k10": 4,
+         "n10": 10,
+         "p": 0.18537142857142858,
+         "p_hot": 0.3275848527349229,
+         "heater": true
+        }
+       },
+       "pos": "RW",
+       "gtd": false,
+       "role": "other",
+       "bias": "A",
+       "gp": 27,
+       "pt_games": 10,
+       "l5": [
+        3,
+        5
+       ],
+       "ast_games": 5,
+       "goal_games": 5,
+       "two_games": 0,
+       "home_split": [
+        5,
+        12
+       ],
+       "away_split": [
+        5,
+        15
+       ],
+       "l5_venue": [
+        3,
+        5
+       ],
+       "l5_venue_two": 0,
+       "pp_toi": 2.4,
+       "toi": 15.0,
+       "p": 0.359,
+       "fair": "+179",
+       "min": "+195",
+       "p2": 0.01,
+       "fair2": "+4900",
+       "min2": "+4900",
+       "adj": [
+        [
+         "opp",
+         1.0464516129032257
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": -1,
+        "new": false
+       },
+       "partners": [
+        {
+         "name": "Jason Zucker",
+         "jersey": 17,
+         "pp": 2,
+         "n": 6,
+         "both": 3,
+         "either": 4
+        },
+        {
+         "name": "Konsta Helenius",
+         "jersey": 94,
+         "pp": 2,
+         "n": 1,
+         "both": 0,
+         "either": 1
         }
        ]
       },
@@ -28344,7 +28339,7 @@
          "heater": false
         }
        },
-       "pos": "LW",
+       "pos": "C",
        "gtd": false,
        "role": "top6",
        "bias": "G",
@@ -28391,18 +28386,128 @@
        },
        "partners": [
         {
-         "name": "Konsta Helenius",
-         "jersey": 94,
-         "pp": 2,
-         "n": 5,
-         "both": 2,
-         "either": 2
+         "name": "Peyton Krebs",
+         "jersey": 19,
+         "pp": null,
+         "n": 2,
+         "both": 0,
+         "either": 0
         },
         {
          "name": "Jack Quinn",
          "jersey": 22,
          "pp": 1,
          "n": 2,
+         "both": 0,
+         "either": 1
+        }
+       ]
+      },
+      {
+       "name": "Konsta Helenius",
+       "jersey": 94,
+       "team": "BUF",
+       "opp": "CGY",
+       "section": "F",
+       "home": false,
+       "line": 3,
+       "pp": 2,
+       "sneaky": true,
+       "form": {
+        "points": {
+         "k": 4,
+         "k5": 3,
+         "n5": 5,
+         "k10": 3,
+         "n10": 10,
+         "p": 0.34532903225806455,
+         "p_hot": 0.40038148667601686,
+         "heater": true
+        },
+        "goals": {
+         "k": 1,
+         "k5": 0,
+         "n5": 5,
+         "k10": 0,
+         "n10": 10,
+         "p": 0.11280748387096776,
+         "p_hot": 0.04804577840112202,
+         "heater": false
+        },
+        "assists": {
+         "k": 3,
+         "k5": 3,
+         "n5": 5,
+         "k10": 3,
+         "n10": 10,
+         "p": 0.2417303225806452,
+         "p_hot": 0.3603433380084152,
+         "heater": true
+        }
+       },
+       "pos": "C",
+       "gtd": false,
+       "role": "other",
+       "bias": "A",
+       "gp": 12,
+       "pt_games": 4,
+       "l5": [
+        3,
+        5
+       ],
+       "ast_games": 3,
+       "goal_games": 1,
+       "two_games": 0,
+       "home_split": [
+        0,
+        5
+       ],
+       "away_split": [
+        4,
+        7
+       ],
+       "l5_venue": [
+        3,
+        5
+       ],
+       "l5_venue_two": 0,
+       "pp_toi": 0.2,
+       "toi": 11.9,
+       "p": 0.345,
+       "fair": "+190",
+       "min": "+207",
+       "p2": 0.018,
+       "fair2": "+4900",
+       "min2": "+4900",
+       "adj": [
+        [
+         "opp",
+         1.0464516129032257
+        ],
+        [
+         "venue",
+         1.1
+        ]
+       ],
+       "move": {
+        "ev": -1,
+        "pp": 0,
+        "new": false
+       },
+       "partners": [
+        {
+         "name": "Jason Zucker",
+         "jersey": 17,
+         "pp": 2,
+         "n": 1,
+         "both": 0,
+         "either": 1
+        },
+        {
+         "name": "Josh Doan",
+         "jersey": 91,
+         "pp": 2,
+         "n": 1,
          "both": 0,
          "either": 1
         }
@@ -28513,8 +28618,8 @@
        "opp": "CGY",
        "section": "F",
        "home": false,
-       "line": 3,
-       "pp": 2,
+       "line": 4,
+       "pp": null,
        "sneaky": true,
        "form": {
         "points": {
@@ -28589,26 +28694,26 @@
         ]
        ],
        "move": {
-        "ev": 0,
-        "pp": 0,
+        "ev": -1,
+        "pp": -1,
         "new": false
        },
        "partners": [
         {
-         "name": "Jason Zucker",
-         "jersey": 17,
-         "pp": 2,
-         "n": 6,
-         "both": 2,
-         "either": 2
+         "name": "Beck Malenstyn",
+         "jersey": 29,
+         "pp": null,
+         "n": 5,
+         "both": 0,
+         "either": 0
         },
         {
-         "name": "Josh Doan",
-         "jersey": 91,
-         "pp": 1,
-         "n": 4,
-         "both": 2,
-         "either": 3
+         "name": "Sam Carrick",
+         "jersey": 39,
+         "pp": null,
+         "n": 2,
+         "both": 0,
+         "either": 0
         }
        ]
       },
@@ -28701,17 +28806,17 @@
        },
        "partners": [
         {
-         "name": "Ryan McLeod",
-         "jersey": 71,
+         "name": "Konsta Helenius",
+         "jersey": 94,
          "pp": 2,
-         "n": 6,
-         "both": 2,
-         "either": 2
+         "n": 1,
+         "both": 0,
+         "either": 1
         },
         {
          "name": "Josh Doan",
          "jersey": 91,
-         "pp": 1,
+         "pp": 2,
          "n": 6,
          "both": 3,
          "either": 4
@@ -28913,10 +29018,10 @@
          "either": 3
         },
         {
-         "name": "Justin Danforth",
-         "jersey": 15,
+         "name": "Ryan McLeod",
+         "jersey": 71,
          "pp": null,
-         "n": 3,
+         "n": 2,
          "both": 0,
          "either": 0
         }
@@ -29011,12 +29116,12 @@
        },
        "partners": [
         {
-         "name": "Justin Danforth",
-         "jersey": 15,
+         "name": "Ryan McLeod",
+         "jersey": 71,
          "pp": null,
-         "n": 7,
+         "n": 5,
          "both": 0,
-         "either": 1
+         "either": 0
         },
         {
          "name": "Sam Carrick",
@@ -29025,112 +29130,6 @@
          "n": 16,
          "both": 1,
          "either": 3
-        }
-       ]
-      },
-      {
-       "name": "Justin Danforth",
-       "jersey": 15,
-       "team": "BUF",
-       "opp": "CGY",
-       "section": "F",
-       "home": false,
-       "line": 4,
-       "pp": null,
-       "sneaky": true,
-       "form": {
-        "points": {
-         "k": 0,
-         "k5": 0,
-         "n5": 5,
-         "k10": 0,
-         "n10": 8,
-         "p": 0.13080645161290322,
-         "p_hot": 0.09966205837173578,
-         "heater": false
-        },
-        "goals": {
-         "k": 0,
-         "k5": 0,
-         "n5": 5,
-         "k10": 0,
-         "n10": 8,
-         "p": 0.06278709677419354,
-         "p_hot": 0.04783778801843318,
-         "heater": false
-        },
-        "assists": {
-         "k": 0,
-         "k5": 0,
-         "n5": 5,
-         "k10": 0,
-         "n10": 8,
-         "p": 0.07848387096774193,
-         "p_hot": 0.05979723502304147,
-         "heater": false
-        }
-       },
-       "pos": "C",
-       "gtd": false,
-       "role": "other",
-       "bias": null,
-       "gp": 8,
-       "pt_games": 0,
-       "l5": [
-        0,
-        5
-       ],
-       "ast_games": 0,
-       "goal_games": 0,
-       "two_games": 0,
-       "home_split": [
-        0,
-        4
-       ],
-       "away_split": [
-        0,
-        4
-       ],
-       "l5_venue": [
-        0,
-        4
-       ],
-       "l5_venue_two": 0,
-       "pp_toi": 0.0,
-       "toi": 9.0,
-       "p": 0.131,
-       "fair": "+664",
-       "min": "+710",
-       "p2": 0.021,
-       "fair2": "+4678",
-       "min2": "+4900",
-       "adj": [
-        [
-         "opp",
-         1.0464516129032257
-        ]
-       ],
-       "move": {
-        "ev": 0,
-        "pp": 0,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Beck Malenstyn",
-         "jersey": 29,
-         "pp": null,
-         "n": 7,
-         "both": 0,
-         "either": 1
-        },
-        {
-         "name": "Sam Carrick",
-         "jersey": 39,
-         "pp": null,
-         "n": 3,
-         "both": 0,
-         "either": 0
         }
        ]
       },

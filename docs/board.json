@@ -46458,7 +46458,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-04T00:37:13.259407+00:00",
+ "generated_utc": "2026-12-04T00:42:21.044089+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -66110,7 +66110,7 @@
    "id": "06",
    "game_id": 2026020452,
    "start_utc": "2026-12-04T00:30:00Z",
-   "status": "PRE",
+   "status": "LIVE",
    "venue": "Xfinity Mobile Arena",
    "away": {
     "abbr": "NYI",
@@ -73953,13 +73953,29 @@
     "goalie_source": "Matthew Fairburn",
     "sv": "0.878",
     "gaa": "3.38",
-    "lineup_as_of": "2026-12-03T18:08:20.757Z",
-    "lineup_checked": "2026-12-03T23:35:11.144470+00:00",
+    "lineup_as_of": "2026-12-04T00:40:06.229Z",
+    "lineup_checked": "2026-12-04T00:42:16.323403+00:00",
     "lineup_stale": false,
     "ga_rk": 9,
     "gf_rk": 18,
     "ppga_rk": 6,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-04T00:42:16.326444+00:00",
+      "kind": "in",
+      "text": "IN: Zach Benson (was DTD) \u2192 L1, PP1"
+     },
+     {
+      "at": "2026-12-04T00:42:16.326444+00:00",
+      "kind": "out",
+      "text": "OUT: Justin Danforth (was L4)"
+     },
+     {
+      "at": "2026-12-04T00:42:16.326444+00:00",
+      "kind": "move",
+      "text": "Josh Doan: PP1\u2192PP2"
+     }
+    ],
     "rates": {
      "gp": 27,
      "pp_gp": 27,
@@ -74094,6 +74110,21 @@
    "lenses": {
     "point": [
      {
+      "selection": "Zach Benson \u00b7 1+ point",
+      "prob": 0.709,
+      "fair": "-244",
+      "need": "-202",
+      "rationale": "Point in 16 of 25 this season \u00b7 5 of L5 \u00b7 4 of L5 away",
+      "player": "Zach Benson",
+      "team": "BUF",
+      "pp": 1,
+      "line": 1,
+      "bias": "A",
+      "players": [
+       8484145
+      ]
+     },
+     {
       "selection": "Tage Thompson \u00b7 1+ point",
       "prob": 0.697,
       "fair": "-230",
@@ -74167,24 +74198,23 @@
       "players": [
        8482679
       ]
-     },
-     {
-      "selection": "Morgan Frost \u00b7 1+ point",
-      "prob": 0.488,
-      "fair": "+105",
-      "need": "+117",
-      "rationale": "Point in 12 of 28 this season \u00b7 1 of L5 \u00b7 2 of L5 home",
-      "player": "Morgan Frost",
-      "team": "CGY",
-      "pp": 1,
-      "line": 2,
-      "bias": "A",
-      "players": [
-       8480028
-      ]
      }
     ],
     "assist": [
+     {
+      "selection": "Zach Benson \u00b7 1+ assist",
+      "prob": 0.597,
+      "fair": "-148",
+      "need": "-129",
+      "rationale": "Assist in 14 of 25 this season \u00b7 4 of L5",
+      "player": "Zach Benson",
+      "team": "BUF",
+      "pp": 1,
+      "line": 1,
+      "players": [
+       8484145
+      ]
+     },
      {
       "selection": "Rasmus Dahlin \u00b7 1+ assist",
       "prob": 0.485,
@@ -74253,20 +74283,6 @@
       "line": 2,
       "players": [
        8482097
-      ]
-     },
-     {
-      "selection": "Zayne Parekh \u00b7 1+ assist",
-      "prob": 0.345,
-      "fair": "+190",
-      "need": "+207",
-      "rationale": "Assist in 8 of 29 this season \u00b7 1 of L5",
-      "player": "Zayne Parekh",
-      "team": "CGY",
-      "pp": 1,
-      "line": 3,
-      "players": [
-       8484768
       ]
      }
     ],
@@ -74342,17 +74358,17 @@
       ]
      },
      {
-      "selection": "Rasmus Dahlin \u00b7 1+ goal",
-      "prob": 0.235,
-      "fair": "+325",
-      "need": "+350",
-      "rationale": "Goal in 6 of 24 this season \u00b7 2 of L5",
-      "player": "Rasmus Dahlin",
+      "selection": "Zach Benson \u00b7 1+ goal",
+      "prob": 0.253,
+      "fair": "+296",
+      "need": "+320",
+      "rationale": "Goal in 5 of 25 this season \u00b7 3 of L5",
+      "player": "Zach Benson",
       "team": "BUF",
       "pp": 1,
       "line": 1,
       "players": [
-       8480839
+       8484145
       ]
      }
     ],
@@ -74369,6 +74385,36 @@
       "line": 2,
       "players": [
        8483495
+      ],
+      "sneaky": true
+     },
+     {
+      "selection": "Josh Doan \u00b7 1+ point",
+      "prob": 0.5,
+      "fair": "-100",
+      "need": "+112",
+      "rationale": "L3 \u00b7 PP2 \u00b7 3 of L5 \u00b7 6 of L10 \u00b7 10 of 27 season",
+      "player": "Josh Doan",
+      "team": "BUF",
+      "pp": 2,
+      "line": 3,
+      "players": [
+       8482659
+      ],
+      "sneaky": true
+     },
+     {
+      "selection": "Konsta Helenius \u00b7 1+ point",
+      "prob": 0.4,
+      "fair": "+150",
+      "need": "+165",
+      "rationale": "L3 \u00b7 PP2 \u00b7 3 of L5 \u00b7 3 of L10 \u00b7 4 of 12 season",
+      "player": "Konsta Helenius",
+      "team": "BUF",
+      "pp": 2,
+      "line": 3,
+      "players": [
+       8484797
       ],
       "sneaky": true
      },
@@ -74405,6 +74451,21 @@
       "sneaky": true
      },
      {
+      "selection": "Konsta Helenius \u00b7 1+ assist",
+      "prob": 0.36,
+      "fair": "+178",
+      "need": "+194",
+      "rationale": "L3 \u00b7 PP2 \u00b7 3 of L5 \u00b7 3 of L10 \u00b7 3 of 12 season",
+      "player": "Konsta Helenius",
+      "team": "BUF",
+      "pp": 2,
+      "line": 3,
+      "players": [
+       8484797
+      ],
+      "sneaky": true
+     },
+     {
       "selection": "Martin Pospisil \u00b7 1+ assist",
       "prob": 0.337,
       "fair": "+196",
@@ -74420,6 +74481,21 @@
       "sneaky": true
      },
      {
+      "selection": "Josh Doan \u00b7 1+ assist",
+      "prob": 0.328,
+      "fair": "+205",
+      "need": "+224",
+      "rationale": "L3 \u00b7 PP2 \u00b7 2 of L5 \u00b7 4 of L10 \u00b7 5 of 27 season",
+      "player": "Josh Doan",
+      "team": "BUF",
+      "pp": 2,
+      "line": 3,
+      "players": [
+       8482659
+      ],
+      "sneaky": true
+     },
+     {
       "selection": "Mattias Samuelsson \u00b7 1+ assist",
       "prob": 0.293,
       "fair": "+241",
@@ -74431,36 +74507,6 @@
       "line": 1,
       "players": [
        8480807
-      ],
-      "sneaky": true
-     },
-     {
-      "selection": "Ryan McLeod \u00b7 1+ assist",
-      "prob": 0.282,
-      "fair": "+255",
-      "need": "+276",
-      "rationale": "L3 \u00b7 PP2 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 5 of 23 season",
-      "player": "Ryan McLeod",
-      "team": "BUF",
-      "pp": 2,
-      "line": 3,
-      "players": [
-       8480802
-      ],
-      "sneaky": true
-     },
-     {
-      "selection": "Olen Zellweger \u00b7 1+ assist",
-      "prob": 0.248,
-      "fair": "+304",
-      "need": "+328",
-      "rationale": "D3 \u00b7 2 of L5 \u00b7 2 of L10 \u00b7 5 of 26 season",
-      "player": "Olen Zellweger",
-      "team": "BUF",
-      "pp": null,
-      "line": 3,
-      "players": [
-       8482803
       ],
       "sneaky": true
      }
@@ -74483,6 +74529,38 @@
      }
     ],
     "pair": [
+     {
+      "selection": "Benson + Thompson \u00b7 both 1+ point",
+      "prob": 0.648,
+      "fair": "-184",
+      "need": "-157",
+      "rationale": "Both scored 10 of 14 games together \u00b7 independent 49% \u00b7 correlated",
+      "team": "BUF",
+      "line": 1,
+      "read": "correlated",
+      "both": 10,
+      "n": 14,
+      "players": [
+       8484145,
+       8479420
+      ]
+     },
+     {
+      "selection": "Benson + Kulich \u00b7 both 1+ point",
+      "prob": 0.548,
+      "fair": "-121",
+      "need": "-107",
+      "rationale": "Both scored 4 of 5 games together \u00b7 independent 34% \u00b7 new pair",
+      "team": "BUF",
+      "line": 1,
+      "read": "new pair",
+      "both": 4,
+      "n": 5,
+      "players": [
+       8484145,
+       8483468
+      ]
+     },
      {
       "selection": "Thompson + Kulich \u00b7 both 1+ point",
       "prob": 0.5,
@@ -74516,51 +74594,19 @@
       ]
      },
      {
-      "selection": "Thompson + Krebs \u00b7 both 1+ point",
-      "prob": 0.399,
-      "fair": "+150",
-      "need": "+165",
-      "rationale": "Both scored 6 of 13 games together \u00b7 independent 26% \u00b7 correlated",
+      "selection": "Quinn + Krebs \u00b7 both 1+ point",
+      "prob": 0.405,
+      "fair": "+147",
+      "need": "+162",
+      "rationale": "Both scored 3 of 5 games together \u00b7 independent 24% \u00b7 new pair",
       "team": "BUF",
-      "line": 1,
-      "read": "correlated",
-      "both": 6,
-      "n": 13,
-      "players": [
-       8479420,
-       8481522
-      ]
-     },
-     {
-      "selection": "Doan + Zucker \u00b7 both 1+ point",
-      "prob": 0.302,
-      "fair": "+232",
-      "need": "+251",
-      "rationale": "Both scored 3 of 6 games together \u00b7 independent 10% \u00b7 correlated",
-      "team": "BUF",
-      "line": 3,
-      "read": "correlated",
-      "both": 3,
-      "n": 6,
-      "players": [
-       8482659,
-       8475722
-      ]
-     },
-     {
-      "selection": "Doan + McLeod \u00b7 both 1+ point",
-      "prob": 0.269,
-      "fair": "+271",
-      "need": "+294",
-      "rationale": "Both scored 2 of 4 games together \u00b7 independent 12% \u00b7 new pair",
-      "team": "BUF",
-      "line": 3,
+      "line": 2,
       "read": "new pair",
-      "both": 2,
-      "n": 4,
+      "both": 3,
+      "n": 5,
       "players": [
-       8482659,
-       8480802
+       8482097,
+       8481522
       ]
      }
     ],
@@ -74577,6 +74623,20 @@
       "line": 1,
       "players": [
        8479420
+      ]
+     },
+     {
+      "selection": "Zach Benson \u00b7 2+ points",
+      "prob": 0.23,
+      "fair": "+335",
+      "need": "+361",
+      "rationale": "2+ in 5 of 25 this season \u00b7 1 of L5 away",
+      "player": "Zach Benson",
+      "team": "BUF",
+      "pp": 1,
+      "line": 1,
+      "players": [
+       8484145
       ]
      },
      {
@@ -74620,23 +74680,41 @@
       "players": [
        8480797
       ]
-     },
-     {
-      "selection": "Owen Power \u00b7 2+ points",
-      "prob": 0.187,
-      "fair": "+435",
-      "need": "+467",
-      "rationale": "2+ in 6 of 27 this season \u00b7 1 of L5 away",
-      "player": "Owen Power",
-      "team": "BUF",
-      "pp": 2,
-      "line": 2,
-      "players": [
-       8482671
-      ]
      }
     ],
     "pp1": [
+     {
+      "selection": "Benson + Thompson \u00b7 PP1 mates \u00b7 both 1+ point",
+      "prob": 0.648,
+      "fair": "-184",
+      "need": "-157",
+      "rationale": "Both scored 10 of 14 games together \u00b7 independent 49% \u00b7 correlated",
+      "team": "BUF",
+      "line": 1,
+      "read": "correlated",
+      "both": 10,
+      "n": 14,
+      "players": [
+       8484145,
+       8479420
+      ]
+     },
+     {
+      "selection": "Benson + Kulich \u00b7 PP1 mates \u00b7 both 1+ point",
+      "prob": 0.548,
+      "fair": "-121",
+      "need": "-107",
+      "rationale": "Both scored 4 of 5 games together \u00b7 independent 34% \u00b7 new pair",
+      "team": "BUF",
+      "line": 1,
+      "read": "new pair",
+      "both": 4,
+      "n": 5,
+      "players": [
+       8484145,
+       8483468
+      ]
+     },
      {
       "selection": "Thompson + Kulich \u00b7 PP1 mates \u00b7 both 1+ point",
       "prob": 0.5,
@@ -74684,49 +74762,49 @@
    "lineup": {
     "away": {
      "team": "BUF",
-     "as_of": "2026-12-03T18:08:20.757Z",
-     "checked": "2026-12-03T23:35:11.144470+00:00",
+     "as_of": "2026-12-04T00:40:06.229Z",
+     "checked": "2026-12-04T00:42:16.323403+00:00",
      "stale": false,
      "source": "Matthew Fairburn",
-     "updated_dfo": "2026-12-03T18:08:20.757Z",
+     "updated_dfo": "2026-12-04T00:40:06.229Z",
      "forwards": [
       [
        {
-        "name": "Peyton Krebs",
-        "jersey": 19,
+        "name": "Zach Benson",
+        "jersey": 6,
         "pos": "LW",
         "slot": null,
-        "player_id": 8481522,
-        "dfo_id": 28684,
+        "player_id": 8484145,
+        "dfo_id": 33544,
         "gtd": false,
         "injury": null,
-        "pp": null,
+        "pp": 1,
         "pk": null,
         "bias": "A",
         "season": {
-         "a": 12,
-         "g": 1,
-         "gp": 27,
-         "p": 13,
-         "ppp": 0,
-         "sog": 19,
-         "toi_s": 23892
+         "a": 18,
+         "g": 5,
+         "gp": 25,
+         "p": 23,
+         "ppp": 4,
+         "sog": 61,
+         "toi_s": 30492
         },
         "last5": {
-         "a": 2,
-         "g": 0,
+         "a": 5,
+         "g": 3,
          "gp": 5,
-         "p": 2,
-         "ppp": 0,
-         "sog": 4,
-         "toi_s": 4642
+         "p": 8,
+         "ppp": 1,
+         "sog": 11,
+         "toi_s": 6277
         },
-        "l5_point_games": 2,
-        "gp": 27,
+        "l5_point_games": 5,
+        "gp": 25,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -74808,9 +74886,47 @@
       ],
       [
        {
+        "name": "Peyton Krebs",
+        "jersey": 19,
+        "pos": "LW",
+        "slot": null,
+        "player_id": 8481522,
+        "dfo_id": 28684,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": null,
+        "bias": "A",
+        "season": {
+         "a": 12,
+         "g": 1,
+         "gp": 27,
+         "p": 13,
+         "ppp": 0,
+         "sog": 19,
+         "toi_s": 23892
+        },
+        "last5": {
+         "a": 2,
+         "g": 0,
+         "gp": 5,
+         "p": 2,
+         "ppp": 0,
+         "sog": 4,
+         "toi_s": 4642
+        },
+        "l5_point_games": 2,
+        "gp": 27,
+        "move": {
+         "ev": -1,
+         "pp": 0,
+         "new": false
+        }
+       },
+       {
         "name": "Josh Norris",
         "jersey": 9,
-        "pos": "LW",
+        "pos": "C",
         "slot": null,
         "player_id": 8480064,
         "dfo_id": 28056,
@@ -74839,44 +74955,6 @@
         },
         "l5_point_games": 3,
         "gp": 27,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
-        "name": "Konsta Helenius",
-        "jersey": 94,
-        "pos": "C",
-        "slot": null,
-        "player_id": 8484797,
-        "dfo_id": 38139,
-        "gtd": false,
-        "injury": null,
-        "pp": 2,
-        "pk": null,
-        "bias": "A",
-        "season": {
-         "a": 3,
-         "g": 1,
-         "gp": 12,
-         "p": 4,
-         "ppp": 0,
-         "sog": 14,
-         "toi_s": 9611
-        },
-        "last5": {
-         "a": 3,
-         "g": 0,
-         "gp": 5,
-         "p": 3,
-         "ppp": 0,
-         "sog": 3,
-         "toi_s": 3566
-        },
-        "l5_point_games": 3,
-        "gp": 12,
         "move": {
          "ev": 0,
          "pp": 0,
@@ -74962,39 +75040,39 @@
         }
        },
        {
-        "name": "Ryan McLeod",
-        "jersey": 71,
+        "name": "Konsta Helenius",
+        "jersey": 94,
         "pos": "C",
         "slot": null,
-        "player_id": 8480802,
-        "dfo_id": 4810,
+        "player_id": 8484797,
+        "dfo_id": 38139,
         "gtd": false,
         "injury": null,
         "pp": 2,
-        "pk": 1,
+        "pk": null,
         "bias": "A",
         "season": {
-         "a": 5,
+         "a": 3,
          "g": 1,
-         "gp": 23,
-         "p": 6,
-         "ppp": 1,
-         "sog": 22,
-         "toi_s": 20432
+         "gp": 12,
+         "p": 4,
+         "ppp": 0,
+         "sog": 14,
+         "toi_s": 9611
         },
         "last5": {
-         "a": 2,
+         "a": 3,
          "g": 0,
          "gp": 5,
-         "p": 2,
+         "p": 3,
          "ppp": 0,
-         "sog": 6,
-         "toi_s": 4490
+         "sog": 3,
+         "toi_s": 3566
         },
-        "l5_point_games": 2,
-        "gp": 23,
+        "l5_point_games": 3,
+        "gp": 12,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -75008,7 +75086,7 @@
         "dfo_id": 32990,
         "gtd": false,
         "injury": null,
-        "pp": 1,
+        "pp": 2,
         "pk": null,
         "bias": "A",
         "season": {
@@ -75033,7 +75111,7 @@
         "gp": 27,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": -1,
          "new": false
         }
        }
@@ -75078,40 +75156,40 @@
         }
        },
        {
-        "name": "Justin Danforth",
-        "jersey": 15,
+        "name": "Ryan McLeod",
+        "jersey": 71,
         "pos": "C",
         "slot": null,
-        "player_id": 8479941,
-        "dfo_id": 28122,
+        "player_id": 8480802,
+        "dfo_id": 4810,
         "gtd": false,
         "injury": null,
         "pp": null,
-        "pk": 2,
-        "bias": null,
+        "pk": 1,
+        "bias": "A",
         "season": {
-         "a": 0,
-         "g": 0,
-         "gp": 8,
-         "p": 0,
-         "ppp": 0,
-         "sog": 3,
-         "toi_s": 4506
+         "a": 5,
+         "g": 1,
+         "gp": 23,
+         "p": 6,
+         "ppp": 1,
+         "sog": 22,
+         "toi_s": 20432
         },
         "last5": {
-         "a": 0,
+         "a": 2,
          "g": 0,
          "gp": 5,
-         "p": 0,
+         "p": 2,
          "ppp": 0,
-         "sog": 2,
-         "toi_s": 2690
+         "sog": 6,
+         "toi_s": 4490
         },
-        "l5_point_games": 0,
-        "gp": 8,
+        "l5_point_games": 2,
+        "gp": 23,
         "move": {
-         "ev": 0,
-         "pp": 0,
+         "ev": -1,
+         "pp": -1,
          "new": false
         }
        },
@@ -75125,7 +75203,7 @@
         "gtd": false,
         "injury": null,
         "pp": null,
-        "pk": null,
+        "pk": 2,
         "bias": null,
         "season": {
          "a": 2,
@@ -75482,41 +75560,41 @@
      "pp": [
       [
        {
-        "name": "Josh Doan",
-        "jersey": 91,
+        "name": "Zach Benson",
+        "jersey": 6,
         "pos": null,
         "slot": 1,
-        "player_id": 8482659,
-        "dfo_id": 32990,
+        "player_id": 8484145,
+        "dfo_id": 33544,
         "gtd": false,
         "injury": null,
         "pp": 1,
         "pk": null,
         "bias": "A",
         "season": {
-         "a": 5,
+         "a": 18,
          "g": 5,
-         "gp": 27,
-         "p": 10,
-         "ppp": 2,
-         "sog": 48,
-         "toi_s": 24349
+         "gp": 25,
+         "p": 23,
+         "ppp": 4,
+         "sog": 61,
+         "toi_s": 30492
         },
         "last5": {
-         "a": 2,
-         "g": 1,
+         "a": 5,
+         "g": 3,
          "gp": 5,
-         "p": 3,
-         "ppp": 0,
-         "sog": 10,
-         "toi_s": 4507
+         "p": 8,
+         "ppp": 1,
+         "sog": 11,
+         "toi_s": 6277
         },
-        "l5_point_games": 3,
-        "gp": 27,
+        "l5_point_games": 5,
+        "gp": 25,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -75712,48 +75790,10 @@
         }
        },
        {
-        "name": "Ryan McLeod",
-        "jersey": 71,
-        "pos": null,
-        "slot": 2,
-        "player_id": 8480802,
-        "dfo_id": 4810,
-        "gtd": false,
-        "injury": null,
-        "pp": 2,
-        "pk": 1,
-        "bias": "A",
-        "season": {
-         "a": 5,
-         "g": 1,
-         "gp": 23,
-         "p": 6,
-         "ppp": 1,
-         "sog": 22,
-         "toi_s": 20432
-        },
-        "last5": {
-         "a": 2,
-         "g": 0,
-         "gp": 5,
-         "p": 2,
-         "ppp": 0,
-         "sog": 6,
-         "toi_s": 4490
-        },
-        "l5_point_games": 2,
-        "gp": 23,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
         "name": "Konsta Helenius",
         "jersey": 94,
         "pos": null,
-        "slot": 3,
+        "slot": 2,
         "player_id": 8484797,
         "dfo_id": 38139,
         "gtd": false,
@@ -75782,8 +75822,46 @@
         "l5_point_games": 3,
         "gp": 12,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
+         "new": false
+        }
+       },
+       {
+        "name": "Josh Doan",
+        "jersey": 91,
+        "pos": null,
+        "slot": 3,
+        "player_id": 8482659,
+        "dfo_id": 32990,
+        "gtd": false,
+        "injury": null,
+        "pp": 2,
+        "pk": null,
+        "bias": "A",
+        "season": {
+         "a": 5,
+         "g": 5,
+         "gp": 27,
+         "p": 10,
+         "ppp": 2,
+         "sog": 48,
+         "toi_s": 24349
+        },
+        "last5": {
+         "a": 2,
+         "g": 1,
+         "gp": 5,
+         "p": 3,
+         "ppp": 0,
+         "sog": 10,
+         "toi_s": 4507
+        },
+        "l5_point_games": 3,
+        "gp": 27,
+        "move": {
+         "ev": 0,
+         "pp": -1,
          "new": false
         }
        },
@@ -75876,7 +75954,7 @@
         "dfo_id": 4810,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": null,
         "pk": 1,
         "bias": "A",
         "season": {
@@ -75900,8 +75978,8 @@
         "l5_point_games": 2,
         "gp": 23,
         "move": {
-         "ev": 0,
-         "pp": 0,
+         "ev": -1,
+         "pp": -1,
          "new": false
         }
        },
@@ -76060,25 +76138,25 @@
         }
        },
        {
-        "name": "Justin Danforth",
-        "jersey": 15,
+        "name": "Sam Carrick",
+        "jersey": 10,
         "pos": null,
         "slot": 2,
-        "player_id": 8479941,
-        "dfo_id": 28122,
+        "player_id": 8475842,
+        "dfo_id": 1914,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": 2,
         "bias": null,
         "season": {
-         "a": 0,
+         "a": 2,
          "g": 0,
-         "gp": 8,
-         "p": 0,
+         "gp": 16,
+         "p": 2,
          "ppp": 0,
-         "sog": 3,
-         "toi_s": 4506
+         "sog": 10,
+         "toi_s": 8380
         },
         "last5": {
          "a": 0,
@@ -76086,11 +76164,11 @@
          "gp": 5,
          "p": 0,
          "ppp": 0,
-         "sog": 2,
-         "toi_s": 2690
+         "sog": 0,
+         "toi_s": 2821
         },
         "l5_point_games": 0,
-        "gp": 8,
+        "gp": 16,
         "move": {
          "ev": 0,
          "pp": 0,
@@ -76187,11 +76265,6 @@
        "news": "Kozak (undisclosed) has been placed on IR."
       },
       {
-       "player": "Zach Benson",
-       "status": "DTD",
-       "news": "Benson (upper-body) is a game-time decision in Calgary on Thursday."
-      },
-      {
        "player": "Noah Ostlund",
        "status": "DTD",
        "news": "Ostlund (undisclosed) is expected to miss at least a month."
@@ -76203,7 +76276,7 @@
        "rating": 73.8636294336494
       },
       "d2": {
-       "rank": 22,
+       "rank": 23,
        "rating": 73.04800009122891
       },
       "d3": {
