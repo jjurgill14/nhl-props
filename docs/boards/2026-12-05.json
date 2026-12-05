@@ -46672,7 +46672,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-05T21:45:51.336347+00:00",
+ "generated_utc": "2026-12-05T22:01:01.373935+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -54430,7 +54430,7 @@
    "id": "03",
    "game_id": 2026020466,
    "start_utc": "2026-12-05T19:00:00Z",
-   "status": "FINAL",
+   "status": "OFF",
    "venue": "Bridgestone Arena",
    "away": {
     "abbr": "CBJ",
@@ -70002,19 +70002,25 @@
     "color2": "#CE1126",
     "record": "15-12-1",
     "b2b": false,
-    "goalie": "Dylan Garand",
-    "goalie_status": "",
-    "goalie_news": "",
-    "goalie_source": "",
-    "sv": "0.905",
-    "gaa": "2.49",
+    "goalie": "Joonas Korpisalo",
+    "goalie_status": "Confirmed",
+    "goalie_news": "Korpisalo will start vs. Colorado on Saturday.",
+    "goalie_source": "Mollie Walker",
+    "sv": "0.916",
+    "gaa": "2.51",
     "lineup_as_of": "2026-12-05T03:21:17.450Z",
     "lineup_checked": "2026-12-05T21:00:27.780667+00:00",
     "lineup_stale": false,
     "ga_rk": 27,
     "gf_rk": 22,
     "ppga_rk": 30,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-05T22:00:54.232276+00:00",
+      "kind": "goalie",
+      "text": "G: Joonas Korpisalo (Confirmed) replaces Dylan Garand"
+     }
+    ],
     "rates": {
      "gp": 28,
      "pp_gp": 28,
@@ -81630,12 +81636,23 @@
     "sv": "0.888",
     "gaa": "3.21",
     "lineup_as_of": "2026-12-04T18:26:42.362Z",
-    "lineup_checked": "2026-12-05T14:56:47.513658+00:00",
+    "lineup_checked": "2026-12-05T22:00:54.579731+00:00",
     "lineup_stale": false,
     "ga_rk": 9,
     "gf_rk": 28,
     "ppga_rk": 17,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-05T22:00:54.582336+00:00",
+      "kind": "in",
+      "text": "IN: Cole Knuble \u2192 L4"
+     },
+     {
+      "at": "2026-12-05T22:00:54.582336+00:00",
+      "kind": "out",
+      "text": "OUT: Noel Acciari (was L4)"
+     }
+    ],
     "rates": {
      "gp": 31,
      "pp_gp": 31,
@@ -82352,7 +82369,7 @@
     "away": {
      "team": "PHI",
      "as_of": "2026-12-04T18:26:42.362Z",
-     "checked": "2026-12-05T14:56:47.513658+00:00",
+     "checked": "2026-12-05T22:00:54.579731+00:00",
      "stale": false,
      "source": "Jordan Hall",
      "updated_dfo": "2026-12-04T18:26:42.362Z",
@@ -82783,41 +82800,41 @@
         }
        },
        {
-        "name": "Noel Acciari",
-        "jersey": 52,
+        "name": "Cole Knuble",
+        "jersey": 54,
         "pos": "RW",
         "slot": null,
-        "player_id": 8478569,
-        "dfo_id": 2589,
+        "player_id": 8483787,
+        "dfo_id": 33787,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": null,
-        "bias": null,
+        "bias": "G",
         "season": {
-         "a": 2,
-         "g": 3,
-         "gp": 31,
-         "p": 5,
+         "a": 1,
+         "g": 5,
+         "gp": 16,
+         "p": 6,
          "ppp": 0,
-         "sog": 27,
-         "toi_s": 24304
+         "sog": 24,
+         "toi_s": 11186
         },
         "last5": {
          "a": 0,
-         "g": 0,
+         "g": 1,
          "gp": 5,
-         "p": 0,
+         "p": 1,
          "ppp": 0,
-         "sog": 3,
-         "toi_s": 3646
+         "sog": 5,
+         "toi_s": 3306
         },
-        "l5_point_games": 0,
-        "gp": 31,
+        "l5_point_games": 1,
+        "gp": 16,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        }
       ]
@@ -83863,7 +83880,7 @@
        "rating": 68.8044288830554
       },
       "d4": {
-       "rank": 7,
+       "rank": 8,
        "rating": 0
       },
       "f1": {
@@ -83875,12 +83892,12 @@
        "rating": 76.5313531505034
       },
       "f3": {
-       "rank": 20,
+       "rank": 19,
        "rating": 72.30729741075531
       },
       "f4": {
-       "rank": 2,
-       "rating": 75.10312237867143
+       "rank": 1,
+       "rating": 76.0393039548487
       },
       "g": {
        "rank": 28,
