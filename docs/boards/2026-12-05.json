@@ -46672,7 +46672,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-05T22:01:01.373935+00:00",
+ "generated_utc": "2026-12-05T22:16:07.674146+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -66290,8 +66290,8 @@
    },
    "markets": {
     "moneyline": {
-     "away": "-218",
-     "home": "+180",
+     "away": "-205",
+     "home": "+170",
      "provider": "Daily Faceoff",
      "as_of": "2026-12-05T15:32:21.613Z"
     },
@@ -69945,18 +69945,29 @@
     "record": "18-7-3",
     "b2b": false,
     "goalie": "Scott Wedgewood",
-    "goalie_status": "",
-    "goalie_news": "",
-    "goalie_source": "",
+    "goalie_status": "Confirmed",
+    "goalie_news": "Wedgewood will start in New York on Saturday.",
+    "goalie_source": "Corey Masisak",
     "sv": "0.9",
     "gaa": "2.94",
-    "lineup_as_of": "2026-12-04T15:10:22.678Z",
-    "lineup_checked": "2026-12-05T21:00:27.714956+00:00",
+    "lineup_as_of": "2026-12-05T22:12:52.928Z",
+    "lineup_checked": "2026-12-05T22:16:04.294052+00:00",
     "lineup_stale": false,
     "ga_rk": 29,
     "gf_rk": 1,
     "ppga_rk": 26,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-05T22:16:04.296669+00:00",
+      "kind": "in",
+      "text": "IN: Martin Necas (was DTD) \u2192 L1"
+     },
+     {
+      "at": "2026-12-05T22:16:04.296669+00:00",
+      "kind": "out",
+      "text": "OUT: Mike Reilly (was L4)"
+     }
+    ],
     "rates": {
      "gp": 28,
      "pp_gp": 28,
@@ -70306,6 +70317,20 @@
       ]
      },
      {
+      "selection": "Martin Necas \u00b7 1+ goal",
+      "prob": 0.239,
+      "fair": "+319",
+      "need": "+344",
+      "rationale": "Goal in 8 of 24 this season \u00b7 1 of L5",
+      "player": "Martin Necas",
+      "team": "COL",
+      "pp": null,
+      "line": 1,
+      "players": [
+       8480039
+      ]
+     },
+     {
       "selection": "Brock Nelson \u00b7 1+ goal",
       "prob": 0.236,
       "fair": "+324",
@@ -70331,20 +70356,6 @@
       "line": 2,
       "players": [
        8476459
-      ]
-     },
-     {
-      "selection": "Devon Toews \u00b7 1+ goal",
-      "prob": 0.21,
-      "fair": "+376",
-      "need": "+405",
-      "rationale": "Goal in 8 of 28 this season \u00b7 2 of L5",
-      "player": "Devon Toews",
-      "team": "COL",
-      "pp": 2,
-      "line": 2,
-      "players": [
-       8478038
       ]
      }
     ],
@@ -70491,6 +70502,22 @@
     ],
     "pair": [
      {
+      "selection": "Lehkonen + Necas \u00b7 both 1+ point",
+      "prob": 0.434,
+      "fair": "+130",
+      "need": "+144",
+      "rationale": "Both scored 10 of 20 games together \u00b7 independent 21% \u00b7 correlated",
+      "team": "COL",
+      "line": 1,
+      "read": "correlated",
+      "both": 10,
+      "n": 20,
+      "players": [
+       8477476,
+       8480039
+      ]
+     },
+     {
       "selection": "Lehkonen + Nelson \u00b7 both 1+ point",
       "prob": 0.429,
       "fair": "+133",
@@ -70523,38 +70550,6 @@
       ]
      },
      {
-      "selection": "Nelson + Hughes \u00b7 both 1+ point",
-      "prob": 0.385,
-      "fair": "+160",
-      "need": "+176",
-      "rationale": "Both scored 5 of 10 games together \u00b7 independent 19% \u00b7 correlated",
-      "team": "COL",
-      "line": 1,
-      "read": "correlated",
-      "both": 5,
-      "n": 10,
-      "players": [
-       8475754,
-       8486171
-      ]
-     },
-     {
-      "selection": "Lehkonen + Hughes \u00b7 both 1+ point",
-      "prob": 0.327,
-      "fair": "+205",
-      "need": "+224",
-      "rationale": "Both scored 2 of 4 games together \u00b7 independent 21% \u00b7 new pair",
-      "team": "COL",
-      "line": 1,
-      "read": "new pair",
-      "both": 2,
-      "n": 4,
-      "players": [
-       8477476,
-       8486171
-      ]
-     },
-     {
       "selection": "Miller + Kartye \u00b7 both 1+ point",
       "prob": 0.324,
       "fair": "+208",
@@ -70568,6 +70563,22 @@
       "players": [
        8476468,
        8481789
+      ]
+     },
+     {
+      "selection": "Nelson + Necas \u00b7 both 1+ point",
+      "prob": 0.288,
+      "fair": "+247",
+      "need": "+268",
+      "rationale": "Both scored 2 of 5 games together \u00b7 independent 19% \u00b7 new pair",
+      "team": "COL",
+      "line": 1,
+      "read": "new pair",
+      "both": 2,
+      "n": 5,
+      "players": [
+       8475754,
+       8480039
       ]
      }
     ],
@@ -70601,6 +70612,20 @@
       ]
      },
      {
+      "selection": "Martin Necas \u00b7 2+ points",
+      "prob": 0.242,
+      "fair": "+313",
+      "need": "+338",
+      "rationale": "2+ in 9 of 24 this season \u00b7 0 of L5 away",
+      "player": "Martin Necas",
+      "team": "COL",
+      "pp": null,
+      "line": 1,
+      "players": [
+       8480039
+      ]
+     },
+     {
       "selection": "Alexis Lafreni\u00e8re \u00b7 2+ points",
       "prob": 0.232,
       "fair": "+331",
@@ -70627,20 +70652,6 @@
       "players": [
        8479323
       ]
-     },
-     {
-      "selection": "Mika Zibanejad \u00b7 2+ points",
-      "prob": 0.208,
-      "fair": "+381",
-      "need": "+410",
-      "rationale": "2+ in 7 of 28 this season \u00b7 1 of L5 home",
-      "player": "Mika Zibanejad",
-      "team": "NYR",
-      "pp": 1,
-      "line": 2,
-      "players": [
-       8476459
-      ]
      }
     ],
     "pp1": [
@@ -70659,38 +70670,6 @@
        8475172,
        8476455
       ]
-     },
-     {
-      "selection": "Kadri + Roy \u00b7 PP1 mates \u00b7 both 1+ point",
-      "prob": 0.309,
-      "fair": "+224",
-      "need": "+243",
-      "rationale": "Both scored 4 of 11 games together \u00b7 independent 21% \u00b7 correlated",
-      "team": "COL",
-      "line": 2,
-      "read": "correlated",
-      "both": 4,
-      "n": 11,
-      "players": [
-       8475172,
-       8478462
-      ]
-     },
-     {
-      "selection": "Landeskog + Roy \u00b7 PP1 mates \u00b7 both 1+ point",
-      "prob": 0.247,
-      "fair": "+304",
-      "need": "+328",
-      "rationale": "Both scored 4 of 15 games together \u00b7 independent 20% \u00b7 correlated",
-      "team": "COL",
-      "line": 2,
-      "read": "correlated",
-      "both": 4,
-      "n": 15,
-      "players": [
-       8476455,
-       8478462
-      ]
      }
     ],
     "btts2": [
@@ -70707,11 +70686,11 @@
    "lineup": {
     "away": {
      "team": "COL",
-     "as_of": "2026-12-04T15:10:22.678Z",
-     "checked": "2026-12-05T21:00:27.714956+00:00",
+     "as_of": "2026-12-05T22:12:52.928Z",
+     "checked": "2026-12-05T22:16:04.294052+00:00",
      "stale": false,
-     "source": "Last Game (2026-12-03)",
-     "updated_dfo": "2026-12-04T15:10:22.678Z",
+     "source": "DFO Projections",
+     "updated_dfo": "2026-12-05T22:12:52.928Z",
      "forwards": [
       [
        {
@@ -70791,41 +70770,41 @@
         }
        },
        {
-        "name": "T.J. Hughes",
-        "jersey": 13,
+        "name": "Martin Necas",
+        "jersey": 88,
         "pos": "RW",
         "slot": null,
-        "player_id": 8486171,
-        "dfo_id": 38896,
+        "player_id": 8480039,
+        "dfo_id": 2804,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": null,
         "pk": null,
-        "bias": "A",
+        "bias": null,
         "season": {
-         "a": 14,
-         "g": 4,
-         "gp": 28,
-         "p": 18,
-         "ppp": 6,
-         "sog": 65,
-         "toi_s": 25759
+         "a": 18,
+         "g": 11,
+         "gp": 24,
+         "p": 29,
+         "ppp": 7,
+         "sog": 54,
+         "toi_s": 28291
         },
         "last5": {
-         "a": 5,
-         "g": 2,
+         "a": 4,
+         "g": 1,
          "gp": 5,
-         "p": 7,
+         "p": 5,
          "ppp": 1,
-         "sog": 13,
-         "toi_s": 4843
+         "sog": 14,
+         "toi_s": 5711
         },
-        "l5_point_games": 4,
-        "gp": 28,
+        "l5_point_games": 2,
+        "gp": 24,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        }
       ],
@@ -70907,39 +70886,39 @@
         }
        },
        {
-        "name": "Nicolas Roy",
-        "jersey": 10,
+        "name": "T.J. Hughes",
+        "jersey": 13,
         "pos": "RW",
         "slot": null,
-        "player_id": 8478462,
-        "dfo_id": 3818,
+        "player_id": 8486171,
+        "dfo_id": 38896,
         "gtd": false,
         "injury": null,
-        "pp": 1,
-        "pk": 2,
+        "pp": 2,
+        "pk": null,
         "bias": "A",
         "season": {
-         "a": 7,
+         "a": 14,
          "g": 4,
-         "gp": 22,
-         "p": 11,
-         "ppp": 1,
-         "sog": 32,
-         "toi_s": 17798
+         "gp": 28,
+         "p": 18,
+         "ppp": 6,
+         "sog": 65,
+         "toi_s": 25759
         },
         "last5": {
-         "a": 3,
-         "g": 0,
+         "a": 5,
+         "g": 2,
          "gp": 5,
-         "p": 3,
+         "p": 7,
          "ppp": 1,
-         "sog": 10,
-         "toi_s": 4803
+         "sog": 13,
+         "toi_s": 4843
         },
-        "l5_point_games": 2,
-        "gp": 22,
+        "l5_point_games": 4,
+        "gp": 28,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -71096,6 +71075,44 @@
         "gp": 6,
         "move": {
          "ev": 0,
+         "pp": 0,
+         "new": false
+        }
+       },
+       {
+        "name": "Nicolas Roy",
+        "jersey": 10,
+        "pos": "C",
+        "slot": null,
+        "player_id": 8478462,
+        "dfo_id": 3818,
+        "gtd": false,
+        "injury": null,
+        "pp": 1,
+        "pk": 2,
+        "bias": "A",
+        "season": {
+         "a": 7,
+         "g": 4,
+         "gp": 22,
+         "p": 11,
+         "ppp": 1,
+         "sog": 32,
+         "toi_s": 17798
+        },
+        "last5": {
+         "a": 3,
+         "g": 0,
+         "gp": 5,
+         "p": 3,
+         "ppp": 1,
+         "sog": 10,
+         "toi_s": 4803
+        },
+        "l5_point_games": 2,
+        "gp": 22,
+        "move": {
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -71559,7 +71576,7 @@
         "l5_point_games": 2,
         "gp": 22,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -71675,7 +71692,7 @@
         "l5_point_games": 4,
         "gp": 28,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -72023,7 +72040,7 @@
         "l5_point_games": 2,
         "gp": 22,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -72161,14 +72178,14 @@
        "news": "MacKinnon (lower-body) is expected to be out for 12 weeks."
       },
       {
+       "player": "Mackenzie Blackwood",
+       "status": "OUT",
+       "news": "Blackwood (lower-body) is expected to miss at least a week."
+      },
+      {
        "player": "Gavin Brindley",
        "status": "DTD",
        "news": "Brindley (concussion) returned to practice in a non-contact jersey on Tuesday."
-      },
-      {
-       "player": "Martin Necas",
-       "status": "DTD",
-       "news": "Necas (lower-body) is not travelling with the team on their current road trip."
       }
      ],
      "unit_ratings": {
@@ -72185,24 +72202,24 @@
        "rating": 74.66498255284536
       },
       "d4": {
-       "rank": 6,
-       "rating": 72.3619120456622
+       "rank": 7,
+       "rating": 0
       },
       "f1": {
-       "rank": 30,
-       "rating": 72.92129428691261
+       "rank": 32,
+       "rating": 72.44852350278028
       },
       "f2": {
-       "rank": 13,
-       "rating": 75.87253444062233
+       "rank": 7,
+       "rating": 77.37633145651981
       },
       "f3": {
        "rank": 4,
        "rating": 75.10480309363861
       },
       "f4": {
-       "rank": 32,
-       "rating": 0
+       "rank": 11,
+       "rating": 72.8649404088274
       },
       "g": {
        "rank": 3,
@@ -81750,8 +81767,8 @@
    },
    "markets": {
     "moneyline": {
-     "away": "-155",
-     "home": "+130",
+     "away": "-148",
+     "home": "+124",
      "provider": "Daily Faceoff",
      "as_of": "2026-12-04T15:52:18.202Z"
     },
