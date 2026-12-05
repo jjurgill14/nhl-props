@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated_utc": "2026-12-05T23:32:02.832971+00:00",
+ "generated_utc": "2026-12-05T23:37:09.175075+00:00",
  "games": [
   {
    "game_id": 2026020464,
@@ -25096,8 +25096,8 @@
      "ppga_rk": 30,
      "l5_gf": 2.6,
      "l5_ga": 3.0,
-     "lineup_as_of": "2026-12-05T03:21:17.450Z",
-     "lineup_checked": "2026-12-05T22:31:10.362142+00:00",
+     "lineup_as_of": "2026-12-05T23:37:04.050Z",
+     "lineup_checked": "2026-12-05T23:37:06.471963+00:00",
      "lineup_stale": false,
      "out": [
       {
@@ -25138,7 +25138,7 @@
       {
        "player": "Adam Fox",
        "status": "DTD",
-       "news": "Fox (upper-body) will be a game-time decision vs. Colorado on Saturday."
+       "news": "Fox (upper-body) is out vs. Colorado on Saturday."
       }
      ],
      "lines": {
@@ -25168,114 +25168,16 @@
       "J.T. Miller",
       "Will Cuylle",
       "Mika Zibanejad",
-      "Adam Fox"
+      "Scott Morrow"
      ],
      "pp2": [
       "Eeli Tolvanen",
       "Noah Laba",
       "Taylor Raddysh",
       "Sean Durzi",
-      "Scott Morrow"
+      "Vladislav Gavrikov"
      ],
      "players": [
-      {
-       "name": "Adam Fox",
-       "jersey": 23,
-       "team": "NYR",
-       "opp": "COL",
-       "section": "D",
-       "home": true,
-       "line": 1,
-       "pp": 1,
-       "sneaky": false,
-       "form": {
-        "points": {
-         "k": 20,
-         "k5": 3,
-         "n5": 5,
-         "k10": 6,
-         "n10": 10,
-         "p": 0.5903225806451612,
-         "p_hot": 0.5074333800841514,
-         "heater": false
-        },
-        "goals": {
-         "k": 2,
-         "k5": 0,
-         "n5": 5,
-         "k10": 0,
-         "n10": 10,
-         "p": 0.07741935483870968,
-         "p_hot": 0.045441795231416546,
-         "heater": false
-        },
-        "assists": {
-         "k": 19,
-         "k5": 3,
-         "n5": 5,
-         "k10": 6,
-         "n10": 10,
-         "p": 0.5525806451612904,
-         "p_hot": 0.48622720897615707,
-         "heater": false
-        }
-       },
-       "pos": "RD",
-       "gtd": true,
-       "role": "d_pp1",
-       "bias": "A",
-       "gp": 28,
-       "pt_games": 20,
-       "l5": [
-        3,
-        5
-       ],
-       "ast_games": 19,
-       "goal_games": 2,
-       "two_games": 8,
-       "home_split": [
-        12,
-        15
-       ],
-       "away_split": [
-        8,
-        13
-       ],
-       "l5_venue": [
-        3,
-        5
-       ],
-       "l5_venue_two": 2,
-       "pp_toi": 3.4,
-       "toi": 22.4,
-       "p": 0.59,
-       "fair": "-144",
-       "min": "-126",
-       "p2": 0.217,
-       "fair2": "+361",
-       "min2": "+389",
-       "adj": [
-        [
-         "opp",
-         0.8709677419354839
-        ]
-       ],
-       "move": {
-        "ev": 0,
-        "pp": 0,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Vladislav Gavrikov",
-         "jersey": 44,
-         "pp": null,
-         "n": 28,
-         "both": 6,
-         "either": 20
-        }
-       ]
-      },
       {
        "name": "J.T. Miller",
        "jersey": 10,
@@ -25807,13 +25709,111 @@
        ]
       },
       {
+       "name": "Scott Morrow",
+       "jersey": 60,
+       "team": "NYR",
+       "opp": "COL",
+       "section": "D",
+       "home": true,
+       "line": 3,
+       "pp": 1,
+       "sneaky": false,
+       "form": {
+        "points": {
+         "k": 2,
+         "k5": 0,
+         "n5": 5,
+         "k10": 1,
+         "n10": 10,
+         "p": 0.25337243401759535,
+         "p_hot": 0.2044880785413745,
+         "heater": false
+        },
+        "goals": {
+         "k": 1,
+         "k5": 0,
+         "n5": 5,
+         "k10": 1,
+         "n10": 10,
+         "p": 0.08709677419354839,
+         "p_hot": 0.08330995792426368,
+         "heater": false
+        },
+        "assists": {
+         "k": 1,
+         "k5": 0,
+         "n5": 5,
+         "k10": 0,
+         "n10": 10,
+         "p": 0.19161290322580646,
+         "p_hot": 0.14541374474053295,
+         "heater": false
+        }
+       },
+       "pos": "RD",
+       "gtd": false,
+       "role": "d_pp1",
+       "bias": null,
+       "gp": 14,
+       "pt_games": 2,
+       "l5": [
+        0,
+        5
+       ],
+       "ast_games": 1,
+       "goal_games": 1,
+       "two_games": 0,
+       "home_split": [
+        2,
+        8
+       ],
+       "away_split": [
+        0,
+        6
+       ],
+       "l5_venue": [
+        1,
+        5
+       ],
+       "l5_venue_two": 0,
+       "pp_toi": 1.0,
+       "toi": 14.7,
+       "p": 0.253,
+       "fair": "+295",
+       "min": "+318",
+       "p2": 0.038,
+       "fair2": "+2531",
+       "min2": "+2689",
+       "adj": [
+        [
+         "opp",
+         0.8709677419354839
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 1,
+        "new": false
+       },
+       "partners": [
+        {
+         "name": "Matthew Robertson",
+         "jersey": 29,
+         "pp": null,
+         "n": 5,
+         "both": 0,
+         "either": 1
+        }
+       ]
+      },
+      {
        "name": "Sean Durzi",
        "jersey": 5,
        "team": "NYR",
        "opp": "COL",
        "section": "D",
        "home": true,
-       "line": 2,
+       "line": 1,
        "pp": 2,
        "sneaky": true,
        "form": {
@@ -25889,18 +25889,18 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": 1,
         "pp": 0,
         "new": false
        },
        "partners": [
         {
-         "name": "Marcus Pettersson",
-         "jersey": 26,
-         "pp": null,
-         "n": 19,
-         "both": 2,
-         "either": 5
+         "name": "Vladislav Gavrikov",
+         "jersey": 44,
+         "pp": 2,
+         "n": 0,
+         "both": 0,
+         "either": 0
         }
        ]
       },
@@ -26336,7 +26336,7 @@
        "section": "D",
        "home": true,
        "line": 1,
-       "pp": null,
+       "pp": 2,
        "sneaky": true,
        "form": {
         "points": {
@@ -26412,17 +26412,17 @@
        ],
        "move": {
         "ev": 0,
-        "pp": 0,
+        "pp": 1,
         "new": false
        },
        "partners": [
         {
-         "name": "Adam Fox",
-         "jersey": 23,
-         "pp": 1,
-         "n": 28,
-         "both": 6,
-         "either": 20
+         "name": "Sean Durzi",
+         "jersey": 5,
+         "pp": 2,
+         "n": 0,
+         "both": 0,
+         "either": 0
         }
        ]
       },
@@ -26727,54 +26727,54 @@
        },
        "partners": [
         {
-         "name": "Sean Durzi",
-         "jersey": 5,
-         "pp": 2,
-         "n": 19,
-         "both": 2,
-         "either": 5
+         "name": "Braden Schneider",
+         "jersey": 4,
+         "pp": null,
+         "n": 9,
+         "both": 0,
+         "either": 3
         }
        ]
       },
       {
-       "name": "Scott Morrow",
-       "jersey": 60,
+       "name": "Matthew Robertson",
+       "jersey": 29,
        "team": "NYR",
        "opp": "COL",
        "section": "D",
        "home": true,
        "line": 3,
-       "pp": 2,
+       "pp": null,
        "sneaky": true,
        "form": {
         "points": {
-         "k": 2,
-         "k5": 0,
-         "n5": 5,
-         "k10": 1,
-         "n10": 10,
-         "p": 0.15202346041055717,
-         "p_hot": 0.10754558204768584,
-         "heater": false
-        },
-        "goals": {
-         "k": 1,
-         "k5": 0,
-         "n5": 5,
-         "k10": 1,
-         "n10": 10,
-         "p": 0.058592375366568916,
-         "p_hot": 0.056044880785413746,
-         "heater": false
-        },
-        "assists": {
-         "k": 1,
+         "k": 0,
          "k5": 0,
          "n5": 5,
          "k10": 0,
-         "n10": 10,
-         "p": 0.0965982404692082,
-         "p_hot": 0.054530154277699854,
+         "n10": 5,
+         "p": 0.12327543424317619,
+         "p_hot": 0.08903225806451613,
+         "heater": false
+        },
+        "goals": {
+         "k": 0,
+         "k5": 0,
+         "n5": 5,
+         "k10": 0,
+         "n10": 5,
+         "p": 0.03215880893300248,
+         "p_hot": 0.0232258064516129,
+         "heater": false
+        },
+        "assists": {
+         "k": 0,
+         "k5": 0,
+         "n5": 5,
+         "k10": 0,
+         "n10": 5,
+         "p": 0.09647642679900743,
+         "p_hot": 0.06967741935483872,
          "heater": false
         }
        },
@@ -26782,34 +26782,34 @@
        "gtd": false,
        "role": "d",
        "bias": null,
-       "gp": 14,
-       "pt_games": 2,
+       "gp": 5,
+       "pt_games": 0,
        "l5": [
         0,
         5
        ],
-       "ast_games": 1,
-       "goal_games": 1,
+       "ast_games": 0,
+       "goal_games": 0,
        "two_games": 0,
        "home_split": [
-        2,
-        8
+        0,
+        1
        ],
        "away_split": [
         0,
-        6
+        4
        ],
        "l5_venue": [
-        1,
-        5
+        0,
+        1
        ],
        "l5_venue_two": 0,
-       "pp_toi": 1.0,
-       "toi": 14.7,
-       "p": 0.152,
-       "fair": "+558",
-       "min": "+597",
-       "p2": 0.01,
+       "pp_toi": 0.0,
+       "toi": 12.9,
+       "p": 0.123,
+       "fair": "+711",
+       "min": "+760",
+       "p2": 0.016,
        "fair2": "+4900",
        "min2": "+4900",
        "adj": [
@@ -26821,16 +26821,16 @@
        "move": {
         "ev": 0,
         "pp": 0,
-        "new": false
+        "new": true
        },
        "partners": [
         {
-         "name": "Braden Schneider",
-         "jersey": 4,
-         "pp": null,
+         "name": "Scott Morrow",
+         "jersey": 60,
+         "pp": 1,
          "n": 5,
          "both": 0,
-         "either": 0
+         "either": 1
         }
        ]
       },
@@ -26841,7 +26841,7 @@
        "opp": "COL",
        "section": "D",
        "home": true,
-       "line": 3,
+       "line": 2,
        "pp": null,
        "sneaky": true,
        "form": {
@@ -26917,18 +26917,18 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": 1,
         "pp": 0,
         "new": false
        },
        "partners": [
         {
-         "name": "Scott Morrow",
-         "jersey": 60,
-         "pp": 2,
-         "n": 5,
+         "name": "Marcus Pettersson",
+         "jersey": 26,
+         "pp": null,
+         "n": 9,
          "both": 0,
-         "either": 0
+         "either": 3
         }
        ]
       },
