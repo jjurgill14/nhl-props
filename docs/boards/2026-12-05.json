@@ -46672,7 +46672,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-05T20:09:51.606518+00:00",
+ "generated_utc": "2026-12-05T20:14:57.087951+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -62211,13 +62211,24 @@
     "goalie_source": "Sammi Silber",
     "sv": "0.886",
     "gaa": "3.16",
-    "lineup_as_of": "2026-12-04T15:46:49.888Z",
-    "lineup_checked": "2026-12-05T09:39:37.287004+00:00",
+    "lineup_as_of": "2026-12-05T20:12:57.124Z",
+    "lineup_checked": "2026-12-05T20:14:54.238433+00:00",
     "lineup_stale": false,
     "ga_rk": 5,
     "gf_rk": 8,
     "ppga_rk": 10,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-05T20:14:54.240147+00:00",
+      "kind": "in",
+      "text": "IN: Ethen Frank \u2192 L4"
+     },
+     {
+      "at": "2026-12-05T20:14:54.240147+00:00",
+      "kind": "out",
+      "text": "OUT: Ivan Miroshnichenko (was L4)"
+     }
+    ],
     "rates": {
      "gp": 26,
      "pp_gp": 26,
@@ -62269,8 +62280,8 @@
     "goalie_source": "Pat Steinberg",
     "sv": "0.911",
     "gaa": "2.77",
-    "lineup_as_of": "2026-12-05T17:22:15.065Z",
-    "lineup_checked": "2026-12-05T19:39:05.400705+00:00",
+    "lineup_as_of": "2026-12-05T20:10:45.854Z",
+    "lineup_checked": "2026-12-05T20:14:54.309933+00:00",
     "lineup_stale": false,
     "ga_rk": 10,
     "gf_rk": 31,
@@ -62329,7 +62340,7 @@
      "away": "+154",
      "home": "-185",
      "provider": "Daily Faceoff",
-     "as_of": "2026-12-05T17:22:15.065Z"
+     "as_of": "2026-12-05T20:10:45.854Z"
     },
     "total": {
      "line": null,
@@ -62405,7 +62416,7 @@
       "player": "Alex Tuch",
       "team": "WSH",
       "pp": 1,
-      "line": 2,
+      "line": 1,
       "bias": null,
       "players": [
        8477949
@@ -62508,7 +62519,7 @@
       "player": "Morgan Frost",
       "team": "CGY",
       "pp": 1,
-      "line": 2,
+      "line": 3,
       "players": [
        8480028
       ]
@@ -62538,7 +62549,7 @@
       "player": "Alex Tuch",
       "team": "WSH",
       "pp": 1,
-      "line": 2,
+      "line": 1,
       "players": [
        8477949
       ]
@@ -62723,21 +62734,6 @@
       "sneaky": true
      },
      {
-      "selection": "Ivan Miroshnichenko \u00b7 1+ assist",
-      "prob": 0.252,
-      "fair": "+296",
-      "need": "+320",
-      "rationale": "L4 \u00b7 2 of L5 \u00b7 2 of L10 \u00b7 2 of 9 season",
-      "player": "Ivan Miroshnichenko",
-      "team": "WSH",
-      "pp": null,
-      "line": 4,
-      "players": [
-       8483491
-      ],
-      "sneaky": true
-     },
-     {
       "selection": "Justin Sourdif \u00b7 1+ assist",
       "prob": 0.241,
       "fair": "+314",
@@ -62749,6 +62745,21 @@
       "line": 4,
       "players": [
        8482088
+      ],
+      "sneaky": true
+     },
+     {
+      "selection": "Anthony Beauvillier \u00b7 1+ assist",
+      "prob": 0.217,
+      "fair": "+361",
+      "need": "+388",
+      "rationale": "L3 \u00b7 2 of L5 \u00b7 2 of L10 \u00b7 5 of 25 season",
+      "player": "Anthony Beauvillier",
+      "team": "WSH",
+      "pp": null,
+      "line": 3,
+      "players": [
+       8478463
       ],
       "sneaky": true
      }
@@ -62786,22 +62797,6 @@
      }
     ],
     "pair": [
-     {
-      "selection": "Leonard + Tuch \u00b7 both 1+ point",
-      "prob": 0.402,
-      "fair": "+149",
-      "need": "+164",
-      "rationale": "Both scored 2 of 5 games together \u00b7 independent 40% \u00b7 new pair",
-      "team": "WSH",
-      "line": 2,
-      "read": "new pair",
-      "both": 2,
-      "n": 5,
-      "players": [
-       8484186,
-       8477949
-      ]
-     },
      {
       "selection": "Farabee + Coronato \u00b7 both 1+ point",
       "prob": 0.397,
@@ -62852,18 +62847,34 @@
      },
      {
       "selection": "Tuch + Protas \u00b7 both 1+ point",
-      "prob": 0.333,
-      "fair": "+201",
-      "need": "+219",
-      "rationale": "Both scored 2 of 5 games together \u00b7 independent 28% \u00b7 new pair",
+      "prob": 0.317,
+      "fair": "+215",
+      "need": "+234",
+      "rationale": "Both scored 2 of 5 games together \u00b7 independent 25% \u00b7 new pair",
       "team": "WSH",
-      "line": 2,
+      "line": 1,
       "read": "new pair",
       "both": 2,
       "n": 5,
       "players": [
        8477949,
-       8484999
+       8481656
+      ]
+     },
+     {
+      "selection": "Tuch + Dubois \u00b7 both 1+ point",
+      "prob": 0.309,
+      "fair": "+224",
+      "need": "+243",
+      "rationale": "Both scored 3 of 10 games together \u00b7 independent 32% \u00b7 independent",
+      "team": "WSH",
+      "line": 1,
+      "read": "independent",
+      "both": 3,
+      "n": 10,
+      "players": [
+       8477949,
+       8479400
       ]
      }
     ],
@@ -62877,7 +62888,7 @@
       "player": "Alex Tuch",
       "team": "WSH",
       "pp": 1,
-      "line": 2,
+      "line": 1,
       "players": [
        8477949
       ]
@@ -62941,22 +62952,6 @@
     ],
     "pp1": [
      {
-      "selection": "Leonard + Tuch \u00b7 PP1 mates \u00b7 both 1+ point",
-      "prob": 0.402,
-      "fair": "+149",
-      "need": "+164",
-      "rationale": "Both scored 2 of 5 games together \u00b7 independent 40% \u00b7 new pair",
-      "team": "WSH",
-      "line": 2,
-      "read": "new pair",
-      "both": 2,
-      "n": 5,
-      "players": [
-       8484186,
-       8477949
-      ]
-     },
-     {
       "selection": "Farabee + Coronato \u00b7 PP1 mates \u00b7 both 1+ point",
       "prob": 0.397,
       "fair": "+152",
@@ -62989,19 +62984,19 @@
       ]
      },
      {
-      "selection": "Tuch + Protas \u00b7 PP1 mates \u00b7 both 1+ point",
-      "prob": 0.333,
-      "fair": "+201",
-      "need": "+219",
-      "rationale": "Both scored 2 of 5 games together \u00b7 independent 28% \u00b7 new pair",
+      "selection": "Tuch + Dubois \u00b7 PP1 mates \u00b7 both 1+ point",
+      "prob": 0.309,
+      "fair": "+224",
+      "need": "+243",
+      "rationale": "Both scored 3 of 10 games together \u00b7 independent 32% \u00b7 independent",
       "team": "WSH",
-      "line": 2,
-      "read": "new pair",
-      "both": 2,
-      "n": 5,
+      "line": 1,
+      "read": "independent",
+      "both": 3,
+      "n": 10,
       "players": [
        8477949,
-       8484999
+       8479400
       ]
      }
     ],
@@ -63019,11 +63014,11 @@
    "lineup": {
     "away": {
      "team": "WSH",
-     "as_of": "2026-12-04T15:46:49.888Z",
-     "checked": "2026-12-05T09:39:37.287004+00:00",
+     "as_of": "2026-12-05T20:12:57.124Z",
+     "checked": "2026-12-05T20:14:54.238433+00:00",
      "stale": false,
-     "source": "Last Game (2026-12-03)",
-     "updated_dfo": "2026-12-04T15:46:49.888Z",
+     "source": "Mike Vogel",
+     "updated_dfo": "2026-12-05T20:12:57.124Z",
      "forwards": [
       [
        {
@@ -63103,39 +63098,39 @@
         }
        },
        {
-        "name": "Tom Wilson",
-        "jersey": 43,
+        "name": "Alex Tuch",
+        "jersey": 89,
         "pos": "RW",
         "slot": null,
-        "player_id": 8476880,
-        "dfo_id": 1930,
+        "player_id": 8477949,
+        "dfo_id": 2739,
         "gtd": false,
         "injury": null,
-        "pp": 2,
-        "pk": 1,
-        "bias": "A",
+        "pp": 1,
+        "pk": 2,
+        "bias": null,
         "season": {
          "a": 6,
-         "g": 3,
+         "g": 16,
          "gp": 26,
-         "p": 9,
-         "ppp": 0,
-         "sog": 45,
-         "toi_s": 27848
+         "p": 22,
+         "ppp": 3,
+         "sog": 64,
+         "toi_s": 30027
         },
         "last5": {
-         "a": 1,
-         "g": 0,
+         "a": 3,
+         "g": 2,
          "gp": 5,
-         "p": 1,
-         "ppp": 0,
+         "p": 5,
+         "ppp": 2,
          "sog": 9,
-         "toi_s": 5552
+         "toi_s": 6065
         },
-        "l5_point_games": 1,
+        "l5_point_games": 3,
         "gp": 26,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -63219,39 +63214,39 @@
         }
        },
        {
-        "name": "Alex Tuch",
-        "jersey": 89,
+        "name": "Tom Wilson",
+        "jersey": 43,
         "pos": "RW",
         "slot": null,
-        "player_id": 8477949,
-        "dfo_id": 2739,
+        "player_id": 8476880,
+        "dfo_id": 1930,
         "gtd": false,
         "injury": null,
-        "pp": 1,
-        "pk": 2,
-        "bias": null,
+        "pp": 2,
+        "pk": 1,
+        "bias": "A",
         "season": {
          "a": 6,
-         "g": 16,
+         "g": 3,
          "gp": 26,
-         "p": 22,
-         "ppp": 3,
-         "sog": 64,
-         "toi_s": 30027
+         "p": 9,
+         "ppp": 0,
+         "sog": 45,
+         "toi_s": 27848
         },
         "last5": {
-         "a": 3,
-         "g": 2,
+         "a": 1,
+         "g": 0,
          "gp": 5,
-         "p": 5,
-         "ppp": 2,
+         "p": 1,
+         "ppp": 0,
          "sog": 9,
-         "toi_s": 6065
+         "toi_s": 5552
         },
-        "l5_point_games": 3,
+        "l5_point_games": 1,
         "gp": 26,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -63375,41 +63370,41 @@
       ],
       [
        {
-        "name": "Ivan Miroshnichenko",
-        "jersey": 63,
+        "name": "Ethen Frank",
+        "jersey": 53,
         "pos": "LW",
         "slot": null,
-        "player_id": 8483491,
-        "dfo_id": 33184,
+        "player_id": 8483573,
+        "dfo_id": 27817,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 2,
-         "g": 2,
-         "gp": 9,
-         "p": 4,
-         "ppp": 1,
-         "sog": 14,
-         "toi_s": 5394
+         "a": 0,
+         "g": 0,
+         "gp": 2,
+         "p": 0,
+         "ppp": 0,
+         "sog": 2,
+         "toi_s": 1166
         },
         "last5": {
-         "a": 2,
+         "a": 0,
          "g": 1,
          "gp": 5,
-         "p": 3,
-         "ppp": 0,
-         "sog": 11,
-         "toi_s": 2854
+         "p": 1,
+         "ppp": 1,
+         "sog": 7,
+         "toi_s": 3507
         },
-        "l5_point_games": 2,
-        "gp": 9,
+        "l5_point_games": 0,
+        "gp": 2,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -63925,7 +63920,7 @@
         "l5_point_games": 3,
         "gp": 26,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -64041,7 +64036,7 @@
         "l5_point_games": 1,
         "gp": 26,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -64273,7 +64268,7 @@
         "l5_point_games": 1,
         "gp": 26,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -64427,7 +64422,7 @@
         "l5_point_games": 3,
         "gp": 26,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -64541,16 +64536,16 @@
        "rating": 71.87378772751072
       },
       "d4": {
-       "rank": 7,
+       "rank": 8,
        "rating": 0
       },
       "f1": {
        "rank": 25,
-       "rating": 73.7164482076109
+       "rating": 73.96437071633422
       },
       "f2": {
-       "rank": 23,
-       "rating": 73.3604217158804
+       "rank": 26,
+       "rating": 72.8645766984338
       },
       "f3": {
        "rank": 2,
@@ -64584,11 +64579,11 @@
     },
     "home": {
      "team": "CGY",
-     "as_of": "2026-12-05T17:22:15.065Z",
-     "checked": "2026-12-05T19:39:05.400705+00:00",
+     "as_of": "2026-12-05T20:10:45.854Z",
+     "checked": "2026-12-05T20:14:54.309933+00:00",
      "stale": false,
-     "source": "DFO Projections",
-     "updated_dfo": "2026-12-05T17:22:15.065Z",
+     "source": "Ryan Pike",
+     "updated_dfo": "2026-12-05T20:10:45.854Z",
      "forwards": [
       [
        {
@@ -64708,122 +64703,6 @@
       ],
       [
        {
-        "name": "Yegor Sharangovich",
-        "jersey": 17,
-        "pos": "LW",
-        "slot": null,
-        "player_id": 8481068,
-        "dfo_id": 29637,
-        "gtd": false,
-        "injury": null,
-        "pp": 2,
-        "pk": 1,
-        "bias": null,
-        "season": {
-         "a": 8,
-         "g": 6,
-         "gp": 30,
-         "p": 14,
-         "ppp": 2,
-         "sog": 47,
-         "toi_s": 30135
-        },
-        "last5": {
-         "a": 2,
-         "g": 1,
-         "gp": 5,
-         "p": 3,
-         "ppp": 0,
-         "sog": 8,
-         "toi_s": 5394
-        },
-        "l5_point_games": 2,
-        "gp": 30,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
-        "name": "Morgan Frost",
-        "jersey": 16,
-        "pos": "C",
-        "slot": null,
-        "player_id": 8480028,
-        "dfo_id": 2814,
-        "gtd": false,
-        "injury": null,
-        "pp": 1,
-        "pk": null,
-        "bias": "A",
-        "season": {
-         "a": 10,
-         "g": 5,
-         "gp": 29,
-         "p": 15,
-         "ppp": 6,
-         "sog": 43,
-         "toi_s": 26181
-        },
-        "last5": {
-         "a": 1,
-         "g": 0,
-         "gp": 5,
-         "p": 1,
-         "ppp": 0,
-         "sog": 8,
-         "toi_s": 4282
-        },
-        "l5_point_games": 1,
-        "gp": 29,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
-        "name": "Adam Klapka",
-        "jersey": 43,
-        "pos": "RW",
-        "slot": null,
-        "player_id": 8483609,
-        "dfo_id": 34398,
-        "gtd": false,
-        "injury": null,
-        "pp": 2,
-        "pk": null,
-        "bias": "A",
-        "season": {
-         "a": 6,
-         "g": 4,
-         "gp": 30,
-         "p": 10,
-         "ppp": 3,
-         "sog": 48,
-         "toi_s": 22879
-        },
-        "last5": {
-         "a": 1,
-         "g": 0,
-         "gp": 5,
-         "p": 1,
-         "ppp": 0,
-         "sog": 10,
-         "toi_s": 4584
-        },
-        "l5_point_games": 1,
-        "gp": 30,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       }
-      ],
-      [
-       {
         "name": "Matvei Gridin",
         "jersey": 92,
         "pos": "LW",
@@ -64856,7 +64735,7 @@
         "l5_point_games": 0,
         "gp": 30,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -64894,7 +64773,7 @@
         "l5_point_games": 1,
         "gp": 27,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -64932,7 +64811,123 @@
         "l5_point_games": 2,
         "gp": 30,
         "move": {
+         "ev": 1,
+         "pp": 0,
+         "new": false
+        }
+       }
+      ],
+      [
+       {
+        "name": "Rory Kerins",
+        "jersey": 6,
+        "pos": "LW",
+        "slot": null,
+        "player_id": null,
+        "dfo_id": 29849,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": 0,
+         "g": 0,
+         "gp": 0,
+         "p": 0,
+         "ppp": 0,
+         "sog": 0,
+         "toi_s": 0
+        },
+        "last5": {
+         "a": 0,
+         "g": 1,
+         "gp": 5,
+         "p": 1,
+         "ppp": 0,
+         "sog": 4,
+         "toi_s": 4759
+        },
+        "l5_point_games": 0,
+        "gp": 0,
+        "move": {
          "ev": 0,
+         "pp": 0,
+         "new": true
+        }
+       },
+       {
+        "name": "Morgan Frost",
+        "jersey": 16,
+        "pos": "C",
+        "slot": null,
+        "player_id": 8480028,
+        "dfo_id": 2814,
+        "gtd": false,
+        "injury": null,
+        "pp": 1,
+        "pk": null,
+        "bias": "A",
+        "season": {
+         "a": 10,
+         "g": 5,
+         "gp": 29,
+         "p": 15,
+         "ppp": 6,
+         "sog": 43,
+         "toi_s": 26181
+        },
+        "last5": {
+         "a": 1,
+         "g": 0,
+         "gp": 5,
+         "p": 1,
+         "ppp": 0,
+         "sog": 8,
+         "toi_s": 4282
+        },
+        "l5_point_games": 1,
+        "gp": 29,
+        "move": {
+         "ev": -1,
+         "pp": 0,
+         "new": false
+        }
+       },
+       {
+        "name": "Yegor Sharangovich",
+        "jersey": 17,
+        "pos": "RW",
+        "slot": null,
+        "player_id": 8481068,
+        "dfo_id": 29637,
+        "gtd": false,
+        "injury": null,
+        "pp": 2,
+        "pk": 1,
+        "bias": null,
+        "season": {
+         "a": 8,
+         "g": 6,
+         "gp": 30,
+         "p": 14,
+         "ppp": 2,
+         "sog": 47,
+         "toi_s": 30135
+        },
+        "last5": {
+         "a": 2,
+         "g": 1,
+         "gp": 5,
+         "p": 3,
+         "ppp": 0,
+         "sog": 8,
+         "toi_s": 5394
+        },
+        "l5_point_games": 2,
+        "gp": 30,
+        "move": {
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -65016,41 +65011,41 @@
         }
        },
        {
-        "name": "Rory Kerins",
-        "jersey": 6,
+        "name": "Adam Klapka",
+        "jersey": 43,
         "pos": "RW",
         "slot": null,
-        "player_id": null,
-        "dfo_id": 29849,
+        "player_id": 8483609,
+        "dfo_id": 34398,
         "gtd": false,
         "injury": null,
-        "pp": null,
+        "pp": 2,
         "pk": null,
-        "bias": null,
+        "bias": "A",
         "season": {
-         "a": 0,
-         "g": 0,
-         "gp": 0,
-         "p": 0,
-         "ppp": 0,
-         "sog": 0,
-         "toi_s": 0
+         "a": 6,
+         "g": 4,
+         "gp": 30,
+         "p": 10,
+         "ppp": 3,
+         "sog": 48,
+         "toi_s": 22879
         },
         "last5": {
-         "a": 0,
-         "g": 1,
+         "a": 1,
+         "g": 0,
          "gp": 5,
          "p": 1,
          "ppp": 0,
-         "sog": 4,
-         "toi_s": 4759
+         "sog": 10,
+         "toi_s": 4584
         },
-        "l5_point_games": 0,
-        "gp": 0,
+        "l5_point_games": 1,
+        "gp": 30,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
-         "new": true
+         "new": false
         }
        }
       ]
@@ -65452,7 +65447,7 @@
         "l5_point_games": 1,
         "gp": 29,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -65528,7 +65523,7 @@
         "l5_point_games": 0,
         "gp": 30,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -65606,7 +65601,7 @@
         "l5_point_games": 1,
         "gp": 30,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -65644,7 +65639,7 @@
         "l5_point_games": 2,
         "gp": 30,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -65758,7 +65753,7 @@
         "l5_point_games": 2,
         "gp": 30,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -65838,7 +65833,7 @@
         "l5_point_games": 2,
         "gp": 30,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -66102,11 +66097,11 @@
        "rating": 72.07182121271711
       },
       "d3": {
-       "rank": 30,
+       "rank": 29,
        "rating": 0
       },
       "d4": {
-       "rank": 7,
+       "rank": 8,
        "rating": 0
       },
       "f1": {
@@ -66114,12 +66109,12 @@
        "rating": 73.97140184442043
       },
       "f2": {
-       "rank": 32,
-       "rating": 72.1745098520423
+       "rank": 18,
+       "rating": 74.48852172320261
       },
       "f3": {
-       "rank": 7,
-       "rating": 74.48852172320261
+       "rank": 20,
+       "rating": 72.1745098520423
       },
       "f4": {
        "rank": 32,
