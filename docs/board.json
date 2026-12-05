@@ -20882,7 +20882,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-05T01:44:57.285661+00:00",
+ "generated_utc": "2026-12-05T01:50:03.901659+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -28675,8 +28675,8 @@
     "goalie_source": "Mike Harrington",
     "sv": "0.877",
     "gaa": "3.18",
-    "lineup_as_of": "2026-12-04T15:44:58.477Z",
-    "lineup_checked": "2026-12-04T23:11:15.751652+00:00",
+    "lineup_as_of": "2026-12-05T01:45:46.232Z",
+    "lineup_checked": "2026-12-05T01:50:00.137230+00:00",
     "lineup_stale": false,
     "ga_rk": 13,
     "gf_rk": 17,
@@ -28691,6 +28691,16 @@
       "at": "2026-12-04T23:11:15.754326+00:00",
       "kind": "move",
       "text": "Josh Doan: PP2\u2192PP1"
+     },
+     {
+      "at": "2026-12-05T01:50:00.140007+00:00",
+      "kind": "in",
+      "text": "IN: Zach Metsa \u2192 L1"
+     },
+     {
+      "at": "2026-12-05T01:50:00.140007+00:00",
+      "kind": "out",
+      "text": "OUT: Mattias Samuelsson (was L1) \u2192 OUT"
      }
     ],
     "rates": {
@@ -29084,10 +29094,10 @@
       "prob": 0.429,
       "fair": "+133",
       "need": "+147",
-      "rationale": "L3 \u00b7 3 of L5 \u00b7 4 of L10 \u00b7 5 of 13 season \u00b7 B2B",
+      "rationale": "L3 \u00b7 PP2 \u00b7 3 of L5 \u00b7 4 of L10 \u00b7 5 of 13 season \u00b7 B2B",
       "player": "Konsta Helenius",
       "team": "BUF",
-      "pp": null,
+      "pp": 2,
       "line": 3,
       "players": [
        8484797
@@ -29131,10 +29141,10 @@
       "prob": 0.391,
       "fair": "+156",
       "need": "+171",
-      "rationale": "L3 \u00b7 3 of L5 \u00b7 4 of L10 \u00b7 4 of 13 season \u00b7 B2B",
+      "rationale": "L3 \u00b7 PP2 \u00b7 3 of L5 \u00b7 4 of L10 \u00b7 4 of 13 season \u00b7 B2B",
       "player": "Konsta Helenius",
       "team": "BUF",
-      "pp": null,
+      "pp": 2,
       "line": 3,
       "players": [
        8484797
@@ -29405,11 +29415,11 @@
    "lineup": {
     "away": {
      "team": "BUF",
-     "as_of": "2026-12-04T15:44:58.477Z",
-     "checked": "2026-12-04T23:11:15.751652+00:00",
+     "as_of": "2026-12-05T01:45:46.232Z",
+     "checked": "2026-12-05T01:50:00.137230+00:00",
      "stale": false,
-     "source": "Last Game (2026-12-03)",
-     "updated_dfo": "2026-12-04T15:44:58.477Z",
+     "source": "Matthew Fairburn",
+     "updated_dfo": "2026-12-05T01:45:46.232Z",
      "forwards": [
       [
        {
@@ -29691,7 +29701,7 @@
         "dfo_id": 38139,
         "gtd": false,
         "injury": null,
-        "pp": null,
+        "pp": 2,
         "pk": null,
         "bias": "A",
         "season": {
@@ -29716,7 +29726,7 @@
         "gp": 13,
         "move": {
          "ev": 0,
-         "pp": -1,
+         "pp": 0,
          "new": false
         }
        },
@@ -29879,54 +29889,16 @@
      "defense": [
       [
        {
-        "name": "Mattias Samuelsson",
-        "jersey": 23,
-        "pos": "LD",
-        "slot": null,
-        "player_id": 8480807,
-        "dfo_id": 28792,
-        "gtd": false,
-        "injury": null,
-        "pp": 2,
-        "pk": 1,
-        "bias": "G",
-        "season": {
-         "a": 11,
-         "g": 5,
-         "gp": 28,
-         "p": 16,
-         "ppp": 0,
-         "sog": 43,
-         "toi_s": 39336
-        },
-        "last5": {
-         "a": 1,
-         "g": 2,
-         "gp": 5,
-         "p": 3,
-         "ppp": 0,
-         "sog": 13,
-         "toi_s": 7070
-        },
-        "l5_point_games": 2,
-        "gp": 28,
-        "move": {
-         "ev": 0,
-         "pp": 1,
-         "new": false
-        }
-       },
-       {
         "name": "Rasmus Dahlin",
         "jersey": 26,
-        "pos": "RD",
+        "pos": "LD",
         "slot": null,
         "player_id": 8480839,
         "dfo_id": 4786,
         "gtd": false,
         "injury": null,
         "pp": 1,
-        "pk": null,
+        "pk": 1,
         "bias": "A",
         "season": {
          "a": 14,
@@ -29952,6 +29924,44 @@
          "ev": 0,
          "pp": 0,
          "new": false
+        }
+       },
+       {
+        "name": "Zach Metsa",
+        "jersey": 73,
+        "pos": "RD",
+        "slot": null,
+        "player_id": 8484305,
+        "dfo_id": 28387,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": 3,
+         "g": 0,
+         "gp": 19,
+         "p": 3,
+         "ppp": 0,
+         "sog": 11,
+         "toi_s": 14273
+        },
+        "last5": {
+         "a": 1,
+         "g": 0,
+         "gp": 5,
+         "p": 1,
+         "ppp": 0,
+         "sog": 2,
+         "toi_s": 3945
+        },
+        "l5_point_games": 1,
+        "gp": 19,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": true
         }
        }
       ],
@@ -30115,10 +30125,53 @@
      "goalies": [
       [
        {
+        "name": "Colten Ellis",
+        "jersey": 92,
+        "pos": "G",
+        "slot": 1,
+        "player_id": 8481551,
+        "dfo_id": 28686,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": null,
+         "g": null,
+         "gp": 9,
+         "p": null,
+         "ppp": null,
+         "sog": null,
+         "toi_s": 0
+        },
+        "last5": {
+         "a": null,
+         "g": null,
+         "gp": 5,
+         "p": null,
+         "ppp": null,
+         "sog": null,
+         "toi_s": 0
+        },
+        "l5_point_games": 0,
+        "gp": 0,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": false
+        },
+        "record": "3-3-1",
+        "sv_pct": "0.877",
+        "starts": 8
+       }
+      ],
+      [
+       {
         "name": "Alex Lyon",
         "jersey": 34,
         "pos": "G",
-        "slot": 1,
+        "slot": 2,
         "player_id": 8479312,
         "dfo_id": 2873,
         "gtd": false,
@@ -30154,49 +30207,6 @@
         "record": "0-3-1",
         "sv_pct": "0.897",
         "starts": 4
-       }
-      ],
-      [
-       {
-        "name": "Ukko-Pekka Luukkonen",
-        "jersey": 1,
-        "pos": "G",
-        "slot": 2,
-        "player_id": 8480045,
-        "dfo_id": 4783,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": null,
-        "bias": null,
-        "season": {
-         "a": null,
-         "g": null,
-         "gp": 17,
-         "p": null,
-         "ppp": null,
-         "sog": null,
-         "toi_s": 0
-        },
-        "last5": {
-         "a": null,
-         "g": null,
-         "gp": 5,
-         "p": null,
-         "ppp": null,
-         "sog": null,
-         "toi_s": 0
-        },
-        "l5_point_games": 0,
-        "gp": 0,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        },
-        "record": "9-5-3",
-        "sv_pct": "0.887",
-        "starts": 16
        }
       ]
      ],
@@ -30364,7 +30374,7 @@
         "gtd": false,
         "injury": null,
         "pp": 1,
-        "pk": null,
+        "pk": 1,
         "bias": "A",
         "season": {
          "a": 14,
@@ -30433,37 +30443,37 @@
         }
        },
        {
-        "name": "Josh Norris",
-        "jersey": 9,
+        "name": "Konsta Helenius",
+        "jersey": 94,
         "pos": null,
         "slot": 2,
-        "player_id": 8480064,
-        "dfo_id": 28056,
+        "player_id": 8484797,
+        "dfo_id": 38139,
         "gtd": false,
         "injury": null,
         "pp": 2,
-        "pk": 2,
-        "bias": "G",
+        "pk": null,
+        "bias": "A",
         "season": {
-         "a": 3,
-         "g": 7,
-         "gp": 28,
-         "p": 10,
-         "ppp": 1,
-         "sog": 30,
-         "toi_s": 23742
+         "a": 4,
+         "g": 1,
+         "gp": 13,
+         "p": 5,
+         "ppp": 0,
+         "sog": 14,
+         "toi_s": 10305
         },
         "last5": {
-         "a": 0,
-         "g": 3,
+         "a": 3,
+         "g": 0,
          "gp": 5,
          "p": 3,
          "ppp": 0,
-         "sog": 6,
-         "toi_s": 4423
+         "sog": 3,
+         "toi_s": 3709
         },
         "l5_point_games": 3,
-        "gp": 28,
+        "gp": 13,
         "move": {
          "ev": 0,
          "pp": 0,
@@ -30547,40 +30557,40 @@
         }
        },
        {
-        "name": "Mattias Samuelsson",
-        "jersey": 23,
+        "name": "Josh Norris",
+        "jersey": 9,
         "pos": null,
         "slot": 5,
-        "player_id": 8480807,
-        "dfo_id": 28792,
+        "player_id": 8480064,
+        "dfo_id": 28056,
         "gtd": false,
         "injury": null,
         "pp": 2,
-        "pk": 1,
+        "pk": 2,
         "bias": "G",
         "season": {
-         "a": 11,
-         "g": 5,
+         "a": 3,
+         "g": 7,
          "gp": 28,
-         "p": 16,
-         "ppp": 0,
-         "sog": 43,
-         "toi_s": 39336
+         "p": 10,
+         "ppp": 1,
+         "sog": 30,
+         "toi_s": 23742
         },
         "last5": {
-         "a": 1,
-         "g": 2,
+         "a": 0,
+         "g": 3,
          "gp": 5,
          "p": 3,
          "ppp": 0,
-         "sog": 13,
-         "toi_s": 7070
+         "sog": 6,
+         "toi_s": 4423
         },
-        "l5_point_games": 2,
+        "l5_point_games": 3,
         "gp": 28,
         "move": {
          "ev": 0,
-         "pp": 1,
+         "pp": 0,
          "new": false
         }
        }
@@ -30665,40 +30675,40 @@
         }
        },
        {
-        "name": "Mattias Samuelsson",
-        "jersey": 23,
+        "name": "Rasmus Dahlin",
+        "jersey": 26,
         "pos": null,
         "slot": 3,
-        "player_id": 8480807,
-        "dfo_id": 28792,
+        "player_id": 8480839,
+        "dfo_id": 4786,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": 1,
         "pk": 1,
-        "bias": "G",
+        "bias": "A",
         "season": {
-         "a": 11,
-         "g": 5,
-         "gp": 28,
-         "p": 16,
-         "ppp": 0,
-         "sog": 43,
-         "toi_s": 39336
+         "a": 14,
+         "g": 6,
+         "gp": 25,
+         "p": 20,
+         "ppp": 9,
+         "sog": 62,
+         "toi_s": 37096
         },
         "last5": {
-         "a": 1,
+         "a": 4,
          "g": 2,
          "gp": 5,
-         "p": 3,
-         "ppp": 0,
-         "sog": 13,
-         "toi_s": 7070
+         "p": 6,
+         "ppp": 2,
+         "sog": 7,
+         "toi_s": 7418
         },
-        "l5_point_games": 2,
-        "gp": 28,
+        "l5_point_games": 4,
+        "gp": 25,
         "move": {
          "ev": 0,
-         "pp": 1,
+         "pp": 0,
          "new": false
         }
        },
@@ -30903,6 +30913,11 @@
        "news": "Grzelycyk (lower-body) has been placed on IR."
       },
       {
+       "player": "Mattias Samuelsson",
+       "status": "OUT",
+       "news": "Samuelsson will miss at least one month with a lower-body injury."
+      },
+      {
        "player": "Tyson Kozak",
        "status": "OUT",
        "news": "Kozak (undisclosed) has been placed on IR."
@@ -30923,7 +30938,7 @@
        "rating": 73.04800009122891
       },
       "d3": {
-       "rank": 27,
+       "rank": 28,
        "rating": 0
       },
       "d4": {
