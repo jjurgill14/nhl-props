@@ -27445,7 +27445,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-06T20:04:59.980413+00:00",
+ "generated_utc": "2026-12-06T20:10:07.629954+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -27468,7 +27468,7 @@
    "id": "01",
    "game_id": 2026020476,
    "start_utc": "2026-12-06T20:00:00Z",
-   "status": "PRE",
+   "status": "LIVE",
    "venue": "PPG Paints Arena",
    "away": {
     "abbr": "SJS",
@@ -27484,13 +27484,24 @@
     "goalie_source": "Sheng Peng",
     "sv": "0.89",
     "gaa": "3.23",
-    "lineup_as_of": "2026-12-04T21:44:50.428Z",
-    "lineup_checked": "2026-12-06T09:39:40.820261+00:00",
+    "lineup_as_of": "2026-12-06T20:08:42.896Z",
+    "lineup_checked": "2026-12-06T20:10:03.267713+00:00",
     "lineup_stale": false,
     "ga_rk": 2,
     "gf_rk": 27,
     "ppga_rk": 2,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-06T20:10:03.270145+00:00",
+      "kind": "in",
+      "text": "IN: Adam Gaudette \u2192 L4, PP2"
+     },
+     {
+      "at": "2026-12-06T20:10:03.270145+00:00",
+      "kind": "out",
+      "text": "OUT: Mason Marchment (was L3) \u2192 DTD"
+     }
+    ],
     "rates": {
      "gp": 32,
      "pp_gp": 32,
@@ -27899,21 +27910,6 @@
     ],
     "sneaky_point": [
      {
-      "selection": "Mason Marchment \u00b7 1+ point",
-      "prob": 0.535,
-      "fair": "-115",
-      "need": "-102",
-      "rationale": "L3 \u00b7 PP2 \u00b7 3 of L5 \u00b7 6 of L10 \u00b7 14 of 32 season",
-      "player": "Mason Marchment",
-      "team": "SJS",
-      "pp": 2,
-      "line": 3,
-      "players": [
-       8478975
-      ],
-      "sneaky": true
-     },
-     {
       "selection": "Kaedan Korczak \u00b7 1+ point",
       "prob": 0.423,
       "fair": "+136",
@@ -28021,6 +28017,21 @@
       "sneaky": true
      },
      {
+      "selection": "Adam Gaudette \u00b7 1+ assist",
+      "prob": 0.253,
+      "fair": "+295",
+      "need": "+319",
+      "rationale": "L4 \u00b7 PP2 \u00b7 2 of L5 \u00b7 2 of L10 \u00b7 2 of 16 season",
+      "player": "Adam Gaudette",
+      "team": "SJS",
+      "pp": 2,
+      "line": 4,
+      "players": [
+       8478874
+      ],
+      "sneaky": true
+     },
+     {
       "selection": "Connor Dewar \u00b7 1+ assist",
       "prob": 0.224,
       "fair": "+347",
@@ -28049,21 +28060,6 @@
       "line": 3,
       "players": [
        8478438
-      ],
-      "sneaky": true
-     },
-     {
-      "selection": "Mason Marchment \u00b7 1+ goal",
-      "prob": 0.29,
-      "fair": "+245",
-      "need": "+266",
-      "rationale": "L3 \u00b7 PP2 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 8 of 32 season",
-      "player": "Mason Marchment",
-      "team": "SJS",
-      "pp": 2,
-      "line": 3,
-      "players": [
-       8478975
       ],
       "sneaky": true
      },
@@ -28317,11 +28313,11 @@
    "lineup": {
     "away": {
      "team": "SJS",
-     "as_of": "2026-12-04T21:44:50.428Z",
-     "checked": "2026-12-06T09:39:40.820261+00:00",
+     "as_of": "2026-12-06T20:08:42.896Z",
+     "checked": "2026-12-06T20:10:03.267713+00:00",
      "stale": false,
-     "source": "Projected",
-     "updated_dfo": "2026-12-04T21:44:50.428Z",
+     "source": "San Jose Sharks",
+     "updated_dfo": "2026-12-06T20:08:42.896Z",
      "forwards": [
       [
        {
@@ -28557,39 +28553,39 @@
       ],
       [
        {
-        "name": "Mason Marchment",
-        "jersey": 27,
+        "name": "Cameron Lund",
+        "jersey": 46,
         "pos": "LW",
         "slot": null,
-        "player_id": 8478975,
-        "dfo_id": 2855,
+        "player_id": null,
+        "dfo_id": 33773,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": null,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 8,
-         "g": 9,
-         "gp": 32,
-         "p": 17,
-         "ppp": 6,
-         "sog": 60,
-         "toi_s": 31114
+         "a": 0,
+         "g": 0,
+         "gp": 2,
+         "p": 0,
+         "ppp": 0,
+         "sog": 1,
+         "toi_s": 957
         },
         "last5": {
-         "a": 1,
-         "g": 3,
+         "a": 0,
+         "g": 0,
          "gp": 5,
-         "p": 4,
-         "ppp": 1,
-         "sog": 10,
-         "toi_s": 4475
+         "p": 0,
+         "ppp": 0,
+         "sog": 2,
+         "toi_s": 3274
         },
-        "l5_point_games": 3,
-        "gp": 32,
+        "l5_point_games": 0,
+        "gp": 0,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -28749,41 +28745,41 @@
         }
        },
        {
-        "name": "Cameron Lund",
-        "jersey": 46,
+        "name": "Adam Gaudette",
+        "jersey": 81,
         "pos": "RW",
         "slot": null,
-        "player_id": null,
-        "dfo_id": 33773,
+        "player_id": 8478874,
+        "dfo_id": 4646,
         "gtd": false,
         "injury": null,
-        "pp": null,
+        "pp": 2,
         "pk": null,
-        "bias": null,
+        "bias": "G",
         "season": {
-         "a": 0,
-         "g": 0,
-         "gp": 2,
-         "p": 0,
-         "ppp": 0,
-         "sog": 1,
-         "toi_s": 957
+         "a": 2,
+         "g": 3,
+         "gp": 16,
+         "p": 5,
+         "ppp": 1,
+         "sog": 14,
+         "toi_s": 10792
         },
         "last5": {
-         "a": 0,
-         "g": 0,
+         "a": 2,
+         "g": 1,
          "gp": 5,
-         "p": 0,
+         "p": 3,
          "ppp": 0,
-         "sog": 2,
-         "toi_s": 3274
+         "sog": 5,
+         "toi_s": 4033
         },
-        "l5_point_games": 0,
-        "gp": 0,
+        "l5_point_games": 2,
+        "gp": 16,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        }
       ]
@@ -29307,37 +29303,37 @@
       ],
       [
        {
-        "name": "Mason Marchment",
-        "jersey": 27,
+        "name": "Kiefer Sherwood",
+        "jersey": 44,
         "pos": null,
         "slot": 1,
-        "player_id": 8478975,
-        "dfo_id": 2855,
+        "player_id": 8480748,
+        "dfo_id": 4675,
         "gtd": false,
         "injury": null,
         "pp": 2,
-        "pk": null,
+        "pk": 2,
         "bias": null,
         "season": {
-         "a": 8,
-         "g": 9,
-         "gp": 32,
-         "p": 17,
-         "ppp": 6,
-         "sog": 60,
-         "toi_s": 31114
+         "a": 6,
+         "g": 2,
+         "gp": 24,
+         "p": 8,
+         "ppp": 1,
+         "sog": 41,
+         "toi_s": 22538
         },
         "last5": {
-         "a": 1,
-         "g": 3,
+         "a": 0,
+         "g": 0,
          "gp": 5,
-         "p": 4,
-         "ppp": 1,
-         "sog": 10,
-         "toi_s": 4475
+         "p": 0,
+         "ppp": 0,
+         "sog": 8,
+         "toi_s": 4414
         },
-        "l5_point_games": 3,
-        "gp": 32,
+        "l5_point_games": 0,
+        "gp": 24,
         "move": {
          "ev": 0,
          "pp": 0,
@@ -29383,41 +29379,41 @@
         }
        },
        {
-        "name": "Kiefer Sherwood",
-        "jersey": 44,
+        "name": "Adam Gaudette",
+        "jersey": 81,
         "pos": null,
         "slot": 3,
-        "player_id": 8480748,
-        "dfo_id": 4675,
+        "player_id": 8478874,
+        "dfo_id": 4646,
         "gtd": false,
         "injury": null,
         "pp": 2,
-        "pk": 2,
-        "bias": null,
+        "pk": null,
+        "bias": "G",
         "season": {
-         "a": 6,
-         "g": 2,
-         "gp": 24,
-         "p": 8,
+         "a": 2,
+         "g": 3,
+         "gp": 16,
+         "p": 5,
          "ppp": 1,
-         "sog": 41,
-         "toi_s": 22538
+         "sog": 14,
+         "toi_s": 10792
         },
         "last5": {
-         "a": 0,
-         "g": 0,
+         "a": 2,
+         "g": 1,
          "gp": 5,
-         "p": 0,
+         "p": 3,
          "ppp": 0,
-         "sog": 8,
-         "toi_s": 4414
+         "sog": 5,
+         "toi_s": 4033
         },
-        "l5_point_games": 0,
-        "gp": 24,
+        "l5_point_games": 2,
+        "gp": 16,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -29818,6 +29814,11 @@
        "player": "Quentin Musty",
        "status": "IR",
        "news": "Musty (upper-body) is expected to be out long-term."
+      },
+      {
+       "player": "Mason Marchment",
+       "status": "DTD",
+       "news": "Marchment (undisclosed) is listed as a scratch on Sunday."
       }
      ],
      "unit_ratings": {
@@ -29826,7 +29827,7 @@
        "rating": 74.06476112866682
       },
       "d2": {
-       "rank": 24,
+       "rank": 25,
        "rating": 72.691166135604
       },
       "d3": {
@@ -29846,12 +29847,12 @@
        "rating": 72.80624706470401
       },
       "f3": {
-       "rank": 25,
-       "rating": 71.3912942974932
+       "rank": 32,
+       "rating": 69.4225228590284
       },
       "f4": {
-       "rank": 26,
-       "rating": 70.6967731079804
+       "rank": 29,
+       "rating": 70.43165534476402
       },
       "g": {
        "rank": 23,
