@@ -46672,7 +46672,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-06T02:40:13.946881+00:00",
+ "generated_utc": "2026-12-06T02:45:21.329853+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -66148,7 +66148,7 @@
    "id": "06",
    "game_id": 2026020469,
    "start_utc": "2026-12-06T00:00:00Z",
-   "status": "CRIT",
+   "status": "FINAL",
    "venue": "Canadian Tire Centre",
    "away": {
     "abbr": "TBL",
@@ -70052,7 +70052,7 @@
    "id": "07",
    "game_id": 2026020470,
    "start_utc": "2026-12-06T00:00:00Z",
-   "status": "CRIT",
+   "status": "FINAL",
    "venue": "Madison Square Garden",
    "away": {
     "abbr": "COL",
@@ -77899,7 +77899,7 @@
    "id": "09",
    "game_id": 2026020472,
    "start_utc": "2026-12-06T00:00:00Z",
-   "status": "CRIT",
+   "status": "FINAL",
    "venue": "T-Mobile Arena",
    "away": {
     "abbr": "WPG",
@@ -85691,13 +85691,24 @@
     "goalie_source": "Chaase Beardsley",
     "sv": "0.872",
     "gaa": "3.13",
-    "lineup_as_of": "2026-12-04T15:50:38.573Z",
-    "lineup_checked": "2026-12-06T01:29:20.513230+00:00",
+    "lineup_as_of": "2026-12-06T02:41:58.923Z",
+    "lineup_checked": "2026-12-06T02:45:16.856122+00:00",
     "lineup_stale": false,
     "ga_rk": 7,
     "gf_rk": 11,
     "ppga_rk": 5,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-06T02:45:16.861422+00:00",
+      "kind": "in",
+      "text": "IN: Nick DeSimone \u2192 L3"
+     },
+     {
+      "at": "2026-12-06T02:45:16.861422+00:00",
+      "kind": "out",
+      "text": "OUT: Tomas Lavoie (was L3)"
+     }
+    ],
     "rates": {
      "gp": 31,
      "pp_gp": 31,
@@ -86177,11 +86188,11 @@
       "prob": 0.282,
       "fair": "+255",
       "need": "+276",
-      "rationale": "L4 \u00b7 PP2 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 5 of 24 season",
+      "rationale": "L3 \u00b7 PP2 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 5 of 24 season",
       "player": "Daniil But",
       "team": "UTA",
       "pp": 2,
-      "line": 4,
+      "line": 3,
       "players": [
        8484388
       ],
@@ -86439,11 +86450,11 @@
    "lineup": {
     "away": {
      "team": "UTA",
-     "as_of": "2026-12-04T15:50:38.573Z",
-     "checked": "2026-12-06T01:29:20.513230+00:00",
+     "as_of": "2026-12-06T02:41:58.923Z",
+     "checked": "2026-12-06T02:45:16.856122+00:00",
      "stale": false,
-     "source": "Last Game (2026-12-03)",
-     "updated_dfo": "2026-12-04T15:50:38.573Z",
+     "source": "Utah Mammoth",
+     "updated_dfo": "2026-12-06T02:41:58.923Z",
      "forwards": [
       [
        {
@@ -86679,39 +86690,39 @@
       ],
       [
        {
-        "name": "Jack McBain",
-        "jersey": 22,
+        "name": "Yegor Borikov",
+        "jersey": 65,
         "pos": "LW",
         "slot": null,
-        "player_id": 8480855,
-        "dfo_id": 28796,
+        "player_id": 8485594,
+        "dfo_id": 38905,
         "gtd": false,
         "injury": null,
-        "pp": null,
-        "pk": 2,
-        "bias": "A",
+        "pp": 2,
+        "pk": null,
+        "bias": null,
         "season": {
-         "a": 6,
-         "g": 4,
-         "gp": 31,
-         "p": 10,
+         "a": 0,
+         "g": 1,
+         "gp": 4,
+         "p": 1,
          "ppp": 0,
-         "sog": 28,
-         "toi_s": 24131
+         "sog": 7,
+         "toi_s": 3121
         },
         "last5": {
-         "a": 2,
+         "a": 1,
          "g": 1,
          "gp": 5,
-         "p": 3,
+         "p": 2,
          "ppp": 0,
-         "sog": 4,
-         "toi_s": 4168
+         "sog": 10,
+         "toi_s": 3980
         },
-        "l5_point_games": 2,
-        "gp": 31,
+        "l5_point_games": 1,
+        "gp": 4,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -86755,39 +86766,39 @@
         }
        },
        {
-        "name": "Liam O'Brien",
-        "jersey": 38,
+        "name": "Daniil But",
+        "jersey": 50,
         "pos": "RW",
         "slot": null,
-        "player_id": 8477070,
-        "dfo_id": 2377,
+        "player_id": 8484388,
+        "dfo_id": 38459,
         "gtd": false,
         "injury": null,
-        "pp": null,
+        "pp": 2,
         "pk": null,
-        "bias": null,
+        "bias": "A",
         "season": {
-         "a": 0,
-         "g": 1,
-         "gp": 16,
-         "p": 1,
+         "a": 5,
+         "g": 2,
+         "gp": 24,
+         "p": 7,
          "ppp": 0,
-         "sog": 11,
-         "toi_s": 8389
+         "sog": 28,
+         "toi_s": 14958
         },
         "last5": {
-         "a": 0,
+         "a": 2,
          "g": 0,
          "gp": 5,
-         "p": 0,
+         "p": 2,
          "ppp": 0,
-         "sog": 4,
-         "toi_s": 3092
+         "sog": 10,
+         "toi_s": 3235
         },
-        "l5_point_games": 0,
-        "gp": 16,
+        "l5_point_games": 2,
+        "gp": 24,
         "move": {
-         "ev": 1,
+         "ev": 0,
          "pp": 0,
          "new": false
         }
@@ -86795,39 +86806,39 @@
       ],
       [
        {
-        "name": "Yegor Borikov",
-        "jersey": 65,
+        "name": "Jack McBain",
+        "jersey": 22,
         "pos": "LW",
         "slot": null,
-        "player_id": 8485594,
-        "dfo_id": 38905,
+        "player_id": 8480855,
+        "dfo_id": 28796,
         "gtd": false,
         "injury": null,
-        "pp": 2,
-        "pk": null,
-        "bias": null,
+        "pp": null,
+        "pk": 2,
+        "bias": "A",
         "season": {
-         "a": 0,
-         "g": 1,
-         "gp": 4,
-         "p": 1,
+         "a": 6,
+         "g": 4,
+         "gp": 31,
+         "p": 10,
          "ppp": 0,
-         "sog": 7,
-         "toi_s": 3121
+         "sog": 28,
+         "toi_s": 24131
         },
         "last5": {
-         "a": 1,
+         "a": 2,
          "g": 1,
          "gp": 5,
-         "p": 2,
+         "p": 3,
          "ppp": 0,
-         "sog": 10,
-         "toi_s": 3980
+         "sog": 4,
+         "toi_s": 4168
         },
-        "l5_point_games": 1,
-        "gp": 4,
+        "l5_point_games": 2,
+        "gp": 31,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -86871,39 +86882,39 @@
         }
        },
        {
-        "name": "Daniil But",
-        "jersey": 50,
+        "name": "Liam O'Brien",
+        "jersey": 38,
         "pos": "RW",
         "slot": null,
-        "player_id": 8484388,
-        "dfo_id": 38459,
+        "player_id": 8477070,
+        "dfo_id": 2377,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": null,
         "pk": null,
-        "bias": "A",
+        "bias": null,
         "season": {
-         "a": 5,
-         "g": 2,
-         "gp": 24,
-         "p": 7,
+         "a": 0,
+         "g": 1,
+         "gp": 16,
+         "p": 1,
          "ppp": 0,
-         "sog": 28,
-         "toi_s": 14958
+         "sog": 11,
+         "toi_s": 8389
         },
         "last5": {
-         "a": 2,
+         "a": 0,
          "g": 0,
          "gp": 5,
-         "p": 2,
+         "p": 0,
          "ppp": 0,
-         "sog": 10,
-         "toi_s": 3235
+         "sog": 4,
+         "toi_s": 3092
         },
-        "l5_point_games": 2,
-        "gp": 24,
+        "l5_point_games": 0,
+        "gp": 16,
         "move": {
-         "ev": -1,
+         "ev": 0,
          "pp": 0,
          "new": false
         }
@@ -87107,12 +87118,12 @@
         }
        },
        {
-        "name": "Tomas Lavoie",
-        "jersey": 75,
+        "name": "Nick DeSimone",
+        "jersey": 57,
         "pos": "RD",
         "slot": null,
-        "player_id": 8484880,
-        "dfo_id": 36879,
+        "player_id": 8480084,
+        "dfo_id": 2886,
         "gtd": false,
         "injury": null,
         "pp": null,
@@ -87121,27 +87132,27 @@
         "season": {
          "a": 0,
          "g": 0,
-         "gp": 1,
+         "gp": 15,
          "p": 0,
          "ppp": 0,
-         "sog": 2,
-         "toi_s": 916
+         "sog": 10,
+         "toi_s": 12045
         },
         "last5": {
          "a": 0,
-         "g": 1,
-         "gp": 4,
-         "p": 1,
+         "g": 0,
+         "gp": 5,
+         "p": 0,
          "ppp": 0,
-         "sog": 5,
-         "toi_s": 3384
+         "sog": 4,
+         "toi_s": 3765
         },
         "l5_point_games": 0,
-        "gp": 1,
+        "gp": 15,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        }
       ]
@@ -87461,7 +87472,7 @@
         "l5_point_games": 1,
         "gp": 4,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -87575,7 +87586,7 @@
         "l5_point_games": 2,
         "gp": 24,
         "move": {
-         "ev": -1,
+         "ev": 0,
          "pp": 0,
          "new": false
         }
@@ -87847,7 +87858,7 @@
         "l5_point_games": 2,
         "gp": 31,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -87984,11 +87995,11 @@
       },
       "f3": {
        "rank": 21,
-       "rating": 71.7988536063372
+       "rating": 72.0844276842444
       },
       "f4": {
-       "rank": 15,
-       "rating": 72.3262779450531
+       "rank": 19,
+       "rating": 71.91977873674156
       },
       "g": {
        "rank": 28,
@@ -89654,13 +89665,29 @@
     "goalie_source": "Jeff Paterson",
     "sv": "0.821",
     "gaa": "5.17",
-    "lineup_as_of": "2026-12-05T13:50:36.507Z",
-    "lineup_checked": "2026-12-05T14:56:47.845348+00:00",
+    "lineup_as_of": "2026-12-06T02:44:38.352Z",
+    "lineup_checked": "2026-12-06T02:45:17.111358+00:00",
     "lineup_stale": false,
     "ga_rk": 1,
     "gf_rk": 26,
     "ppga_rk": 1,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-06T02:45:17.116082+00:00",
+      "kind": "in",
+      "text": "IN: Arshdeep Bains \u2192 L3, PP2"
+     },
+     {
+      "at": "2026-12-06T02:45:17.116082+00:00",
+      "kind": "out",
+      "text": "OUT: Jake DeBrusk (was L3) \u2192 DTD"
+     },
+     {
+      "at": "2026-12-06T02:45:17.116082+00:00",
+      "kind": "move",
+      "text": "Paul Cotter: PP2\u2192PP1"
+     }
+    ],
     "rates": {
      "gp": 31,
      "pp_gp": 31,
@@ -89703,7 +89730,7 @@
      "away": "-148",
      "home": "+124",
      "provider": "Daily Faceoff",
-     "as_of": "2026-12-05T13:50:36.507Z"
+     "as_of": "2026-12-06T02:44:38.352Z"
     },
     "total": {
      "line": null,
@@ -91872,11 +91899,11 @@
     },
     "home": {
      "team": "VAN",
-     "as_of": "2026-12-05T13:50:36.507Z",
-     "checked": "2026-12-05T14:56:47.845348+00:00",
+     "as_of": "2026-12-06T02:44:38.352Z",
+     "checked": "2026-12-06T02:45:17.111358+00:00",
      "stale": false,
-     "source": "Jeff Paterson",
-     "updated_dfo": "2026-12-05T13:50:36.507Z",
+     "source": "Brendan Batchelor",
+     "updated_dfo": "2026-12-06T02:44:38.352Z",
      "forwards": [
       [
        {
@@ -92112,40 +92139,40 @@
       ],
       [
        {
-        "name": "Jake DeBrusk",
-        "jersey": 74,
+        "name": "Paul Cotter",
+        "jersey": 47,
         "pos": "LW",
         "slot": null,
-        "player_id": 8478498,
-        "dfo_id": 2490,
+        "player_id": 8481032,
+        "dfo_id": 27620,
         "gtd": false,
         "injury": null,
         "pp": 1,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 8,
-         "g": 9,
-         "gp": 29,
-         "p": 17,
-         "ppp": 8,
-         "sog": 68,
-         "toi_s": 29390
+         "a": 5,
+         "g": 5,
+         "gp": 30,
+         "p": 10,
+         "ppp": 2,
+         "sog": 24,
+         "toi_s": 25333
         },
         "last5": {
-         "a": 2,
+         "a": 0,
          "g": 1,
          "gp": 5,
-         "p": 3,
-         "ppp": 2,
-         "sog": 12,
-         "toi_s": 4947
+         "p": 1,
+         "ppp": 0,
+         "sog": 5,
+         "toi_s": 3965
         },
-        "l5_point_games": 3,
-        "gp": 29,
+        "l5_point_games": 1,
+        "gp": 30,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        },
@@ -92188,41 +92215,41 @@
         }
        },
        {
-        "name": "Paul Cotter",
-        "jersey": 47,
+        "name": "Arshdeep Bains",
+        "jersey": 13,
         "pos": "RW",
         "slot": null,
-        "player_id": 8481032,
-        "dfo_id": 27620,
+        "player_id": 8483395,
+        "dfo_id": 28969,
         "gtd": false,
         "injury": null,
         "pp": 2,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 5,
-         "g": 5,
-         "gp": 30,
-         "p": 10,
-         "ppp": 2,
-         "sog": 24,
-         "toi_s": 25333
+         "a": 3,
+         "g": 2,
+         "gp": 17,
+         "p": 5,
+         "ppp": 0,
+         "sog": 8,
+         "toi_s": 11131
         },
         "last5": {
-         "a": 0,
-         "g": 1,
+         "a": 1,
+         "g": 0,
          "gp": 5,
          "p": 1,
          "ppp": 0,
-         "sog": 5,
-         "toi_s": 3965
+         "sog": 0,
+         "toi_s": 3436
         },
         "l5_point_games": 1,
-        "gp": 30,
+        "gp": 17,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        }
       ],
@@ -92363,7 +92390,7 @@
          "gp": 29,
          "p": 9,
          "ppp": 0,
-         "sog": 18,
+         "sog": 19,
          "toi_s": 30250
         },
         "last5": {
@@ -92372,7 +92399,7 @@
          "gp": 5,
          "p": 1,
          "ppp": 0,
-         "sog": 1,
+         "sog": 2,
          "toi_s": 5672
         },
         "l5_point_games": 1,
@@ -92670,40 +92697,40 @@
      "pp": [
       [
        {
-        "name": "Jake DeBrusk",
-        "jersey": 74,
+        "name": "Paul Cotter",
+        "jersey": 47,
         "pos": null,
         "slot": 1,
-        "player_id": 8478498,
-        "dfo_id": 2490,
+        "player_id": 8481032,
+        "dfo_id": 27620,
         "gtd": false,
         "injury": null,
         "pp": 1,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 8,
-         "g": 9,
-         "gp": 29,
-         "p": 17,
-         "ppp": 8,
-         "sog": 68,
-         "toi_s": 29390
+         "a": 5,
+         "g": 5,
+         "gp": 30,
+         "p": 10,
+         "ppp": 2,
+         "sog": 24,
+         "toi_s": 25333
         },
         "last5": {
-         "a": 2,
+         "a": 0,
          "g": 1,
          "gp": 5,
-         "p": 3,
-         "ppp": 2,
-         "sog": 12,
-         "toi_s": 4947
+         "p": 1,
+         "ppp": 0,
+         "sog": 5,
+         "toi_s": 3965
         },
-        "l5_point_games": 3,
-        "gp": 29,
+        "l5_point_games": 1,
+        "gp": 30,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        },
@@ -92862,41 +92889,41 @@
       ],
       [
        {
-        "name": "Paul Cotter",
-        "jersey": 47,
+        "name": "Arshdeep Bains",
+        "jersey": 13,
         "pos": null,
         "slot": 1,
-        "player_id": 8481032,
-        "dfo_id": 27620,
+        "player_id": 8483395,
+        "dfo_id": 28969,
         "gtd": false,
         "injury": null,
         "pp": 2,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 5,
-         "g": 5,
-         "gp": 30,
-         "p": 10,
-         "ppp": 2,
-         "sog": 24,
-         "toi_s": 25333
+         "a": 3,
+         "g": 2,
+         "gp": 17,
+         "p": 5,
+         "ppp": 0,
+         "sog": 8,
+         "toi_s": 11131
         },
         "last5": {
-         "a": 0,
-         "g": 1,
+         "a": 1,
+         "g": 0,
          "gp": 5,
          "p": 1,
          "ppp": 0,
-         "sog": 5,
-         "toi_s": 3965
+         "sog": 0,
+         "toi_s": 3436
         },
         "l5_point_games": 1,
-        "gp": 30,
+        "gp": 17,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -93149,7 +93176,7 @@
          "gp": 29,
          "p": 9,
          "ppp": 0,
-         "sog": 18,
+         "sog": 19,
          "toi_s": 30250
         },
         "last5": {
@@ -93158,7 +93185,7 @@
          "gp": 5,
          "p": 1,
          "ppp": 0,
-         "sog": 1,
+         "sog": 2,
          "toi_s": 5672
         },
         "l5_point_games": 1,
@@ -93380,6 +93407,11 @@
        "news": "Chytil is out indefinitely with an upper-body injury."
       },
       {
+       "player": "Jake DeBrusk",
+       "status": "DTD",
+       "news": "DeBrusk (lower-body) is out vs. Dallas on Saturday."
+      },
+      {
        "player": "Zeev Buium",
        "status": "DTD",
        "news": "Buium is out week-to-week with a lower-body injury."
@@ -93411,8 +93443,8 @@
        "rating": 0
       },
       "f3": {
-       "rank": 12,
-       "rating": 74.15433373401211
+       "rank": 33,
+       "rating": 0
       },
       "f4": {
        "rank": 32,
