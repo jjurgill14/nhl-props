@@ -27445,7 +27445,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-06T23:38:47.891744+00:00",
+ "generated_utc": "2026-12-06T23:43:57.279841+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -35341,8 +35341,8 @@
     "goalie_source": "Andrew Wilimek",
     "sv": "0.876",
     "gaa": "3.39",
-    "lineup_as_of": "2026-12-06T23:27:38.671Z",
-    "lineup_checked": "2026-12-06T23:28:25.775274+00:00",
+    "lineup_as_of": "2026-12-06T23:42:51.263Z",
+    "lineup_checked": "2026-12-06T23:43:51.240568+00:00",
     "lineup_stale": false,
     "ga_rk": 24,
     "gf_rk": 15,
@@ -35357,6 +35357,16 @@
       "at": "2026-12-06T23:28:25.779022+00:00",
       "kind": "out",
       "text": "OUT: Warren Foegele (was L2) \u2192 OUT"
+     },
+     {
+      "at": "2026-12-06T23:43:51.244425+00:00",
+      "kind": "in",
+      "text": "IN: Andre Burakovsky \u2192 L2"
+     },
+     {
+      "at": "2026-12-06T23:43:51.244425+00:00",
+      "kind": "out",
+      "text": "OUT: Philip Tomasino (was L2)"
      }
     ],
     "rates": {
@@ -35410,8 +35420,8 @@
     "goalie_source": "Renaud Lavoie",
     "sv": "0.859",
     "gaa": "3.59",
-    "lineup_as_of": "2026-12-06T23:23:02.491Z",
-    "lineup_checked": "2026-12-06T23:23:17.921300+00:00",
+    "lineup_as_of": "2026-12-06T23:42:10.700Z",
+    "lineup_checked": "2026-12-06T23:43:51.339044+00:00",
     "lineup_stale": false,
     "ga_rk": 16,
     "gf_rk": 25,
@@ -35475,7 +35485,7 @@
      "away": "-245",
      "home": "+200",
      "provider": "Daily Faceoff",
-     "as_of": "2026-12-06T23:23:02.491Z"
+     "as_of": "2026-12-06T23:42:10.700Z"
     },
     "total": {
      "line": null,
@@ -35746,17 +35756,17 @@
       ]
      },
      {
-      "selection": "Philip Tomasino \u00b7 1+ goal",
-      "prob": 0.217,
-      "fair": "+361",
-      "need": "+389",
-      "rationale": "Goal in 4 of 14 this season \u00b7 2 of L5 \u00b7 B2B",
-      "player": "Philip Tomasino",
-      "team": "OTT",
-      "pp": null,
-      "line": 2,
+      "selection": "Cole Caufield \u00b7 1+ goal",
+      "prob": 0.214,
+      "fair": "+368",
+      "need": "+396",
+      "rationale": "Goal in 8 of 30 this season \u00b7 0 of L5 \u00b7 B2B",
+      "player": "Cole Caufield",
+      "team": "MTL",
+      "pp": 1,
+      "line": 1,
       "players": [
-       8481577
+       8481540
       ]
      }
     ],
@@ -35889,38 +35899,6 @@
       ]
      },
      {
-      "selection": "Pinto + Tomasino \u00b7 both 1+ point",
-      "prob": 0.25,
-      "fair": "+300",
-      "need": "+324",
-      "rationale": "Both scored 3 of 10 games together \u00b7 independent 17% \u00b7 correlated",
-      "team": "OTT",
-      "line": 2,
-      "read": "correlated",
-      "both": 3,
-      "n": 10,
-      "players": [
-       8481596,
-       8481577
-      ]
-     },
-     {
-      "selection": "Batherson + Tomasino \u00b7 both 1+ point",
-      "prob": 0.237,
-      "fair": "+322",
-      "need": "+347",
-      "rationale": "Both scored 3 of 11 games together \u00b7 independent 17% \u00b7 correlated",
-      "team": "OTT",
-      "line": 2,
-      "read": "correlated",
-      "both": 3,
-      "n": 11,
-      "players": [
-       8480208,
-       8481577
-      ]
-     },
-     {
       "selection": "Sanderson + Zub \u00b7 both 1+ point",
       "prob": 0.237,
       "fair": "+322",
@@ -35934,6 +35912,38 @@
       "players": [
        8482105,
        8482245
+      ]
+     },
+     {
+      "selection": "Amadio + Giroux \u00b7 both 1+ point",
+      "prob": 0.219,
+      "fair": "+356",
+      "need": "+384",
+      "rationale": "Both scored 6 of 24 games together \u00b7 independent 10% \u00b7 correlated",
+      "team": "OTT",
+      "line": 3,
+      "read": "correlated",
+      "both": 6,
+      "n": 24,
+      "players": [
+       8478020,
+       8473512
+      ]
+     },
+     {
+      "selection": "Beck + Kapanen \u00b7 both 1+ point",
+      "prob": 0.219,
+      "fair": "+357",
+      "need": "+384",
+      "rationale": "Both scored 3 of 9 games together \u00b7 independent 5% \u00b7 correlated",
+      "team": "MTL",
+      "line": 4,
+      "read": "correlated",
+      "both": 3,
+      "n": 9,
+      "players": [
+       8483424,
+       8482775
       ]
      }
     ],
@@ -36041,11 +36051,11 @@
    "lineup": {
     "away": {
      "team": "OTT",
-     "as_of": "2026-12-06T23:27:38.671Z",
-     "checked": "2026-12-06T23:28:25.775274+00:00",
+     "as_of": "2026-12-06T23:42:51.263Z",
+     "checked": "2026-12-06T23:43:51.240568+00:00",
      "stale": false,
-     "source": "Projected",
-     "updated_dfo": "2026-12-06T23:27:38.671Z",
+     "source": "@Senators",
+     "updated_dfo": "2026-12-06T23:42:51.263Z",
      "forwards": [
       [
        {
@@ -36165,37 +36175,37 @@
       ],
       [
        {
-        "name": "Philip Tomasino",
-        "jersey": 62,
+        "name": "Andre Burakovsky",
+        "jersey": 95,
         "pos": "LW",
         "slot": null,
-        "player_id": 8481577,
-        "dfo_id": 29220,
+        "player_id": 8477444,
+        "dfo_id": 2154,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": null,
-        "bias": "G",
+        "bias": null,
         "season": {
-         "a": 4,
-         "g": 4,
-         "gp": 14,
-         "p": 8,
-         "ppp": 1,
-         "sog": 17,
-         "toi_s": 8498
+         "a": 1,
+         "g": 0,
+         "gp": 12,
+         "p": 1,
+         "ppp": 0,
+         "sog": 7,
+         "toi_s": 7936
         },
         "last5": {
          "a": 1,
-         "g": 2,
+         "g": 0,
          "gp": 5,
-         "p": 3,
+         "p": 1,
          "ppp": 0,
-         "sog": 4,
-         "toi_s": 2553
+         "sog": 5,
+         "toi_s": 2947
         },
-        "l5_point_games": 2,
-        "gp": 14,
+        "l5_point_games": 0,
+        "gp": 12,
         "move": {
          "ev": 0,
          "pp": 0,
@@ -37566,8 +37576,8 @@
        "rating": 0
       },
       "f2": {
-       "rank": 30,
-       "rating": 72.41265364723061
+       "rank": 22,
+       "rating": 73.85174355611076
       },
       "f3": {
        "rank": 14,
@@ -37601,11 +37611,11 @@
     },
     "home": {
      "team": "MTL",
-     "as_of": "2026-12-06T23:23:02.491Z",
-     "checked": "2026-12-06T23:23:17.921300+00:00",
+     "as_of": "2026-12-06T23:42:10.700Z",
+     "checked": "2026-12-06T23:43:51.339044+00:00",
      "stale": false,
-     "source": "Projected",
-     "updated_dfo": "2026-12-06T23:23:02.491Z",
+     "source": "J-F Chaumont",
+     "updated_dfo": "2026-12-06T23:42:10.700Z",
      "forwards": [
       [
        {
@@ -39111,12 +39121,12 @@
       {
        "player": "Zack Bolduc",
        "status": "DTD",
-       "news": "Bolduc (undisclosed) will remain out vs. Tampa Bay on Wednesday."
+       "news": "Bolduc (undisclosed) is expected to remain sidelined for another week."
       },
       {
        "player": "Ivan Demidov",
        "status": "DTD",
-       "news": "Demidov (lower body) will return to the lineup on Monday."
+       "news": "Demidov (undisclosed) will not play on Sunday; he's considered day-to-day."
       }
      ],
      "unit_ratings": {
@@ -39265,8 +39275,8 @@
     "goalie_source": "Jack Bushman",
     "sv": "0.891",
     "gaa": "3.31",
-    "lineup_as_of": "2026-12-06T15:54:30.124Z",
-    "lineup_checked": "2026-12-06T21:00:31.486655+00:00",
+    "lineup_as_of": "2026-12-06T23:38:54.073Z",
+    "lineup_checked": "2026-12-06T23:43:51.599020+00:00",
     "lineup_stale": false,
     "ga_rk": 4,
     "gf_rk": 29,
@@ -39335,7 +39345,7 @@
      "away": "+120",
      "home": "-142",
      "provider": "Daily Faceoff",
-     "as_of": "2026-12-06T15:54:30.124Z"
+     "as_of": "2026-12-06T23:38:54.073Z"
     },
     "total": {
      "line": null,
@@ -39514,7 +39524,7 @@
       "player": "Sam Rinzel",
       "team": "CHI",
       "pp": 1,
-      "line": 2,
+      "line": 1,
       "players": [
        8483506
       ]
@@ -39735,11 +39745,11 @@
       "prob": 0.186,
       "fair": "+438",
       "need": "+471",
-      "rationale": "D1 \u00b7 PP2 \u00b7 2 of L5 \u00b7 2 of L10 \u00b7 4 of 27 season",
+      "rationale": "D2 \u00b7 PP2 \u00b7 2 of L5 \u00b7 2 of L10 \u00b7 4 of 27 season",
       "player": "Wyatt Kaiser",
       "team": "CHI",
       "pp": 2,
-      "line": 1,
+      "line": 2,
       "players": [
        8482176
       ],
@@ -41555,11 +41565,11 @@
     },
     "home": {
      "team": "CHI",
-     "as_of": "2026-12-06T15:54:30.124Z",
-     "checked": "2026-12-06T21:00:31.486655+00:00",
+     "as_of": "2026-12-06T23:38:54.073Z",
+     "checked": "2026-12-06T23:43:51.599020+00:00",
      "stale": false,
-     "source": "Charlie Roumeliotis",
-     "updated_dfo": "2026-12-06T15:54:30.124Z",
+     "source": "Mark Lazerus",
+     "updated_dfo": "2026-12-06T23:38:54.073Z",
      "forwards": [
       [
        {
@@ -42051,84 +42061,6 @@
         }
        },
        {
-        "name": "Wyatt Kaiser",
-        "jersey": 44,
-        "pos": "RD",
-        "slot": null,
-        "player_id": 8482176,
-        "dfo_id": 37913,
-        "gtd": false,
-        "injury": null,
-        "pp": 2,
-        "pk": 1,
-        "bias": null,
-        "season": {
-         "a": 6,
-         "g": 4,
-         "gp": 27,
-         "p": 10,
-         "ppp": 1,
-         "sog": 24,
-         "toi_s": 32177
-        },
-        "last5": {
-         "a": 1,
-         "g": 2,
-         "gp": 5,
-         "p": 3,
-         "ppp": 1,
-         "sog": 7,
-         "toi_s": 6357
-        },
-        "l5_point_games": 2,
-        "gp": 27,
-        "move": {
-         "ev": 0,
-         "pp": 1,
-         "new": false
-        }
-       }
-      ],
-      [
-       {
-        "name": "Ian Cole",
-        "jersey": 28,
-        "pos": "LD",
-        "slot": null,
-        "player_id": 8474013,
-        "dfo_id": 1313,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": 2,
-        "bias": null,
-        "season": {
-         "a": 1,
-         "g": 0,
-         "gp": 30,
-         "p": 1,
-         "ppp": 0,
-         "sog": 20,
-         "toi_s": 35918
-        },
-        "last5": {
-         "a": 0,
-         "g": 0,
-         "gp": 5,
-         "p": 0,
-         "ppp": 0,
-         "sog": 1,
-         "toi_s": 6600
-        },
-        "l5_point_games": 0,
-        "gp": 30,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
         "name": "Sam Rinzel",
         "jersey": 6,
         "pos": "RD",
@@ -42160,6 +42092,84 @@
         },
         "l5_point_games": 1,
         "gp": 29,
+        "move": {
+         "ev": 1,
+         "pp": 0,
+         "new": false
+        }
+       }
+      ],
+      [
+       {
+        "name": "Wyatt Kaiser",
+        "jersey": 44,
+        "pos": "LD",
+        "slot": null,
+        "player_id": 8482176,
+        "dfo_id": 37913,
+        "gtd": false,
+        "injury": null,
+        "pp": 2,
+        "pk": 1,
+        "bias": null,
+        "season": {
+         "a": 6,
+         "g": 4,
+         "gp": 27,
+         "p": 10,
+         "ppp": 1,
+         "sog": 24,
+         "toi_s": 32177
+        },
+        "last5": {
+         "a": 1,
+         "g": 2,
+         "gp": 5,
+         "p": 3,
+         "ppp": 1,
+         "sog": 7,
+         "toi_s": 6357
+        },
+        "l5_point_games": 2,
+        "gp": 27,
+        "move": {
+         "ev": -1,
+         "pp": 1,
+         "new": false
+        }
+       },
+       {
+        "name": "Ian Cole",
+        "jersey": 28,
+        "pos": "RD",
+        "slot": null,
+        "player_id": 8474013,
+        "dfo_id": 1313,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": 2,
+        "bias": null,
+        "season": {
+         "a": 1,
+         "g": 0,
+         "gp": 30,
+         "p": 1,
+         "ppp": 0,
+         "sog": 20,
+         "toi_s": 35918
+        },
+        "last5": {
+         "a": 0,
+         "g": 0,
+         "gp": 5,
+         "p": 0,
+         "ppp": 0,
+         "sog": 1,
+         "toi_s": 6600
+        },
+        "l5_point_games": 0,
+        "gp": 30,
         "move": {
          "ev": 0,
          "pp": 0,
@@ -42483,7 +42493,7 @@
         "l5_point_games": 1,
         "gp": 29,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -42713,7 +42723,7 @@
         "l5_point_games": 2,
         "gp": 27,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 1,
          "new": false
         }
@@ -42869,7 +42879,7 @@
         "l5_point_games": 2,
         "gp": 27,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 1,
          "new": false
         }
@@ -43082,7 +43092,7 @@
        "rating": 74.2436810222408
       },
       "f4": {
-       "rank": 26,
+       "rank": 25,
        "rating": 71.12786419187537
       },
       "g": {
