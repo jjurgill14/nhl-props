@@ -27445,7 +27445,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-06T23:18:14.515751+00:00",
+ "generated_utc": "2026-12-06T23:23:22.451908+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -27468,7 +27468,7 @@
    "id": "01",
    "game_id": 2026020476,
    "start_utc": "2026-12-06T20:00:00Z",
-   "status": "FINAL",
+   "status": "OFF",
    "venue": "PPG Paints Arena",
    "away": {
     "abbr": "SJS",
@@ -35399,13 +35399,29 @@
     "goalie_source": "Renaud Lavoie",
     "sv": "0.859",
     "gaa": "3.59",
-    "lineup_as_of": "2026-12-06T13:47:10.879Z",
-    "lineup_checked": "2026-12-06T14:55:12.045667+00:00",
+    "lineup_as_of": "2026-12-06T23:23:02.491Z",
+    "lineup_checked": "2026-12-06T23:23:17.921300+00:00",
     "lineup_stale": false,
     "ga_rk": 16,
     "gf_rk": 25,
     "ppga_rk": 7,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-06T23:23:17.924965+00:00",
+      "kind": "in",
+      "text": "IN: Florian Xhekaj \u2192 L4"
+     },
+     {
+      "at": "2026-12-06T23:23:17.924965+00:00",
+      "kind": "out",
+      "text": "OUT: Ivan Demidov (was L2) \u2192 DTD"
+     },
+     {
+      "at": "2026-12-06T23:23:17.924965+00:00",
+      "kind": "move",
+      "text": "Juraj Slafkovsky: PP2\u2192PP1"
+     }
+    ],
     "rates": {
      "gp": 30,
      "pp_gp": 30,
@@ -35448,7 +35464,7 @@
      "away": "-245",
      "home": "+200",
      "provider": "Daily Faceoff",
-     "as_of": "2026-12-06T13:47:10.879Z"
+     "as_of": "2026-12-06T23:23:02.491Z"
     },
     "total": {
      "line": null,
@@ -35997,22 +36013,6 @@
       "players": [
        8480018,
        8481540
-      ]
-     },
-     {
-      "selection": "Larkin + Demidov \u00b7 PP1 mates \u00b7 both 1+ point",
-      "prob": 0.1,
-      "fair": "+903",
-      "need": "+963",
-      "rationale": "Both scored 0 of 1 games together \u00b7 independent 12% \u00b7 new pair",
-      "team": "MTL",
-      "line": 2,
-      "read": "new pair",
-      "both": 0,
-      "n": 1,
-      "players": [
-       8477946,
-       8484984
       ]
      }
     ],
@@ -37590,11 +37590,11 @@
     },
     "home": {
      "team": "MTL",
-     "as_of": "2026-12-06T13:47:10.879Z",
-     "checked": "2026-12-06T14:55:12.045667+00:00",
+     "as_of": "2026-12-06T23:23:02.491Z",
+     "checked": "2026-12-06T23:23:17.921300+00:00",
      "stale": false,
-     "source": "Last Game (2026-12-06)",
-     "updated_dfo": "2026-12-06T13:47:10.879Z",
+     "source": "Projected",
+     "updated_dfo": "2026-12-06T23:23:02.491Z",
      "forwards": [
       [
        {
@@ -37682,7 +37682,7 @@
         "dfo_id": 35721,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": 1,
         "pk": null,
         "bias": "A",
         "season": {
@@ -37707,7 +37707,7 @@
         "gp": 29,
         "move": {
          "ev": 1,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        }
@@ -37790,39 +37790,39 @@
         }
        },
        {
-        "name": "Ivan Demidov",
-        "jersey": 93,
+        "name": "Alexandre Texier",
+        "jersey": 85,
         "pos": "RW",
         "slot": null,
-        "player_id": 8484984,
-        "dfo_id": 38445,
+        "player_id": 8480074,
+        "dfo_id": 4759,
         "gtd": false,
         "injury": null,
-        "pp": 1,
+        "pp": 2,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 1,
-         "g": 1,
-         "gp": 5,
-         "p": 2,
-         "ppp": 0,
-         "sog": 12,
-         "toi_s": 5086
+         "a": 5,
+         "g": 2,
+         "gp": 30,
+         "p": 7,
+         "ppp": 1,
+         "sog": 55,
+         "toi_s": 24885
         },
         "last5": {
          "a": 1,
-         "g": 1,
+         "g": 0,
          "gp": 5,
-         "p": 2,
+         "p": 1,
          "ppp": 0,
-         "sog": 12,
-         "toi_s": 5086
+         "sog": 9,
+         "toi_s": 3759
         },
         "l5_point_games": 1,
-        "gp": 5,
+        "gp": 30,
         "move": {
-         "ev": -1,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -37876,7 +37876,7 @@
         "dfo_id": 1846,
         "gtd": false,
         "injury": null,
-        "pp": null,
+        "pp": 2,
         "pk": 1,
         "bias": null,
         "season": {
@@ -37901,7 +37901,7 @@
         "gp": 30,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        },
@@ -37946,41 +37946,41 @@
       ],
       [
        {
-        "name": "Owen Beck",
-        "jersey": 62,
+        "name": "Florian Xhekaj",
+        "jersey": 63,
         "pos": "LW",
         "slot": null,
-        "player_id": 8483424,
-        "dfo_id": 33212,
+        "player_id": 8484403,
+        "dfo_id": 37772,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 3,
-         "g": 2,
+         "a": 2,
+         "g": 1,
          "gp": 15,
-         "p": 5,
+         "p": 3,
          "ppp": 0,
-         "sog": 18,
-         "toi_s": 7974
+         "sog": 17,
+         "toi_s": 6896
         },
         "last5": {
-         "a": 1,
+         "a": 0,
          "g": 0,
          "gp": 5,
-         "p": 1,
+         "p": 0,
          "ppp": 0,
-         "sog": 11,
-         "toi_s": 2685
+         "sog": 6,
+         "toi_s": 2195
         },
-        "l5_point_games": 1,
+        "l5_point_games": 0,
         "gp": 15,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": true
+         "new": false
         }
        },
        {
@@ -38022,25 +38022,25 @@
         }
        },
        {
-        "name": "Alexandre Texier",
-        "jersey": 85,
+        "name": "Owen Beck",
+        "jersey": 62,
         "pos": "RW",
         "slot": null,
-        "player_id": 8480074,
-        "dfo_id": 4759,
+        "player_id": 8483424,
+        "dfo_id": 33212,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": null,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 5,
+         "a": 3,
          "g": 2,
-         "gp": 30,
-         "p": 7,
-         "ppp": 1,
-         "sog": 55,
-         "toi_s": 24885
+         "gp": 15,
+         "p": 5,
+         "ppp": 0,
+         "sog": 18,
+         "toi_s": 7974
         },
         "last5": {
          "a": 1,
@@ -38048,15 +38048,15 @@
          "gp": 5,
          "p": 1,
          "ppp": 0,
-         "sog": 9,
-         "toi_s": 3759
+         "sog": 11,
+         "toi_s": 2685
         },
         "l5_point_games": 1,
-        "gp": 30,
+        "gp": 15,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        }
       ]
@@ -38464,40 +38464,40 @@
         }
        },
        {
-        "name": "Ivan Demidov",
-        "jersey": 93,
+        "name": "Juraj Slafkovsky",
+        "jersey": 20,
         "pos": null,
         "slot": 3,
-        "player_id": 8484984,
-        "dfo_id": 38445,
+        "player_id": 8483515,
+        "dfo_id": 35721,
         "gtd": false,
         "injury": null,
         "pp": 1,
         "pk": null,
-        "bias": null,
+        "bias": "A",
         "season": {
-         "a": 1,
-         "g": 1,
-         "gp": 5,
-         "p": 2,
-         "ppp": 0,
-         "sog": 12,
-         "toi_s": 5086
+         "a": 13,
+         "g": 4,
+         "gp": 30,
+         "p": 17,
+         "ppp": 6,
+         "sog": 64,
+         "toi_s": 32920
         },
         "last5": {
          "a": 1,
-         "g": 1,
+         "g": 2,
          "gp": 5,
-         "p": 2,
-         "ppp": 0,
-         "sog": 12,
-         "toi_s": 5086
+         "p": 3,
+         "ppp": 1,
+         "sog": 8,
+         "toi_s": 5134
         },
-        "l5_point_games": 1,
-        "gp": 5,
+        "l5_point_games": 2,
+        "gp": 29,
         "move": {
-         "ev": -1,
-         "pp": 0,
+         "ev": 1,
+         "pp": 1,
          "new": false
         }
        },
@@ -38618,10 +38618,48 @@
         }
        },
        {
+        "name": "Phillip Danault",
+        "jersey": 24,
+        "pos": null,
+        "slot": 2,
+        "player_id": 8476479,
+        "dfo_id": 1846,
+        "gtd": false,
+        "injury": null,
+        "pp": 2,
+        "pk": 1,
+        "bias": null,
+        "season": {
+         "a": 6,
+         "g": 3,
+         "gp": 30,
+         "p": 9,
+         "ppp": 0,
+         "sog": 42,
+         "toi_s": 30591
+        },
+        "last5": {
+         "a": 0,
+         "g": 0,
+         "gp": 5,
+         "p": 0,
+         "ppp": 0,
+         "sog": 4,
+         "toi_s": 4981
+        },
+        "l5_point_games": 0,
+        "gp": 30,
+        "move": {
+         "ev": 0,
+         "pp": 1,
+         "new": false
+        }
+       },
+       {
         "name": "Oliver Kapanen",
         "jersey": 91,
         "pos": null,
-        "slot": 2,
+        "slot": 3,
         "player_id": 8482775,
         "dfo_id": 34678,
         "gtd": false,
@@ -38651,44 +38689,6 @@
         "gp": 23,
         "move": {
          "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
-        "name": "Juraj Slafkovsky",
-        "jersey": 20,
-        "pos": null,
-        "slot": 3,
-        "player_id": 8483515,
-        "dfo_id": 35721,
-        "gtd": false,
-        "injury": null,
-        "pp": 2,
-        "pk": null,
-        "bias": "A",
-        "season": {
-         "a": 13,
-         "g": 4,
-         "gp": 30,
-         "p": 17,
-         "ppp": 6,
-         "sog": 64,
-         "toi_s": 32920
-        },
-        "last5": {
-         "a": 1,
-         "g": 2,
-         "gp": 5,
-         "p": 3,
-         "ppp": 1,
-         "sog": 8,
-         "toi_s": 5134
-        },
-        "l5_point_games": 2,
-        "gp": 29,
-        "move": {
-         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -38764,7 +38764,7 @@
         "l5_point_games": 1,
         "gp": 30,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -38782,7 +38782,7 @@
         "dfo_id": 1846,
         "gtd": false,
         "injury": null,
-        "pp": null,
+        "pp": 2,
         "pk": 1,
         "bias": null,
         "season": {
@@ -38807,7 +38807,7 @@
         "gp": 30,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        },
@@ -39101,6 +39101,11 @@
        "player": "Zack Bolduc",
        "status": "DTD",
        "news": "Bolduc (undisclosed) will remain out vs. Tampa Bay on Wednesday."
+      },
+      {
+       "player": "Ivan Demidov",
+       "status": "DTD",
+       "news": "Demidov (lower body) will return to the lineup on Monday."
       }
      ],
      "unit_ratings": {
@@ -39109,7 +39114,7 @@
        "rating": 0
       },
       "d2": {
-       "rank": 33,
+       "rank": 32,
        "rating": 71.5857849960372
       },
       "d3": {
@@ -39125,16 +39130,16 @@
        "rating": 0
       },
       "f2": {
-       "rank": 11,
-       "rating": 76.43950170343481
+       "rank": 16,
+       "rating": 74.52602316868261
       },
       "f3": {
        "rank": 8,
        "rating": 74.44878295192446
       },
       "f4": {
-       "rank": 12,
-       "rating": 72.61254463393041
+       "rank": 32,
+       "rating": 0
       },
       "g": {
        "rank": 28,
