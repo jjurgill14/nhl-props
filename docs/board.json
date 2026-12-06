@@ -27445,7 +27445,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-06T23:23:22.451908+00:00",
+ "generated_utc": "2026-12-06T23:28:30.474845+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -35336,18 +35336,29 @@
     "record": "19-9-3",
     "b2b": true,
     "goalie": "Samuel Ersson",
-    "goalie_status": "Likely",
-    "goalie_news": "Ersson is expected to start in Montreal on Sunday.",
-    "goalie_source": "Bruce Garrioch",
+    "goalie_status": "Confirmed",
+    "goalie_news": "Ersson will start Sunday vs. the Canadiens.",
+    "goalie_source": "Andrew Wilimek",
     "sv": "0.876",
     "gaa": "3.39",
-    "lineup_as_of": "2026-12-06T13:53:20.663Z",
-    "lineup_checked": "2026-12-06T14:55:12.145823+00:00",
+    "lineup_as_of": "2026-12-06T23:27:38.671Z",
+    "lineup_checked": "2026-12-06T23:28:25.775274+00:00",
     "lineup_stale": false,
     "ga_rk": 24,
     "gf_rk": 15,
     "ppga_rk": 11,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-06T23:28:25.779022+00:00",
+      "kind": "in",
+      "text": "IN: Philip Tomasino \u2192 L2"
+     },
+     {
+      "at": "2026-12-06T23:28:25.779022+00:00",
+      "kind": "out",
+      "text": "OUT: Warren Foegele (was L2) \u2192 OUT"
+     }
+    ],
     "rates": {
      "gp": 31,
      "pp_gp": 31,
@@ -35735,17 +35746,17 @@
       ]
      },
      {
-      "selection": "Cole Caufield \u00b7 1+ goal",
-      "prob": 0.214,
-      "fair": "+368",
-      "need": "+396",
-      "rationale": "Goal in 8 of 30 this season \u00b7 0 of L5 \u00b7 B2B",
-      "player": "Cole Caufield",
-      "team": "MTL",
-      "pp": 1,
-      "line": 1,
+      "selection": "Philip Tomasino \u00b7 1+ goal",
+      "prob": 0.217,
+      "fair": "+361",
+      "need": "+389",
+      "rationale": "Goal in 4 of 14 this season \u00b7 2 of L5 \u00b7 B2B",
+      "player": "Philip Tomasino",
+      "team": "OTT",
+      "pp": null,
+      "line": 2,
       "players": [
-       8481540
+       8481577
       ]
      }
     ],
@@ -35862,22 +35873,6 @@
       ]
      },
      {
-      "selection": "Batherson + Foegele \u00b7 both 1+ point",
-      "prob": 0.309,
-      "fair": "+224",
-      "need": "+243",
-      "rationale": "Both scored 3 of 6 games together \u00b7 independent 12% \u00b7 correlated",
-      "team": "OTT",
-      "line": 2,
-      "read": "correlated",
-      "both": 3,
-      "n": 6,
-      "players": [
-       8480208,
-       8477998
-      ]
-     },
-     {
       "selection": "Cozens + Zetterlund \u00b7 both 1+ point",
       "prob": 0.254,
       "fair": "+293",
@@ -35894,19 +35889,35 @@
       ]
      },
      {
-      "selection": "Pinto + Foegele \u00b7 both 1+ point",
-      "prob": 0.241,
-      "fair": "+316",
-      "need": "+341",
-      "rationale": "Both scored 1 of 1 games together \u00b7 independent 11% \u00b7 new pair",
+      "selection": "Pinto + Tomasino \u00b7 both 1+ point",
+      "prob": 0.25,
+      "fair": "+300",
+      "need": "+324",
+      "rationale": "Both scored 3 of 10 games together \u00b7 independent 17% \u00b7 correlated",
       "team": "OTT",
       "line": 2,
-      "read": "new pair",
-      "both": 1,
-      "n": 1,
+      "read": "correlated",
+      "both": 3,
+      "n": 10,
       "players": [
        8481596,
-       8477998
+       8481577
+      ]
+     },
+     {
+      "selection": "Batherson + Tomasino \u00b7 both 1+ point",
+      "prob": 0.237,
+      "fair": "+322",
+      "need": "+347",
+      "rationale": "Both scored 3 of 11 games together \u00b7 independent 17% \u00b7 correlated",
+      "team": "OTT",
+      "line": 2,
+      "read": "correlated",
+      "both": 3,
+      "n": 11,
+      "players": [
+       8480208,
+       8481577
       ]
      },
      {
@@ -36030,11 +36041,11 @@
    "lineup": {
     "away": {
      "team": "OTT",
-     "as_of": "2026-12-06T13:53:20.663Z",
-     "checked": "2026-12-06T14:55:12.145823+00:00",
+     "as_of": "2026-12-06T23:27:38.671Z",
+     "checked": "2026-12-06T23:28:25.775274+00:00",
      "stale": false,
-     "source": "Last Game (2026-12-05)",
-     "updated_dfo": "2026-12-06T13:53:20.663Z",
+     "source": "Projected",
+     "updated_dfo": "2026-12-06T23:27:38.671Z",
      "forwards": [
       [
        {
@@ -36154,41 +36165,41 @@
       ],
       [
        {
-        "name": "Warren Foegele",
-        "jersey": 37,
+        "name": "Philip Tomasino",
+        "jersey": 62,
         "pos": "LW",
         "slot": null,
-        "player_id": 8477998,
-        "dfo_id": 3911,
-        "gtd": true,
+        "player_id": 8481577,
+        "dfo_id": 29220,
+        "gtd": false,
         "injury": null,
         "pp": null,
         "pk": null,
-        "bias": "A",
+        "bias": "G",
         "season": {
          "a": 4,
-         "g": 1,
-         "gp": 15,
-         "p": 5,
-         "ppp": 0,
-         "sog": 16,
-         "toi_s": 10274
+         "g": 4,
+         "gp": 14,
+         "p": 8,
+         "ppp": 1,
+         "sog": 17,
+         "toi_s": 8498
         },
         "last5": {
-         "a": 2,
-         "g": 0,
+         "a": 1,
+         "g": 2,
          "gp": 5,
-         "p": 2,
+         "p": 3,
          "ppp": 0,
          "sog": 4,
-         "toi_s": 3063
+         "toi_s": 2553
         },
         "l5_point_games": 2,
-        "gp": 15,
+        "gp": 14,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -37529,8 +37540,8 @@
       },
       {
        "player": "Warren Foegele",
-       "status": "DTD",
-       "news": "Foegele left Saturday's game with an upper-body injury and is questionable to play Sunday."
+       "status": "OUT",
+       "news": "Foegele is out indefinitely with a fractured jaw."
       }
      ],
      "unit_ratings": {
@@ -37543,7 +37554,7 @@
        "rating": 74.52104742135961
       },
       "d3": {
-       "rank": 29,
+       "rank": 30,
        "rating": 0
       },
       "d4": {
@@ -37556,14 +37567,14 @@
       },
       "f2": {
        "rank": 30,
-       "rating": 72.26720866665846
+       "rating": 72.41265364723061
       },
       "f3": {
        "rank": 14,
        "rating": 73.50307182109991
       },
       "f4": {
-       "rank": 20,
+       "rank": 19,
        "rating": 71.896059014553
       },
       "g": {
