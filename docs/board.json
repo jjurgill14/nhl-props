@@ -27445,7 +27445,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-07T00:55:39.917000+00:00",
+ "generated_utc": "2026-12-07T01:00:47.659234+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -47143,8 +47143,8 @@
     "goalie_source": "Mike Harrington",
     "sv": "0.87",
     "gaa": "3.75",
-    "lineup_as_of": "2026-12-05T02:58:07.702Z",
-    "lineup_checked": "2026-12-06T09:39:40.776966+00:00",
+    "lineup_as_of": "2026-12-07T00:58:22.448Z",
+    "lineup_checked": "2026-12-07T01:00:43.546986+00:00",
     "lineup_stale": false,
     "ga_rk": 9,
     "gf_rk": 16,
@@ -47154,6 +47154,16 @@
       "at": "2026-12-07T00:35:08.250101+00:00",
       "kind": "goalie",
       "text": "G: Nikke Kokko (Confirmed) replaces Joey Daccord"
+     },
+     {
+      "at": "2026-12-07T01:00:43.551750+00:00",
+      "kind": "in",
+      "text": "IN: Jani Nyman \u2192 L4"
+     },
+     {
+      "at": "2026-12-07T01:00:43.551750+00:00",
+      "kind": "out",
+      "text": "OUT: Ville Ottavainen (was L4)"
      }
     ],
     "rates": {
@@ -47198,7 +47208,7 @@
      "away": "+145",
      "home": "-175",
      "provider": "Daily Faceoff",
-     "as_of": "2026-12-05T02:58:07.702Z"
+     "as_of": "2026-12-07T00:58:22.448Z"
     },
     "total": {
      "line": null,
@@ -49427,11 +49437,11 @@
     },
     "home": {
      "team": "SEA",
-     "as_of": "2026-12-05T02:58:07.702Z",
-     "checked": "2026-12-06T09:39:40.776966+00:00",
+     "as_of": "2026-12-07T00:58:22.448Z",
+     "checked": "2026-12-07T01:00:43.546986+00:00",
      "stale": false,
-     "source": "Seattle Kraken",
-     "updated_dfo": "2026-12-05T02:58:07.702Z",
+     "source": "@EmeraldCityHky",
+     "updated_dfo": "2026-12-07T00:58:22.448Z",
      "forwards": [
       [
        {
@@ -49783,6 +49793,44 @@
       ],
       [
        {
+        "name": "Jani Nyman",
+        "jersey": 38,
+        "pos": "LW",
+        "slot": null,
+        "player_id": 8483497,
+        "dfo_id": 36373,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": 0,
+         "g": 0,
+         "gp": 5,
+         "p": 0,
+         "ppp": 0,
+         "sog": 6,
+         "toi_s": 2902
+        },
+        "last5": {
+         "a": 0,
+         "g": 0,
+         "gp": 5,
+         "p": 0,
+         "ppp": 0,
+         "sog": 6,
+         "toi_s": 2902
+        },
+        "l5_point_games": 0,
+        "gp": 5,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": true
+        }
+       },
+       {
         "name": "Ben Meyers",
         "jersey": 59,
         "pos": "C",
@@ -50099,53 +50147,10 @@
      "goalies": [
       [
        {
-        "name": "Joey Daccord",
-        "jersey": 35,
-        "pos": "G",
-        "slot": 1,
-        "player_id": 8478916,
-        "dfo_id": 23589,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": null,
-        "bias": null,
-        "season": {
-         "a": null,
-         "g": null,
-         "gp": 17,
-         "p": null,
-         "ppp": null,
-         "sog": null,
-         "toi_s": 0
-        },
-        "last5": {
-         "a": null,
-         "g": null,
-         "gp": 5,
-         "p": null,
-         "ppp": null,
-         "sog": null,
-         "toi_s": 0
-        },
-        "l5_point_games": 0,
-        "gp": 0,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        },
-        "record": "6-7-1",
-        "sv_pct": "0.876",
-        "starts": 14
-       }
-      ],
-      [
-       {
         "name": "Nikke Kokko",
         "jersey": 39,
         "pos": "G",
-        "slot": 2,
+        "slot": 1,
         "player_id": 8483668,
         "dfo_id": 36358,
         "gtd": false,
@@ -50181,6 +50186,49 @@
         "record": "1-0-0",
         "sv_pct": "0.870",
         "starts": 1
+       }
+      ],
+      [
+       {
+        "name": "Joey Daccord",
+        "jersey": 35,
+        "pos": "G",
+        "slot": 2,
+        "player_id": 8478916,
+        "dfo_id": 23589,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": null,
+         "g": null,
+         "gp": 17,
+         "p": null,
+         "ppp": null,
+         "sog": null,
+         "toi_s": 0
+        },
+        "last5": {
+         "a": null,
+         "g": null,
+         "gp": 5,
+         "p": null,
+         "ppp": null,
+         "sog": null,
+         "toi_s": 0
+        },
+        "l5_point_games": 0,
+        "gp": 0,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": false
+        },
+        "record": "6-7-1",
+        "sv_pct": "0.876",
+        "starts": 14
        }
       ]
      ],
@@ -50912,7 +50960,7 @@
        "rating": 72.32837165073951
       },
       "d3": {
-       "rank": 17,
+       "rank": 18,
        "rating": 71.9971289339558
       },
       "d4": {
