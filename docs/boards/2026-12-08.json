@@ -40579,7 +40579,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-09T00:34:13.194875+00:00",
+ "generated_utc": "2026-12-09T00:39:22.483334+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -59965,7 +59965,7 @@
    "id": "06",
    "game_id": 2026020489,
    "start_utc": "2026-12-09T00:30:00Z",
-   "status": "PRE",
+   "status": "LIVE",
    "venue": "PPG Paints Arena",
    "away": {
     "abbr": "CHI",
@@ -63942,8 +63942,8 @@
    },
    "markets": {
     "moneyline": {
-     "away": "+215",
-     "home": "-265",
+     "away": "-278",
+     "home": "+225",
      "provider": "Daily Faceoff",
      "as_of": "2026-12-08T17:08:31.697Z"
     },
@@ -67810,18 +67810,29 @@
     "record": "15-8-7",
     "b2b": false,
     "goalie": "Juuse Saros",
-    "goalie_status": "Likely",
-    "goalie_news": "Saros is in the starter's crease at Nashville's morning skate on Tuesday.",
-    "goalie_source": "Max Herz",
+    "goalie_status": "Confirmed",
+    "goalie_news": "Saros led the Predators onto the ice for warmups.",
+    "goalie_source": "Brooks Bratten",
     "sv": "0.915",
     "gaa": "2.42",
-    "lineup_as_of": "2026-12-07T15:06:02.533Z",
-    "lineup_checked": "2026-12-08T09:39:28.048323+00:00",
+    "lineup_as_of": "2026-12-09T00:37:55.259Z",
+    "lineup_checked": "2026-12-09T00:39:17.058354+00:00",
     "lineup_stale": false,
     "ga_rk": 26,
     "gf_rk": 17,
     "ppga_rk": 32,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-09T00:39:17.064187+00:00",
+      "kind": "in",
+      "text": "IN: Vitali Pinchuk \u2192 L3, PP2"
+     },
+     {
+      "at": "2026-12-09T00:39:17.064187+00:00",
+      "kind": "out",
+      "text": "OUT: Mavrik Bourque (was L1) \u2192 DTD"
+     }
+    ],
     "rates": {
      "gp": 30,
      "pp_gp": 30,
@@ -68165,6 +68176,20 @@
       ]
      },
      {
+      "selection": "Ross Colton \u00b7 1+ goal",
+      "prob": 0.278,
+      "fair": "+260",
+      "need": "+282",
+      "rationale": "Goal in 8 of 30 this season \u00b7 1 of L5",
+      "player": "Ross Colton",
+      "team": "NSH",
+      "pp": null,
+      "line": 1,
+      "players": [
+       8479525
+      ]
+     },
+     {
       "selection": "Ryan O'Reilly \u00b7 1+ goal",
       "prob": 0.27,
       "fair": "+271",
@@ -68176,20 +68201,6 @@
       "line": 1,
       "players": [
        8475158
-      ]
-     },
-     {
-      "selection": "Ross Colton \u00b7 1+ goal",
-      "prob": 0.261,
-      "fair": "+283",
-      "need": "+306",
-      "rationale": "Goal in 8 of 30 this season \u00b7 1 of L5",
-      "player": "Ross Colton",
-      "team": "NSH",
-      "pp": null,
-      "line": 4,
-      "players": [
-       8479525
       ]
      },
      {
@@ -68291,38 +68302,6 @@
       ]
      },
      {
-      "selection": "Stamkos + Bourque \u00b7 both 1+ point",
-      "prob": 0.301,
-      "fair": "+232",
-      "need": "+252",
-      "rationale": "Both scored 6 of 20 games together \u00b7 independent 30% \u00b7 independent",
-      "team": "NSH",
-      "line": 1,
-      "read": "independent",
-      "both": 6,
-      "n": 20,
-      "players": [
-       8474564,
-       8482145
-      ]
-     },
-     {
-      "selection": "O'Reilly + Bourque \u00b7 both 1+ point",
-      "prob": 0.293,
-      "fair": "+241",
-      "need": "+261",
-      "rationale": "Both scored 6 of 20 games together \u00b7 independent 27% \u00b7 independent",
-      "team": "NSH",
-      "line": 1,
-      "read": "independent",
-      "both": 6,
-      "n": 20,
-      "players": [
-       8475158,
-       8482145
-      ]
-     },
-     {
       "selection": "Forsberg + Hoglander \u00b7 both 1+ point",
       "prob": 0.253,
       "fair": "+295",
@@ -68336,6 +68315,38 @@
       "players": [
        8476887,
        8481535
+      ]
+     },
+     {
+      "selection": "Gridin + Pospisil \u00b7 both 1+ point",
+      "prob": 0.237,
+      "fair": "+322",
+      "need": "+347",
+      "rationale": "Both scored 6 of 22 games together \u00b7 independent 11% \u00b7 correlated",
+      "team": "CGY",
+      "line": 3,
+      "read": "correlated",
+      "both": 6,
+      "n": 22,
+      "players": [
+       8484860,
+       8481028
+      ]
+     },
+     {
+      "selection": "Sharangovich + Backlund \u00b7 both 1+ point",
+      "prob": 0.236,
+      "fair": "+323",
+      "need": "+349",
+      "rationale": "Both scored 3 of 9 games together \u00b7 independent 9% \u00b7 correlated",
+      "team": "CGY",
+      "line": 2,
+      "read": "correlated",
+      "both": 3,
+      "n": 9,
+      "players": [
+       8481068,
+       8474150
       ]
      }
     ],
@@ -68491,11 +68502,11 @@
    "lineup": {
     "away": {
      "team": "NSH",
-     "as_of": "2026-12-07T15:06:02.533Z",
-     "checked": "2026-12-08T09:39:28.048323+00:00",
+     "as_of": "2026-12-09T00:37:55.259Z",
+     "checked": "2026-12-09T00:39:17.058354+00:00",
      "stale": false,
-     "source": "Last Game (2026-12-06)",
-     "updated_dfo": "2026-12-07T15:06:02.533Z",
+     "source": "Brooks Bratten",
+     "updated_dfo": "2026-12-09T00:37:55.259Z",
      "forwards": [
       [
        {
@@ -68575,40 +68586,40 @@
         }
        },
        {
-        "name": "Mavrik Bourque",
-        "jersey": 22,
+        "name": "Ross Colton",
+        "jersey": 79,
         "pos": "RW",
         "slot": null,
-        "player_id": 8482145,
-        "dfo_id": 29958,
+        "player_id": 8479525,
+        "dfo_id": 27086,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": null,
         "pk": null,
-        "bias": "A",
+        "bias": "G",
         "season": {
-         "a": 9,
-         "g": 2,
-         "gp": 26,
+         "a": 3,
+         "g": 8,
+         "gp": 30,
          "p": 11,
-         "ppp": 1,
-         "sog": 55,
-         "toi_s": 24560
+         "ppp": 0,
+         "sog": 51,
+         "toi_s": 23545
         },
         "last5": {
-         "a": 4,
-         "g": 0,
+         "a": 0,
+         "g": 1,
          "gp": 5,
-         "p": 4,
+         "p": 1,
          "ppp": 0,
-         "sog": 12,
-         "toi_s": 4755
+         "sog": 6,
+         "toi_s": 3813
         },
-        "l5_point_games": 2,
-        "gp": 26,
+        "l5_point_games": 1,
+        "gp": 30,
         "move": {
-         "ev": 0,
-         "pp": 0,
+         "ev": 1,
+         "pp": -1,
          "new": false
         }
        }
@@ -68731,25 +68742,25 @@
       ],
       [
        {
-        "name": "Reid Schaefer",
-        "jersey": 49,
+        "name": "Vitali Pinchuk",
+        "jersey": 51,
         "pos": "LW",
         "slot": null,
-        "player_id": 8483513,
-        "dfo_id": 32867,
+        "player_id": 8486189,
+        "dfo_id": 31775,
         "gtd": false,
         "injury": null,
-        "pp": null,
+        "pp": 2,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 2,
-         "g": 2,
-         "gp": 22,
-         "p": 4,
+         "a": 1,
+         "g": 1,
+         "gp": 13,
+         "p": 2,
          "ppp": 0,
-         "sog": 22,
-         "toi_s": 14482
+         "sog": 13,
+         "toi_s": 7132
         },
         "last5": {
          "a": 0,
@@ -68757,15 +68768,15 @@
          "gp": 5,
          "p": 0,
          "ppp": 0,
-         "sog": 4,
-         "toi_s": 3229
+         "sog": 3,
+         "toi_s": 2982
         },
         "l5_point_games": 0,
-        "gp": 22,
+        "gp": 13,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -68847,40 +68858,40 @@
       ],
       [
        {
-        "name": "Ross Colton",
-        "jersey": 79,
+        "name": "Reid Schaefer",
+        "jersey": 49,
         "pos": "LW",
         "slot": null,
-        "player_id": 8479525,
-        "dfo_id": 27086,
+        "player_id": 8483513,
+        "dfo_id": 32867,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": null,
-        "bias": "G",
+        "bias": null,
         "season": {
-         "a": 3,
-         "g": 8,
-         "gp": 30,
-         "p": 11,
+         "a": 2,
+         "g": 2,
+         "gp": 22,
+         "p": 4,
          "ppp": 0,
-         "sog": 51,
-         "toi_s": 23545
+         "sog": 22,
+         "toi_s": 14482
         },
         "last5": {
          "a": 0,
-         "g": 1,
+         "g": 0,
          "gp": 5,
-         "p": 1,
+         "p": 0,
          "ppp": 0,
-         "sog": 6,
-         "toi_s": 3813
+         "sog": 4,
+         "toi_s": 3229
         },
-        "l5_point_games": 1,
-        "gp": 30,
+        "l5_point_games": 0,
+        "gp": 22,
         "move": {
-         "ev": 0,
-         "pp": -1,
+         "ev": -1,
+         "pp": 0,
          "new": false
         }
        },
@@ -69633,41 +69644,41 @@
         }
        },
        {
-        "name": "Mavrik Bourque",
-        "jersey": 22,
+        "name": "Vitali Pinchuk",
+        "jersey": 51,
         "pos": null,
         "slot": 5,
-        "player_id": 8482145,
-        "dfo_id": 29958,
+        "player_id": 8486189,
+        "dfo_id": 31775,
         "gtd": false,
         "injury": null,
         "pp": 2,
         "pk": null,
-        "bias": "A",
+        "bias": null,
         "season": {
-         "a": 9,
-         "g": 2,
-         "gp": 26,
-         "p": 11,
-         "ppp": 1,
-         "sog": 55,
-         "toi_s": 24560
+         "a": 1,
+         "g": 1,
+         "gp": 13,
+         "p": 2,
+         "ppp": 0,
+         "sog": 13,
+         "toi_s": 7132
         },
         "last5": {
-         "a": 4,
+         "a": 0,
          "g": 0,
          "gp": 5,
-         "p": 4,
+         "p": 0,
          "ppp": 0,
-         "sog": 12,
-         "toi_s": 4755
+         "sog": 3,
+         "toi_s": 2982
         },
-        "l5_point_games": 2,
-        "gp": 26,
+        "l5_point_games": 0,
+        "gp": 13,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        }
       ]
@@ -69987,6 +69998,11 @@
        "player": "Nino Niederreiter",
        "status": "DTD",
        "news": "The Predators have acquired Nino Niederreiter from the Jets for Ilya Lyubushkin."
+      },
+      {
+       "player": "Mavrik Bourque",
+       "status": "DTD",
+       "news": "Bourque (upper-body) will not play Tuesday and is considered day-to-day."
       }
      ],
      "unit_ratings": {
@@ -69995,11 +70011,11 @@
        "rating": 79.34439793157011
       },
       "d2": {
-       "rank": 25,
+       "rank": 23,
        "rating": 72.5897779051874
       },
       "d3": {
-       "rank": 8,
+       "rank": 10,
        "rating": 73.40098715290901
       },
       "d4": {
@@ -70007,11 +70023,11 @@
        "rating": 0
       },
       "f1": {
-       "rank": 5,
+       "rank": 4,
        "rating": 79.26043322204985
       },
       "f2": {
-       "rank": 21,
+       "rank": 22,
        "rating": 74.39236704614952
       },
       "f3": {
@@ -70019,7 +70035,7 @@
        "rating": 73.16742412007515
       },
       "f4": {
-       "rank": 32,
+       "rank": 34,
        "rating": 0
       },
       "g": {
