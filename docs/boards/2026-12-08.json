@@ -40579,7 +40579,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-08T23:57:58.473236+00:00",
+ "generated_utc": "2026-12-09T00:03:17.545261+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -59965,7 +59965,7 @@
    "id": "06",
    "game_id": 2026020489,
    "start_utc": "2026-12-09T00:30:00Z",
-   "status": "FUT",
+   "status": "PRE",
    "venue": "PPG Paints Arena",
    "away": {
     "abbr": "CHI",
@@ -75552,13 +75552,24 @@
     "goalie_source": "Mike Benton",
     "sv": "0.902",
     "gaa": "3.33",
-    "lineup_as_of": "2026-12-07T15:16:45.994Z",
-    "lineup_checked": "2026-12-08T17:28:54.823911+00:00",
+    "lineup_as_of": "2026-12-08T19:41:32.278Z",
+    "lineup_checked": "2026-12-09T00:03:03.710882+00:00",
     "lineup_stale": false,
     "ga_rk": 9,
     "gf_rk": 12,
     "ppga_rk": 3,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-09T00:03:03.715444+00:00",
+      "kind": "in",
+      "text": "IN: Bobby McMann (was DTD) \u2192 L4, PP2"
+     },
+     {
+      "at": "2026-12-09T00:03:03.715444+00:00",
+      "kind": "out",
+      "text": "OUT: Jani Nyman (was L4)"
+     }
+    ],
     "rates": {
      "gp": 28,
      "pp_gp": 28,
@@ -75610,8 +75621,8 @@
     "goalie_source": "Max Miller",
     "sv": "0.891",
     "gaa": "3.21",
-    "lineup_as_of": "2026-12-07T15:03:03.028Z",
-    "lineup_checked": "2026-12-08T09:39:28.387731+00:00",
+    "lineup_as_of": "2026-12-08T19:40:25.461Z",
+    "lineup_checked": "2026-12-09T00:03:03.812093+00:00",
     "lineup_stale": false,
     "ga_rk": 2,
     "gf_rk": 27,
@@ -75659,7 +75670,7 @@
      "away": "-205",
      "home": "+170",
      "provider": "Daily Faceoff",
-     "as_of": "2026-12-07T15:03:03.028Z"
+     "as_of": "2026-12-08T19:40:25.461Z"
     },
     "total": {
      "line": null,
@@ -75997,10 +76008,10 @@
       "prob": 0.244,
       "fair": "+311",
       "need": "+335",
-      "rationale": "L4 \u00b7 PP2 \u00b7 2 of L5 \u00b7 2 of L10 \u00b7 2 of 17 season",
+      "rationale": "L4 \u00b7 2 of L5 \u00b7 2 of L10 \u00b7 2 of 17 season",
       "player": "Adam Gaudette",
       "team": "SJS",
-      "pp": 2,
+      "pp": null,
       "line": 4,
       "players": [
        8478874
@@ -76274,11 +76285,11 @@
    "lineup": {
     "away": {
      "team": "SEA",
-     "as_of": "2026-12-07T15:16:45.994Z",
-     "checked": "2026-12-08T17:28:54.823911+00:00",
+     "as_of": "2026-12-08T19:41:32.278Z",
+     "checked": "2026-12-09T00:03:03.710882+00:00",
      "stale": false,
-     "source": "Last Game (2026-12-06)",
-     "updated_dfo": "2026-12-07T15:16:45.994Z",
+     "source": "Mike Benton",
+     "updated_dfo": "2026-12-08T19:41:32.278Z",
      "forwards": [
       [
        {
@@ -76630,41 +76641,41 @@
       ],
       [
        {
-        "name": "Jani Nyman",
-        "jersey": 38,
+        "name": "Bobby McMann",
+        "jersey": 74,
         "pos": "LW",
         "slot": null,
-        "player_id": 8483497,
-        "dfo_id": 36373,
-        "gtd": false,
+        "player_id": 8482259,
+        "dfo_id": 32922,
+        "gtd": true,
         "injury": null,
         "pp": 2,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 0,
-         "g": 0,
-         "gp": 6,
-         "p": 0,
-         "ppp": 0,
-         "sog": 8,
-         "toi_s": 3250
+         "a": 4,
+         "g": 3,
+         "gp": 24,
+         "p": 7,
+         "ppp": 2,
+         "sog": 56,
+         "toi_s": 24018
         },
         "last5": {
-         "a": 0,
+         "a": 1,
          "g": 0,
          "gp": 5,
-         "p": 0,
+         "p": 1,
          "ppp": 0,
          "sog": 7,
-         "toi_s": 2728
+         "toi_s": 4674
         },
-        "l5_point_games": 0,
-        "gp": 6,
+        "l5_point_games": 1,
+        "gp": 24,
         "move": {
          "ev": 0,
-         "pp": 1,
-         "new": false
+         "pp": 0,
+         "new": true
         }
        },
        {
@@ -77264,41 +77275,41 @@
       ],
       [
        {
-        "name": "Jani Nyman",
-        "jersey": 38,
+        "name": "Bobby McMann",
+        "jersey": 74,
         "pos": null,
         "slot": 1,
-        "player_id": 8483497,
-        "dfo_id": 36373,
-        "gtd": false,
+        "player_id": 8482259,
+        "dfo_id": 32922,
+        "gtd": true,
         "injury": null,
         "pp": 2,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 0,
-         "g": 0,
-         "gp": 6,
-         "p": 0,
-         "ppp": 0,
-         "sog": 8,
-         "toi_s": 3250
+         "a": 4,
+         "g": 3,
+         "gp": 24,
+         "p": 7,
+         "ppp": 2,
+         "sog": 56,
+         "toi_s": 24018
         },
         "last5": {
-         "a": 0,
+         "a": 1,
          "g": 0,
          "gp": 5,
-         "p": 0,
+         "p": 1,
          "ppp": 0,
          "sog": 7,
-         "toi_s": 2728
+         "toi_s": 4674
         },
-        "l5_point_games": 0,
-        "gp": 6,
+        "l5_point_games": 1,
+        "gp": 24,
         "move": {
          "ev": 0,
-         "pp": 1,
-         "new": false
+         "pp": 0,
+         "new": true
         }
        },
        {
@@ -77779,7 +77790,7 @@
       {
        "player": "Bobby McMann",
        "status": "DTD",
-       "news": "McMann (upper body) has been placed on IR."
+       "news": "McMann (upper-body) has been activated from IR."
       },
       {
        "player": "Berkly Catton",
@@ -77789,15 +77800,15 @@
      ],
      "unit_ratings": {
       "d1": {
-       "rank": 21,
+       "rank": 22,
        "rating": 73.58762688481286
       },
       "d2": {
-       "rank": 27,
+       "rank": 25,
        "rating": 72.32837165073951
       },
       "d3": {
-       "rank": 21,
+       "rank": 22,
        "rating": 71.9971289339558
       },
       "d4": {
@@ -77817,7 +77828,7 @@
        "rating": 0
       },
       "f4": {
-       "rank": 32,
+       "rank": 35,
        "rating": 0
       },
       "g": {
@@ -77828,11 +77839,11 @@
     },
     "home": {
      "team": "SJS",
-     "as_of": "2026-12-07T15:03:03.028Z",
-     "checked": "2026-12-08T09:39:28.387731+00:00",
+     "as_of": "2026-12-08T19:40:25.461Z",
+     "checked": "2026-12-09T00:03:03.812093+00:00",
      "stale": false,
-     "source": "Last Game (2026-12-06)",
-     "updated_dfo": "2026-12-07T15:03:03.028Z",
+     "source": "Sheng Peng",
+     "updated_dfo": "2026-12-08T19:40:25.461Z",
      "forwards": [
       [
        {
@@ -78076,7 +78087,7 @@
         "dfo_id": 33773,
         "gtd": false,
         "injury": null,
-        "pp": null,
+        "pp": 2,
         "pk": null,
         "bias": null,
         "season": {
@@ -78101,7 +78112,7 @@
         "gp": 0,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        },
@@ -78268,7 +78279,7 @@
         "dfo_id": 4646,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": null,
         "pk": null,
         "bias": null,
         "season": {
@@ -78293,7 +78304,7 @@
         "gp": 17,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": -1,
          "new": false
         }
        }
@@ -78894,40 +78905,40 @@
         }
        },
        {
-        "name": "Adam Gaudette",
-        "jersey": 81,
+        "name": "Cameron Lund",
+        "jersey": 46,
         "pos": null,
         "slot": 3,
-        "player_id": 8478874,
-        "dfo_id": 4646,
+        "player_id": null,
+        "dfo_id": 33773,
         "gtd": false,
         "injury": null,
         "pp": 2,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 2,
-         "g": 3,
-         "gp": 17,
-         "p": 5,
-         "ppp": 1,
-         "sog": 16,
-         "toi_s": 11389
+         "a": 0,
+         "g": 0,
+         "gp": 3,
+         "p": 0,
+         "ppp": 0,
+         "sog": 3,
+         "toi_s": 1985
         },
         "last5": {
-         "a": 2,
-         "g": 1,
+         "a": 0,
+         "g": 0,
          "gp": 5,
-         "p": 3,
+         "p": 0,
          "ppp": 0,
-         "sog": 6,
-         "toi_s": 3842
+         "sog": 4,
+         "toi_s": 3523
         },
-        "l5_point_games": 2,
-        "gp": 17,
+        "l5_point_games": 0,
+        "gp": 0,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        },
@@ -79333,20 +79344,20 @@
       {
        "player": "Mason Marchment",
        "status": "DTD",
-       "news": "Marchment (undisclosed) is listed as a scratch on Sunday."
+       "news": "Marchment (undisclosed) will remain out on Tuesday and is questionable to return vs. Los Angeles on Wednesday."
       }
      ],
      "unit_ratings": {
       "d1": {
-       "rank": 15,
+       "rank": 16,
        "rating": 74.06476112866682
       },
       "d2": {
-       "rank": 24,
+       "rank": 22,
        "rating": 72.691166135604
       },
       "d3": {
-       "rank": 10,
+       "rank": 12,
        "rating": 73.09793157004562
       },
       "d4": {
@@ -79354,7 +79365,7 @@
        "rating": 0
       },
       "f1": {
-       "rank": 40,
+       "rank": 41,
        "rating": 0
       },
       "f2": {
@@ -79362,11 +79373,11 @@
        "rating": 72.80624706470401
       },
       "f3": {
-       "rank": 31,
+       "rank": 32,
        "rating": 69.4225228590284
       },
       "f4": {
-       "rank": 28,
+       "rank": 32,
        "rating": 70.43165534476402
       },
       "g": {
