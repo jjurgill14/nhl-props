@@ -43933,7 +43933,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-10T23:42:13.898475+00:00",
+ "generated_utc": "2026-12-10T23:47:23.629157+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -59672,13 +59672,24 @@
     "goalie_source": "King Jemison",
     "sv": "0.874",
     "gaa": "3.31",
-    "lineup_as_of": "2026-12-09T15:09:56.983Z",
-    "lineup_checked": "2026-12-10T21:09:36.960143+00:00",
+    "lineup_as_of": "2026-12-10T23:42:39.575Z",
+    "lineup_checked": "2026-12-10T23:47:17.768316+00:00",
     "lineup_stale": false,
     "ga_rk": 7,
     "gf_rk": 19,
     "ppga_rk": 22,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-10T23:47:17.771639+00:00",
+      "kind": "in",
+      "text": "IN: Nicholas Robertson (was IR) \u2192 L2, PP2"
+     },
+     {
+      "at": "2026-12-10T23:47:17.771639+00:00",
+      "kind": "out",
+      "text": "OUT: Hendrix Lapierre (was L3)"
+     }
+    ],
     "rates": {
      "gp": 31,
      "pp_gp": 31,
@@ -60214,21 +60225,6 @@
        8483487
       ],
       "sneaky": true
-     },
-     {
-      "selection": "Hendrix Lapierre \u00b7 1+ goal",
-      "prob": 0.244,
-      "fair": "+309",
-      "need": "+334",
-      "rationale": "L3 \u00b7 PP2 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 5 of 25 season",
-      "player": "Hendrix Lapierre",
-      "team": "PIT",
-      "pp": 2,
-      "line": 3,
-      "players": [
-       8482148
-      ],
-      "sneaky": true
      }
     ],
     "pair": [
@@ -60281,22 +60277,6 @@
       ]
      },
      {
-      "selection": "Kindel + Novak \u00b7 both 1+ point",
-      "prob": 0.362,
-      "fair": "+177",
-      "need": "+193",
-      "rationale": "Both scored 4 of 8 games together \u00b7 independent 18% \u00b7 correlated",
-      "team": "PIT",
-      "line": 2,
-      "read": "correlated",
-      "both": 4,
-      "n": 8,
-      "players": [
-       8485414,
-       8478438
-      ]
-     },
-     {
       "selection": "Reinhart + Barkov \u00b7 both 1+ point",
       "prob": 0.335,
       "fair": "+199",
@@ -60309,6 +60289,22 @@
       "n": 9,
       "players": [
        8477933,
+       8477493
+      ]
+     },
+     {
+      "selection": "Tkachuk + Barkov \u00b7 both 1+ point",
+      "prob": 0.328,
+      "fair": "+205",
+      "need": "+223",
+      "rationale": "Both scored 2 of 6 games together \u00b7 independent 32% \u00b7 independent",
+      "team": "FLA",
+      "line": 1,
+      "read": "independent",
+      "both": 2,
+      "n": 6,
+      "players": [
+       8480801,
        8477493
       ]
      }
@@ -60465,11 +60461,11 @@
    "lineup": {
     "away": {
      "team": "PIT",
-     "as_of": "2026-12-09T15:09:56.983Z",
-     "checked": "2026-12-10T21:09:36.960143+00:00",
+     "as_of": "2026-12-10T23:42:39.575Z",
+     "checked": "2026-12-10T23:47:17.768316+00:00",
      "stale": false,
-     "source": "Last Game (2026-12-08)",
-     "updated_dfo": "2026-12-09T15:09:56.983Z",
+     "source": "@penguins",
+     "updated_dfo": "2026-12-10T23:42:39.575Z",
      "forwards": [
       [
        {
@@ -60589,41 +60585,41 @@
       ],
       [
        {
-        "name": "Tommy Novak",
-        "jersey": 18,
+        "name": "Nicholas Robertson",
+        "jersey": 14,
         "pos": "LW",
         "slot": null,
-        "player_id": 8478438,
-        "dfo_id": 26595,
+        "player_id": null,
+        "dfo_id": 29254,
         "gtd": false,
         "injury": null,
         "pp": 2,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 10,
-         "g": 11,
-         "gp": 31,
-         "p": 21,
-         "ppp": 6,
-         "sog": 54,
-         "toi_s": 29561
+         "a": 0,
+         "g": 7,
+         "gp": 20,
+         "p": 7,
+         "ppp": 0,
+         "sog": 34,
+         "toi_s": 15650
         },
         "last5": {
-         "a": 1,
+         "a": 0,
          "g": 1,
          "gp": 5,
-         "p": 2,
+         "p": 1,
          "ppp": 0,
-         "sog": 7,
-         "toi_s": 4371
+         "sog": 3,
+         "toi_s": 4091
         },
-        "l5_point_games": 2,
-        "gp": 31,
+        "l5_point_games": 0,
+        "gp": 0,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -60743,39 +60739,39 @@
         }
        },
        {
-        "name": "Hendrix Lapierre",
-        "jersey": 22,
+        "name": "Tommy Novak",
+        "jersey": 18,
         "pos": "C",
         "slot": null,
-        "player_id": 8482148,
-        "dfo_id": 29894,
+        "player_id": 8478438,
+        "dfo_id": 26595,
         "gtd": false,
         "injury": null,
         "pp": 2,
         "pk": null,
-        "bias": "G",
+        "bias": null,
         "season": {
-         "a": 6,
-         "g": 5,
-         "gp": 25,
-         "p": 11,
-         "ppp": 2,
-         "sog": 28,
-         "toi_s": 18914
+         "a": 10,
+         "g": 11,
+         "gp": 31,
+         "p": 21,
+         "ppp": 6,
+         "sog": 54,
+         "toi_s": 29561
         },
         "last5": {
          "a": 1,
-         "g": 2,
+         "g": 1,
          "gp": 5,
-         "p": 3,
+         "p": 2,
          "ppp": 0,
          "sog": 7,
-         "toi_s": 3922
+         "toi_s": 4371
         },
         "l5_point_games": 2,
-        "gp": 25,
+        "gp": 31,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -61455,10 +61451,48 @@
       ],
       [
        {
+        "name": "Nicholas Robertson",
+        "jersey": 14,
+        "pos": null,
+        "slot": 1,
+        "player_id": null,
+        "dfo_id": 29254,
+        "gtd": false,
+        "injury": null,
+        "pp": 2,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": 0,
+         "g": 7,
+         "gp": 20,
+         "p": 7,
+         "ppp": 0,
+         "sog": 34,
+         "toi_s": 15650
+        },
+        "last5": {
+         "a": 0,
+         "g": 1,
+         "gp": 5,
+         "p": 1,
+         "ppp": 0,
+         "sog": 3,
+         "toi_s": 4091
+        },
+        "l5_point_games": 0,
+        "gp": 0,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": true
+        }
+       },
+       {
         "name": "Ben Kindel",
         "jersey": 81,
         "pos": null,
-        "slot": 1,
+        "slot": 2,
         "player_id": 8485414,
         "dfo_id": 37573,
         "gtd": false,
@@ -61486,44 +61520,6 @@
         },
         "l5_point_games": 3,
         "gp": 28,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
-        "name": "Hendrix Lapierre",
-        "jersey": 22,
-        "pos": null,
-        "slot": 2,
-        "player_id": 8482148,
-        "dfo_id": 29894,
-        "gtd": false,
-        "injury": null,
-        "pp": 2,
-        "pk": null,
-        "bias": "G",
-        "season": {
-         "a": 6,
-         "g": 5,
-         "gp": 25,
-         "p": 11,
-         "ppp": 2,
-         "sog": 28,
-         "toi_s": 18914
-        },
-        "last5": {
-         "a": 1,
-         "g": 2,
-         "gp": 5,
-         "p": 3,
-         "ppp": 0,
-         "sog": 7,
-         "toi_s": 3922
-        },
-        "l5_point_games": 2,
-        "gp": 25,
         "move": {
          "ev": 0,
          "pp": 0,
@@ -61639,7 +61635,7 @@
         "l5_point_games": 2,
         "gp": 31,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -61971,11 +61967,6 @@
        "player": "Elmer Soderblom",
        "status": "IR",
        "news": "Soderblom (upper-body) returned to practice in a non-contact jersey on Friday."
-      },
-      {
-       "player": "Nicholas Robertson",
-       "status": "IR",
-       "news": "Robertson (lower-body) has been activated from IR."
       }
      ],
      "unit_ratings": {
