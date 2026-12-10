@@ -43933,7 +43933,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-10T22:25:42.630578+00:00",
+ "generated_utc": "2026-12-10T22:40:52.905669+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -44031,12 +44031,23 @@
     "sv": "0.873",
     "gaa": "3.27",
     "lineup_as_of": "2026-12-10T02:15:34.359Z",
-    "lineup_checked": "2026-12-10T21:09:36.217608+00:00",
+    "lineup_checked": "2026-12-10T22:40:46.164086+00:00",
     "lineup_stale": false,
     "ga_rk": 11,
     "gf_rk": 16,
     "ppga_rk": 6,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-10T22:40:46.166593+00:00",
+      "kind": "in",
+      "text": "IN: Tyson Kozak (was OUT) \u2192 L4"
+     },
+     {
+      "at": "2026-12-10T22:40:46.166593+00:00",
+      "kind": "out",
+      "text": "OUT: Justin Danforth (was L4)"
+     }
+    ],
     "rates": {
      "gp": 30,
      "pp_gp": 30,
@@ -44469,6 +44480,21 @@
       "line": 3,
       "players": [
        8484797
+      ],
+      "sneaky": true
+     },
+     {
+      "selection": "Tyson Kozak \u00b7 1+ assist",
+      "prob": 0.243,
+      "fair": "+311",
+      "need": "+336",
+      "rationale": "L4 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 3 of 15 season",
+      "player": "Tyson Kozak",
+      "team": "BUF",
+      "pp": null,
+      "line": 4,
+      "players": [
+       8482896
       ],
       "sneaky": true
      }
@@ -46294,7 +46320,7 @@
     "home": {
      "team": "BUF",
      "as_of": "2026-12-10T02:15:34.359Z",
-     "checked": "2026-12-10T21:09:36.217608+00:00",
+     "checked": "2026-12-10T22:40:46.164086+00:00",
      "stale": false,
      "source": "Heather Engel",
      "updated_dfo": "2026-12-10T02:15:34.359Z",
@@ -46687,37 +46713,37 @@
         }
        },
        {
-        "name": "Justin Danforth",
-        "jersey": 15,
+        "name": "Tyson Kozak",
+        "jersey": 48,
         "pos": "C",
         "slot": null,
-        "player_id": 8479941,
-        "dfo_id": 28122,
+        "player_id": 8482896,
+        "dfo_id": 32822,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": null,
-        "bias": null,
+        "bias": "A",
         "season": {
-         "a": 0,
-         "g": 0,
-         "gp": 8,
-         "p": 0,
+         "a": 3,
+         "g": 1,
+         "gp": 15,
+         "p": 4,
          "ppp": 0,
-         "sog": 3,
-         "toi_s": 4506
+         "sog": 7,
+         "toi_s": 9823
         },
         "last5": {
-         "a": 0,
+         "a": 2,
          "g": 0,
          "gp": 5,
-         "p": 0,
+         "p": 2,
          "ppp": 0,
-         "sog": 2,
-         "toi_s": 2690
+         "sog": 3,
+         "toi_s": 3089
         },
-        "l5_point_games": 0,
-        "gp": 8,
+        "l5_point_games": 2,
+        "gp": 15,
         "move": {
          "ev": 0,
          "pp": 0,
@@ -47794,11 +47820,6 @@
        "player": "Mattias Samuelsson",
        "status": "OUT",
        "news": "Samuelsson will miss at least one month with a lower-body injury."
-      },
-      {
-       "player": "Tyson Kozak",
-       "status": "OUT",
-       "news": "Kozak (undisclosed) is an option vs. Edmonton on Thursday."
       },
       {
        "player": "Josh Norris",
@@ -67512,8 +67533,8 @@
    },
    "markets": {
     "moneyline": {
-     "away": "+180",
-     "home": "-218",
+     "away": "+185",
+     "home": "-225",
      "provider": "Daily Faceoff",
      "as_of": "2026-12-10T17:38:52.691Z"
     },
