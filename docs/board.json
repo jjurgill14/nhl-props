@@ -43933,7 +43933,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-11T00:02:48.648808+00:00",
+ "generated_utc": "2026-12-11T00:07:57.631038+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -43956,7 +43956,7 @@
    "id": "01",
    "game_id": 2026020499,
    "start_utc": "2026-12-11T00:00:00Z",
-   "status": "PRE",
+   "status": "LIVE",
    "venue": "KeyBank Center",
    "away": {
     "abbr": "EDM",
@@ -47903,7 +47903,7 @@
    "id": "02",
    "game_id": 2026020500,
    "start_utc": "2026-12-11T00:00:00Z",
-   "status": "PRE",
+   "status": "LIVE",
    "venue": "Centre Bell",
    "away": {
     "abbr": "ANA",
@@ -51851,7 +51851,7 @@
    "id": "03",
    "game_id": 2026020501,
    "start_utc": "2026-12-11T00:00:00Z",
-   "status": "PRE",
+   "status": "LIVE",
    "venue": "Canadian Tire Centre",
    "away": {
     "abbr": "VGK",
@@ -51867,13 +51867,24 @@
     "goalie_source": "Vegas Golden Knights",
     "sv": "0.888",
     "gaa": "2.8",
-    "lineup_as_of": "2026-12-09T15:16:46.444Z",
-    "lineup_checked": "2026-12-10T09:39:37.191890+00:00",
+    "lineup_as_of": "2026-12-11T00:02:46.006Z",
+    "lineup_checked": "2026-12-11T00:07:52.081752+00:00",
     "lineup_stale": false,
     "ga_rk": 25,
     "gf_rk": 7,
     "ppga_rk": 28,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-11T00:07:52.085117+00:00",
+      "kind": "in",
+      "text": "IN: Braeden Bowman \u2192 L4"
+     },
+     {
+      "at": "2026-12-11T00:07:52.085117+00:00",
+      "kind": "out",
+      "text": "OUT: Marc Gatcomb (was L4)"
+     }
+    ],
     "rates": {
      "gp": 32,
      "pp_gp": 32,
@@ -52379,17 +52390,17 @@
       "sneaky": true
      },
      {
-      "selection": "Marc Gatcomb \u00b7 1+ assist",
-      "prob": 0.235,
-      "fair": "+326",
-      "need": "+351",
-      "rationale": "L4 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 4 of 30 season",
-      "player": "Marc Gatcomb",
-      "team": "VGK",
+      "selection": "Hayden Hodgson \u00b7 1+ assist",
+      "prob": 0.206,
+      "fair": "+385",
+      "need": "+414",
+      "rationale": "L4 \u00b7 2 of L5 \u00b7 2 of L10 \u00b7 2 of 14 season",
+      "player": "Hayden Hodgson",
+      "team": "OTT",
       "pp": null,
       "line": 4,
       "players": [
-       8483553
+       8478173
       ],
       "sneaky": true
      }
@@ -52613,11 +52624,11 @@
    "lineup": {
     "away": {
      "team": "VGK",
-     "as_of": "2026-12-09T15:16:46.444Z",
-     "checked": "2026-12-10T09:39:37.191890+00:00",
+     "as_of": "2026-12-11T00:02:46.006Z",
+     "checked": "2026-12-11T00:07:52.081752+00:00",
      "stale": false,
-     "source": "Last Game (2026-12-09)",
-     "updated_dfo": "2026-12-09T15:16:46.444Z",
+     "source": "Danny Webster",
+     "updated_dfo": "2026-12-11T00:02:46.006Z",
      "forwards": [
       [
        {
@@ -53045,37 +53056,37 @@
         }
        },
        {
-        "name": "Marc Gatcomb",
-        "jersey": 17,
+        "name": "Braeden Bowman",
+        "jersey": 42,
         "pos": "RW",
         "slot": null,
-        "player_id": 8483553,
-        "dfo_id": 37866,
+        "player_id": 8483890,
+        "dfo_id": 30925,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": null,
-        "bias": "A",
+        "bias": null,
         "season": {
          "a": 4,
-         "g": 1,
-         "gp": 30,
-         "p": 5,
-         "ppp": 0,
-         "sog": 40,
-         "toi_s": 18424
+         "g": 5,
+         "gp": 31,
+         "p": 9,
+         "ppp": 2,
+         "sog": 31,
+         "toi_s": 23380
         },
         "last5": {
-         "a": 2,
+         "a": 0,
          "g": 0,
          "gp": 5,
-         "p": 2,
+         "p": 0,
          "ppp": 0,
-         "sog": 8,
-         "toi_s": 3100
+         "sog": 3,
+         "toi_s": 3724
         },
-        "l5_point_games": 2,
-        "gp": 30,
+        "l5_point_games": 0,
+        "gp": 31,
         "move": {
          "ev": 0,
          "pp": 0,
@@ -54111,15 +54122,15 @@
        "rating": 75.67780830809967
       },
       "d2": {
-       "rank": 18,
+       "rank": 19,
        "rating": 73.4734428552408
       },
       "d3": {
-       "rank": 15,
+       "rank": 16,
        "rating": 72.58410780232965
       },
       "d4": {
-       "rank": 6,
+       "rank": 7,
        "rating": 0
       },
       "f1": {
@@ -54135,7 +54146,7 @@
        "rating": 73.38035955653766
       },
       "f4": {
-       "rank": 21,
+       "rank": 19,
        "rating": 71.77406311806222
       },
       "g": {
@@ -55726,7 +55737,7 @@
    "id": "04",
    "game_id": 2026020502,
    "start_utc": "2026-12-11T00:00:00Z",
-   "status": "PRE",
+   "status": "LIVE",
    "venue": "Benchmark International Arena",
    "away": {
     "abbr": "BOS",
@@ -63557,7 +63568,7 @@
    "id": "06",
    "game_id": 2026020504,
    "start_utc": "2026-12-11T00:00:00Z",
-   "status": "PRE",
+   "status": "LIVE",
    "venue": "UBS Arena",
    "away": {
     "abbr": "CGY",
