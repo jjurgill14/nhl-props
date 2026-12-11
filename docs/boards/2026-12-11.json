@@ -21080,7 +21080,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-11T20:54:30.756006+00:00",
+ "generated_utc": "2026-12-11T21:09:57.427757+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -21119,13 +21119,44 @@
     "goalie_source": "Peter Baugh",
     "sv": "0.894",
     "gaa": "3.37",
-    "lineup_as_of": "2026-12-10T17:58:47.938Z",
-    "lineup_checked": "2026-12-11T09:39:31.557698+00:00",
+    "lineup_as_of": "2026-12-11T12:58:02.928Z",
+    "lineup_checked": "2026-12-11T21:09:33.974424+00:00",
     "lineup_stale": false,
     "ga_rk": 15,
     "gf_rk": 24,
     "ppga_rk": 26,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-11T21:09:33.977208+00:00",
+      "kind": "in",
+      "text": "IN: Ryan McLeod \u2192 L3, PP2"
+     },
+     {
+      "at": "2026-12-11T21:09:33.977208+00:00",
+      "kind": "in",
+      "text": "IN: Taylor Raddysh \u2192 L4"
+     },
+     {
+      "at": "2026-12-11T21:09:33.977208+00:00",
+      "kind": "in",
+      "text": "IN: Scott Morrow \u2192 L3"
+     },
+     {
+      "at": "2026-12-11T21:09:33.977208+00:00",
+      "kind": "out",
+      "text": "OUT: Glenn Gawdin (was L4)"
+     },
+     {
+      "at": "2026-12-11T21:09:33.977208+00:00",
+      "kind": "out",
+      "text": "OUT: Matt Rempe (was L4)"
+     },
+     {
+      "at": "2026-12-11T21:09:33.977208+00:00",
+      "kind": "out",
+      "text": "OUT: Braden Schneider (was L2)"
+     }
+    ],
     "rates": {
      "gp": 31,
      "pp_gp": 31,
@@ -21533,11 +21564,11 @@
       "prob": 0.271,
       "fair": "+269",
       "need": "+291",
-      "rationale": "L3 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 7 of 31 season",
+      "rationale": "L4 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 7 of 31 season",
       "player": "Noah Laba",
       "team": "NYR",
       "pp": null,
-      "line": 3,
+      "line": 4,
       "players": [
        8483690
       ],
@@ -21548,11 +21579,11 @@
       "prob": 0.253,
       "fair": "+295",
       "need": "+318",
-      "rationale": "D3 \u00b7 PP2 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 5 of 23 season",
+      "rationale": "D2 \u00b7 PP2 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 5 of 23 season",
       "player": "Sean Durzi",
       "team": "NYR",
       "pp": 2,
-      "line": 3,
+      "line": 2,
       "players": [
        8480434
       ],
@@ -21762,11 +21793,11 @@
    "lineup": {
     "away": {
      "team": "NYR",
-     "as_of": "2026-12-10T17:58:47.938Z",
-     "checked": "2026-12-11T09:39:31.557698+00:00",
+     "as_of": "2026-12-11T12:58:02.928Z",
+     "checked": "2026-12-11T21:09:33.974424+00:00",
      "stale": false,
-     "source": "Remy Mastey",
-     "updated_dfo": "2026-12-10T17:58:47.938Z",
+     "source": "Projected",
+     "updated_dfo": "2026-12-11T12:58:02.928Z",
      "forwards": [
       [
        {
@@ -21895,7 +21926,7 @@
         "gtd": false,
         "injury": null,
         "pp": 2,
-        "pk": 2,
+        "pk": null,
         "bias": "G",
         "season": {
          "a": 6,
@@ -22040,41 +22071,41 @@
         }
        },
        {
-        "name": "Noah Laba",
-        "jersey": 42,
+        "name": "Ryan McLeod",
+        "jersey": 71,
         "pos": "C",
         "slot": null,
-        "player_id": 8483690,
-        "dfo_id": 34399,
+        "player_id": null,
+        "dfo_id": 4810,
         "gtd": false,
         "injury": null,
-        "pp": null,
-        "pk": null,
-        "bias": "A",
+        "pp": 2,
+        "pk": 2,
+        "bias": null,
         "season": {
-         "a": 8,
-         "g": 1,
-         "gp": 31,
-         "p": 9,
-         "ppp": 0,
-         "sog": 29,
-         "toi_s": 27129
+         "a": 6,
+         "g": 2,
+         "gp": 27,
+         "p": 8,
+         "ppp": 1,
+         "sog": 27,
+         "toi_s": 24120
         },
         "last5": {
          "a": 2,
-         "g": 0,
+         "g": 1,
          "gp": 5,
-         "p": 2,
+         "p": 3,
          "ppp": 0,
-         "sog": 4,
-         "toi_s": 4526
+         "sog": 7,
+         "toi_s": 4625
         },
-        "l5_point_games": 2,
-        "gp": 31,
+        "l5_point_games": 0,
+        "gp": 0,
         "move": {
-         "ev": -1,
+         "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -22156,25 +22187,63 @@
         }
        },
        {
-        "name": "Glenn Gawdin",
-        "jersey": 15,
+        "name": "Noah Laba",
+        "jersey": 42,
         "pos": "C",
         "slot": null,
-        "player_id": 8478446,
-        "dfo_id": 3934,
+        "player_id": 8483690,
+        "dfo_id": 34399,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": null,
         "pk": null,
-        "bias": "G",
+        "bias": "A",
         "season": {
-         "a": 1,
-         "g": 2,
-         "gp": 10,
+         "a": 8,
+         "g": 1,
+         "gp": 31,
+         "p": 9,
+         "ppp": 0,
+         "sog": 29,
+         "toi_s": 27129
+        },
+        "last5": {
+         "a": 2,
+         "g": 0,
+         "gp": 5,
+         "p": 2,
+         "ppp": 0,
+         "sog": 4,
+         "toi_s": 4526
+        },
+        "l5_point_games": 2,
+        "gp": 31,
+        "move": {
+         "ev": -1,
+         "pp": 0,
+         "new": false
+        }
+       },
+       {
+        "name": "Taylor Raddysh",
+        "jersey": 14,
+        "pos": "RW",
+        "slot": null,
+        "player_id": 8479390,
+        "dfo_id": 3922,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": 3,
+         "g": 0,
+         "gp": 14,
          "p": 3,
          "ppp": 0,
-         "sog": 16,
-         "toi_s": 5039
+         "sog": 5,
+         "toi_s": 8047
         },
         "last5": {
          "a": 1,
@@ -22182,52 +22251,14 @@
          "gp": 5,
          "p": 1,
          "ppp": 0,
-         "sog": 9,
-         "toi_s": 2714
+         "sog": 2,
+         "toi_s": 3213
         },
         "l5_point_games": 1,
-        "gp": 10,
-        "move": {
-         "ev": 0,
-         "pp": 1,
-         "new": false
-        }
-       },
-       {
-        "name": "Matt Rempe",
-        "jersey": 73,
-        "pos": "RW",
-        "slot": null,
-        "player_id": 8482460,
-        "dfo_id": 32523,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": null,
-        "bias": null,
-        "season": {
-         "a": 0,
-         "g": 0,
-         "gp": 14,
-         "p": 0,
-         "ppp": 0,
-         "sog": 7,
-         "toi_s": 6547
-        },
-        "last5": {
-         "a": 0,
-         "g": 0,
-         "gp": 5,
-         "p": 0,
-         "ppp": 0,
-         "sog": 2,
-         "toi_s": 2752
-        },
-        "l5_point_games": 0,
         "gp": 14,
         "move": {
-         "ev": 0,
-         "pp": 0,
+         "ev": -1,
+         "pp": -1,
          "new": false
         }
        }
@@ -22352,84 +22383,6 @@
         }
        },
        {
-        "name": "Braden Schneider",
-        "jersey": 4,
-        "pos": "RD",
-        "slot": null,
-        "player_id": 8482073,
-        "dfo_id": 29483,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": 2,
-        "bias": null,
-        "season": {
-         "a": 3,
-         "g": 0,
-         "gp": 31,
-         "p": 3,
-         "ppp": 0,
-         "sog": 42,
-         "toi_s": 34424
-        },
-        "last5": {
-         "a": 1,
-         "g": 0,
-         "gp": 5,
-         "p": 1,
-         "ppp": 0,
-         "sog": 5,
-         "toi_s": 6127
-        },
-        "l5_point_games": 1,
-        "gp": 31,
-        "move": {
-         "ev": 1,
-         "pp": 0,
-         "new": false
-        }
-       }
-      ],
-      [
-       {
-        "name": "Matthew Robertson",
-        "jersey": 29,
-        "pos": "LD",
-        "slot": null,
-        "player_id": 8481525,
-        "dfo_id": 29499,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": null,
-        "bias": null,
-        "season": {
-         "a": 0,
-         "g": 0,
-         "gp": 7,
-         "p": 0,
-         "ppp": 0,
-         "sog": 3,
-         "toi_s": 5530
-        },
-        "last5": {
-         "a": 0,
-         "g": 0,
-         "gp": 5,
-         "p": 0,
-         "ppp": 0,
-         "sog": 2,
-         "toi_s": 4099
-        },
-        "l5_point_games": 0,
-        "gp": 7,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
         "name": "Sean Durzi",
         "jersey": 5,
         "pos": "RD",
@@ -22462,9 +22415,87 @@
         "l5_point_games": 2,
         "gp": 23,
         "move": {
-         "ev": -1,
+         "ev": 0,
          "pp": -1,
          "new": false
+        }
+       }
+      ],
+      [
+       {
+        "name": "Matthew Robertson",
+        "jersey": 29,
+        "pos": "LD",
+        "slot": null,
+        "player_id": 8481525,
+        "dfo_id": 29499,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": 2,
+        "bias": null,
+        "season": {
+         "a": 0,
+         "g": 0,
+         "gp": 7,
+         "p": 0,
+         "ppp": 0,
+         "sog": 3,
+         "toi_s": 5530
+        },
+        "last5": {
+         "a": 0,
+         "g": 0,
+         "gp": 5,
+         "p": 0,
+         "ppp": 0,
+         "sog": 2,
+         "toi_s": 4099
+        },
+        "l5_point_games": 0,
+        "gp": 7,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": false
+        }
+       },
+       {
+        "name": "Scott Morrow",
+        "jersey": 60,
+        "pos": "RD",
+        "slot": null,
+        "player_id": 8482666,
+        "dfo_id": 34620,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": 2,
+         "g": 1,
+         "gp": 16,
+         "p": 3,
+         "ppp": 1,
+         "sog": 28,
+         "toi_s": 13841
+        },
+        "last5": {
+         "a": 1,
+         "g": 0,
+         "gp": 5,
+         "p": 1,
+         "ppp": 1,
+         "sog": 10,
+         "toi_s": 4648
+        },
+        "l5_point_games": 1,
+        "gp": 16,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": true
         }
        }
       ]
@@ -22761,7 +22792,7 @@
         "gtd": false,
         "injury": null,
         "pp": 2,
-        "pk": 2,
+        "pk": null,
         "bias": "G",
         "season": {
          "a": 6,
@@ -22790,41 +22821,41 @@
         }
        },
        {
-        "name": "Glenn Gawdin",
-        "jersey": 15,
+        "name": "Ryan McLeod",
+        "jersey": 71,
         "pos": null,
         "slot": 2,
-        "player_id": 8478446,
-        "dfo_id": 3934,
+        "player_id": null,
+        "dfo_id": 4810,
         "gtd": false,
         "injury": null,
         "pp": 2,
-        "pk": null,
-        "bias": "G",
+        "pk": 2,
+        "bias": null,
         "season": {
-         "a": 1,
+         "a": 6,
          "g": 2,
-         "gp": 10,
-         "p": 3,
-         "ppp": 0,
-         "sog": 16,
-         "toi_s": 5039
+         "gp": 27,
+         "p": 8,
+         "ppp": 1,
+         "sog": 27,
+         "toi_s": 24120
         },
         "last5": {
-         "a": 1,
-         "g": 0,
+         "a": 2,
+         "g": 1,
          "gp": 5,
-         "p": 1,
+         "p": 3,
          "ppp": 0,
-         "sog": 9,
-         "toi_s": 2714
+         "sog": 7,
+         "toi_s": 4625
         },
-        "l5_point_games": 1,
-        "gp": 10,
+        "l5_point_games": 0,
+        "gp": 0,
         "move": {
          "ev": 0,
-         "pp": 1,
-         "new": false
+         "pp": 0,
+         "new": true
         }
        },
        {
@@ -22898,7 +22929,7 @@
         "l5_point_games": 2,
         "gp": 23,
         "move": {
-         "ev": -1,
+         "ev": 0,
          "pp": -1,
          "new": false
         }
@@ -23092,7 +23123,7 @@
         "l5_point_games": 2,
         "gp": 23,
         "move": {
-         "ev": -1,
+         "ev": 0,
          "pp": -1,
          "new": false
         }
@@ -23138,41 +23169,41 @@
         }
        },
        {
-        "name": "Will Cuylle",
-        "jersey": 50,
+        "name": "Ryan McLeod",
+        "jersey": 71,
         "pos": null,
         "slot": 2,
-        "player_id": 8482157,
-        "dfo_id": 29725,
+        "player_id": null,
+        "dfo_id": 4810,
         "gtd": false,
         "injury": null,
         "pp": 2,
         "pk": 2,
-        "bias": "G",
+        "bias": null,
         "season": {
          "a": 6,
-         "g": 10,
-         "gp": 31,
-         "p": 16,
-         "ppp": 3,
-         "sog": 68,
-         "toi_s": 31751
+         "g": 2,
+         "gp": 27,
+         "p": 8,
+         "ppp": 1,
+         "sog": 27,
+         "toi_s": 24120
         },
         "last5": {
-         "a": 1,
-         "g": 4,
+         "a": 2,
+         "g": 1,
          "gp": 5,
-         "p": 5,
-         "ppp": 1,
-         "sog": 10,
-         "toi_s": 5381
+         "p": 3,
+         "ppp": 0,
+         "sog": 7,
+         "toi_s": 4625
         },
-        "l5_point_games": 2,
-        "gp": 31,
+        "l5_point_games": 0,
+        "gp": 0,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -23214,39 +23245,39 @@
         }
        },
        {
-        "name": "Braden Schneider",
-        "jersey": 4,
+        "name": "Matthew Robertson",
+        "jersey": 29,
         "pos": null,
         "slot": 4,
-        "player_id": 8482073,
-        "dfo_id": 29483,
+        "player_id": 8481525,
+        "dfo_id": 29499,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": 2,
         "bias": null,
         "season": {
-         "a": 3,
+         "a": 0,
          "g": 0,
-         "gp": 31,
-         "p": 3,
+         "gp": 7,
+         "p": 0,
          "ppp": 0,
-         "sog": 42,
-         "toi_s": 34424
+         "sog": 3,
+         "toi_s": 5530
         },
         "last5": {
-         "a": 1,
+         "a": 0,
          "g": 0,
          "gp": 5,
-         "p": 1,
+         "p": 0,
          "ppp": 0,
-         "sog": 5,
-         "toi_s": 6127
+         "sog": 2,
+         "toi_s": 4099
         },
-        "l5_point_games": 1,
-        "gp": 31,
+        "l5_point_games": 0,
+        "gp": 7,
         "move": {
-         "ev": 1,
+         "ev": 0,
          "pp": 0,
          "new": false
         }
@@ -23300,11 +23331,11 @@
        "rating": 73.64999425719571
       },
       "d3": {
-       "rank": 33,
+       "rank": 31,
        "rating": 0
       },
       "d4": {
-       "rank": 7,
+       "rank": 8,
        "rating": 0
       },
       "f1": {
@@ -24952,13 +24983,44 @@
     "goalie_source": "Jordan Hall ",
     "sv": "0.885",
     "gaa": "3.19",
-    "lineup_as_of": "2026-12-10T16:56:22.836Z",
-    "lineup_checked": "2026-12-11T09:39:31.622508+00:00",
+    "lineup_as_of": "2026-12-11T18:06:12.531Z",
+    "lineup_checked": "2026-12-11T21:09:34.280853+00:00",
     "lineup_stale": false,
     "ga_rk": 10,
     "gf_rk": 30,
     "ppga_rk": 18,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-11T21:09:34.283294+00:00",
+      "kind": "in",
+      "text": "IN: Cole Knuble \u2192 L2"
+     },
+     {
+      "at": "2026-12-11T21:09:34.283294+00:00",
+      "kind": "in",
+      "text": "IN: Simon Benoit \u2192 L3"
+     },
+     {
+      "at": "2026-12-11T21:09:34.283294+00:00",
+      "kind": "in",
+      "text": "IN: David Jiricek \u2192 L3, PP2"
+     },
+     {
+      "at": "2026-12-11T21:09:34.283294+00:00",
+      "kind": "out",
+      "text": "OUT: Porter Martone (was L2) \u2192 DTD"
+     },
+     {
+      "at": "2026-12-11T21:09:34.283294+00:00",
+      "kind": "out",
+      "text": "OUT: Nick Seeler (was L3)"
+     },
+     {
+      "at": "2026-12-11T21:09:34.283294+00:00",
+      "kind": "out",
+      "text": "OUT: Oliver Bonk (was L3)"
+     }
+    ],
     "rates": {
      "gp": 33,
      "pp_gp": 33,
@@ -25001,7 +25063,7 @@
      "away": "-148",
      "home": "+124",
      "provider": "Daily Faceoff",
-     "as_of": "2026-12-10T16:56:22.836Z"
+     "as_of": "2026-12-11T18:06:12.531Z"
     },
     "total": {
      "line": null,
@@ -25244,6 +25306,20 @@
       ]
      },
      {
+      "selection": "Cole Knuble \u00b7 1+ goal",
+      "prob": 0.278,
+      "fair": "+260",
+      "need": "+281",
+      "rationale": "Goal in 5 of 18 this season \u00b7 2 of L5",
+      "player": "Cole Knuble",
+      "team": "PHI",
+      "pp": null,
+      "line": 2,
+      "players": [
+       8483787
+      ]
+     },
+     {
       "selection": "Matt Coronato \u00b7 1+ goal",
       "prob": 0.229,
       "fair": "+336",
@@ -25269,20 +25345,6 @@
       "line": 2,
       "players": [
        8482209
-      ]
-     },
-     {
-      "selection": "Tyson Foerster \u00b7 1+ goal",
-      "prob": 0.208,
-      "fair": "+380",
-      "need": "+409",
-      "rationale": "Goal in 6 of 32 this season \u00b7 0 of L5",
-      "player": "Tyson Foerster",
-      "team": "PHI",
-      "pp": 2,
-      "line": 2,
-      "players": [
-       8482159
       ]
      }
     ],
@@ -25431,6 +25493,22 @@
       ]
      },
      {
+      "selection": "Barkey + Knuble \u00b7 both 1+ point",
+      "prob": 0.299,
+      "fair": "+234",
+      "need": "+254",
+      "rationale": "Both scored 2 of 5 games together \u00b7 independent 22% \u00b7 new pair",
+      "team": "PHI",
+      "line": 2,
+      "read": "new pair",
+      "both": 2,
+      "n": 5,
+      "players": [
+       8484142,
+       8483787
+      ]
+     },
+     {
       "selection": "Dvorak + Tippett \u00b7 both 1+ point",
       "prob": 0.287,
       "fair": "+248",
@@ -25460,22 +25538,6 @@
       "players": [
        8484387,
        8480220
-      ]
-     },
-     {
-      "selection": "Sharangovich + Backlund \u00b7 both 1+ point",
-      "prob": 0.27,
-      "fair": "+270",
-      "need": "+293",
-      "rationale": "Both scored 4 of 11 games together \u00b7 independent 10% \u00b7 correlated",
-      "team": "CGY",
-      "line": 2,
-      "read": "correlated",
-      "both": 4,
-      "n": 11,
-      "players": [
-       8481068,
-       8474150
       ]
      }
     ],
@@ -27187,11 +27249,11 @@
     },
     "home": {
      "team": "PHI",
-     "as_of": "2026-12-10T16:56:22.836Z",
-     "checked": "2026-12-11T09:39:31.622508+00:00",
+     "as_of": "2026-12-11T18:06:12.531Z",
+     "checked": "2026-12-11T21:09:34.280853+00:00",
      "stale": false,
      "source": "Jordan Hall",
-     "updated_dfo": "2026-12-10T16:56:22.836Z",
+     "updated_dfo": "2026-12-11T18:06:12.531Z",
      "forwards": [
       [
        {
@@ -27311,41 +27373,41 @@
       ],
       [
        {
-        "name": "Porter Martone",
-        "jersey": 94,
+        "name": "Cole Knuble",
+        "jersey": 54,
         "pos": "LW",
         "slot": null,
-        "player_id": 8485406,
-        "dfo_id": 37366,
-        "gtd": true,
+        "player_id": 8483787,
+        "dfo_id": 33787,
+        "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": null,
         "pk": null,
-        "bias": null,
+        "bias": "G",
         "season": {
-         "a": 7,
-         "g": 4,
-         "gp": 32,
-         "p": 11,
-         "ppp": 6,
-         "sog": 51,
-         "toi_s": 27204
+         "a": 1,
+         "g": 6,
+         "gp": 18,
+         "p": 7,
+         "ppp": 0,
+         "sog": 26,
+         "toi_s": 12810
         },
         "last5": {
          "a": 0,
-         "g": 1,
+         "g": 2,
          "gp": 5,
-         "p": 1,
-         "ppp": 1,
-         "sog": 14,
-         "toi_s": 4149
+         "p": 2,
+         "ppp": 0,
+         "sog": 7,
+         "toi_s": 3646
         },
-        "l5_point_games": 1,
-        "gp": 32,
+        "l5_point_games": 2,
+        "gp": 18,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
-         "new": true
+         "new": false
         }
        },
        {
@@ -27551,7 +27613,7 @@
         "dfo_id": 3778,
         "gtd": false,
         "injury": null,
-        "pp": null,
+        "pp": 2,
         "pk": null,
         "bias": null,
         "season": {
@@ -27817,63 +27879,63 @@
       ],
       [
        {
-        "name": "Nick Seeler",
-        "jersey": 24,
+        "name": "Simon Benoit",
+        "jersey": 44,
         "pos": "LD",
         "slot": null,
-        "player_id": 8476372,
-        "dfo_id": 4630,
+        "player_id": 8481122,
+        "dfo_id": 26550,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": 2,
         "bias": null,
         "season": {
-         "a": 8,
-         "g": 0,
-         "gp": 33,
-         "p": 8,
+         "a": 1,
+         "g": 1,
+         "gp": 17,
+         "p": 2,
          "ppp": 0,
-         "sog": 23,
-         "toi_s": 34139
+         "sog": 12,
+         "toi_s": 13865
         },
         "last5": {
-         "a": 0,
-         "g": 0,
+         "a": 1,
+         "g": 1,
          "gp": 5,
-         "p": 0,
+         "p": 2,
          "ppp": 0,
          "sog": 2,
-         "toi_s": 3917
+         "toi_s": 3569
         },
-        "l5_point_games": 0,
-        "gp": 33,
+        "l5_point_games": 2,
+        "gp": 17,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
-        "name": "Oliver Bonk",
-        "jersey": 59,
+        "name": "David Jiricek",
+        "jersey": 5,
         "pos": "RD",
         "slot": null,
-        "player_id": 8484148,
-        "dfo_id": 35107,
+        "player_id": 8483460,
+        "dfo_id": 34374,
         "gtd": false,
         "injury": null,
         "pp": 2,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 7,
-         "g": 1,
-         "gp": 25,
-         "p": 8,
+         "a": 2,
+         "g": 0,
+         "gp": 11,
+         "p": 2,
          "ppp": 2,
-         "sog": 24,
-         "toi_s": 25603
+         "sog": 10,
+         "toi_s": 9378
         },
         "last5": {
          "a": 1,
@@ -27881,15 +27943,15 @@
          "gp": 5,
          "p": 1,
          "ppp": 1,
-         "sog": 2,
-         "toi_s": 4349
+         "sog": 4,
+         "toi_s": 3719
         },
         "l5_point_games": 1,
-        "gp": 25,
+        "gp": 11,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        }
       ]
@@ -28253,63 +28315,63 @@
         }
        },
        {
-        "name": "Porter Martone",
-        "jersey": 94,
+        "name": "Michael Bunting",
+        "jersey": 58,
         "pos": null,
         "slot": 3,
-        "player_id": 8485406,
-        "dfo_id": 37366,
-        "gtd": true,
-        "injury": null,
-        "pp": 2,
-        "pk": null,
-        "bias": null,
-        "season": {
-         "a": 7,
-         "g": 4,
-         "gp": 32,
-         "p": 11,
-         "ppp": 6,
-         "sog": 51,
-         "toi_s": 27204
-        },
-        "last5": {
-         "a": 0,
-         "g": 1,
-         "gp": 5,
-         "p": 1,
-         "ppp": 1,
-         "sog": 14,
-         "toi_s": 4149
-        },
-        "l5_point_games": 1,
-        "gp": 32,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": true
-        }
-       },
-       {
-        "name": "Oliver Bonk",
-        "jersey": 59,
-        "pos": null,
-        "slot": 4,
-        "player_id": 8484148,
-        "dfo_id": 35107,
+        "player_id": 8478047,
+        "dfo_id": 3778,
         "gtd": false,
         "injury": null,
         "pp": 2,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 7,
+         "a": 3,
+         "g": 2,
+         "gp": 18,
+         "p": 5,
+         "ppp": 1,
+         "sog": 30,
+         "toi_s": 12673
+        },
+        "last5": {
+         "a": 2,
          "g": 1,
-         "gp": 25,
-         "p": 8,
+         "gp": 5,
+         "p": 3,
+         "ppp": 0,
+         "sog": 13,
+         "toi_s": 3930
+        },
+        "l5_point_games": 1,
+        "gp": 18,
+        "move": {
+         "ev": 0,
+         "pp": -1,
+         "new": false
+        }
+       },
+       {
+        "name": "David Jiricek",
+        "jersey": 5,
+        "pos": null,
+        "slot": 4,
+        "player_id": 8483460,
+        "dfo_id": 34374,
+        "gtd": false,
+        "injury": null,
+        "pp": 2,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": 2,
+         "g": 0,
+         "gp": 11,
+         "p": 2,
          "ppp": 2,
-         "sog": 24,
-         "toi_s": 25603
+         "sog": 10,
+         "toi_s": 9378
         },
         "last5": {
          "a": 1,
@@ -28317,15 +28379,15 @@
          "gp": 5,
          "p": 1,
          "ppp": 1,
-         "sog": 2,
-         "toi_s": 4349
+         "sog": 4,
+         "toi_s": 3719
         },
         "l5_point_games": 1,
-        "gp": 25,
+        "gp": 11,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -28601,41 +28663,41 @@
         }
        },
        {
-        "name": "Nick Seeler",
-        "jersey": 24,
+        "name": "Simon Benoit",
+        "jersey": 44,
         "pos": null,
         "slot": 3,
-        "player_id": 8476372,
-        "dfo_id": 4630,
+        "player_id": 8481122,
+        "dfo_id": 26550,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": 2,
         "bias": null,
         "season": {
-         "a": 8,
-         "g": 0,
-         "gp": 33,
-         "p": 8,
+         "a": 1,
+         "g": 1,
+         "gp": 17,
+         "p": 2,
          "ppp": 0,
-         "sog": 23,
-         "toi_s": 34139
+         "sog": 12,
+         "toi_s": 13865
         },
         "last5": {
-         "a": 0,
-         "g": 0,
+         "a": 1,
+         "g": 1,
          "gp": 5,
-         "p": 0,
+         "p": 2,
          "ppp": 0,
          "sog": 2,
-         "toi_s": 3917
+         "toi_s": 3569
         },
-        "l5_point_games": 0,
-        "gp": 33,
+        "l5_point_games": 2,
+        "gp": 17,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -28697,7 +28759,7 @@
      ],
      "unit_ratings": {
       "d1": {
-       "rank": 17,
+       "rank": 18,
        "rating": 73.91519598902894
       },
       "d2": {
@@ -28705,15 +28767,15 @@
        "rating": 0
       },
       "d3": {
-       "rank": 32,
-       "rating": 68.8044288830554
+       "rank": 31,
+       "rating": 0
       },
       "d4": {
-       "rank": 7,
+       "rank": 8,
        "rating": 0
       },
       "f1": {
-       "rank": 14,
+       "rank": 15,
        "rating": 76.5313531505034
       },
       "f2": {
@@ -28721,7 +28783,7 @@
        "rating": 0
       },
       "f3": {
-       "rank": 21,
+       "rank": 22,
        "rating": 72.17349292074536
       },
       "f4": {
@@ -28772,13 +28834,24 @@
     "goalie_source": "Stefen Rosner",
     "sv": "0.895",
     "gaa": "2.86",
-    "lineup_as_of": "2026-12-09T16:16:23.102Z",
-    "lineup_checked": "2026-12-11T09:39:31.472480+00:00",
+    "lineup_as_of": "2026-12-11T15:29:07.990Z",
+    "lineup_checked": "2026-12-11T21:09:34.382971+00:00",
     "lineup_stale": false,
     "ga_rk": 26,
     "gf_rk": 23,
     "ppga_rk": 30,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-11T21:09:34.385379+00:00",
+      "kind": "in",
+      "text": "IN: Logan Stanley (was OUT) \u2192 L1"
+     },
+     {
+      "at": "2026-12-11T21:09:34.385379+00:00",
+      "kind": "out",
+      "text": "OUT: Matthew Kessel (was L2)"
+     }
+    ],
     "rates": {
      "gp": 31,
      "pp_gp": 31,
@@ -28830,13 +28903,24 @@
     "goalie_source": "Cory Lavalette",
     "sv": "0.901",
     "gaa": "2.47",
-    "lineup_as_of": "2026-12-09T15:12:51.793Z",
-    "lineup_checked": "2026-12-11T09:39:31.237726+00:00",
+    "lineup_as_of": "2026-12-11T15:44:00.116Z",
+    "lineup_checked": "2026-12-11T21:09:34.500165+00:00",
     "lineup_stale": false,
     "ga_rk": 32,
     "gf_rk": 2,
     "ppga_rk": 27,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-11T21:09:34.502658+00:00",
+      "kind": "in",
+      "text": "IN: Jesperi Kotkaniemi \u2192 L4"
+     },
+     {
+      "at": "2026-12-11T21:09:34.502658+00:00",
+      "kind": "out",
+      "text": "OUT: Nicolas Deslauriers (was L4)"
+     }
+    ],
     "rates": {
      "gp": 30,
      "pp_gp": 30,
@@ -28879,7 +28963,7 @@
      "away": "+130",
      "home": "-155",
      "provider": "Daily Faceoff",
-     "as_of": "2026-12-09T15:12:51.793Z"
+     "as_of": "2026-12-11T15:44:00.116Z"
     },
     "total": {
      "line": null,
@@ -29447,11 +29531,11 @@
    "lineup": {
     "away": {
      "team": "NYI",
-     "as_of": "2026-12-09T16:16:23.102Z",
-     "checked": "2026-12-11T09:39:31.472480+00:00",
+     "as_of": "2026-12-11T15:29:07.990Z",
+     "checked": "2026-12-11T21:09:34.382971+00:00",
      "stale": false,
-     "source": "Stefen Rosner",
-     "updated_dfo": "2026-12-09T16:16:23.102Z",
+     "source": "Last Game (2026-12-10)",
+     "updated_dfo": "2026-12-11T15:29:07.990Z",
      "forwards": [
       [
        {
@@ -29921,41 +30005,41 @@
      "defense": [
       [
        {
-        "name": "Adam Pelech",
-        "jersey": 3,
+        "name": "Logan Stanley",
+        "jersey": 8,
         "pos": "LD",
         "slot": null,
-        "player_id": 8476917,
-        "dfo_id": 2449,
-        "gtd": true,
+        "player_id": 8479378,
+        "dfo_id": 2652,
+        "gtd": false,
         "injury": null,
         "pp": null,
-        "pk": 1,
+        "pk": 2,
         "bias": null,
         "season": {
-         "a": 3,
-         "g": 2,
-         "gp": 31,
-         "p": 5,
+         "a": 6,
+         "g": 1,
+         "gp": 28,
+         "p": 7,
          "ppp": 0,
-         "sog": 41,
-         "toi_s": 37384
+         "sog": 24,
+         "toi_s": 34621
         },
         "last5": {
          "a": 1,
-         "g": 1,
+         "g": 0,
          "gp": 5,
-         "p": 2,
+         "p": 1,
          "ppp": 0,
-         "sog": 9,
-         "toi_s": 5795
+         "sog": 5,
+         "toi_s": 5936
         },
-        "l5_point_games": 2,
-        "gp": 31,
+        "l5_point_games": 1,
+        "gp": 28,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -29999,39 +30083,39 @@
       ],
       [
        {
-        "name": "Matthew Kessel",
-        "jersey": 4,
+        "name": "Adam Pelech",
+        "jersey": 3,
         "pos": "LD",
         "slot": null,
-        "player_id": 8482516,
-        "dfo_id": 30737,
+        "player_id": 8476917,
+        "dfo_id": 2449,
         "gtd": false,
         "injury": null,
         "pp": null,
-        "pk": 2,
-        "bias": "A",
+        "pk": 1,
+        "bias": null,
         "season": {
-         "a": 6,
-         "g": 0,
-         "gp": 22,
-         "p": 6,
+         "a": 3,
+         "g": 2,
+         "gp": 31,
+         "p": 5,
          "ppp": 0,
-         "sog": 17,
-         "toi_s": 18869
+         "sog": 41,
+         "toi_s": 37384
         },
         "last5": {
          "a": 1,
-         "g": 0,
+         "g": 1,
          "gp": 5,
-         "p": 1,
+         "p": 2,
          "ppp": 0,
-         "sog": 2,
-         "toi_s": 4753
+         "sog": 9,
+         "toi_s": 5795
         },
-        "l5_point_games": 1,
-        "gp": 22,
+        "l5_point_games": 2,
+        "gp": 31,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -30713,7 +30797,7 @@
         "slot": 3,
         "player_id": 8476917,
         "dfo_id": 2449,
-        "gtd": true,
+        "gtd": false,
         "injury": null,
         "pp": null,
         "pk": 1,
@@ -30739,7 +30823,7 @@
         "l5_point_games": 2,
         "gp": 31,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -30899,25 +30983,25 @@
         }
        },
        {
-        "name": "Matthew Kessel",
-        "jersey": 4,
+        "name": "Logan Stanley",
+        "jersey": 8,
         "pos": null,
         "slot": 4,
-        "player_id": 8482516,
-        "dfo_id": 30737,
+        "player_id": 8479378,
+        "dfo_id": 2652,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": 2,
-        "bias": "A",
+        "bias": null,
         "season": {
          "a": 6,
-         "g": 0,
-         "gp": 22,
-         "p": 6,
+         "g": 1,
+         "gp": 28,
+         "p": 7,
          "ppp": 0,
-         "sog": 17,
-         "toi_s": 18869
+         "sog": 24,
+         "toi_s": 34621
         },
         "last5": {
          "a": 1,
@@ -30925,15 +31009,15 @@
          "gp": 5,
          "p": 1,
          "ppp": 0,
-         "sog": 2,
-         "toi_s": 4753
+         "sog": 5,
+         "toi_s": 5936
         },
         "l5_point_games": 1,
-        "gp": 22,
+        "gp": 28,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        }
       ]
@@ -30958,28 +31042,23 @@
        "player": "Anthony Duclair",
        "status": "OUT",
        "news": "Duclair will be out for the next 4-6 weeks with a lower-body injury."
-      },
-      {
-       "player": "Logan Stanley",
-       "status": "OUT",
-       "news": "Stanley (personal) returned to New York's practice on Wednesday."
       }
      ],
      "unit_ratings": {
       "d1": {
-       "rank": 27,
-       "rating": 72.89063066486271
+       "rank": 35,
+       "rating": 0
       },
       "d2": {
-       "rank": 9,
-       "rating": 75.19306221380961
+       "rank": 13,
+       "rating": 74.04184643933615
       },
       "d3": {
-       "rank": 15,
+       "rank": 14,
        "rating": 72.77989310149604
       },
       "d4": {
-       "rank": 7,
+       "rank": 8,
        "rating": 0
       },
       "f1": {
@@ -30987,7 +31066,7 @@
        "rating": 74.8260466411839
       },
       "f2": {
-       "rank": 8,
+       "rank": 7,
        "rating": 76.8292501348103
       },
       "f3": {
@@ -31022,45 +31101,45 @@
     },
     "home": {
      "team": "CAR",
-     "as_of": "2026-12-09T15:12:51.793Z",
-     "checked": "2026-12-11T09:39:31.237726+00:00",
+     "as_of": "2026-12-11T15:44:00.116Z",
+     "checked": "2026-12-11T21:09:34.500165+00:00",
      "stale": false,
-     "source": "Last Game (2026-12-08)",
-     "updated_dfo": "2026-12-09T15:12:51.793Z",
+     "source": "Walt Ruff",
+     "updated_dfo": "2026-12-11T15:44:00.116Z",
      "forwards": [
       [
        {
-        "name": "Andrei Svechnikov",
-        "jersey": 37,
+        "name": "William Carrier",
+        "jersey": 28,
         "pos": "LW",
         "slot": null,
-        "player_id": 8480830,
-        "dfo_id": 4787,
+        "player_id": 8477478,
+        "dfo_id": 2704,
         "gtd": false,
         "injury": null,
-        "pp": 1,
+        "pp": null,
         "pk": null,
-        "bias": "G",
+        "bias": "A",
         "season": {
-         "a": 11,
-         "g": 14,
-         "gp": 28,
-         "p": 25,
-         "ppp": 10,
-         "sog": 81,
-         "toi_s": 29032
+         "a": 14,
+         "g": 2,
+         "gp": 30,
+         "p": 16,
+         "ppp": 1,
+         "sog": 53,
+         "toi_s": 23293
         },
         "last5": {
          "a": 1,
          "g": 1,
          "gp": 5,
          "p": 2,
-         "ppp": 0,
+         "ppp": 1,
          "sog": 14,
-         "toi_s": 4840
+         "toi_s": 3634
         },
         "l5_point_games": 2,
-        "gp": 28,
+        "gp": 30,
         "move": {
          "ev": 0,
          "pp": 0,
@@ -31106,37 +31185,37 @@
         }
        },
        {
-        "name": "William Carrier",
-        "jersey": 28,
+        "name": "Andrei Svechnikov",
+        "jersey": 37,
         "pos": "RW",
         "slot": null,
-        "player_id": 8477478,
-        "dfo_id": 2704,
+        "player_id": 8480830,
+        "dfo_id": 4787,
         "gtd": false,
         "injury": null,
-        "pp": null,
+        "pp": 1,
         "pk": null,
-        "bias": "A",
+        "bias": "G",
         "season": {
-         "a": 14,
-         "g": 2,
-         "gp": 30,
-         "p": 16,
-         "ppp": 1,
-         "sog": 53,
-         "toi_s": 23293
+         "a": 11,
+         "g": 14,
+         "gp": 28,
+         "p": 25,
+         "ppp": 10,
+         "sog": 81,
+         "toi_s": 29032
         },
         "last5": {
          "a": 1,
          "g": 1,
          "gp": 5,
          "p": 2,
-         "ppp": 1,
+         "ppp": 0,
          "sog": 14,
-         "toi_s": 3634
+         "toi_s": 4840
         },
         "l5_point_games": 2,
-        "gp": 30,
+        "gp": 28,
         "move": {
          "ev": 0,
          "pp": 0,
@@ -31454,41 +31533,41 @@
         }
        },
        {
-        "name": "Nicolas Deslauriers",
-        "jersey": 44,
+        "name": "Jesperi Kotkaniemi",
+        "jersey": 82,
         "pos": "RW",
         "slot": null,
-        "player_id": 8475235,
-        "dfo_id": 1699,
+        "player_id": 8480829,
+        "dfo_id": 4788,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": null,
-        "bias": null,
+        "bias": "A",
         "season": {
-         "a": 1,
-         "g": 3,
-         "gp": 17,
-         "p": 4,
+         "a": 7,
+         "g": 5,
+         "gp": 24,
+         "p": 12,
          "ppp": 0,
-         "sog": 13,
-         "toi_s": 8834
+         "sog": 21,
+         "toi_s": 16635
         },
         "last5": {
-         "a": 0,
-         "g": 1,
+         "a": 1,
+         "g": 0,
          "gp": 5,
          "p": 1,
          "ppp": 0,
-         "sog": 4,
-         "toi_s": 2438
+         "sog": 1,
+         "toi_s": 3251
         },
         "l5_point_games": 1,
-        "gp": 17,
+        "gp": 24,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        }
       ]
@@ -32530,11 +32609,11 @@
        "rating": 71.8299700179437
       },
       "d3": {
-       "rank": 14,
+       "rank": 13,
        "rating": 72.8730481190238
       },
       "d4": {
-       "rank": 7,
+       "rank": 8,
        "rating": 0
       },
       "f1": {
@@ -32542,7 +32621,7 @@
        "rating": 74.83626534473586
       },
       "f2": {
-       "rank": 10,
+       "rank": 9,
        "rating": 76.4162068471096
       },
       "f3": {
@@ -32550,8 +32629,8 @@
        "rating": 71.83561829928627
       },
       "f4": {
-       "rank": 31,
-       "rating": 69.24802758280651
+       "rank": 30,
+       "rating": 69.73634632538247
       },
       "g": {
        "rank": 27,
