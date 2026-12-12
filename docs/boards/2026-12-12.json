@@ -50629,7 +50629,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-12T19:59:47.424351+00:00",
+ "generated_utc": "2026-12-12T20:04:56.247756+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -58631,9 +58631,9 @@
     "record": "17-10-3",
     "b2b": false,
     "goalie": "Andrei Vasilevskiy",
-    "goalie_status": "",
-    "goalie_news": "",
-    "goalie_source": "",
+    "goalie_status": "Confirmed",
+    "goalie_news": "Vasilevskiy will start Saturday vs. Pittsburgh.",
+    "goalie_source": "Gabby Shirley",
     "sv": "0.897",
     "gaa": "2.48",
     "lineup_as_of": "2026-12-11T15:19:11.900Z",
@@ -62525,8 +62525,8 @@
     "goalie_source": "Joe Smith ",
     "sv": "0.91",
     "gaa": "2.33",
-    "lineup_as_of": "2026-12-12T18:31:27.311Z",
-    "lineup_checked": "2026-12-12T19:49:30.625459+00:00",
+    "lineup_as_of": "2026-12-12T20:02:51.912Z",
+    "lineup_checked": "2026-12-12T20:04:50.708484+00:00",
     "lineup_stale": false,
     "ga_rk": 30,
     "gf_rk": 8,
@@ -62556,6 +62556,16 @@
       "at": "2026-12-12T19:49:30.627424+00:00",
       "kind": "move",
       "text": "Ryan Hartman: L1\u2192L3, PP1\u2192PP2"
+     },
+     {
+      "at": "2026-12-12T20:04:50.710872+00:00",
+      "kind": "in",
+      "text": "IN: Olli Maatta (was IR) \u2192 L3"
+     },
+     {
+      "at": "2026-12-12T20:04:50.710872+00:00",
+      "kind": "out",
+      "text": "OUT: David Spacek (was L3)"
      }
     ],
     "rates": {
@@ -62600,7 +62610,7 @@
      "away": "-166",
      "home": "+140",
      "provider": "Daily Faceoff",
-     "as_of": "2026-12-12T18:31:27.311Z"
+     "as_of": "2026-12-12T20:02:51.912Z"
     },
     "total": {
      "line": null,
@@ -62851,7 +62861,7 @@
       "player": "Blake Coleman",
       "team": "MIN",
       "pp": 2,
-      "line": 2,
+      "line": 1,
       "players": [
        8476399
       ]
@@ -62886,21 +62896,6 @@
      }
     ],
     "sneaky_point": [
-     {
-      "selection": "Ryan Hartman \u00b7 1+ point",
-      "prob": 0.535,
-      "fair": "-115",
-      "need": "-102",
-      "rationale": "L3 \u00b7 PP2 \u00b7 4 of L5 \u00b7 6 of L10 \u00b7 12 of 34 season",
-      "player": "Ryan Hartman",
-      "team": "MIN",
-      "pp": 2,
-      "line": 3,
-      "players": [
-       8477451
-      ],
-      "sneaky": true
-     },
      {
       "selection": "Adam Lowry \u00b7 1+ point",
       "prob": 0.337,
@@ -62949,21 +62944,6 @@
     ],
     "sneaky_assist": [
      {
-      "selection": "Ryan Hartman \u00b7 1+ assist",
-      "prob": 0.5,
-      "fair": "+100",
-      "need": "+112",
-      "rationale": "L3 \u00b7 PP2 \u00b7 4 of L5 \u00b7 6 of L10 \u00b7 10 of 34 season",
-      "player": "Ryan Hartman",
-      "team": "MIN",
-      "pp": 2,
-      "line": 3,
-      "players": [
-       8477451
-      ],
-      "sneaky": true
-     },
-     {
       "selection": "Dylan Samberg \u00b7 1+ assist",
       "prob": 0.316,
       "fair": "+217",
@@ -62990,6 +62970,21 @@
       "line": 1,
       "players": [
        8482122
+      ],
+      "sneaky": true
+     },
+     {
+      "selection": "Olli Maatta \u00b7 1+ assist",
+      "prob": 0.287,
+      "fair": "+248",
+      "need": "+269",
+      "rationale": "D3 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 5 of 18 season",
+      "player": "Olli Maatta",
+      "team": "MIN",
+      "pp": null,
+      "line": 3,
+      "players": [
+       8476874
       ],
       "sneaky": true
      },
@@ -63106,35 +63101,35 @@
       ]
      },
      {
-      "selection": "Perfetti + Mercer \u00b7 both 1+ point",
-      "prob": 0.266,
-      "fair": "+277",
-      "need": "+299",
-      "rationale": "Both scored 6 of 20 games together \u00b7 independent 15% \u00b7 correlated",
-      "team": "WPG",
+      "selection": "Shabanov + Hartman \u00b7 both 1+ point",
+      "prob": 0.293,
+      "fair": "+242",
+      "need": "+262",
+      "rationale": "Both scored 3 of 8 games together \u00b7 independent 18% \u00b7 correlated",
+      "team": "MIN",
       "line": 2,
       "read": "correlated",
-      "both": 6,
-      "n": 20,
+      "both": 3,
+      "n": 8,
       "players": [
-       8482149,
-       8482110
+       8485702,
+       8477451
       ]
      },
      {
-      "selection": "Perfetti + Barron \u00b7 both 1+ point",
-      "prob": 0.249,
-      "fair": "+302",
-      "need": "+326",
-      "rationale": "Both scored 2 of 6 games together \u00b7 independent 16% \u00b7 correlated",
-      "team": "WPG",
-      "line": 2,
-      "read": "correlated",
-      "both": 2,
-      "n": 6,
+      "selection": "Boldy + Coleman \u00b7 both 1+ point",
+      "prob": 0.266,
+      "fair": "+276",
+      "need": "+299",
+      "rationale": "Both scored 0 of 1 games together \u00b7 independent 31% \u00b7 new pair",
+      "team": "MIN",
+      "line": 1,
+      "read": "new pair",
+      "both": 0,
+      "n": 1,
       "players": [
-       8482149,
-       8480289
+       8481557,
+       8476399
       ]
      }
     ],
@@ -64823,47 +64818,47 @@
     },
     "home": {
      "team": "MIN",
-     "as_of": "2026-12-12T18:31:27.311Z",
-     "checked": "2026-12-12T19:49:30.625459+00:00",
+     "as_of": "2026-12-12T20:02:51.912Z",
+     "checked": "2026-12-12T20:04:50.708484+00:00",
      "stale": false,
-     "source": "Projected",
-     "updated_dfo": "2026-12-12T18:31:27.311Z",
+     "source": "Michael Russo",
+     "updated_dfo": "2026-12-12T20:02:51.912Z",
      "forwards": [
       [
        {
-        "name": "Matt Boldy",
-        "jersey": 12,
+        "name": "Blake Coleman",
+        "jersey": 20,
         "pos": "LW",
         "slot": null,
-        "player_id": 8481557,
-        "dfo_id": 30421,
+        "player_id": 8476399,
+        "dfo_id": 2728,
         "gtd": false,
         "injury": null,
-        "pp": 1,
-        "pk": 2,
-        "bias": "A",
+        "pp": 2,
+        "pk": null,
+        "bias": "G",
         "season": {
-         "a": 22,
-         "g": 16,
+         "a": 9,
+         "g": 13,
          "gp": 34,
-         "p": 38,
-         "ppp": 9,
-         "sog": 123,
-         "toi_s": 43380
+         "p": 22,
+         "ppp": 4,
+         "sog": 70,
+         "toi_s": 32684
         },
         "last5": {
-         "a": 3,
+         "a": 1,
          "g": 2,
          "gp": 5,
-         "p": 5,
-         "ppp": 0,
-         "sog": 13,
-         "toi_s": 5934
+         "p": 3,
+         "ppp": 1,
+         "sog": 7,
+         "toi_s": 4800
         },
-        "l5_point_games": 4,
+        "l5_point_games": 3,
         "gp": 34,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -64907,9 +64902,49 @@
         }
        },
        {
+        "name": "Matt Boldy",
+        "jersey": 12,
+        "pos": "RW",
+        "slot": null,
+        "player_id": 8481557,
+        "dfo_id": 30421,
+        "gtd": false,
+        "injury": null,
+        "pp": 1,
+        "pk": 2,
+        "bias": "A",
+        "season": {
+         "a": 22,
+         "g": 16,
+         "gp": 34,
+         "p": 38,
+         "ppp": 9,
+         "sog": 123,
+         "toi_s": 43380
+        },
+        "last5": {
+         "a": 3,
+         "g": 2,
+         "gp": 5,
+         "p": 5,
+         "ppp": 0,
+         "sog": 13,
+         "toi_s": 5934
+        },
+        "l5_point_games": 4,
+        "gp": 34,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": false
+        }
+       }
+      ],
+      [
+       {
         "name": "Bobby Brink",
         "jersey": 10,
-        "pos": "RW",
+        "pos": "LW",
         "slot": null,
         "player_id": 8481553,
         "dfo_id": 30223,
@@ -64943,83 +64978,43 @@
          "pp": 1,
          "new": false
         }
-       }
-      ],
-      [
+       },
        {
-        "name": "Blake Coleman",
-        "jersey": 20,
-        "pos": "LW",
+        "name": "Ryan Hartman",
+        "jersey": 38,
+        "pos": "C",
         "slot": null,
-        "player_id": 8476399,
-        "dfo_id": 2728,
+        "player_id": 8477451,
+        "dfo_id": 2161,
         "gtd": false,
         "injury": null,
         "pp": 2,
         "pk": null,
-        "bias": "G",
+        "bias": "A",
         "season": {
-         "a": 9,
-         "g": 13,
+         "a": 10,
+         "g": 4,
          "gp": 34,
-         "p": 22,
-         "ppp": 4,
-         "sog": 70,
-         "toi_s": 32684
+         "p": 14,
+         "ppp": 2,
+         "sog": 41,
+         "toi_s": 27583
         },
         "last5": {
-         "a": 1,
-         "g": 2,
+         "a": 4,
+         "g": 1,
          "gp": 5,
-         "p": 3,
+         "p": 5,
          "ppp": 1,
-         "sog": 7,
-         "toi_s": 4800
+         "sog": 6,
+         "toi_s": 4768
         },
-        "l5_point_games": 3,
+        "l5_point_games": 4,
         "gp": 34,
         "move": {
          "ev": 0,
          "pp": 0,
          "new": false
-        }
-       },
-       {
-        "name": "Danila Yurov",
-        "jersey": 22,
-        "pos": "C",
-        "slot": null,
-        "player_id": 8483525,
-        "dfo_id": 36363,
-        "gtd": false,
-        "injury": null,
-        "pp": 2,
-        "pk": null,
-        "bias": "G",
-        "season": {
-         "a": 3,
-         "g": 9,
-         "gp": 28,
-         "p": 12,
-         "ppp": 3,
-         "sog": 45,
-         "toi_s": 25665
-        },
-        "last5": {
-         "a": 1,
-         "g": 0,
-         "gp": 5,
-         "p": 1,
-         "ppp": 0,
-         "sog": 9,
-         "toi_s": 4854
-        },
-        "l5_point_games": 1,
-        "gp": 28,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": true
         }
        },
        {
@@ -65101,9 +65096,47 @@
         }
        },
        {
+        "name": "Danila Yurov",
+        "jersey": 22,
+        "pos": "C",
+        "slot": null,
+        "player_id": 8483525,
+        "dfo_id": 36363,
+        "gtd": false,
+        "injury": null,
+        "pp": 2,
+        "pk": null,
+        "bias": "G",
+        "season": {
+         "a": 3,
+         "g": 9,
+         "gp": 28,
+         "p": 12,
+         "ppp": 3,
+         "sog": 45,
+         "toi_s": 25665
+        },
+        "last5": {
+         "a": 1,
+         "g": 0,
+         "gp": 5,
+         "p": 1,
+         "ppp": 0,
+         "sog": 9,
+         "toi_s": 4854
+        },
+        "l5_point_games": 1,
+        "gp": 28,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": true
+        }
+       },
+       {
         "name": "Michael McCarron",
         "jersey": 47,
-        "pos": "C",
+        "pos": "RW",
         "slot": null,
         "player_id": 8477446,
         "dfo_id": 2156,
@@ -65134,44 +65167,6 @@
         "gp": 33,
         "move": {
          "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
-        "name": "Ryan Hartman",
-        "jersey": 38,
-        "pos": "RW",
-        "slot": null,
-        "player_id": 8477451,
-        "dfo_id": 2161,
-        "gtd": false,
-        "injury": null,
-        "pp": 2,
-        "pk": null,
-        "bias": "A",
-        "season": {
-         "a": 10,
-         "g": 4,
-         "gp": 34,
-         "p": 14,
-         "ppp": 2,
-         "sog": 41,
-         "toi_s": 27583
-        },
-        "last5": {
-         "a": 4,
-         "g": 1,
-         "gp": 5,
-         "p": 5,
-         "ppp": 1,
-         "sog": 6,
-         "toi_s": 4768
-        },
-        "l5_point_games": 4,
-        "gp": 34,
-        "move": {
-         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -65421,7 +65416,7 @@
         "dfo_id": 1557,
         "gtd": false,
         "injury": null,
-        "pp": null,
+        "pp": 2,
         "pk": 1,
         "bias": "A",
         "season": {
@@ -65446,7 +65441,7 @@
         "gp": 25,
         "move": {
          "ev": 0,
-         "pp": -1,
+         "pp": 0,
          "new": false
         }
        }
@@ -65491,41 +65486,41 @@
         }
        },
        {
-        "name": "David Spacek",
-        "jersey": 82,
+        "name": "Olli Maatta",
+        "jersey": 3,
         "pos": "RD",
         "slot": null,
-        "player_id": 8483766,
-        "dfo_id": 34724,
+        "player_id": 8476874,
+        "dfo_id": 1792,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": null,
         "pk": null,
-        "bias": null,
+        "bias": "A",
         "season": {
-         "a": 3,
-         "g": 0,
+         "a": 5,
+         "g": 1,
          "gp": 18,
-         "p": 3,
-         "ppp": 1,
-         "sog": 14,
-         "toi_s": 13350
+         "p": 6,
+         "ppp": 0,
+         "sog": 10,
+         "toi_s": 20804
         },
         "last5": {
-         "a": 1,
+         "a": 2,
          "g": 0,
          "gp": 5,
-         "p": 1,
+         "p": 2,
          "ppp": 0,
-         "sog": 3,
-         "toi_s": 3538
+         "sog": 1,
+         "toi_s": 5207
         },
-        "l5_point_games": 1,
+        "l5_point_games": 2,
         "gp": 18,
         "move": {
          "ev": 0,
-         "pp": 1,
-         "new": false
+         "pp": 0,
+         "new": true
         }
        }
       ]
@@ -65845,7 +65840,7 @@
         "l5_point_games": 3,
         "gp": 34,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -65921,7 +65916,7 @@
         "l5_point_games": 4,
         "gp": 34,
         "move": {
-         "ev": -1,
+         "ev": 0,
          "pp": 0,
          "new": false
         }
@@ -65965,40 +65960,40 @@
         }
        },
        {
-        "name": "David Spacek",
-        "jersey": 82,
+        "name": "Jared Spurgeon",
+        "jersey": 46,
         "pos": null,
         "slot": 5,
-        "player_id": 8483766,
-        "dfo_id": 34724,
+        "player_id": 8474716,
+        "dfo_id": 1557,
         "gtd": false,
         "injury": null,
         "pp": 2,
-        "pk": null,
-        "bias": null,
+        "pk": 1,
+        "bias": "A",
         "season": {
-         "a": 3,
-         "g": 0,
-         "gp": 18,
-         "p": 3,
+         "a": 10,
+         "g": 2,
+         "gp": 25,
+         "p": 12,
          "ppp": 1,
-         "sog": 14,
-         "toi_s": 13350
+         "sog": 27,
+         "toi_s": 29798
         },
         "last5": {
-         "a": 1,
+         "a": 2,
          "g": 0,
          "gp": 5,
-         "p": 1,
+         "p": 2,
          "ppp": 0,
-         "sog": 3,
-         "toi_s": 3538
+         "sog": 4,
+         "toi_s": 5445
         },
         "l5_point_games": 1,
-        "gp": 18,
+        "gp": 25,
         "move": {
          "ev": 0,
-         "pp": 1,
+         "pp": 0,
          "new": false
         }
        }
@@ -66129,7 +66124,7 @@
         "dfo_id": 1557,
         "gtd": false,
         "injury": null,
-        "pp": null,
+        "pp": 2,
         "pk": 1,
         "bias": "A",
         "season": {
@@ -66154,7 +66149,7 @@
         "gp": 25,
         "move": {
          "ev": 0,
-         "pp": -1,
+         "pp": 0,
          "new": false
         }
        }
@@ -66316,11 +66311,6 @@
      ],
      "injuries": [
       {
-       "player": "Olli Maatta",
-       "status": "IR",
-       "news": "Maatta (upper-body) has been activated from IR."
-      },
-      {
        "player": "Kirill Kaprizov",
        "status": "IR",
        "news": "Kaprizov (lower body) will not play on Saturday and will miss at least one week on IR."
@@ -66352,23 +66342,23 @@
       },
       "d3": {
        "rank": 24,
-       "rating": 71.4469042877604
+       "rating": 71.45543835511616
       },
       "d4": {
        "rank": 7,
        "rating": 0
       },
       "f1": {
-       "rank": 35,
-       "rating": 71.5629880288299
+       "rank": 32,
+       "rating": 72.39820787193656
       },
       "f2": {
-       "rank": 27,
-       "rating": 73.2334277150432
+       "rank": 33,
+       "rating": 71.15303045293722
       },
       "f3": {
        "rank": 31,
-       "rating": 70.1985246505545
+       "rating": 69.72127174936315
       },
       "f4": {
        "rank": 28,
