@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "generated_utc": "2026-12-13T23:42:13.411067+00:00",
+ "generated_utc": "2026-12-13T23:47:20.738905+00:00",
  "games": [
   {
    "game_id": 2026020527,
@@ -7961,12 +7961,12 @@
      "opp": "TOR",
      "home": false,
      "b2b": true,
-     "goalie": "Lukas Dostal",
-     "goalie_status": "",
-     "goalie_news": "",
-     "goalie_source": "",
-     "sv": "0.847",
-     "gaa": "4.05",
+     "goalie": "Ville Husso",
+     "goalie_status": "Likely",
+     "goalie_news": "Husso likely starting Sunday in Toronto.",
+     "goalie_source": "Derek Lee",
+     "sv": "0.864",
+     "gaa": "3.4",
      "ml": "-225",
      "gp": 34,
      "gf": 3.676470588235294,
@@ -14045,9 +14045,9 @@
      "home": true,
      "b2b": true,
      "goalie": "Jordan Binnington",
-     "goalie_status": "",
-     "goalie_news": "",
-     "goalie_source": "",
+     "goalie_status": "Confirmed",
+     "goalie_news": "Binnington will start Sunday vs. the Lightning.",
+     "goalie_source": "Lou Korac",
      "sv": "0.852",
      "gaa": "4.62",
      "ml": "-238",
@@ -14062,31 +14062,26 @@
      "ppga_rk": 20,
      "l5_gf": 3.6,
      "l5_ga": 3.4,
-     "lineup_as_of": "2026-12-13T20:58:20.825Z",
-     "lineup_checked": "2026-12-13T22:10:18.296154+00:00",
+     "lineup_as_of": "2026-12-13T23:47:00.726Z",
+     "lineup_checked": "2026-12-13T23:47:17.168123+00:00",
      "lineup_stale": false,
      "out": [
       {
        "player": "Dillon Dube",
        "status": "IR",
        "news": "Dube will be re-evaluated in eight weeks after suffering a neck injury vs. San Jose."
-      },
-      {
-       "player": "Robert Thomas",
-       "status": "DTD",
-       "news": "Thomas (lower body) is day-to-day and will not play on Saturday."
       }
      ],
      "lines": {
       "1": [
        "Jake Neighbours",
-       "Mason McTavish",
+       "Robert Thomas",
        "Jimmy Snuggerud"
       ],
       "2": [
        "Dylan Holloway",
        "Connor McMichael",
-       "Otto Stenberg"
+       "Mason McTavish"
       ],
       "3": [
        "Aleksanteri Kaskimaki",
@@ -14101,19 +14096,129 @@
      },
      "pp1": [
       "Jake Neighbours",
-      "Pavel Buchnevich",
+      "Robert Thomas",
       "Mason McTavish",
       "Jimmy Snuggerud",
       "Philip Broberg"
      ],
      "pp2": [
       "Dylan Holloway",
+      "Pavel Buchnevich",
       "Connor McMichael",
-      "Jonatan Berggren",
       "Justin Barron",
       "Logan Mailloux"
      ],
      "players": [
+      {
+       "name": "Robert Thomas",
+       "jersey": 18,
+       "team": "STL",
+       "opp": "TBL",
+       "section": "F",
+       "home": true,
+       "line": 1,
+       "pp": 1,
+       "sneaky": false,
+       "form": {
+        "points": {
+         "k": 19,
+         "k5": 3,
+         "n5": 5,
+         "k10": 7,
+         "n10": 10,
+         "p": 0.47291455483870964,
+         "p_hot": 0.5050441065918654,
+         "heater": true
+        },
+        "goals": {
+         "k": 6,
+         "k5": 0,
+         "n5": 5,
+         "k10": 2,
+         "n10": 10,
+         "p": 0.16710188387096775,
+         "p_hot": 0.14953819915848526,
+         "heater": false
+        },
+        "assists": {
+         "k": 18,
+         "k5": 3,
+         "n5": 5,
+         "k10": 7,
+         "n10": 10,
+         "p": 0.42829997419354837,
+         "p_hot": 0.46272197475455823,
+         "heater": true
+        }
+       },
+       "pos": "C",
+       "gtd": false,
+       "role": "pp1",
+       "bias": "A",
+       "gp": 32,
+       "pt_games": 19,
+       "l5": [
+        3,
+        5
+       ],
+       "ast_games": 18,
+       "goal_games": 6,
+       "two_games": 10,
+       "home_split": [
+        12,
+        18
+       ],
+       "away_split": [
+        7,
+        14
+       ],
+       "l5_venue": [
+        3,
+        5
+       ],
+       "l5_venue_two": 3,
+       "pp_toi": 2.8,
+       "toi": 18.0,
+       "p": 0.473,
+       "fair": "+111",
+       "min": "+124",
+       "p2": 0.213,
+       "fair2": "+369",
+       "min2": "+397",
+       "adj": [
+        [
+         "opp",
+         0.9432258064516129
+        ],
+        [
+         "b2b",
+         0.86
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 0,
+        "new": true
+       },
+       "partners": [
+        {
+         "name": "Jake Neighbours",
+         "jersey": 63,
+         "pp": 1,
+         "n": 13,
+         "both": 7,
+         "either": 12
+        },
+        {
+         "name": "Jimmy Snuggerud",
+         "jersey": 21,
+         "pp": 1,
+         "n": 28,
+         "both": 13,
+         "either": 20
+        }
+       ]
+      },
       {
        "name": "Jimmy Snuggerud",
        "jersey": 21,
@@ -14215,12 +14320,12 @@
          "either": 11
         },
         {
-         "name": "Mason McTavish",
-         "jersey": 83,
+         "name": "Robert Thomas",
+         "jersey": 18,
          "pp": 1,
-         "n": 2,
-         "both": 1,
-         "either": 1
+         "n": 28,
+         "both": 13,
+         "either": 20
         }
        ]
       },
@@ -14327,116 +14432,6 @@
        ]
       },
       {
-       "name": "Pavel Buchnevich",
-       "jersey": 89,
-       "team": "STL",
-       "opp": "TBL",
-       "section": "F",
-       "home": true,
-       "line": 3,
-       "pp": 1,
-       "sneaky": false,
-       "form": {
-        "points": {
-         "k": 14,
-         "k5": 4,
-         "n5": 5,
-         "k10": 9,
-         "n10": 10,
-         "p": 0.40164084394071486,
-         "p_hot": 0.6108494361851332,
-         "heater": true
-        },
-        "goals": {
-         "k": 7,
-         "k5": 1,
-         "n5": 5,
-         "k10": 4,
-         "n10": 10,
-         "p": 0.20257431211857016,
-         "p_hot": 0.25534352875175315,
-         "heater": false
-        },
-        "assists": {
-         "k": 7,
-         "k5": 3,
-         "n5": 5,
-         "k10": 5,
-         "n10": 10,
-         "p": 0.22186710374891022,
-         "p_hot": 0.3921850883590463,
-         "heater": true
-        }
-       },
-       "pos": "C",
-       "gtd": false,
-       "role": "pp1",
-       "bias": null,
-       "gp": 29,
-       "pt_games": 14,
-       "l5": [
-        4,
-        5
-       ],
-       "ast_games": 7,
-       "goal_games": 7,
-       "two_games": 2,
-       "home_split": [
-        8,
-        16
-       ],
-       "away_split": [
-        6,
-        13
-       ],
-       "l5_venue": [
-        4,
-        5
-       ],
-       "l5_venue_two": 1,
-       "pp_toi": 2.1,
-       "toi": 16.3,
-       "p": 0.402,
-       "fair": "+149",
-       "min": "+164",
-       "p2": 0.072,
-       "fair2": "+1297",
-       "min2": "+1381",
-       "adj": [
-        [
-         "opp",
-         0.9432258064516129
-        ],
-        [
-         "b2b",
-         0.86
-        ]
-       ],
-       "move": {
-        "ev": 0,
-        "pp": 0,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Aleksanteri Kaskimaki",
-         "jersey": null,
-         "pp": null,
-         "n": 10,
-         "both": 4,
-         "either": 8
-        },
-        {
-         "name": "Jonatan Berggren",
-         "jersey": 29,
-         "pp": 2,
-         "n": 11,
-         "both": 6,
-         "either": 9
-        }
-       ]
-      },
-      {
        "name": "Dylan Holloway",
        "jersey": 81,
        "team": "STL",
@@ -14537,12 +14532,12 @@
          "either": 5
         },
         {
-         "name": "Otto Stenberg",
-         "jersey": 28,
-         "pp": null,
-         "n": 4,
-         "both": 1,
-         "either": 3
+         "name": "Mason McTavish",
+         "jersey": 83,
+         "pp": 1,
+         "n": 7,
+         "both": 2,
+         "either": 4
         }
        ]
       },
@@ -14639,12 +14634,12 @@
        },
        "partners": [
         {
-         "name": "Mason McTavish",
-         "jersey": 83,
+         "name": "Robert Thomas",
+         "jersey": 18,
          "pp": 1,
-         "n": 6,
-         "both": 1,
-         "either": 1
+         "n": 13,
+         "both": 7,
+         "either": 12
         },
         {
          "name": "Jimmy Snuggerud",
@@ -14663,7 +14658,7 @@
        "opp": "TBL",
        "section": "F",
        "home": true,
-       "line": 1,
+       "line": 2,
        "pp": 1,
        "sneaky": false,
        "form": {
@@ -14698,7 +14693,7 @@
          "heater": false
         }
        },
-       "pos": "C",
+       "pos": "RW",
        "gtd": false,
        "role": "pp1",
        "bias": null,
@@ -14743,26 +14738,136 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": -1,
         "pp": 0,
         "new": false
        },
        "partners": [
         {
-         "name": "Jake Neighbours",
-         "jersey": 63,
-         "pp": 1,
-         "n": 6,
-         "both": 1,
-         "either": 1
+         "name": "Dylan Holloway",
+         "jersey": 81,
+         "pp": 2,
+         "n": 7,
+         "both": 2,
+         "either": 4
         },
         {
-         "name": "Jimmy Snuggerud",
-         "jersey": 21,
-         "pp": 1,
-         "n": 2,
-         "both": 1,
-         "either": 1
+         "name": "Connor McMichael",
+         "jersey": 77,
+         "pp": 2,
+         "n": 19,
+         "both": 6,
+         "either": 11
+        }
+       ]
+      },
+      {
+       "name": "Pavel Buchnevich",
+       "jersey": 89,
+       "team": "STL",
+       "opp": "TBL",
+       "section": "F",
+       "home": true,
+       "line": 3,
+       "pp": 2,
+       "sneaky": true,
+       "form": {
+        "points": {
+         "k": 14,
+         "k5": 4,
+         "n5": 5,
+         "k10": 9,
+         "n10": 10,
+         "p": 0.3507780296425458,
+         "p_hot": 0.5290266479663394,
+         "heater": true
+        },
+        "goals": {
+         "k": 7,
+         "k5": 1,
+         "n5": 5,
+         "k10": 4,
+         "n10": 10,
+         "p": 0.17451206974716651,
+         "p_hot": 0.21019992145862554,
+         "heater": false
+        },
+        "assists": {
+         "k": 7,
+         "k5": 3,
+         "n5": 5,
+         "k10": 5,
+         "n10": 10,
+         "p": 0.17977374019180467,
+         "p_hot": 0.3244696774193548,
+         "heater": true
+        }
+       },
+       "pos": "C",
+       "gtd": false,
+       "role": "other",
+       "bias": null,
+       "gp": 29,
+       "pt_games": 14,
+       "l5": [
+        4,
+        5
+       ],
+       "ast_games": 7,
+       "goal_games": 7,
+       "two_games": 2,
+       "home_split": [
+        8,
+        16
+       ],
+       "away_split": [
+        6,
+        13
+       ],
+       "l5_venue": [
+        4,
+        5
+       ],
+       "l5_venue_two": 1,
+       "pp_toi": 2.1,
+       "toi": 16.3,
+       "p": 0.351,
+       "fair": "+185",
+       "min": "+202",
+       "p2": 0.046,
+       "fair2": "+2068",
+       "min2": "+2198",
+       "adj": [
+        [
+         "opp",
+         0.9432258064516129
+        ],
+        [
+         "b2b",
+         0.86
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": -1,
+        "new": false
+       },
+       "partners": [
+        {
+         "name": "Aleksanteri Kaskimaki",
+         "jersey": null,
+         "pp": null,
+         "n": 10,
+         "both": 4,
+         "either": 8
+        },
+        {
+         "name": "Jonatan Berggren",
+         "jersey": 29,
+         "pp": null,
+         "n": 11,
+         "both": 6,
+         "either": 9
         }
        ]
       },
@@ -14971,116 +15076,6 @@
        ]
       },
       {
-       "name": "Otto Stenberg",
-       "jersey": 28,
-       "team": "STL",
-       "opp": "TBL",
-       "section": "F",
-       "home": true,
-       "line": 2,
-       "pp": null,
-       "sneaky": false,
-       "form": {
-        "points": {
-         "k": 4,
-         "k5": 2,
-         "n5": 5,
-         "k10": 4,
-         "n10": 10,
-         "p": 0.2868995042444822,
-         "p_hot": 0.307540824684432,
-         "heater": false
-        },
-        "goals": {
-         "k": 1,
-         "k5": 1,
-         "n5": 5,
-         "k10": 1,
-         "n10": 10,
-         "p": 0.10758731409168082,
-         "p_hot": 0.12414492005610096,
-         "heater": false
-        },
-        "assists": {
-         "k": 3,
-         "k5": 1,
-         "n5": 5,
-         "k10": 3,
-         "n10": 10,
-         "p": 0.21005142275042446,
-         "p_hot": 0.20878918373071528,
-         "heater": false
-        }
-       },
-       "pos": "RW",
-       "gtd": false,
-       "role": "top6",
-       "bias": "A",
-       "gp": 11,
-       "pt_games": 4,
-       "l5": [
-        2,
-        5
-       ],
-       "ast_games": 3,
-       "goal_games": 1,
-       "two_games": 0,
-       "home_split": [
-        3,
-        8
-       ],
-       "away_split": [
-        1,
-        3
-       ],
-       "l5_venue": [
-        2,
-        5
-       ],
-       "l5_venue_two": 0,
-       "pp_toi": 0.0,
-       "toi": 12.7,
-       "p": 0.287,
-       "fair": "+249",
-       "min": "+269",
-       "p2": 0.025,
-       "fair2": "+3935",
-       "min2": "+4177",
-       "adj": [
-        [
-         "opp",
-         0.9432258064516129
-        ],
-        [
-         "b2b",
-         0.86
-        ]
-       ],
-       "move": {
-        "ev": 0,
-        "pp": 0,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Dylan Holloway",
-         "jersey": 81,
-         "pp": 2,
-         "n": 4,
-         "both": 1,
-         "either": 3
-        },
-        {
-         "name": "Connor McMichael",
-         "jersey": 77,
-         "pp": 2,
-         "n": 3,
-         "both": 0,
-         "either": 0
-        }
-       ]
-      },
-      {
        "name": "Jonatan Berggren",
        "jersey": 29,
        "team": "STL",
@@ -15088,7 +15083,7 @@
        "section": "F",
        "home": true,
        "line": 3,
-       "pp": 2,
+       "pp": null,
        "sneaky": true,
        "form": {
         "points": {
@@ -15168,7 +15163,7 @@
        ],
        "move": {
         "ev": 0,
-        "pp": 1,
+        "pp": 0,
         "new": false
        },
        "partners": [
@@ -15183,7 +15178,7 @@
         {
          "name": "Pavel Buchnevich",
          "jersey": 89,
-         "pp": 1,
+         "pp": 2,
          "n": 11,
          "both": 6,
          "either": 9
@@ -15291,12 +15286,12 @@
          "either": 5
         },
         {
-         "name": "Otto Stenberg",
-         "jersey": 28,
-         "pp": null,
-         "n": 3,
-         "both": 0,
-         "either": 0
+         "name": "Mason McTavish",
+         "jersey": 83,
+         "pp": 1,
+         "n": 19,
+         "both": 6,
+         "either": 11
         }
        ]
       },
@@ -15607,7 +15602,7 @@
         {
          "name": "Pavel Buchnevich",
          "jersey": 89,
-         "pp": 1,
+         "pp": 2,
          "n": 10,
          "both": 4,
          "either": 8
@@ -15615,7 +15610,7 @@
         {
          "name": "Jonatan Berggren",
          "jersey": 29,
-         "pp": 2,
+         "pp": null,
          "n": 11,
          "both": 3,
          "either": 6

@@ -21116,7 +21116,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-13T23:42:14.479925+00:00",
+ "generated_utc": "2026-12-13T23:47:21.807142+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -28960,19 +28960,25 @@
     "color2": "#B9975B",
     "record": "15-16-3",
     "b2b": true,
-    "goalie": "Lukas Dostal",
-    "goalie_status": "",
-    "goalie_news": "",
-    "goalie_source": "",
-    "sv": "0.847",
-    "gaa": "4.05",
+    "goalie": "Ville Husso",
+    "goalie_status": "Likely",
+    "goalie_news": "Husso likely starting Sunday in Toronto.",
+    "goalie_source": "Derek Lee",
+    "sv": "0.864",
+    "gaa": "3.4",
     "lineup_as_of": "2026-12-13T20:17:14.848Z",
     "lineup_checked": "2026-12-13T20:40:00.790614+00:00",
     "lineup_stale": false,
     "ga_rk": 4,
     "gf_rk": 5,
     "ppga_rk": 7,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-13T23:47:16.988788+00:00",
+      "kind": "goalie",
+      "text": "G: Ville Husso (Likely) replaces Lukas Dostal"
+     }
+    ],
     "rates": {
      "gp": 34,
      "pp_gp": 34,
@@ -32956,18 +32962,34 @@
     "record": "17-13-3",
     "b2b": true,
     "goalie": "Jordan Binnington",
-    "goalie_status": "",
-    "goalie_news": "",
-    "goalie_source": "",
+    "goalie_status": "Confirmed",
+    "goalie_news": "Binnington will start Sunday vs. the Lightning.",
+    "goalie_source": "Lou Korac",
     "sv": "0.852",
     "gaa": "4.62",
-    "lineup_as_of": "2026-12-13T20:58:20.825Z",
-    "lineup_checked": "2026-12-13T22:10:18.296154+00:00",
+    "lineup_as_of": "2026-12-13T23:47:00.726Z",
+    "lineup_checked": "2026-12-13T23:47:17.168123+00:00",
     "lineup_stale": false,
     "ga_rk": 14,
     "gf_rk": 12,
     "ppga_rk": 20,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-13T23:47:17.170778+00:00",
+      "kind": "in",
+      "text": "IN: Robert Thomas (was DTD) \u2192 L1, PP1"
+     },
+     {
+      "at": "2026-12-13T23:47:17.170778+00:00",
+      "kind": "out",
+      "text": "OUT: Otto Stenberg (was L2)"
+     },
+     {
+      "at": "2026-12-13T23:47:17.170778+00:00",
+      "kind": "move",
+      "text": "Pavel Buchnevich: PP1\u2192PP2"
+     }
+    ],
     "rates": {
      "gp": 33,
      "pp_gp": 33,
@@ -33010,7 +33032,7 @@
      "away": "+195",
      "home": "-238",
      "provider": "Daily Faceoff",
-     "as_of": "2026-12-13T20:58:20.825Z"
+     "as_of": "2026-12-13T23:47:00.726Z"
     },
     "total": {
      "line": null,
@@ -33063,6 +33085,21 @@
       ]
      },
      {
+      "selection": "Robert Thomas \u00b7 1+ point",
+      "prob": 0.473,
+      "fair": "+111",
+      "need": "+124",
+      "rationale": "Point in 19 of 32 this season \u00b7 3 of L5 \u00b7 3 of L5 home \u00b7 B2B",
+      "player": "Robert Thomas",
+      "team": "STL",
+      "pp": 1,
+      "line": 1,
+      "bias": "A",
+      "players": [
+       8480023
+      ]
+     },
+     {
       "selection": "Jimmy Snuggerud \u00b7 1+ point",
       "prob": 0.455,
       "fair": "+120",
@@ -33093,21 +33130,6 @@
       ]
      },
      {
-      "selection": "Pavel Buchnevich \u00b7 1+ point",
-      "prob": 0.402,
-      "fair": "+149",
-      "need": "+164",
-      "rationale": "Point in 14 of 29 this season \u00b7 4 of L5 \u00b7 4 of L5 home \u00b7 B2B",
-      "player": "Pavel Buchnevich",
-      "team": "STL",
-      "pp": 1,
-      "line": 3,
-      "bias": null,
-      "players": [
-       8477402
-      ]
-     },
-     {
       "selection": "John Carlson \u00b7 1+ point",
       "prob": 0.394,
       "fair": "+154",
@@ -33124,6 +33146,20 @@
      }
     ],
     "assist": [
+     {
+      "selection": "Robert Thomas \u00b7 1+ assist",
+      "prob": 0.428,
+      "fair": "+133",
+      "need": "+147",
+      "rationale": "Assist in 18 of 32 this season \u00b7 3 of L5 \u00b7 B2B",
+      "player": "Robert Thomas",
+      "team": "STL",
+      "pp": 1,
+      "line": 1,
+      "players": [
+       8480023
+      ]
+     },
      {
       "selection": "Jake Guentzel \u00b7 1+ assist",
       "prob": 0.41,
@@ -33193,20 +33229,6 @@
       "players": [
        8482733
       ]
-     },
-     {
-      "selection": "Dylan Holloway \u00b7 1+ assist",
-      "prob": 0.275,
-      "fair": "+263",
-      "need": "+285",
-      "rationale": "Assist in 12 of 33 this season \u00b7 1 of L5 \u00b7 B2B",
-      "player": "Dylan Holloway",
-      "team": "STL",
-      "pp": 2,
-      "line": 2,
-      "players": [
-       8482077
-      ]
      }
     ],
     "goal": [
@@ -33247,7 +33269,7 @@
       "player": "Mason McTavish",
       "team": "STL",
       "pp": 1,
-      "line": 1,
+      "line": 2,
       "players": [
        8482745
       ]
@@ -33267,20 +33289,6 @@
       ]
      },
      {
-      "selection": "Pavel Buchnevich \u00b7 1+ goal",
-      "prob": 0.203,
-      "fair": "+394",
-      "need": "+423",
-      "rationale": "Goal in 7 of 29 this season \u00b7 1 of L5 \u00b7 B2B",
-      "player": "Pavel Buchnevich",
-      "team": "STL",
-      "pp": 1,
-      "line": 3,
-      "players": [
-       8477402
-      ]
-     },
-     {
       "selection": "Jake Neighbours \u00b7 1+ goal",
       "prob": 0.183,
       "fair": "+447",
@@ -33293,9 +33301,38 @@
       "players": [
        8482089
       ]
+     },
+     {
+      "selection": "Philip Broberg \u00b7 1+ goal",
+      "prob": 0.182,
+      "fair": "+449",
+      "need": "+482",
+      "rationale": "Goal in 8 of 33 this season \u00b7 0 of L5 \u00b7 B2B",
+      "player": "Philip Broberg",
+      "team": "STL",
+      "pp": 1,
+      "line": 1,
+      "players": [
+       8481598
+      ]
      }
     ],
     "sneaky_point": [
+     {
+      "selection": "Pavel Buchnevich \u00b7 1+ point",
+      "prob": 0.529,
+      "fair": "-112",
+      "need": "+100",
+      "rationale": "L3 \u00b7 PP2 \u00b7 4 of L5 \u00b7 9 of L10 \u00b7 14 of 29 season \u00b7 B2B",
+      "player": "Pavel Buchnevich",
+      "team": "STL",
+      "pp": 2,
+      "line": 3,
+      "players": [
+       8477402
+      ],
+      "sneaky": true
+     },
      {
       "selection": "Pius Suter \u00b7 1+ point",
       "prob": 0.282,
@@ -33313,6 +33350,21 @@
      }
     ],
     "sneaky_assist": [
+     {
+      "selection": "Pavel Buchnevich \u00b7 1+ assist",
+      "prob": 0.324,
+      "fair": "+208",
+      "need": "+227",
+      "rationale": "L3 \u00b7 PP2 \u00b7 3 of L5 \u00b7 5 of L10 \u00b7 7 of 29 season \u00b7 B2B",
+      "player": "Pavel Buchnevich",
+      "team": "STL",
+      "pp": 2,
+      "line": 3,
+      "players": [
+       8477402
+      ],
+      "sneaky": true
+     },
      {
       "selection": "Erik Cernak \u00b7 1+ assist",
       "prob": 0.324,
@@ -33425,11 +33477,43 @@
       ]
      },
      {
+      "selection": "Thomas + Neighbours \u00b7 both 1+ point",
+      "prob": 0.425,
+      "fair": "+135",
+      "need": "+149",
+      "rationale": "Both scored 7 of 13 games together \u00b7 independent 18% \u00b7 correlated",
+      "team": "STL",
+      "line": 1,
+      "read": "correlated",
+      "both": 7,
+      "n": 13,
+      "players": [
+       8480023,
+       8482089
+      ]
+     },
+     {
+      "selection": "Thomas + Snuggerud \u00b7 both 1+ point",
+      "prob": 0.42,
+      "fair": "+138",
+      "need": "+152",
+      "rationale": "Both scored 13 of 28 games together \u00b7 independent 22% \u00b7 correlated",
+      "team": "STL",
+      "line": 1,
+      "read": "correlated",
+      "both": 13,
+      "n": 28,
+      "players": [
+       8480023,
+       8483516
+      ]
+     },
+     {
       "selection": "Buchnevich + Berggren \u00b7 both 1+ point",
-      "prob": 0.392,
-      "fair": "+155",
-      "need": "+170",
-      "rationale": "Both scored 6 of 11 games together \u00b7 independent 11% \u00b7 correlated",
+      "prob": 0.387,
+      "fair": "+158",
+      "need": "+174",
+      "rationale": "Both scored 6 of 11 games together \u00b7 independent 10% \u00b7 correlated",
       "team": "STL",
       "line": 3,
       "read": "correlated",
@@ -33438,38 +33522,6 @@
       "players": [
        8477402,
        8481013
-      ]
-     },
-     {
-      "selection": "Holloway + McMichael \u00b7 both 1+ point",
-      "prob": 0.301,
-      "fair": "+232",
-      "need": "+252",
-      "rationale": "Both scored 3 of 6 games together \u00b7 independent 10% \u00b7 correlated",
-      "team": "STL",
-      "line": 2,
-      "read": "correlated",
-      "both": 3,
-      "n": 6,
-      "players": [
-       8482077,
-       8481580
-      ]
-     },
-     {
-      "selection": "Buchnevich + Kaskimaki \u00b7 both 1+ point",
-      "prob": 0.283,
-      "fair": "+254",
-      "need": "+275",
-      "rationale": "Both scored 4 of 10 games together \u00b7 independent 9% \u00b7 correlated",
-      "team": "STL",
-      "line": 3,
-      "read": "correlated",
-      "both": 4,
-      "n": 10,
-      "players": [
-       8477402,
-       8483463
       ]
      }
     ],
@@ -33500,6 +33552,20 @@
       "line": 1,
       "players": [
        8477404
+      ]
+     },
+     {
+      "selection": "Robert Thomas \u00b7 2+ points",
+      "prob": 0.213,
+      "fair": "+369",
+      "need": "+398",
+      "rationale": "2+ in 10 of 32 this season \u00b7 3 of L5 home \u00b7 B2B",
+      "player": "Robert Thomas",
+      "team": "STL",
+      "pp": 1,
+      "line": 1,
+      "players": [
+       8480023
       ]
      },
      {
@@ -33565,35 +33631,35 @@
       ]
      },
      {
-      "selection": "Snuggerud + McTavish \u00b7 PP1 mates \u00b7 both 1+ point",
-      "prob": 0.249,
-      "fair": "+302",
-      "need": "+327",
-      "rationale": "Both scored 1 of 2 games together \u00b7 independent 16% \u00b7 new pair",
+      "selection": "Thomas + Neighbours \u00b7 PP1 mates \u00b7 both 1+ point",
+      "prob": 0.425,
+      "fair": "+135",
+      "need": "+149",
+      "rationale": "Both scored 7 of 13 games together \u00b7 independent 18% \u00b7 correlated",
       "team": "STL",
       "line": 1,
-      "read": "new pair",
-      "both": 1,
-      "n": 2,
+      "read": "correlated",
+      "both": 7,
+      "n": 13,
       "players": [
-       8483516,
-       8482745
+       8480023,
+       8482089
       ]
      },
      {
-      "selection": "Guentzel + Goncalves \u00b7 PP1 mates \u00b7 both 1+ point",
-      "prob": 0.178,
-      "fair": "+461",
-      "need": "+494",
-      "rationale": "Both scored 1 of 4 games together \u00b7 independent 13% \u00b7 new pair",
-      "team": "TBL",
+      "selection": "Thomas + Snuggerud \u00b7 PP1 mates \u00b7 both 1+ point",
+      "prob": 0.42,
+      "fair": "+138",
+      "need": "+152",
+      "rationale": "Both scored 13 of 28 games together \u00b7 independent 22% \u00b7 correlated",
+      "team": "STL",
       "line": 1,
-      "read": "new pair",
-      "both": 1,
-      "n": 4,
+      "read": "correlated",
+      "both": 13,
+      "n": 28,
       "players": [
-       8477404,
-       8482201
+       8480023,
+       8483516
       ]
      }
     ],
@@ -35196,11 +35262,11 @@
     },
     "home": {
      "team": "STL",
-     "as_of": "2026-12-13T20:58:20.825Z",
-     "checked": "2026-12-13T22:10:18.296154+00:00",
+     "as_of": "2026-12-13T23:47:00.726Z",
+     "checked": "2026-12-13T23:47:17.168123+00:00",
      "stale": false,
-     "source": "Last Game (2026-12-12)",
-     "updated_dfo": "2026-12-13T20:58:20.825Z",
+     "source": "St. Louis Blues",
+     "updated_dfo": "2026-12-13T23:47:00.726Z",
      "forwards": [
       [
        {
@@ -35242,41 +35308,41 @@
         }
        },
        {
-        "name": "Mason McTavish",
-        "jersey": 83,
+        "name": "Robert Thomas",
+        "jersey": 18,
         "pos": "C",
         "slot": null,
-        "player_id": 8482745,
-        "dfo_id": 30834,
+        "player_id": 8480023,
+        "dfo_id": 2810,
         "gtd": false,
         "injury": null,
         "pp": 1,
         "pk": null,
-        "bias": null,
+        "bias": "A",
         "season": {
-         "a": 7,
-         "g": 10,
-         "gp": 33,
-         "p": 17,
-         "ppp": 3,
-         "sog": 74,
-         "toi_s": 31390
+         "a": 29,
+         "g": 6,
+         "gp": 32,
+         "p": 35,
+         "ppp": 7,
+         "sog": 42,
+         "toi_s": 38078
         },
         "last5": {
-         "a": 1,
-         "g": 1,
+         "a": 7,
+         "g": 0,
          "gp": 5,
-         "p": 2,
+         "p": 7,
          "ppp": 0,
-         "sog": 11,
-         "toi_s": 4843
+         "sog": 5,
+         "toi_s": 5386
         },
-        "l5_point_games": 2,
-        "gp": 33,
+        "l5_point_games": 3,
+        "gp": 32,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -35396,25 +35462,25 @@
         }
        },
        {
-        "name": "Otto Stenberg",
-        "jersey": 28,
+        "name": "Mason McTavish",
+        "jersey": 83,
         "pos": "RW",
         "slot": null,
-        "player_id": 8484230,
-        "dfo_id": 38119,
+        "player_id": 8482745,
+        "dfo_id": 30834,
         "gtd": false,
         "injury": null,
-        "pp": null,
+        "pp": 1,
         "pk": null,
-        "bias": "A",
+        "bias": null,
         "season": {
-         "a": 3,
-         "g": 1,
-         "gp": 11,
-         "p": 4,
-         "ppp": 0,
-         "sog": 11,
-         "toi_s": 7870
+         "a": 7,
+         "g": 10,
+         "gp": 33,
+         "p": 17,
+         "ppp": 3,
+         "sog": 74,
+         "toi_s": 31390
         },
         "last5": {
          "a": 1,
@@ -35422,13 +35488,13 @@
          "gp": 5,
          "p": 2,
          "ppp": 0,
-         "sog": 6,
-         "toi_s": 3812
+         "sog": 11,
+         "toi_s": 4843
         },
         "l5_point_games": 2,
-        "gp": 11,
+        "gp": 33,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -35482,7 +35548,7 @@
         "dfo_id": 2673,
         "gtd": false,
         "injury": null,
-        "pp": 1,
+        "pp": 2,
         "pk": 2,
         "bias": null,
         "season": {
@@ -35507,7 +35573,7 @@
         "gp": 29,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": -1,
          "new": false
         }
        },
@@ -35520,7 +35586,7 @@
         "dfo_id": 29107,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": null,
         "pk": null,
         "bias": "A",
         "season": {
@@ -35545,7 +35611,7 @@
         "gp": 30,
         "move": {
          "ev": 0,
-         "pp": 1,
+         "pp": 0,
          "new": false
         }
        }
@@ -36032,41 +36098,41 @@
         }
        },
        {
-        "name": "Pavel Buchnevich",
-        "jersey": 89,
+        "name": "Robert Thomas",
+        "jersey": 18,
         "pos": null,
         "slot": 2,
-        "player_id": 8477402,
-        "dfo_id": 2673,
+        "player_id": 8480023,
+        "dfo_id": 2810,
         "gtd": false,
         "injury": null,
         "pp": 1,
-        "pk": 2,
-        "bias": null,
+        "pk": null,
+        "bias": "A",
         "season": {
-         "a": 10,
-         "g": 7,
-         "gp": 29,
-         "p": 17,
-         "ppp": 5,
-         "sog": 41,
-         "toi_s": 30068
+         "a": 29,
+         "g": 6,
+         "gp": 32,
+         "p": 35,
+         "ppp": 7,
+         "sog": 42,
+         "toi_s": 38078
         },
         "last5": {
-         "a": 3,
-         "g": 1,
+         "a": 7,
+         "g": 0,
          "gp": 5,
-         "p": 4,
-         "ppp": 2,
-         "sog": 3,
-         "toi_s": 4889
+         "p": 7,
+         "ppp": 0,
+         "sog": 5,
+         "toi_s": 5386
         },
-        "l5_point_games": 4,
-        "gp": 29,
+        "l5_point_games": 3,
+        "gp": 32,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -36102,7 +36168,7 @@
         "l5_point_games": 2,
         "gp": 33,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -36224,10 +36290,48 @@
         }
        },
        {
+        "name": "Pavel Buchnevich",
+        "jersey": 89,
+        "pos": null,
+        "slot": 2,
+        "player_id": 8477402,
+        "dfo_id": 2673,
+        "gtd": false,
+        "injury": null,
+        "pp": 2,
+        "pk": 2,
+        "bias": null,
+        "season": {
+         "a": 10,
+         "g": 7,
+         "gp": 29,
+         "p": 17,
+         "ppp": 5,
+         "sog": 41,
+         "toi_s": 30068
+        },
+        "last5": {
+         "a": 3,
+         "g": 1,
+         "gp": 5,
+         "p": 4,
+         "ppp": 2,
+         "sog": 3,
+         "toi_s": 4889
+        },
+        "l5_point_games": 4,
+        "gp": 29,
+        "move": {
+         "ev": 0,
+         "pp": -1,
+         "new": false
+        }
+       },
+       {
         "name": "Connor McMichael",
         "jersey": 77,
         "pos": null,
-        "slot": 2,
+        "slot": 3,
         "player_id": 8481580,
         "dfo_id": 29203,
         "gtd": false,
@@ -36258,44 +36362,6 @@
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
-        }
-       },
-       {
-        "name": "Jonatan Berggren",
-        "jersey": 29,
-        "pos": null,
-        "slot": 3,
-        "player_id": 8481013,
-        "dfo_id": 29107,
-        "gtd": false,
-        "injury": null,
-        "pp": 2,
-        "pk": null,
-        "bias": "A",
-        "season": {
-         "a": 8,
-         "g": 5,
-         "gp": 30,
-         "p": 13,
-         "ppp": 3,
-         "sog": 42,
-         "toi_s": 25144
-        },
-        "last5": {
-         "a": 1,
-         "g": 0,
-         "gp": 5,
-         "p": 1,
-         "ppp": 1,
-         "sog": 5,
-         "toi_s": 4137
-        },
-        "l5_point_games": 1,
-        "gp": 30,
-        "move": {
-         "ev": 0,
-         "pp": 1,
          "new": false
         }
        },
@@ -36542,7 +36608,7 @@
         "dfo_id": 2673,
         "gtd": false,
         "injury": null,
-        "pp": 1,
+        "pp": 2,
         "pk": 2,
         "bias": null,
         "season": {
@@ -36567,7 +36633,7 @@
         "gp": 29,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": -1,
          "new": false
         }
        },
@@ -36692,11 +36758,6 @@
        "player": "Dillon Dube",
        "status": "IR",
        "news": "Dube will be re-evaluated in eight weeks after suffering a neck injury vs. San Jose."
-      },
-      {
-       "player": "Robert Thomas",
-       "status": "DTD",
-       "news": "Thomas (lower body) is day-to-day and will not play on Saturday."
       }
      ],
      "unit_ratings": {
@@ -36717,8 +36778,8 @@
        "rating": 0
       },
       "f1": {
-       "rank": 39,
-       "rating": 0
+       "rank": 33,
+       "rating": 72.7230974244413
       },
       "f2": {
        "rank": 36,
@@ -36729,7 +36790,7 @@
        "rating": 73.98693235638241
       },
       "f4": {
-       "rank": 34,
+       "rank": 33,
        "rating": 67.31580141901081
       },
       "g": {
