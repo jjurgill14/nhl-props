@@ -50629,7 +50629,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-13T01:15:31.028826+00:00",
+ "generated_utc": "2026-12-13T01:20:39.789236+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -93931,13 +93931,39 @@
     "goalie_source": "",
     "sv": "0.904",
     "gaa": "2.58",
-    "lineup_as_of": "2026-12-12T15:05:46.576Z",
-    "lineup_checked": "2026-12-12T21:20:06.855044+00:00",
+    "lineup_as_of": "2026-12-13T01:16:30.271Z",
+    "lineup_checked": "2026-12-13T01:20:34.203891+00:00",
     "lineup_stale": false,
     "ga_rk": 12,
     "gf_rk": 19,
     "ppga_rk": 4,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-13T01:20:34.210830+00:00",
+      "kind": "in",
+      "text": "IN: Corey Perry \u2192 L4"
+     },
+     {
+      "at": "2026-12-13T01:20:34.210830+00:00",
+      "kind": "in",
+      "text": "IN: Erik Gustafsson (was IR) \u2192 L2, PP1"
+     },
+     {
+      "at": "2026-12-13T01:20:34.210830+00:00",
+      "kind": "out",
+      "text": "OUT: Samuel Helenius (was L4)"
+     },
+     {
+      "at": "2026-12-13T01:20:34.210830+00:00",
+      "kind": "out",
+      "text": "OUT: Cody Ceci (was L3)"
+     },
+     {
+      "at": "2026-12-13T01:20:34.210830+00:00",
+      "kind": "move",
+      "text": "Brandt Clarke: PP1\u2192PP2"
+     }
+    ],
     "rates": {
      "gp": 29,
      "pp_gp": 29,
@@ -93980,7 +94006,7 @@
      "away": "-115",
      "home": "-105",
      "provider": "Daily Faceoff",
-     "as_of": "2026-12-12T15:05:46.576Z"
+     "as_of": "2026-12-13T01:16:30.271Z"
     },
     "total": {
      "line": null,
@@ -94078,18 +94104,18 @@
       ]
      },
      {
-      "selection": "Brandt Clarke \u00b7 1+ point",
-      "prob": 0.523,
-      "fair": "-110",
+      "selection": "Alex Laferriere \u00b7 1+ point",
+      "prob": 0.521,
+      "fair": "-109",
       "need": "+103",
       "rationale": "Point in 15 of 29 this season \u00b7 3 of L5 \u00b7 3 of L5 home \u00b7 B2B",
-      "player": "Brandt Clarke",
+      "player": "Alex Laferriere",
       "team": "LAK",
       "pp": 1,
-      "line": 2,
-      "bias": "A",
+      "line": 1,
+      "bias": null,
       "players": [
-       8482730
+       8482155
       ]
      }
     ],
@@ -94137,20 +94163,6 @@
       ]
      },
      {
-      "selection": "Brandt Clarke \u00b7 1+ assist",
-      "prob": 0.454,
-      "fair": "+120",
-      "need": "+133",
-      "rationale": "Assist in 13 of 29 this season \u00b7 3 of L5 \u00b7 B2B",
-      "player": "Brandt Clarke",
-      "team": "LAK",
-      "pp": 1,
-      "line": 2,
-      "players": [
-       8482730
-      ]
-     },
-     {
       "selection": "Adrian Kempe \u00b7 1+ assist",
       "prob": 0.447,
       "fair": "+124",
@@ -94165,17 +94177,31 @@
       ]
      },
      {
-      "selection": "Jonathan Lekkerimaki \u00b7 1+ assist",
-      "prob": 0.377,
-      "fair": "+165",
-      "need": "+181",
-      "rationale": "Assist in 12 of 34 this season \u00b7 1 of L5",
-      "player": "Jonathan Lekkerimaki",
-      "team": "VAN",
+      "selection": "Erik Gustafsson \u00b7 1+ assist",
+      "prob": 0.409,
+      "fair": "+144",
+      "need": "+159",
+      "rationale": "Assist in 6 of 16 this season \u00b7 4 of L5 \u00b7 B2B",
+      "player": "Erik Gustafsson",
+      "team": "LAK",
       "pp": 1,
       "line": 2,
       "players": [
-       8483476
+       8476979
+      ]
+     },
+     {
+      "selection": "Brandt Clarke \u00b7 1+ assist",
+      "prob": 0.389,
+      "fair": "+157",
+      "need": "+172",
+      "rationale": "Assist in 13 of 29 this season \u00b7 3 of L5 \u00b7 B2B",
+      "player": "Brandt Clarke",
+      "team": "LAK",
+      "pp": 2,
+      "line": 2,
+      "players": [
+       8482730
       ]
      }
     ],
@@ -94258,15 +94284,46 @@
       "rationale": "Goal in 7 of 27 this season \u00b7 2 of L5 \u00b7 B2B",
       "player": "Trevor Moore",
       "team": "LAK",
-      "pp": 2,
+      "pp": null,
       "line": 3,
       "players": [
        8479675
       ]
      }
     ],
-    "sneaky_point": [],
+    "sneaky_point": [
+     {
+      "selection": "Brandt Clarke \u00b7 1+ point",
+      "prob": 0.34,
+      "fair": "+194",
+      "need": "+212",
+      "rationale": "D2 \u00b7 PP2 \u00b7 3 of L5 \u00b7 3 of L10 \u00b7 15 of 29 season \u00b7 B2B",
+      "player": "Brandt Clarke",
+      "team": "LAK",
+      "pp": 2,
+      "line": 2,
+      "players": [
+       8482730
+      ],
+      "sneaky": true
+     }
+    ],
     "sneaky_assist": [
+     {
+      "selection": "Brandt Clarke \u00b7 1+ assist",
+      "prob": 0.323,
+      "fair": "+210",
+      "need": "+228",
+      "rationale": "D2 \u00b7 PP2 \u00b7 3 of L5 \u00b7 3 of L10 \u00b7 13 of 29 season \u00b7 B2B",
+      "player": "Brandt Clarke",
+      "team": "LAK",
+      "pp": 2,
+      "line": 2,
+      "players": [
+       8482730
+      ],
+      "sneaky": true
+     },
      {
       "selection": "Andre Lee \u00b7 1+ assist",
       "prob": 0.226,
@@ -94304,10 +94361,10 @@
       "prob": 0.302,
       "fair": "+231",
       "need": "+251",
-      "rationale": "L3 \u00b7 PP2 \u00b7 2 of L5 \u00b7 4 of L10 \u00b7 7 of 27 season \u00b7 B2B",
+      "rationale": "L3 \u00b7 2 of L5 \u00b7 4 of L10 \u00b7 7 of 27 season \u00b7 B2B",
       "player": "Trevor Moore",
       "team": "LAK",
-      "pp": 2,
+      "pp": null,
       "line": 3,
       "players": [
        8479675
@@ -96124,11 +96181,11 @@
     },
     "home": {
      "team": "LAK",
-     "as_of": "2026-12-12T15:05:46.576Z",
-     "checked": "2026-12-12T21:20:06.855044+00:00",
+     "as_of": "2026-12-13T01:16:30.271Z",
+     "checked": "2026-12-13T01:20:34.203891+00:00",
      "stale": false,
-     "source": "Last Game (2026-12-11)",
-     "updated_dfo": "2026-12-12T15:05:46.576Z",
+     "source": "Projected",
+     "updated_dfo": "2026-12-13T01:16:30.271Z",
      "forwards": [
       [
        {
@@ -96372,7 +96429,7 @@
         "dfo_id": 2878,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": null,
         "pk": 2,
         "bias": "G",
         "season": {
@@ -96397,7 +96454,7 @@
         "gp": 27,
         "move": {
          "ev": 0,
-         "pp": 1,
+         "pp": 0,
          "new": false
         }
        },
@@ -96556,25 +96613,25 @@
         }
        },
        {
-        "name": "Samuel Helenius",
-        "jersey": 79,
+        "name": "Corey Perry",
+        "jersey": 90,
         "pos": "RW",
         "slot": null,
-        "player_id": 8482726,
-        "dfo_id": 34674,
+        "player_id": 8470621,
+        "dfo_id": 36,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 0,
-         "g": 1,
-         "gp": 14,
-         "p": 1,
-         "ppp": 0,
-         "sog": 10,
-         "toi_s": 7063
+         "a": 1,
+         "g": 2,
+         "gp": 24,
+         "p": 3,
+         "ppp": 1,
+         "sog": 30,
+         "toi_s": 16459
         },
         "last5": {
          "a": 0,
@@ -96583,10 +96640,10 @@
          "p": 0,
          "ppp": 0,
          "sog": 2,
-         "toi_s": 2252
+         "toi_s": 2558
         },
         "l5_point_games": 0,
-        "gp": 14,
+        "gp": 24,
         "move": {
          "ev": 0,
          "pp": 0,
@@ -96676,9 +96733,125 @@
       ],
       [
        {
+        "name": "Erik Gustafsson",
+        "jersey": 64,
+        "pos": "LD",
+        "slot": null,
+        "player_id": 8476979,
+        "dfo_id": 2550,
+        "gtd": false,
+        "injury": null,
+        "pp": 1,
+        "pk": null,
+        "bias": "A",
+        "season": {
+         "a": 7,
+         "g": 2,
+         "gp": 16,
+         "p": 9,
+         "ppp": 5,
+         "sog": 16,
+         "toi_s": 18920
+        },
+        "last5": {
+         "a": 5,
+         "g": 1,
+         "gp": 5,
+         "p": 6,
+         "ppp": 3,
+         "sog": 8,
+         "toi_s": 5758
+        },
+        "l5_point_games": 4,
+        "gp": 16,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": true
+        }
+       },
+       {
+        "name": "Brandt Clarke",
+        "jersey": 92,
+        "pos": "RD",
+        "slot": null,
+        "player_id": 8482730,
+        "dfo_id": 30833,
+        "gtd": false,
+        "injury": null,
+        "pp": 2,
+        "pk": 2,
+        "bias": "A",
+        "season": {
+         "a": 14,
+         "g": 3,
+         "gp": 29,
+         "p": 17,
+         "ppp": 6,
+         "sog": 49,
+         "toi_s": 35214
+        },
+        "last5": {
+         "a": 3,
+         "g": 0,
+         "gp": 5,
+         "p": 3,
+         "ppp": 2,
+         "sog": 12,
+         "toi_s": 6538
+        },
+        "l5_point_games": 3,
+        "gp": 29,
+        "move": {
+         "ev": 0,
+         "pp": -1,
+         "new": false
+        }
+       }
+      ],
+      [
+       {
+        "name": "Joel Edmundson",
+        "jersey": 6,
+        "pos": "LD",
+        "slot": null,
+        "player_id": 8476441,
+        "dfo_id": 2532,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": 2,
+        "bias": null,
+        "season": {
+         "a": 4,
+         "g": 1,
+         "gp": 29,
+         "p": 5,
+         "ppp": 0,
+         "sog": 23,
+         "toi_s": 29555
+        },
+        "last5": {
+         "a": 0,
+         "g": 0,
+         "gp": 5,
+         "p": 0,
+         "ppp": 0,
+         "sog": 3,
+         "toi_s": 4863
+        },
+        "l5_point_games": 0,
+        "gp": 29,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": false
+        }
+       },
+       {
         "name": "Brian Dumoulin",
         "jersey": 2,
-        "pos": "LD",
+        "pos": "RD",
         "slot": null,
         "player_id": 8475208,
         "dfo_id": 1928,
@@ -96708,123 +96881,7 @@
         "l5_point_games": 2,
         "gp": 29,
         "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
-        "name": "Brandt Clarke",
-        "jersey": 92,
-        "pos": "RD",
-        "slot": null,
-        "player_id": 8482730,
-        "dfo_id": 30833,
-        "gtd": false,
-        "injury": null,
-        "pp": 1,
-        "pk": 2,
-        "bias": "A",
-        "season": {
-         "a": 14,
-         "g": 3,
-         "gp": 29,
-         "p": 17,
-         "ppp": 6,
-         "sog": 49,
-         "toi_s": 35214
-        },
-        "last5": {
-         "a": 3,
-         "g": 0,
-         "gp": 5,
-         "p": 3,
-         "ppp": 2,
-         "sog": 12,
-         "toi_s": 6538
-        },
-        "l5_point_games": 3,
-        "gp": 29,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       }
-      ],
-      [
-       {
-        "name": "Joel Edmundson",
-        "jersey": 6,
-        "pos": "LD",
-        "slot": null,
-        "player_id": 8476441,
-        "dfo_id": 2532,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": null,
-        "bias": null,
-        "season": {
-         "a": 4,
-         "g": 1,
-         "gp": 29,
-         "p": 5,
-         "ppp": 0,
-         "sog": 23,
-         "toi_s": 29555
-        },
-        "last5": {
-         "a": 0,
-         "g": 0,
-         "gp": 5,
-         "p": 0,
-         "ppp": 0,
-         "sog": 3,
-         "toi_s": 4863
-        },
-        "l5_point_games": 0,
-        "gp": 29,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
-        "name": "Cody Ceci",
-        "jersey": 5,
-        "pos": "RD",
-        "slot": null,
-        "player_id": 8476879,
-        "dfo_id": 2052,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": 2,
-        "bias": null,
-        "season": {
-         "a": 4,
-         "g": 0,
-         "gp": 18,
-         "p": 4,
-         "ppp": 0,
-         "sog": 13,
-         "toi_s": 16605
-        },
-        "last5": {
-         "a": 1,
-         "g": 0,
-         "gp": 5,
-         "p": 1,
-         "ppp": 0,
-         "sog": 3,
-         "toi_s": 4556
-        },
-        "l5_point_games": 1,
-        "gp": 18,
-        "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -97074,77 +97131,77 @@
         }
        },
        {
-        "name": "Brandt Clarke",
-        "jersey": 92,
+        "name": "Erik Gustafsson",
+        "jersey": 64,
         "pos": null,
         "slot": 5,
-        "player_id": 8482730,
-        "dfo_id": 30833,
+        "player_id": 8476979,
+        "dfo_id": 2550,
         "gtd": false,
         "injury": null,
         "pp": 1,
-        "pk": 2,
+        "pk": null,
         "bias": "A",
         "season": {
-         "a": 14,
-         "g": 3,
-         "gp": 29,
-         "p": 17,
-         "ppp": 6,
-         "sog": 49,
-         "toi_s": 35214
+         "a": 7,
+         "g": 2,
+         "gp": 16,
+         "p": 9,
+         "ppp": 5,
+         "sog": 16,
+         "toi_s": 18920
         },
         "last5": {
-         "a": 3,
-         "g": 0,
+         "a": 5,
+         "g": 1,
          "gp": 5,
-         "p": 3,
-         "ppp": 2,
-         "sog": 12,
-         "toi_s": 6538
+         "p": 6,
+         "ppp": 3,
+         "sog": 8,
+         "toi_s": 5758
         },
-        "l5_point_games": 3,
-        "gp": 29,
+        "l5_point_games": 4,
+        "gp": 16,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        }
       ],
       [
        {
-        "name": "Joel Armia",
-        "jersey": 40,
+        "name": "Mats Zuccarello",
+        "jersey": 36,
         "pos": null,
         "slot": 1,
-        "player_id": 8476469,
-        "dfo_id": 1952,
+        "player_id": 8475692,
+        "dfo_id": 1065,
         "gtd": false,
         "injury": null,
         "pp": 2,
-        "pk": 2,
-        "bias": "A",
+        "pk": null,
+        "bias": "G",
         "season": {
-         "a": 7,
-         "g": 4,
-         "gp": 29,
-         "p": 11,
-         "ppp": 0,
-         "sog": 39,
-         "toi_s": 23161
+         "a": 3,
+         "g": 5,
+         "gp": 20,
+         "p": 8,
+         "ppp": 1,
+         "sog": 24,
+         "toi_s": 18904
         },
         "last5": {
-         "a": 1,
+         "a": 2,
          "g": 0,
          "gp": 5,
-         "p": 1,
+         "p": 2,
          "ppp": 0,
-         "sog": 7,
-         "toi_s": 3853
+         "sog": 2,
+         "toi_s": 4676
         },
-        "l5_point_games": 1,
-        "gp": 29,
+        "l5_point_games": 2,
+        "gp": 20,
         "move": {
          "ev": 0,
          "pp": 0,
@@ -97190,78 +97247,78 @@
         }
        },
        {
-        "name": "Trevor Moore",
-        "jersey": 12,
+        "name": "Joel Armia",
+        "jersey": 40,
         "pos": null,
         "slot": 3,
-        "player_id": 8479675,
-        "dfo_id": 2878,
+        "player_id": 8476469,
+        "dfo_id": 1952,
         "gtd": false,
         "injury": null,
         "pp": 2,
         "pk": 2,
-        "bias": "G",
+        "bias": "A",
         "season": {
-         "a": 4,
-         "g": 7,
-         "gp": 27,
+         "a": 7,
+         "g": 4,
+         "gp": 29,
          "p": 11,
-         "ppp": 1,
-         "sog": 57,
-         "toi_s": 25058
+         "ppp": 0,
+         "sog": 39,
+         "toi_s": 23161
         },
         "last5": {
-         "a": 0,
-         "g": 2,
+         "a": 1,
+         "g": 0,
          "gp": 5,
-         "p": 2,
+         "p": 1,
          "ppp": 0,
-         "sog": 10,
-         "toi_s": 3946
+         "sog": 7,
+         "toi_s": 3853
         },
-        "l5_point_games": 2,
-        "gp": 27,
+        "l5_point_games": 1,
+        "gp": 29,
         "move": {
          "ev": 0,
-         "pp": 1,
+         "pp": 0,
          "new": false
         }
        },
        {
-        "name": "Mats Zuccarello",
-        "jersey": 36,
+        "name": "Brandt Clarke",
+        "jersey": 92,
         "pos": null,
         "slot": 4,
-        "player_id": 8475692,
-        "dfo_id": 1065,
+        "player_id": 8482730,
+        "dfo_id": 30833,
         "gtd": false,
         "injury": null,
         "pp": 2,
-        "pk": null,
-        "bias": "G",
+        "pk": 2,
+        "bias": "A",
         "season": {
-         "a": 3,
-         "g": 5,
-         "gp": 20,
-         "p": 8,
-         "ppp": 1,
-         "sog": 24,
-         "toi_s": 18904
+         "a": 14,
+         "g": 3,
+         "gp": 29,
+         "p": 17,
+         "ppp": 6,
+         "sog": 49,
+         "toi_s": 35214
         },
         "last5": {
-         "a": 2,
+         "a": 3,
          "g": 0,
          "gp": 5,
-         "p": 2,
-         "ppp": 0,
-         "sog": 2,
-         "toi_s": 4676
+         "p": 3,
+         "ppp": 2,
+         "sog": 12,
+         "toi_s": 6538
         },
-        "l5_point_games": 2,
-        "gp": 20,
+        "l5_point_games": 3,
+        "gp": 29,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": -1,
          "new": false
         }
        },
@@ -97470,7 +97527,7 @@
         "dfo_id": 2878,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": null,
         "pk": 2,
         "bias": "G",
         "season": {
@@ -97495,7 +97552,7 @@
         "gp": 27,
         "move": {
          "ev": 0,
-         "pp": 1,
+         "pp": 0,
          "new": false
         }
        },
@@ -97538,12 +97595,12 @@
         }
        },
        {
-        "name": "Cody Ceci",
-        "jersey": 5,
+        "name": "Joel Edmundson",
+        "jersey": 6,
         "pos": null,
         "slot": 3,
-        "player_id": 8476879,
-        "dfo_id": 2052,
+        "player_id": 8476441,
+        "dfo_id": 2532,
         "gtd": false,
         "injury": null,
         "pp": null,
@@ -97551,24 +97608,24 @@
         "bias": null,
         "season": {
          "a": 4,
-         "g": 0,
-         "gp": 18,
-         "p": 4,
+         "g": 1,
+         "gp": 29,
+         "p": 5,
          "ppp": 0,
-         "sog": 13,
-         "toi_s": 16605
+         "sog": 23,
+         "toi_s": 29555
         },
         "last5": {
-         "a": 1,
+         "a": 0,
          "g": 0,
          "gp": 5,
-         "p": 1,
+         "p": 0,
          "ppp": 0,
          "sog": 3,
-         "toi_s": 4556
+         "toi_s": 4863
         },
-        "l5_point_games": 1,
-        "gp": 18,
+        "l5_point_games": 0,
+        "gp": 29,
         "move": {
          "ev": 0,
          "pp": 0,
@@ -97584,7 +97641,7 @@
         "dfo_id": 30833,
         "gtd": false,
         "injury": null,
-        "pp": 1,
+        "pp": 2,
         "pk": 2,
         "bias": "A",
         "season": {
@@ -97609,18 +97666,13 @@
         "gp": 29,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": -1,
          "new": false
         }
        }
       ]
      ],
      "injuries": [
-      {
-       "player": "Erik Gustafsson",
-       "status": "IR",
-       "news": "Gustafsson (hand) has been placed on IR and will be out for the 2-4 weeks."
-      },
       {
        "player": "Quinton Byfield",
        "status": "DTD",
@@ -97633,12 +97685,12 @@
        "rating": 73.7584246421038
       },
       "d2": {
-       "rank": 15,
-       "rating": 73.8823101159445
+       "rank": 24,
+       "rating": 72.8849968549741
       },
       "d3": {
-       "rank": 20,
-       "rating": 72.26777140600905
+       "rank": 7,
+       "rating": 73.819005297729
       },
       "d4": {
        "rank": 6,
@@ -97649,7 +97701,7 @@
        "rating": 76.3627668181256
       },
       "f2": {
-       "rank": 15,
+       "rank": 14,
        "rating": 75.02746990116675
       },
       "f3": {
@@ -97657,8 +97709,8 @@
        "rating": 71.73977015218512
       },
       "f4": {
-       "rank": 13,
-       "rating": 72.5428831235671
+       "rank": 22,
+       "rating": 71.6859154416015
       },
       "g": {
        "rank": 13,
