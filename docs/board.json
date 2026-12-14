@@ -24589,7 +24589,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-14T20:54:29.342572+00:00",
+ "generated_utc": "2026-12-14T21:09:41.016680+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -28569,13 +28569,29 @@
     "goalie_source": "Rob Darragh",
     "sv": "0.888",
     "gaa": "2.92",
-    "lineup_as_of": "2026-12-13T02:06:16.278Z",
-    "lineup_checked": "2026-12-14T09:39:28.235660+00:00",
+    "lineup_as_of": "2026-12-14T18:24:08.922Z",
+    "lineup_checked": "2026-12-14T21:09:32.373392+00:00",
     "lineup_stale": false,
     "ga_rk": 24,
     "gf_rk": 11,
     "ppga_rk": 23,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-14T21:09:32.375042+00:00",
+      "kind": "in",
+      "text": "IN: Lars Eller (was DTD) \u2192 L4"
+     },
+     {
+      "at": "2026-12-14T21:09:32.375042+00:00",
+      "kind": "out",
+      "text": "OUT: Matthew Tkachuk (was L2) \u2192 DTD"
+     },
+     {
+      "at": "2026-12-14T21:09:32.375042+00:00",
+      "kind": "move",
+      "text": "Carter Verhaeghe: PP2\u2192PP1"
+     }
+    ],
     "rates": {
      "gp": 33,
      "pp_gp": 33,
@@ -28628,7 +28644,7 @@
     "sv": "0.892",
     "gaa": "3.02",
     "lineup_as_of": "2026-12-14T00:15:06.708Z",
-    "lineup_checked": "2026-12-14T09:39:28.427446+00:00",
+    "lineup_checked": "2026-12-14T21:09:32.472330+00:00",
     "lineup_stale": false,
     "ga_rk": 13,
     "gf_rk": 28,
@@ -28699,21 +28715,6 @@
    "lenses": {
     "point": [
      {
-      "selection": "Matthew Tkachuk \u00b7 1+ point",
-      "prob": 0.741,
-      "fair": "-286",
-      "need": "-232",
-      "rationale": "Point in 25 of 33 this season \u00b7 2 of L5 \u00b7 3 of L5 away",
-      "player": "Matthew Tkachuk",
-      "team": "FLA",
-      "pp": 1,
-      "line": 2,
-      "bias": "A",
-      "players": [
-       8479314
-      ]
-     },
-     {
       "selection": "Seth Jones \u00b7 1+ point",
       "prob": 0.667,
       "fair": "-200",
@@ -28741,6 +28742,21 @@
       "bias": "A",
       "players": [
        8477933
+      ]
+     },
+     {
+      "selection": "Carter Verhaeghe \u00b7 1+ point",
+      "prob": 0.589,
+      "fair": "-143",
+      "need": "-125",
+      "rationale": "Point in 19 of 33 this season \u00b7 2 of L5 \u00b7 1 of L5 away",
+      "player": "Carter Verhaeghe",
+      "team": "FLA",
+      "pp": 1,
+      "line": 2,
+      "bias": null,
+      "players": [
+       8477409
       ]
      },
      {
@@ -28774,36 +28790,22 @@
       ]
      },
      {
-      "selection": "Carter Verhaeghe \u00b7 1+ point",
-      "prob": 0.549,
-      "fair": "-122",
-      "need": "-107",
-      "rationale": "Point in 19 of 33 this season \u00b7 2 of L5 \u00b7 1 of L5 away",
-      "player": "Carter Verhaeghe",
+      "selection": "Brady Tkachuk \u00b7 1+ point",
+      "prob": 0.539,
+      "fair": "-117",
+      "need": "-103",
+      "rationale": "Point in 17 of 33 this season \u00b7 1 of L5 \u00b7 2 of L5 away",
+      "player": "Brady Tkachuk",
       "team": "FLA",
-      "pp": 2,
-      "line": 2,
-      "bias": null,
+      "pp": 1,
+      "line": 1,
+      "bias": "G",
       "players": [
-       8477409
+       8480801
       ]
      }
     ],
     "assist": [
-     {
-      "selection": "Matthew Tkachuk \u00b7 1+ assist",
-      "prob": 0.559,
-      "fair": "-127",
-      "need": "-112",
-      "rationale": "Assist in 19 of 33 this season \u00b7 2 of L5",
-      "player": "Matthew Tkachuk",
-      "team": "FLA",
-      "pp": 1,
-      "line": 2,
-      "players": [
-       8479314
-      ]
-     },
      {
       "selection": "Seth Jones \u00b7 1+ assist",
       "prob": 0.552,
@@ -28858,6 +28860,20 @@
       "line": 1,
       "players": [
        8477933
+      ]
+     },
+     {
+      "selection": "Carter Verhaeghe \u00b7 1+ assist",
+      "prob": 0.382,
+      "fair": "+162",
+      "need": "+177",
+      "rationale": "Assist in 12 of 33 this season \u00b7 2 of L5",
+      "player": "Carter Verhaeghe",
+      "team": "FLA",
+      "pp": 1,
+      "line": 2,
+      "players": [
+       8477409
       ]
      },
      {
@@ -28919,6 +28935,20 @@
       ]
      },
      {
+      "selection": "Carter Verhaeghe \u00b7 1+ goal",
+      "prob": 0.284,
+      "fair": "+252",
+      "need": "+273",
+      "rationale": "Goal in 9 of 33 this season \u00b7 1 of L5",
+      "player": "Carter Verhaeghe",
+      "team": "FLA",
+      "pp": 1,
+      "line": 2,
+      "players": [
+       8477409
+      ]
+     },
+     {
       "selection": "Travis Konecny \u00b7 1+ goal",
       "prob": 0.266,
       "fair": "+275",
@@ -28930,20 +28960,6 @@
       "line": 1,
       "players": [
        8478439
-      ]
-     },
-     {
-      "selection": "Carter Verhaeghe \u00b7 1+ goal",
-      "prob": 0.266,
-      "fair": "+276",
-      "need": "+299",
-      "rationale": "Goal in 9 of 33 this season \u00b7 1 of L5",
-      "player": "Carter Verhaeghe",
-      "team": "FLA",
-      "pp": 2,
-      "line": 2,
-      "players": [
-       8477409
       ]
      },
      {
@@ -29089,22 +29105,6 @@
     ],
     "pair": [
      {
-      "selection": "Tkachuk + Bennett \u00b7 both 1+ point",
-      "prob": 0.371,
-      "fair": "+169",
-      "need": "+186",
-      "rationale": "Both scored 11 of 29 games together \u00b7 independent 33% \u00b7 independent",
-      "team": "FLA",
-      "line": 2,
-      "read": "independent",
-      "both": 11,
-      "n": 29,
-      "players": [
-       8479314,
-       8477935
-      ]
-     },
-     {
       "selection": "Reinhart + Barkov \u00b7 both 1+ point",
       "prob": 0.352,
       "fair": "+184",
@@ -29153,19 +29153,35 @@
       ]
      },
      {
-      "selection": "Tkachuk + Verhaeghe \u00b7 both 1+ point",
+      "selection": "Verhaeghe + Vilmanis \u00b7 both 1+ point",
       "prob": 0.32,
       "fair": "+212",
       "need": "+231",
-      "rationale": "Both scored 3 of 11 games together \u00b7 independent 41% \u00b7 negative",
+      "rationale": "Both scored 3 of 6 games together \u00b7 independent 14% \u00b7 correlated",
       "team": "FLA",
       "line": 2,
-      "read": "negative",
+      "read": "correlated",
       "both": 3,
-      "n": 11,
+      "n": 6,
       "players": [
-       8479314,
-       8477409
+       8477409,
+       8483771
+      ]
+     },
+     {
+      "selection": "Bennett + Vilmanis \u00b7 both 1+ point",
+      "prob": 0.293,
+      "fair": "+241",
+      "need": "+261",
+      "rationale": "Both scored 2 of 3 games together \u00b7 independent 11% \u00b7 new pair",
+      "team": "FLA",
+      "line": 2,
+      "read": "new pair",
+      "both": 2,
+      "n": 3,
+      "players": [
+       8477935,
+       8483771
       ]
      }
     ],
@@ -29213,17 +29229,17 @@
       ]
      },
      {
-      "selection": "Matthew Tkachuk \u00b7 2+ points",
-      "prob": 0.217,
-      "fair": "+361",
-      "need": "+388",
-      "rationale": "2+ in 7 of 33 this season \u00b7 1 of L5 away",
-      "player": "Matthew Tkachuk",
+      "selection": "Carter Verhaeghe \u00b7 2+ points",
+      "prob": 0.192,
+      "fair": "+421",
+      "need": "+452",
+      "rationale": "2+ in 6 of 33 this season \u00b7 0 of L5 away",
+      "player": "Carter Verhaeghe",
       "team": "FLA",
       "pp": 1,
       "line": 2,
       "players": [
-       8479314
+       8477409
       ]
      },
      {
@@ -29321,11 +29337,11 @@
    "lineup": {
     "away": {
      "team": "FLA",
-     "as_of": "2026-12-13T02:06:16.278Z",
-     "checked": "2026-12-14T09:39:28.235660+00:00",
+     "as_of": "2026-12-14T18:24:08.922Z",
+     "checked": "2026-12-14T21:09:32.373392+00:00",
      "stale": false,
      "source": "Rob Darragh",
-     "updated_dfo": "2026-12-13T02:06:16.278Z",
+     "updated_dfo": "2026-12-14T18:24:08.922Z",
      "forwards": [
       [
        {
@@ -29453,7 +29469,7 @@
         "dfo_id": 2818,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": 1,
         "pk": null,
         "bias": null,
         "season": {
@@ -29478,7 +29494,7 @@
         "gp": 33,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        },
@@ -29521,39 +29537,39 @@
         }
        },
        {
-        "name": "Matthew Tkachuk",
-        "jersey": 19,
+        "name": "Sandis Vilmanis",
+        "jersey": 95,
         "pos": "RW",
         "slot": null,
-        "player_id": 8479314,
-        "dfo_id": 2635,
-        "gtd": true,
+        "player_id": 8483771,
+        "dfo_id": 36428,
+        "gtd": false,
         "injury": null,
-        "pp": 1,
+        "pp": null,
         "pk": null,
-        "bias": "A",
+        "bias": null,
         "season": {
-         "a": 32,
-         "g": 8,
-         "gp": 33,
-         "p": 40,
-         "ppp": 19,
-         "sog": 76,
-         "toi_s": 35281
+         "a": 6,
+         "g": 4,
+         "gp": 30,
+         "p": 10,
+         "ppp": 0,
+         "sog": 33,
+         "toi_s": 21094
         },
         "last5": {
-         "a": 3,
-         "g": 1,
+         "a": 0,
+         "g": 0,
          "gp": 5,
-         "p": 4,
-         "ppp": 2,
-         "sog": 11,
-         "toi_s": 4544
+         "p": 0,
+         "ppp": 0,
+         "sog": 4,
+         "toi_s": 2730
         },
-        "l5_point_games": 2,
-        "gp": 33,
+        "l5_point_games": 0,
+        "gp": 30,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -29715,41 +29731,41 @@
         }
        },
        {
-        "name": "Sandis Vilmanis",
-        "jersey": 95,
+        "name": "Lars Eller",
+        "jersey": 20,
         "pos": "C",
         "slot": null,
-        "player_id": 8483771,
-        "dfo_id": 36428,
+        "player_id": 8474189,
+        "dfo_id": 840,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 6,
+         "a": 7,
          "g": 4,
-         "gp": 30,
-         "p": 10,
-         "ppp": 0,
+         "gp": 31,
+         "p": 11,
+         "ppp": 1,
          "sog": 33,
-         "toi_s": 21094
+         "toi_s": 27329
         },
         "last5": {
          "a": 0,
-         "g": 0,
+         "g": 1,
          "gp": 5,
-         "p": 0,
+         "p": 1,
          "ppp": 0,
          "sog": 4,
-         "toi_s": 2730
+         "toi_s": 2892
         },
-        "l5_point_games": 0,
-        "gp": 30,
+        "l5_point_games": 1,
+        "gp": 31,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -29959,7 +29975,7 @@
         "dfo_id": 37929,
         "gtd": false,
         "injury": null,
-        "pp": null,
+        "pp": 2,
         "pk": null,
         "bias": null,
         "season": {
@@ -29984,7 +30000,7 @@
         "gp": 16,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        },
@@ -30031,53 +30047,10 @@
      "goalies": [
       [
        {
-        "name": "Jacob Markstrom",
-        "jersey": 25,
-        "pos": "G",
-        "slot": 1,
-        "player_id": 8474593,
-        "dfo_id": 594,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": null,
-        "bias": null,
-        "season": {
-         "a": null,
-         "g": null,
-         "gp": 20,
-         "p": null,
-         "ppp": null,
-         "sog": null,
-         "toi_s": 0
-        },
-        "last5": {
-         "a": null,
-         "g": null,
-         "gp": 5,
-         "p": null,
-         "ppp": null,
-         "sog": null,
-         "toi_s": 0
-        },
-        "l5_point_games": 0,
-        "gp": 0,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        },
-        "record": "13-4-1",
-        "sv_pct": "0.900",
-        "starts": 19
-       }
-      ],
-      [
-       {
         "name": "Akira Schmid",
         "jersey": 40,
         "pos": "G",
-        "slot": 2,
+        "slot": 1,
         "player_id": 8481033,
         "dfo_id": 29148,
         "gtd": false,
@@ -30113,6 +30086,49 @@
         "record": "6-5-2",
         "sv_pct": "0.887",
         "starts": 12
+       }
+      ],
+      [
+       {
+        "name": "Jacob Markstrom",
+        "jersey": 25,
+        "pos": "G",
+        "slot": 2,
+        "player_id": 8474593,
+        "dfo_id": 594,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": null,
+         "g": null,
+         "gp": 20,
+         "p": null,
+         "ppp": null,
+         "sog": null,
+         "toi_s": 0
+        },
+        "last5": {
+         "a": null,
+         "g": null,
+         "gp": 5,
+         "p": null,
+         "ppp": null,
+         "sog": null,
+         "toi_s": 0
+        },
+        "l5_point_games": 0,
+        "gp": 0,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": false
+        },
+        "record": "13-4-1",
+        "sv_pct": "0.900",
+        "starts": 19
        }
       ]
      ],
@@ -30233,10 +30249,48 @@
         }
        },
        {
+        "name": "Carter Verhaeghe",
+        "jersey": 23,
+        "pos": null,
+        "slot": 4,
+        "player_id": 8477409,
+        "dfo_id": 2818,
+        "gtd": false,
+        "injury": null,
+        "pp": 1,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": 14,
+         "g": 13,
+         "gp": 33,
+         "p": 27,
+         "ppp": 7,
+         "sog": 73,
+         "toi_s": 35640
+        },
+        "last5": {
+         "a": 2,
+         "g": 1,
+         "gp": 5,
+         "p": 3,
+         "ppp": 0,
+         "sog": 8,
+         "toi_s": 5013
+        },
+        "l5_point_games": 2,
+        "gp": 33,
+        "move": {
+         "ev": 0,
+         "pp": 1,
+         "new": false
+        }
+       },
+       {
         "name": "Seth Jones",
         "jersey": 3,
         "pos": null,
-        "slot": 4,
+        "slot": 5,
         "player_id": 8477495,
         "dfo_id": 2137,
         "gtd": false,
@@ -30269,90 +30323,14 @@
          "pp": 0,
          "new": false
         }
-       },
-       {
-        "name": "Matthew Tkachuk",
-        "jersey": 19,
-        "pos": null,
-        "slot": 5,
-        "player_id": 8479314,
-        "dfo_id": 2635,
-        "gtd": true,
-        "injury": null,
-        "pp": 1,
-        "pk": null,
-        "bias": "A",
-        "season": {
-         "a": 32,
-         "g": 8,
-         "gp": 33,
-         "p": 40,
-         "ppp": 19,
-         "sog": 76,
-         "toi_s": 35281
-        },
-        "last5": {
-         "a": 3,
-         "g": 1,
-         "gp": 5,
-         "p": 4,
-         "ppp": 2,
-         "sog": 11,
-         "toi_s": 4544
-        },
-        "l5_point_games": 2,
-        "gp": 33,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
        }
       ],
       [
        {
-        "name": "Brad Marchand",
-        "jersey": 63,
-        "pos": null,
-        "slot": 1,
-        "player_id": 8473419,
-        "dfo_id": 124,
-        "gtd": false,
-        "injury": null,
-        "pp": 2,
-        "pk": null,
-        "bias": "A",
-        "season": {
-         "a": 7,
-         "g": 2,
-         "gp": 11,
-         "p": 9,
-         "ppp": 1,
-         "sog": 25,
-         "toi_s": 9181
-        },
-        "last5": {
-         "a": 3,
-         "g": 1,
-         "gp": 5,
-         "p": 4,
-         "ppp": 0,
-         "sog": 9,
-         "toi_s": 4336
-        },
-        "l5_point_games": 3,
-        "gp": 11,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
         "name": "Sam Bennett",
         "jersey": 9,
         "pos": null,
-        "slot": 2,
+        "slot": 1,
         "player_id": 8477935,
         "dfo_id": 2366,
         "gtd": false,
@@ -30390,7 +30368,7 @@
         "name": "Anton Lundell",
         "jersey": 15,
         "pos": null,
-        "slot": 3,
+        "slot": 2,
         "player_id": 8482113,
         "dfo_id": 33026,
         "gtd": false,
@@ -30425,37 +30403,37 @@
         }
        },
        {
-        "name": "Carter Verhaeghe",
-        "jersey": 23,
+        "name": "Brad Marchand",
+        "jersey": 63,
         "pos": null,
-        "slot": 4,
-        "player_id": 8477409,
-        "dfo_id": 2818,
+        "slot": 3,
+        "player_id": 8473419,
+        "dfo_id": 124,
         "gtd": false,
         "injury": null,
         "pp": 2,
         "pk": null,
-        "bias": null,
+        "bias": "A",
         "season": {
-         "a": 14,
-         "g": 13,
-         "gp": 33,
-         "p": 27,
-         "ppp": 7,
-         "sog": 73,
-         "toi_s": 35640
+         "a": 7,
+         "g": 2,
+         "gp": 11,
+         "p": 9,
+         "ppp": 1,
+         "sog": 25,
+         "toi_s": 9181
         },
         "last5": {
-         "a": 2,
+         "a": 3,
          "g": 1,
          "gp": 5,
-         "p": 3,
+         "p": 4,
          "ppp": 0,
-         "sog": 8,
-         "toi_s": 5013
+         "sog": 9,
+         "toi_s": 4336
         },
-        "l5_point_games": 2,
-        "gp": 33,
+        "l5_point_games": 3,
+        "gp": 11,
         "move": {
          "ev": 0,
          "pp": 0,
@@ -30466,7 +30444,7 @@
         "name": "Aaron Ekblad",
         "jersey": 5,
         "pos": null,
-        "slot": 5,
+        "slot": 4,
         "player_id": 8477932,
         "dfo_id": 2363,
         "gtd": false,
@@ -30497,6 +30475,44 @@
         "move": {
          "ev": 0,
          "pp": 0,
+         "new": false
+        }
+       },
+       {
+        "name": "Uvis Balinskis",
+        "jersey": 26,
+        "pos": null,
+        "slot": 5,
+        "player_id": 8484304,
+        "dfo_id": 37929,
+        "gtd": false,
+        "injury": null,
+        "pp": 2,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": 1,
+         "g": 0,
+         "gp": 16,
+         "p": 1,
+         "ppp": 0,
+         "sog": 15,
+         "toi_s": 13520
+        },
+        "last5": {
+         "a": 0,
+         "g": 0,
+         "gp": 5,
+         "p": 0,
+         "ppp": 0,
+         "sog": 5,
+         "toi_s": 3985
+        },
+        "l5_point_games": 0,
+        "gp": 16,
+        "move": {
+         "ev": 0,
+         "pp": 1,
          "new": false
         }
        }
@@ -30821,49 +30837,44 @@
       {
        "player": "Matthew Tkachuk",
        "status": "DTD",
-       "news": "Tkachuk (upper-body) is considered day-to-day with the injury he suffered Saturday in Detroit."
-      },
-      {
-       "player": "Lars Eller",
-       "status": "DTD",
-       "news": "Eller (undisclosed) is out vs. Pittsburgh on Thursday."
+       "news": "Tkachuk will miss Florida's next two games with an upper-body injury."
       }
      ],
      "unit_ratings": {
       "d1": {
-       "rank": 27,
+       "rank": 21,
        "rating": 72.3756190275277
       },
       "d2": {
-       "rank": 6,
+       "rank": 4,
        "rating": 76.1602925958252
       },
       "d3": {
-       "rank": 21,
+       "rank": 15,
        "rating": 71.94551807159101
       },
       "d4": {
-       "rank": 6,
+       "rank": 1,
        "rating": 0
       },
       "f1": {
-       "rank": 21,
+       "rank": 14,
        "rating": 75.3242000225853
       },
       "f2": {
-       "rank": 24,
-       "rating": 73.14662079679681
+       "rank": 27,
+       "rating": 70.73408221233046
       },
       "f3": {
        "rank": 1,
        "rating": 81.20930156645521
       },
       "f4": {
-       "rank": 12,
-       "rating": 72.433162696142
+       "rank": 8,
+       "rating": 72.80470327081446
       },
       "g": {
-       "rank": 5,
+       "rank": 4,
        "rating": 71.9593844802258
       },
       "pk1": {
@@ -30887,7 +30898,7 @@
     "home": {
      "team": "PHI",
      "as_of": "2026-12-14T00:15:06.708Z",
-     "checked": "2026-12-14T09:39:28.427446+00:00",
+     "checked": "2026-12-14T21:09:32.472330+00:00",
      "stale": false,
      "source": "Jackie Spiegel",
      "updated_dfo": "2026-12-14T00:15:06.708Z",
@@ -32391,46 +32402,46 @@
       {
        "player": "Porter Martone",
        "status": "DTD",
-       "news": "Martone (illness) has a chance to return vs. Calgary on Friday."
+       "news": "Martone (illness) will be a game-time decision vs. Florida on Monday."
       },
       {
        "player": "Travis Konecny",
        "status": "DTD",
-       "news": "Konecny missed Sunday's practice due to illness and will be a game-time decision on Monday."
+       "news": "Konecny (illness) is expected to play vs. Florida on Monday."
       },
       {
        "player": "Cam York",
        "status": "DTD",
-       "news": "York missed Sunday's practice due to an undisclosed injury and will be a game-time decision on Monday."
+       "news": "York (undisclosed) is expected to be good to play vs. Florida on Monday."
       }
      ],
      "unit_ratings": {
       "d1": {
-       "rank": 19,
+       "rank": 14,
        "rating": 73.91519598902894
       },
       "d2": {
-       "rank": 34,
+       "rank": 28,
        "rating": 0
       },
       "d3": {
-       "rank": 32,
+       "rank": 24,
        "rating": 0
       },
       "d4": {
-       "rank": 6,
+       "rank": 1,
        "rating": 0
       },
       "f1": {
-       "rank": 16,
+       "rank": 10,
        "rating": 76.5313531505034
       },
       "f2": {
-       "rank": 31,
+       "rank": 24,
        "rating": 72.17349292074536
       },
       "f3": {
-       "rank": 33,
+       "rank": 26,
        "rating": 0
       },
       "f4": {
@@ -32438,7 +32449,7 @@
        "rating": 75.10312237867143
       },
       "g": {
-       "rank": 26,
+       "rank": 19,
        "rating": 0
       },
       "pk1": {
