@@ -21314,7 +21314,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-16T22:55:51.881733+00:00",
+ "generated_utc": "2026-12-16T23:11:01.827043+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -25240,13 +25240,24 @@
     "goalie_source": "Conor McGahey",
     "sv": "0.905",
     "gaa": "2.32",
-    "lineup_as_of": "2026-12-15T15:11:55.246Z",
-    "lineup_checked": "2026-12-16T09:39:49.936848+00:00",
+    "lineup_as_of": "2026-12-16T19:18:53.072Z",
+    "lineup_checked": "2026-12-16T23:10:55.545894+00:00",
     "lineup_stale": false,
     "ga_rk": 27,
     "gf_rk": 3,
     "ppga_rk": 27,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-16T23:10:55.548675+00:00",
+      "kind": "in",
+      "text": "IN: Matthew DiMarsico \u2192 L4"
+     },
+     {
+      "at": "2026-12-16T23:10:55.548675+00:00",
+      "kind": "out",
+      "text": "OUT: Logan O'Connor (was L4) \u2192 OUT"
+     }
+    ],
     "rates": {
      "gp": 33,
      "pp_gp": 33,
@@ -25289,7 +25300,7 @@
      "away": "-112",
      "home": "-108",
      "provider": "Daily Faceoff",
-     "as_of": "2026-12-15T15:11:55.246Z"
+     "as_of": "2026-12-16T19:18:53.072Z"
     },
     "total": {
      "line": null,
@@ -25365,7 +25376,7 @@
       "player": "Martin Necas",
       "team": "COL",
       "pp": 1,
-      "line": 3,
+      "line": 2,
       "bias": "A",
       "players": [
        8480039
@@ -25440,7 +25451,7 @@
       "player": "Martin Necas",
       "team": "COL",
       "pp": 1,
-      "line": 3,
+      "line": 2,
       "players": [
        8480039
       ]
@@ -25512,7 +25523,7 @@
       "player": "Martin Necas",
       "team": "COL",
       "pp": 1,
-      "line": 3,
+      "line": 2,
       "players": [
        8480039
       ]
@@ -25699,7 +25710,7 @@
       "player": "Martin Necas",
       "team": "COL",
       "pp": 1,
-      "line": 3,
+      "line": 2,
       "players": [
        8480039
       ]
@@ -25781,35 +25792,35 @@
       ]
      },
      {
-      "selection": "Kadri + Roy \u00b7 PP1 mates \u00b7 both 1+ point",
-      "prob": 0.286,
-      "fair": "+250",
-      "need": "+271",
-      "rationale": "Both scored 4 of 12 games together \u00b7 independent 19% \u00b7 correlated",
+      "selection": "Kadri + Necas \u00b7 PP1 mates \u00b7 both 1+ point",
+      "prob": 0.305,
+      "fair": "+228",
+      "need": "+248",
+      "rationale": "Both scored 2 of 6 games together \u00b7 independent 28% \u00b7 correlated",
       "team": "COL",
       "line": 2,
       "read": "correlated",
-      "both": 4,
-      "n": 12,
+      "both": 2,
+      "n": 6,
       "players": [
        8475172,
-       8478462
+       8480039
       ]
      },
      {
-      "selection": "Landeskog + Roy \u00b7 PP1 mates \u00b7 both 1+ point",
-      "prob": 0.228,
-      "fair": "+339",
-      "need": "+365",
-      "rationale": "Both scored 4 of 16 games together \u00b7 independent 17% \u00b7 correlated",
+      "selection": "Necas + Landeskog \u00b7 PP1 mates \u00b7 both 1+ point",
+      "prob": 0.223,
+      "fair": "+347",
+      "need": "+374",
+      "rationale": "Both scored 1 of 5 games together \u00b7 independent 24% \u00b7 new pair",
       "team": "COL",
       "line": 2,
-      "read": "correlated",
-      "both": 4,
-      "n": 16,
+      "read": "new pair",
+      "both": 1,
+      "n": 5,
       "players": [
-       8476455,
-       8478462
+       8480039,
+       8476455
       ]
      }
     ],
@@ -27397,11 +27408,11 @@
     },
     "home": {
      "team": "COL",
-     "as_of": "2026-12-15T15:11:55.246Z",
-     "checked": "2026-12-16T09:39:49.936848+00:00",
+     "as_of": "2026-12-16T19:18:53.072Z",
+     "checked": "2026-12-16T23:10:55.545894+00:00",
      "stale": false,
-     "source": "Last Game (2026-12-14)",
-     "updated_dfo": "2026-12-15T15:11:55.246Z",
+     "source": "Aarif Deen",
+     "updated_dfo": "2026-12-16T19:18:53.072Z",
      "forwards": [
       [
        {
@@ -27414,7 +27425,7 @@
         "gtd": false,
         "injury": null,
         "pp": 2,
-        "pk": 2,
+        "pk": 1,
         "bias": null,
         "season": {
          "a": 12,
@@ -27597,39 +27608,39 @@
         }
        },
        {
-        "name": "Nicolas Roy",
-        "jersey": 10,
+        "name": "Martin Necas",
+        "jersey": 88,
         "pos": "RW",
         "slot": null,
-        "player_id": 8478462,
-        "dfo_id": 3818,
+        "player_id": 8480039,
+        "dfo_id": 2804,
         "gtd": false,
         "injury": null,
         "pp": 1,
-        "pk": 2,
+        "pk": null,
         "bias": "A",
         "season": {
-         "a": 7,
-         "g": 4,
-         "gp": 27,
-         "p": 11,
-         "ppp": 1,
-         "sog": 37,
-         "toi_s": 21812
+         "a": 19,
+         "g": 12,
+         "gp": 29,
+         "p": 31,
+         "ppp": 8,
+         "sog": 69,
+         "toi_s": 34353
         },
         "last5": {
-         "a": 0,
-         "g": 0,
+         "a": 1,
+         "g": 1,
          "gp": 5,
-         "p": 0,
-         "ppp": 0,
-         "sog": 5,
-         "toi_s": 4014
+         "p": 2,
+         "ppp": 1,
+         "sog": 15,
+         "toi_s": 6062
         },
-        "l5_point_games": 0,
-        "gp": 27,
+        "l5_point_games": 2,
+        "gp": 29,
         "move": {
-         "ev": 1,
+         "ev": 0,
          "pp": 0,
          "new": false
         }
@@ -27713,39 +27724,39 @@
         }
        },
        {
-        "name": "Martin Necas",
-        "jersey": 88,
+        "name": "Nicolas Roy",
+        "jersey": 10,
         "pos": "RW",
         "slot": null,
-        "player_id": 8480039,
-        "dfo_id": 2804,
+        "player_id": 8478462,
+        "dfo_id": 3818,
         "gtd": false,
         "injury": null,
         "pp": 1,
-        "pk": null,
+        "pk": 2,
         "bias": "A",
         "season": {
-         "a": 19,
-         "g": 12,
-         "gp": 29,
-         "p": 31,
-         "ppp": 8,
-         "sog": 69,
-         "toi_s": 34353
+         "a": 7,
+         "g": 4,
+         "gp": 27,
+         "p": 11,
+         "ppp": 1,
+         "sog": 37,
+         "toi_s": 21812
         },
         "last5": {
-         "a": 1,
-         "g": 1,
+         "a": 0,
+         "g": 0,
          "gp": 5,
-         "p": 2,
-         "ppp": 1,
-         "sog": 15,
-         "toi_s": 6062
+         "p": 0,
+         "ppp": 0,
+         "sog": 5,
+         "toi_s": 4014
         },
-        "l5_point_games": 2,
-        "gp": 29,
+        "l5_point_games": 0,
+        "gp": 27,
         "move": {
-         "ev": -1,
+         "ev": 0,
          "pp": 0,
          "new": false
         }
@@ -27762,7 +27773,7 @@
         "gtd": false,
         "injury": null,
         "pp": null,
-        "pk": null,
+        "pk": 2,
         "bias": null,
         "season": {
          "a": 1,
@@ -27829,41 +27840,25 @@
         }
        },
        {
-        "name": "Logan O'Connor",
-        "jersey": 25,
+        "name": "Matthew DiMarsico",
+        "jersey": null,
         "pos": "RW",
         "slot": null,
-        "player_id": 8481186,
-        "dfo_id": 24994,
+        "player_id": null,
+        "dfo_id": 33777,
         "gtd": false,
         "injury": null,
         "pp": null,
-        "pk": 1,
-        "bias": "G",
-        "season": {
-         "a": 4,
-         "g": 2,
-         "gp": 22,
-         "p": 6,
-         "ppp": 0,
-         "sog": 21,
-         "toi_s": 17329
-        },
-        "last5": {
-         "a": 0,
-         "g": 0,
-         "gp": 5,
-         "p": 0,
-         "ppp": 0,
-         "sog": 3,
-         "toi_s": 3820
-        },
+        "pk": null,
+        "bias": null,
+        "season": {},
+        "last5": {},
         "l5_point_games": 0,
-        "gp": 22,
+        "gp": 0,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        }
       ]
@@ -28107,53 +28102,10 @@
      "goalies": [
       [
        {
-        "name": "Scott Wedgewood",
-        "jersey": 41,
-        "pos": "G",
-        "slot": 1,
-        "player_id": 8475809,
-        "dfo_id": 1873,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": null,
-        "bias": null,
-        "season": {
-         "a": null,
-         "g": null,
-         "gp": 11,
-         "p": null,
-         "ppp": null,
-         "sog": null,
-         "toi_s": 0
-        },
-        "last5": {
-         "a": null,
-         "g": null,
-         "gp": 5,
-         "p": null,
-         "ppp": null,
-         "sog": null,
-         "toi_s": 0
-        },
-        "l5_point_games": 0,
-        "gp": 0,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        },
-        "record": "5-3-3",
-        "sv_pct": "0.890",
-        "starts": 11
-       }
-      ],
-      [
-       {
         "name": "Ilya Nabokov",
         "jersey": 30,
         "pos": "G",
-        "slot": 2,
+        "slot": 1,
         "player_id": 8484996,
         "dfo_id": 38460,
         "gtd": false,
@@ -28189,6 +28141,49 @@
         "record": "1-2-0",
         "sv_pct": "0.905",
         "starts": 3
+       }
+      ],
+      [
+       {
+        "name": "Scott Wedgewood",
+        "jersey": 41,
+        "pos": "G",
+        "slot": 2,
+        "player_id": 8475809,
+        "dfo_id": 1873,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": null,
+         "g": null,
+         "gp": 11,
+         "p": null,
+         "ppp": null,
+         "sog": null,
+         "toi_s": 0
+        },
+        "last5": {
+         "a": null,
+         "g": null,
+         "gp": 5,
+         "p": null,
+         "ppp": null,
+         "sog": null,
+         "toi_s": 0
+        },
+        "l5_point_games": 0,
+        "gp": 0,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": false
+        },
+        "record": "5-3-3",
+        "sv_pct": "0.890",
+        "starts": 11
        }
       ]
      ],
@@ -28303,7 +28298,7 @@
         "l5_point_games": 0,
         "gp": 27,
         "move": {
-         "ev": 1,
+         "ev": 0,
          "pp": 0,
          "new": false
         }
@@ -28379,7 +28374,7 @@
         "l5_point_games": 2,
         "gp": 29,
         "move": {
-         "ev": -1,
+         "ev": 0,
          "pp": 0,
          "new": false
         }
@@ -28472,7 +28467,7 @@
         "gtd": false,
         "injury": null,
         "pp": 2,
-        "pk": 2,
+        "pk": 1,
         "bias": null,
         "season": {
          "a": 12,
@@ -28619,37 +28614,37 @@
         }
        },
        {
-        "name": "Logan O'Connor",
-        "jersey": 25,
+        "name": "Artturi Lehkonen",
+        "jersey": 62,
         "pos": null,
         "slot": 2,
-        "player_id": 8481186,
-        "dfo_id": 24994,
+        "player_id": 8477476,
+        "dfo_id": 2679,
         "gtd": false,
         "injury": null,
-        "pp": null,
+        "pp": 2,
         "pk": 1,
-        "bias": "G",
+        "bias": null,
         "season": {
-         "a": 4,
-         "g": 2,
-         "gp": 22,
-         "p": 6,
-         "ppp": 0,
-         "sog": 21,
-         "toi_s": 17329
+         "a": 12,
+         "g": 20,
+         "gp": 33,
+         "p": 32,
+         "ppp": 5,
+         "sog": 77,
+         "toi_s": 37612
         },
         "last5": {
-         "a": 0,
-         "g": 0,
+         "a": 3,
+         "g": 1,
          "gp": 5,
-         "p": 0,
-         "ppp": 0,
-         "sog": 3,
-         "toi_s": 3820
+         "p": 4,
+         "ppp": 1,
+         "sog": 11,
+         "toi_s": 5907
         },
-        "l5_point_games": 0,
-        "gp": 22,
+        "l5_point_games": 3,
+        "gp": 33,
         "move": {
          "ev": 0,
          "pp": 0,
@@ -28767,43 +28762,43 @@
         "l5_point_games": 0,
         "gp": 27,
         "move": {
-         "ev": 1,
+         "ev": 0,
          "pp": 0,
          "new": false
         }
        },
        {
-        "name": "Artturi Lehkonen",
-        "jersey": 62,
+        "name": "Zachary L'Heureux",
+        "jersey": 68,
         "pos": null,
         "slot": 2,
-        "player_id": 8477476,
-        "dfo_id": 2679,
+        "player_id": 8482742,
+        "dfo_id": 31229,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": null,
         "pk": 2,
         "bias": null,
         "season": {
-         "a": 12,
-         "g": 20,
-         "gp": 33,
-         "p": 32,
-         "ppp": 5,
-         "sog": 77,
-         "toi_s": 37612
+         "a": 1,
+         "g": 0,
+         "gp": 4,
+         "p": 1,
+         "ppp": 0,
+         "sog": 7,
+         "toi_s": 1981
         },
         "last5": {
-         "a": 3,
-         "g": 1,
+         "a": 1,
+         "g": 0,
          "gp": 5,
-         "p": 4,
-         "ppp": 1,
-         "sog": 11,
-         "toi_s": 5907
+         "p": 1,
+         "ppp": 0,
+         "sog": 9,
+         "toi_s": 2701
         },
-        "l5_point_games": 3,
-        "gp": 33,
+        "l5_point_games": 1,
+        "gp": 4,
         "move": {
          "ev": 0,
          "pp": 0,
@@ -28903,15 +28898,20 @@
        "player": "Mackenzie Blackwood",
        "status": "OUT",
        "news": "Blackwood (lower-body) is expected to miss at least a week."
+      },
+      {
+       "player": "Logan O'Connor",
+       "status": "OUT",
+       "news": "O'Connor is week-to-week with an upper-body injury."
       }
      ],
      "unit_ratings": {
       "d1": {
-       "rank": 9,
+       "rank": 10,
        "rating": 75.8675366476384
       },
       "d2": {
-       "rank": 12,
+       "rank": 13,
        "rating": 73.9048795137604
       },
       "d3": {
@@ -28923,20 +28923,20 @@
        "rating": 0
       },
       "f1": {
-       "rank": 24,
+       "rank": 23,
        "rating": 72.92129428691261
       },
       "f2": {
-       "rank": 8,
-       "rating": 75.87253444062233
+       "rank": 9,
+       "rating": 75.41854828251842
       },
       "f3": {
-       "rank": 9,
-       "rating": 74.25260121017996
+       "rank": 5,
+       "rating": 74.93358044733586
       },
       "f4": {
-       "rank": 5,
-       "rating": 73.20738570143291
+       "rank": 27,
+       "rating": 0
       },
       "g": {
        "rank": 3,
