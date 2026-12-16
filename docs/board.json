@@ -44248,7 +44248,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-16T00:08:27.001474+00:00",
+ "generated_utc": "2026-12-16T00:13:38.678244+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -60010,7 +60010,7 @@
    "id": "05",
    "game_id": 2026020541,
    "start_utc": "2026-12-16T00:00:00Z",
-   "status": "PRE",
+   "status": "LIVE",
    "venue": "Nationwide Arena",
    "away": {
     "abbr": "CAR",
@@ -64033,13 +64033,24 @@
     "goalie_source": "Ken Kal",
     "sv": "0.897",
     "gaa": "2.33",
-    "lineup_as_of": "2026-12-14T17:13:08.182Z",
-    "lineup_checked": "2026-12-15T22:41:02.700599+00:00",
+    "lineup_as_of": "2026-12-16T00:13:24.490Z",
+    "lineup_checked": "2026-12-16T00:13:31.816644+00:00",
     "lineup_stale": false,
     "ga_rk": 15,
     "gf_rk": 31,
     "ppga_rk": 8,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-16T00:13:31.821834+00:00",
+      "kind": "in",
+      "text": "IN: William Wallinder \u2192 L3"
+     },
+     {
+      "at": "2026-12-16T00:13:31.821834+00:00",
+      "kind": "out",
+      "text": "OUT: Anton Johansson (was L3)"
+     }
+    ],
     "rates": {
      "gp": 32,
      "pp_gp": 32,
@@ -64082,7 +64093,7 @@
      "away": "-245",
      "home": "+200",
      "provider": "Daily Faceoff",
-     "as_of": "2026-12-14T17:13:08.182Z"
+     "as_of": "2026-12-16T00:13:24.490Z"
     },
     "total": {
      "line": null,
@@ -64397,6 +64408,21 @@
        8476979
       ],
       "sneaky": true
+     },
+     {
+      "selection": "William Wallinder \u00b7 1+ point",
+      "prob": 0.353,
+      "fair": "+183",
+      "need": "+200",
+      "rationale": "D3 \u00b7 3 of L5 \u00b7 3 of L10 \u00b7 7 of 19 season",
+      "player": "William Wallinder",
+      "team": "DET",
+      "pp": null,
+      "line": 3,
+      "players": [
+       8482171
+      ],
+      "sneaky": true
      }
     ],
     "sneaky_assist": [
@@ -64427,6 +64453,21 @@
       "line": 3,
       "players": [
        8483464
+      ],
+      "sneaky": true
+     },
+     {
+      "selection": "William Wallinder \u00b7 1+ assist",
+      "prob": 0.335,
+      "fair": "+198",
+      "need": "+216",
+      "rationale": "D3 \u00b7 3 of L5 \u00b7 3 of L10 \u00b7 5 of 19 season",
+      "player": "William Wallinder",
+      "team": "DET",
+      "pp": null,
+      "line": 3,
+      "players": [
+       8482171
       ],
       "sneaky": true
      },
@@ -66246,11 +66287,11 @@
     },
     "home": {
      "team": "DET",
-     "as_of": "2026-12-14T17:13:08.182Z",
-     "checked": "2026-12-15T22:41:02.700599+00:00",
+     "as_of": "2026-12-16T00:13:24.490Z",
+     "checked": "2026-12-16T00:13:31.816644+00:00",
      "stale": false,
      "source": "Ansar Khan",
-     "updated_dfo": "2026-12-14T17:13:08.182Z",
+     "updated_dfo": "2026-12-16T00:13:24.490Z",
      "forwards": [
       [
        {
@@ -66914,39 +66955,39 @@
         }
        },
        {
-        "name": "Anton Johansson",
-        "jersey": 42,
+        "name": "William Wallinder",
+        "jersey": 54,
         "pos": "RD",
         "slot": null,
-        "player_id": 8483679,
-        "dfo_id": 36465,
+        "player_id": 8482171,
+        "dfo_id": 33029,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": null,
-        "bias": null,
+        "bias": "A",
         "season": {
-         "a": 4,
+         "a": 5,
          "g": 2,
-         "gp": 32,
-         "p": 6,
+         "gp": 19,
+         "p": 7,
          "ppp": 0,
-         "sog": 34,
-         "toi_s": 25857
+         "sog": 20,
+         "toi_s": 18191
         },
         "last5": {
-         "a": 0,
+         "a": 3,
          "g": 0,
          "gp": 5,
-         "p": 0,
+         "p": 3,
          "ppp": 0,
-         "sog": 5,
-         "toi_s": 3590
+         "sog": 8,
+         "toi_s": 4258
         },
-        "l5_point_games": 0,
-        "gp": 32,
+        "l5_point_games": 3,
+        "gp": 19,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -67781,7 +67822,7 @@
        "rating": 75.17537818463471
       },
       "f2": {
-       "rank": 23,
+       "rank": 22,
        "rating": 73.02115110413062
       },
       "f3": {
@@ -67789,7 +67830,7 @@
        "rating": 0
       },
       "f4": {
-       "rank": 9,
+       "rank": 10,
        "rating": 72.17059182377074
       },
       "g": {
