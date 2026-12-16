@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generated_utc": "2026-12-16T15:11:38.046798+00:00",
+ "generated_utc": "2026-12-16T16:30:42.700081+00:00",
  "games": [
   {
    "game_id": 2026020547,
@@ -16,12 +16,12 @@
      "opp": "PHI",
      "home": false,
      "b2b": true,
-     "goalie": "Joonas Korpisalo",
+     "goalie": "Dylan Garand",
      "goalie_status": "",
      "goalie_news": "",
      "goalie_source": "",
-     "sv": "0.893",
-     "gaa": "3.29",
+     "sv": "0.901",
+     "gaa": "2.66",
      "ml": "-205",
      "gp": 34,
      "gf": 2.823529411764706,
@@ -34,8 +34,8 @@
      "ppga_rk": 25,
      "l5_gf": 2.4,
      "l5_ga": 4.4,
-     "lineup_as_of": "2026-12-15T17:15:05.636Z",
-     "lineup_checked": "2026-12-16T09:39:50.065133+00:00",
+     "lineup_as_of": "2026-12-16T16:23:16.346Z",
+     "lineup_checked": "2026-12-16T16:30:40.707478+00:00",
      "lineup_stale": false,
      "out": [
       {
@@ -2055,9 +2055,9 @@
      "home": true,
      "b2b": false,
      "goalie": "Joseph Woll",
-     "goalie_status": "",
-     "goalie_news": "",
-     "goalie_source": "",
+     "goalie_status": "Confirmed",
+     "goalie_news": "Woll will start vs. New York on Wednesday.",
+     "goalie_source": "Jordan Hall",
      "sv": "0.893",
      "gaa": "3.01",
      "ml": "170",
@@ -2072,8 +2072,8 @@
      "ppga_rk": 16,
      "l5_gf": 2.6,
      "l5_ga": 2.4,
-     "lineup_as_of": "2026-12-15T15:08:03.282Z",
-     "lineup_checked": "2026-12-16T09:39:50.144389+00:00",
+     "lineup_as_of": "2026-12-16T15:40:00.498Z",
+     "lineup_checked": "2026-12-16T16:30:40.788295+00:00",
      "lineup_stale": false,
      "out": [
       {
@@ -2111,7 +2111,7 @@
       "4": [
        "Michael Bunting",
        "Sean Couturier",
-       "Noel Acciari"
+       "Porter Martone"
       ]
      },
      "pp1": [
@@ -2124,8 +2124,8 @@
      "pp2": [
       "Owen Tippett",
       "Christian Dvorak",
-      "Michael Bunting",
-      "Oliver Bonk",
+      "Porter Martone",
+      "Cam York",
       "Tyson Foerster"
      ],
      "players": [
@@ -3374,18 +3374,124 @@
         {
          "name": "Michael Bunting",
          "jersey": 58,
-         "pp": 2,
+         "pp": null,
          "n": 8,
          "both": 2,
          "either": 2
         },
         {
-         "name": "Noel Acciari",
-         "jersey": 52,
+         "name": "Porter Martone",
+         "jersey": null,
+         "pp": 2,
+         "n": 2,
+         "both": 0,
+         "either": 0
+        }
+       ]
+      },
+      {
+       "name": "Porter Martone",
+       "jersey": null,
+       "team": "PHI",
+       "opp": "NYR",
+       "section": "F",
+       "home": true,
+       "line": 4,
+       "pp": 2,
+       "sneaky": true,
+       "form": {
+        "points": {
+         "k": 9,
+         "k5": 1,
+         "n5": 5,
+         "k10": 2,
+         "n10": 10,
+         "p": 0.270741935483871,
+         "p_hot": 0.21402524544179521,
+         "heater": false
+        },
+        "goals": {
+         "k": 4,
+         "k5": 1,
+         "n5": 5,
+         "k10": 1,
+         "n10": 10,
+         "p": 0.12208,
+         "p_hot": 0.12670294530154277,
+         "heater": false
+        },
+        "assists": {
+         "k": 7,
+         "k5": 0,
+         "n5": 5,
+         "k10": 1,
+         "n10": 10,
+         "p": 0.20182580645161288,
+         "p_hot": 0.09417110799438991,
+         "heater": false
+        }
+       },
+       "pos": "RW",
+       "gtd": true,
+       "role": "other",
+       "bias": null,
+       "gp": 32,
+       "pt_games": 9,
+       "l5": [
+        1,
+        5
+       ],
+       "ast_games": 7,
+       "goal_games": 4,
+       "two_games": 2,
+       "home_split": [
+        6,
+        15
+       ],
+       "away_split": [
+        3,
+        17
+       ],
+       "l5_venue": [
+        1,
+        5
+       ],
+       "l5_venue_two": 0,
+       "pp_toi": 2.5,
+       "toi": 13.8,
+       "p": 0.271,
+       "fair": "+269",
+       "min": "+292",
+       "p2": 0.057,
+       "fair2": "+1651",
+       "min2": "+1756",
+       "adj": [
+        [
+         "opp",
+         0.984516129032258
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 0,
+        "new": true
+       },
+       "partners": [
+        {
+         "name": "Michael Bunting",
+         "jersey": 58,
          "pp": null,
-         "n": 24,
-         "both": 3,
-         "either": 10
+         "n": 2,
+         "both": 0,
+         "either": 1
+        },
+        {
+         "name": "Sean Couturier",
+         "jersey": 14,
+         "pp": null,
+         "n": 2,
+         "both": 0,
+         "either": 0
         }
        ]
       },
@@ -3488,43 +3594,43 @@
        ]
       },
       {
-       "name": "Oliver Bonk",
-       "jersey": 59,
+       "name": "Nick Seeler",
+       "jersey": 24,
        "team": "PHI",
        "opp": "NYR",
        "section": "D",
        "home": true,
        "line": 3,
-       "pp": 2,
+       "pp": null,
        "sneaky": true,
        "form": {
         "points": {
-         "k": 7,
-         "k5": 1,
+         "k": 8,
+         "k5": 0,
          "n5": 5,
-         "k10": 1,
+         "k10": 2,
          "n10": 10,
-         "p": 0.2559741935483871,
+         "p": 0.23628387096774192,
          "p_hot": 0.16437138849929872,
          "heater": false
         },
         "goals": {
-         "k": 1,
+         "k": 0,
          "k5": 0,
          "n5": 5,
          "k10": 0,
          "n10": 10,
-         "p": 0.042855407969639464,
+         "p": 0.011526042486231314,
          "p_hot": 0.02054642356241234,
          "heater": false
         },
         "assists": {
-         "k": 6,
-         "k5": 1,
+         "k": 8,
+         "k5": 0,
          "n5": 5,
-         "k10": 1,
+         "k10": 2,
          "n10": 10,
-         "p": 0.21543529411764703,
+         "p": 0.22667883556254914,
          "p_hot": 0.14724936886395512,
          "heater": false
         }
@@ -3533,36 +3639,36 @@
        "gtd": false,
        "role": "d",
        "bias": null,
-       "gp": 26,
-       "pt_games": 7,
+       "gp": 33,
+       "pt_games": 8,
        "l5": [
-        1,
+        0,
         5
        ],
-       "ast_games": 6,
-       "goal_games": 1,
-       "two_games": 1,
+       "ast_games": 8,
+       "goal_games": 0,
+       "two_games": 0,
        "home_split": [
-        5,
-        12
+        4,
+        15
        ],
        "away_split": [
-        2,
-        14
+        4,
+        18
        ],
        "l5_venue": [
-        1,
+        2,
         5
        ],
        "l5_venue_two": 0,
-       "pp_toi": 2.0,
-       "toi": 14.8,
-       "p": 0.256,
-       "fair": "+291",
-       "min": "+314",
-       "p2": 0.036,
-       "fair2": "+2685",
-       "min2": "+2852",
+       "pp_toi": 0.0,
+       "toi": 13.1,
+       "p": 0.236,
+       "fair": "+323",
+       "min": "+349",
+       "p2": 0.006,
+       "fair2": "+4900",
+       "min2": "+4900",
        "adj": [
         [
          "opp",
@@ -3572,16 +3678,16 @@
        "move": {
         "ev": 0,
         "pp": 0,
-        "new": false
+        "new": true
        },
        "partners": [
         {
          "name": "Cam York",
          "jersey": 8,
-         "pp": null,
-         "n": 8,
-         "both": 1,
-         "either": 2
+         "pp": 2,
+         "n": 2,
+         "both": 0,
+         "either": 1
         }
        ]
       },
@@ -3691,7 +3797,7 @@
        "section": "D",
        "home": true,
        "line": 3,
-       "pp": null,
+       "pp": 2,
        "sneaky": true,
        "form": {
         "points": {
@@ -3767,123 +3873,17 @@
        ],
        "move": {
         "ev": 0,
-        "pp": 0,
+        "pp": 1,
         "new": false
        },
        "partners": [
         {
-         "name": "Oliver Bonk",
-         "jersey": 59,
-         "pp": 2,
-         "n": 8,
-         "both": 1,
-         "either": 2
-        }
-       ]
-      },
-      {
-       "name": "Noel Acciari",
-       "jersey": 52,
-       "team": "PHI",
-       "opp": "NYR",
-       "section": "F",
-       "home": true,
-       "line": 4,
-       "pp": null,
-       "sneaky": true,
-       "form": {
-        "points": {
-         "k": 6,
-         "k5": 1,
-         "n5": 5,
-         "k10": 1,
-         "n10": 10,
-         "p": 0.18752688172043008,
-         "p_hot": 0.1712201963534362,
-         "heater": false
-        },
-        "goals": {
-         "k": 3,
-         "k5": 0,
-         "n5": 5,
-         "k10": 0,
-         "n10": 10,
-         "p": 0.0928258064516129,
-         "p_hot": 0.04109284712482468,
-         "heater": false
-        },
-        "assists": {
-         "k": 3,
-         "k5": 1,
-         "n5": 5,
-         "k10": 1,
-         "n10": 10,
-         "p": 0.09845161290322581,
-         "p_hot": 0.13697615708274893,
-         "heater": false
-        }
-       },
-       "pos": "RW",
-       "gtd": false,
-       "role": "other",
-       "bias": null,
-       "gp": 34,
-       "pt_games": 6,
-       "l5": [
-        1,
-        5
-       ],
-       "ast_games": 3,
-       "goal_games": 3,
-       "two_games": 0,
-       "home_split": [
-        2,
-        17
-       ],
-       "away_split": [
-        4,
-        17
-       ],
-       "l5_venue": [
-        0,
-        5
-       ],
-       "l5_venue_two": 0,
-       "pp_toi": 0.0,
-       "toi": 13.4,
-       "p": 0.188,
-       "fair": "+433",
-       "min": "+465",
-       "p2": 0.008,
-       "fair2": "+4900",
-       "min2": "+4900",
-       "adj": [
-        [
-         "opp",
-         0.984516129032258
-        ]
-       ],
-       "move": {
-        "ev": 0,
-        "pp": 0,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Michael Bunting",
-         "jersey": 58,
-         "pp": 2,
-         "n": 9,
-         "both": 1,
-         "either": 1
-        },
-        {
-         "name": "Sean Couturier",
-         "jersey": 14,
+         "name": "Nick Seeler",
+         "jersey": 24,
          "pp": null,
-         "n": 24,
-         "both": 3,
-         "either": 10
+         "n": 2,
+         "both": 0,
+         "either": 1
         }
        ]
       },
@@ -3895,7 +3895,7 @@
        "section": "F",
        "home": true,
        "line": 4,
-       "pp": 2,
+       "pp": null,
        "sneaky": true,
        "form": {
         "points": {
@@ -3971,7 +3971,7 @@
        ],
        "move": {
         "ev": 0,
-        "pp": 0,
+        "pp": -1,
         "new": false
        },
        "partners": [
@@ -3984,11 +3984,11 @@
          "either": 2
         },
         {
-         "name": "Noel Acciari",
-         "jersey": 52,
-         "pp": null,
-         "n": 9,
-         "both": 1,
+         "name": "Porter Martone",
+         "jersey": null,
+         "pp": 2,
+         "n": 2,
+         "both": 0,
          "either": 1
         }
        ]
@@ -4011,12 +4011,12 @@
      "opp": "COL",
      "home": false,
      "b2b": true,
-     "goalie": "Ilya Sorokin",
+     "goalie": "Semyon Varlamov",
      "goalie_status": "",
      "goalie_news": "",
      "goalie_source": "",
-     "sv": "0.917",
-     "gaa": "2.41",
+     "sv": "0.895",
+     "gaa": "2.87",
      "ml": "-118",
      "gp": 33,
      "gf": 2.8181818181818183,
@@ -4030,7 +4030,7 @@
      "l5_gf": 2.0,
      "l5_ga": 2.4,
      "lineup_as_of": "2026-12-14T00:13:17.955Z",
-     "lineup_checked": "2026-12-16T09:39:50.003279+00:00",
+     "lineup_checked": "2026-12-16T16:30:40.580919+00:00",
      "lineup_stale": false,
      "out": [
       {
@@ -4735,7 +4735,7 @@
         },
         {
          "name": "Victor Eklund",
-         "jersey": 73,
+         "jersey": 38,
          "pp": 2,
          "n": 31,
          "both": 8,
@@ -4845,7 +4845,7 @@
         },
         {
          "name": "Victor Eklund",
-         "jersey": 73,
+         "jersey": 38,
          "pp": 2,
          "n": 15,
          "both": 6,
@@ -4855,7 +4855,7 @@
       },
       {
        "name": "Victor Eklund",
-       "jersey": 73,
+       "jersey": 38,
        "team": "NYI",
        "opp": "COL",
        "section": "F",
@@ -7987,13 +7987,13 @@
      "opp": "ANA",
      "home": false,
      "b2b": false,
-     "goalie": "Kevin Lankinen",
+     "goalie": "Leevi Merilainen",
      "goalie_status": "",
      "goalie_news": "",
      "goalie_source": "",
-     "sv": "0.834",
-     "gaa": "4.63",
-     "ml": "-105",
+     "sv": "0.875",
+     "gaa": "3.78",
+     "ml": "-108",
      "gp": 36,
      "gf": 2.5833333333333335,
      "gf_rk": 28,
@@ -8006,7 +8006,7 @@
      "l5_gf": 2.0,
      "l5_ga": 4.2,
      "lineup_as_of": "2026-12-15T15:14:43.967Z",
-     "lineup_checked": "2026-12-16T09:39:50.345946+00:00",
+     "lineup_checked": "2026-12-16T16:30:40.943076+00:00",
      "lineup_stale": false,
      "out": [
       {
@@ -9940,7 +9940,7 @@
      "goalie_source": "",
      "sv": "0.865",
      "gaa": "3.36",
-     "ml": "-115",
+     "ml": "-112",
      "gp": 35,
      "gf": 3.6857142857142855,
      "gf_rk": 5,
