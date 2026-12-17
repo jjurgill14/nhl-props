@@ -34468,7 +34468,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-17T21:55:08.917213+00:00",
+ "generated_utc": "2026-12-17T22:10:17.766972+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -58007,13 +58007,24 @@
     "goalie_source": "Jason Gregor",
     "sv": "0.875",
     "gaa": "3.05",
-    "lineup_as_of": "2026-12-16T16:41:13.562Z",
-    "lineup_checked": "2026-12-17T09:39:46.822216+00:00",
+    "lineup_as_of": "2026-12-17T19:20:28.125Z",
+    "lineup_checked": "2026-12-17T22:10:12.910978+00:00",
     "lineup_stale": false,
     "ga_rk": 30,
     "gf_rk": 18,
     "ppga_rk": 31,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-17T22:10:12.912712+00:00",
+      "kind": "in",
+      "text": "IN: Colin Blackwell \u2192 L4"
+     },
+     {
+      "at": "2026-12-17T22:10:12.912712+00:00",
+      "kind": "out",
+      "text": "OUT: David Perron (was L4)"
+     }
+    ],
     "rates": {
      "gp": 32,
      "pp_gp": 32,
@@ -58714,11 +58725,11 @@
    "lineup": {
     "away": {
      "team": "DAL",
-     "as_of": "2026-12-16T16:41:13.562Z",
-     "checked": "2026-12-17T09:39:46.822216+00:00",
+     "as_of": "2026-12-17T19:20:28.125Z",
+     "checked": "2026-12-17T22:10:12.910978+00:00",
      "stale": false,
-     "source": "Last Game (2026-12-15)",
-     "updated_dfo": "2026-12-16T16:41:13.562Z",
+     "source": "Mike Heika",
+     "updated_dfo": "2026-12-17T19:20:28.125Z",
      "forwards": [
       [
        {
@@ -58730,7 +58741,7 @@
         "dfo_id": 31798,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": null,
         "pk": null,
         "bias": "A",
         "season": {
@@ -58755,7 +58766,7 @@
         "gp": 32,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": -1,
          "new": false
         }
        },
@@ -59000,7 +59011,7 @@
         "dfo_id": 2663,
         "gtd": false,
         "injury": null,
-        "pp": null,
+        "pp": 2,
         "pk": 1,
         "bias": null,
         "season": {
@@ -59025,7 +59036,7 @@
         "gp": 29,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        },
@@ -59146,41 +59157,41 @@
         }
        },
        {
-        "name": "David Perron",
-        "jersey": 16,
+        "name": "Colin Blackwell",
+        "jersey": 15,
         "pos": "RW",
         "slot": null,
-        "player_id": 8474102,
-        "dfo_id": 1338,
+        "player_id": 8476278,
+        "dfo_id": 4822,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": null,
         "pk": null,
         "bias": null,
         "season": {
          "a": 1,
-         "g": 1,
-         "gp": 17,
-         "p": 2,
-         "ppp": 0,
-         "sog": 16,
-         "toi_s": 11366
-        },
-        "last5": {
-         "a": 1,
          "g": 0,
-         "gp": 5,
+         "gp": 17,
          "p": 1,
          "ppp": 0,
-         "sog": 4,
-         "toi_s": 3584
+         "sog": 17,
+         "toi_s": 10420
         },
-        "l5_point_games": 1,
+        "last5": {
+         "a": 0,
+         "g": 0,
+         "gp": 5,
+         "p": 0,
+         "ppp": 0,
+         "sog": 4,
+         "toi_s": 3249
+        },
+        "l5_point_games": 0,
         "gp": 17,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        }
       ]
@@ -59274,7 +59285,7 @@
         "dfo_id": 2517,
         "gtd": false,
         "injury": null,
-        "pp": null,
+        "pp": 2,
         "pk": 1,
         "bias": "A",
         "season": {
@@ -59299,7 +59310,7 @@
         "gp": 27,
         "move": {
          "ev": -1,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        },
@@ -59742,40 +59753,40 @@
         }
        },
        {
-        "name": "Justin Hryckowian",
-        "jersey": 49,
+        "name": "Sam Steel",
+        "jersey": 18,
         "pos": null,
         "slot": 2,
-        "player_id": 8484829,
-        "dfo_id": 31798,
+        "player_id": 8479351,
+        "dfo_id": 2663,
         "gtd": false,
         "injury": null,
         "pp": 2,
-        "pk": null,
-        "bias": "A",
+        "pk": 1,
+        "bias": null,
         "season": {
-         "a": 8,
-         "g": 4,
-         "gp": 32,
-         "p": 12,
-         "ppp": 3,
-         "sog": 37,
-         "toi_s": 29067
+         "a": 2,
+         "g": 1,
+         "gp": 29,
+         "p": 3,
+         "ppp": 0,
+         "sog": 27,
+         "toi_s": 27185
         },
         "last5": {
-         "a": 5,
-         "g": 2,
+         "a": 0,
+         "g": 0,
          "gp": 5,
-         "p": 7,
-         "ppp": 2,
-         "sog": 5,
-         "toi_s": 4798
+         "p": 0,
+         "ppp": 0,
+         "sog": 1,
+         "toi_s": 4605
         },
-        "l5_point_games": 4,
-        "gp": 32,
+        "l5_point_games": 0,
+        "gp": 29,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        },
@@ -59856,40 +59867,40 @@
         }
        },
        {
-        "name": "David Perron",
-        "jersey": 16,
+        "name": "Esa Lindell",
+        "jersey": 23,
         "pos": null,
         "slot": 5,
-        "player_id": 8474102,
-        "dfo_id": 1338,
+        "player_id": 8476902,
+        "dfo_id": 2517,
         "gtd": false,
         "injury": null,
         "pp": 2,
-        "pk": null,
-        "bias": null,
+        "pk": 1,
+        "bias": "A",
         "season": {
-         "a": 1,
+         "a": 4,
          "g": 1,
-         "gp": 17,
-         "p": 2,
+         "gp": 27,
+         "p": 5,
          "ppp": 0,
-         "sog": 16,
-         "toi_s": 11366
+         "sog": 30,
+         "toi_s": 37179
         },
         "last5": {
          "a": 1,
-         "g": 0,
+         "g": 1,
          "gp": 5,
-         "p": 1,
+         "p": 2,
          "ppp": 0,
-         "sog": 4,
-         "toi_s": 3584
+         "sog": 5,
+         "toi_s": 6562
         },
         "l5_point_games": 1,
-        "gp": 17,
+        "gp": 27,
         "move": {
-         "ev": 0,
-         "pp": 0,
+         "ev": -1,
+         "pp": 1,
          "new": false
         }
        }
@@ -59906,7 +59917,7 @@
         "dfo_id": 2663,
         "gtd": false,
         "injury": null,
-        "pp": null,
+        "pp": 2,
         "pk": 1,
         "bias": null,
         "season": {
@@ -59931,7 +59942,7 @@
         "gp": 29,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        },
@@ -59982,7 +59993,7 @@
         "dfo_id": 2517,
         "gtd": false,
         "injury": null,
-        "pp": null,
+        "pp": 2,
         "pk": 1,
         "bias": "A",
         "season": {
@@ -60007,7 +60018,7 @@
         "gp": 27,
         "move": {
          "ev": -1,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        },
@@ -60237,7 +60248,7 @@
        "rating": 75.13899315659842
       },
       "d3": {
-       "rank": 14,
+       "rank": 15,
        "rating": 72.15121200610001
       },
       "d4": {
@@ -60245,11 +60256,11 @@
        "rating": 0
       },
       "f1": {
-       "rank": 4,
+       "rank": 5,
        "rating": 78.7515355479383
       },
       "f2": {
-       "rank": 18,
+       "rank": 17,
        "rating": 73.5793851007252
       },
       "f3": {
@@ -60257,8 +60268,8 @@
        "rating": 74.2831503628778
       },
       "f4": {
-       "rank": 3,
-       "rating": 74.25080662566747
+       "rank": 4,
+       "rating": 73.18781147370741
       },
       "g": {
        "rank": 1,
