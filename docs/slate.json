@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generated_utc": "2026-12-17T01:49:44.465452+00:00",
+ "generated_utc": "2026-12-17T01:54:51.892498+00:00",
  "games": [
   {
    "game_id": 2026020547,
@@ -6051,8 +6051,8 @@
      "ppga_rk": 27,
      "l5_gf": 1.8,
      "l5_ga": 2.8,
-     "lineup_as_of": "2026-12-16T19:18:53.072Z",
-     "lineup_checked": "2026-12-16T23:10:55.545894+00:00",
+     "lineup_as_of": "2026-12-17T01:52:30.827Z",
+     "lineup_checked": "2026-12-17T01:54:48.089186+00:00",
      "lineup_stale": false,
      "out": [
       {
@@ -6090,12 +6090,12 @@
       "3": [
        "Jaden Schwartz",
        "Fedor Svechkov",
-       "Nicolas Roy"
+       "Parker Kelly"
       ],
       "4": [
-       "Zachary L'Heureux",
-       "Parker Kelly",
-       "Matthew DiMarsico"
+       "Matthew DiMarsico",
+       "Nicolas Roy",
+       "Zachary L'Heureux"
       ]
      },
      "pp1": [
@@ -7050,7 +7050,7 @@
        "opp": "NYI",
        "section": "F",
        "home": true,
-       "line": 3,
+       "line": 4,
        "pp": 1,
        "sneaky": false,
        "form": {
@@ -7085,7 +7085,7 @@
          "heater": false
         }
        },
-       "pos": "RW",
+       "pos": "C",
        "gtd": false,
        "role": "pp1",
        "bias": "A",
@@ -7126,26 +7126,26 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": -1,
         "pp": 0,
         "new": false
        },
        "partners": [
         {
-         "name": "Jaden Schwartz",
-         "jersey": 71,
-         "pp": 2,
-         "n": 3,
+         "name": "Matthew DiMarsico",
+         "jersey": null,
+         "pp": null,
+         "n": 0,
          "both": 0,
          "either": 0
         },
         {
-         "name": "Fedor Svechkov",
-         "jersey": 9,
+         "name": "Zachary L'Heureux",
+         "jersey": 68,
          "pp": null,
-         "n": 1,
+         "n": 3,
          "both": 0,
-         "either": 0
+         "either": 1
         }
        ]
       },
@@ -7246,12 +7246,12 @@
          "either": 5
         },
         {
-         "name": "Nicolas Roy",
-         "jersey": 10,
-         "pp": 1,
-         "n": 3,
+         "name": "Parker Kelly",
+         "jersey": 17,
+         "pp": null,
+         "n": 2,
          "both": 0,
-         "either": 0
+         "either": 1
         }
        ]
       },
@@ -7262,7 +7262,7 @@
        "opp": "NYI",
        "section": "F",
        "home": true,
-       "line": 4,
+       "line": 3,
        "pp": null,
        "sneaky": true,
        "form": {
@@ -7297,7 +7297,7 @@
          "heater": false
         }
        },
-       "pos": "C",
+       "pos": "RW",
        "gtd": false,
        "role": "other",
        "bias": "A",
@@ -7338,26 +7338,26 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": 1,
         "pp": 0,
         "new": false
        },
        "partners": [
         {
-         "name": "Zachary L'Heureux",
-         "jersey": 68,
-         "pp": null,
-         "n": 4,
-         "both": 1,
+         "name": "Jaden Schwartz",
+         "jersey": 71,
+         "pp": 2,
+         "n": 2,
+         "both": 0,
          "either": 1
         },
         {
-         "name": "Matthew DiMarsico",
-         "jersey": null,
+         "name": "Fedor Svechkov",
+         "jersey": 9,
          "pp": null,
-         "n": 0,
-         "both": 0,
-         "either": 0
+         "n": 13,
+         "both": 1,
+         "either": 9
         }
        ]
       },
@@ -7458,10 +7458,116 @@
          "either": 5
         },
         {
+         "name": "Parker Kelly",
+         "jersey": 17,
+         "pp": null,
+         "n": 13,
+         "both": 1,
+         "either": 9
+        }
+       ]
+      },
+      {
+       "name": "Matthew DiMarsico",
+       "jersey": null,
+       "team": "COL",
+       "opp": "NYI",
+       "section": "F",
+       "home": true,
+       "line": 4,
+       "pp": null,
+       "sneaky": true,
+       "form": {
+        "points": {
+         "k": 0,
+         "k5": 0,
+         "n5": 0,
+         "k10": 0,
+         "n10": 0,
+         "p": 0.22548387096774195,
+         "p_hot": 0.22548387096774195,
+         "heater": false
+        },
+        "goals": {
+         "k": 0,
+         "k5": 0,
+         "n5": 0,
+         "k10": 0,
+         "n10": 0,
+         "p": 0.10823225806451613,
+         "p_hot": 0.10823225806451613,
+         "heater": false
+        },
+        "assists": {
+         "k": 0,
+         "k5": 0,
+         "n5": 0,
+         "k10": 0,
+         "n10": 0,
+         "p": 0.13529032258064516,
+         "p_hot": 0.13529032258064516,
+         "heater": false
+        }
+       },
+       "pos": "LW",
+       "gtd": false,
+       "role": "other",
+       "bias": null,
+       "gp": 0,
+       "pt_games": 0,
+       "l5": [
+        0,
+        0
+       ],
+       "ast_games": 0,
+       "goal_games": 0,
+       "two_games": 0,
+       "home_split": [
+        0,
+        0
+       ],
+       "away_split": [
+        0,
+        0
+       ],
+       "l5_venue": [
+        0,
+        0
+       ],
+       "l5_venue_two": 0,
+       "pp_toi": 0.0,
+       "toi": 0.0,
+       "p": 0.225,
+       "fair": "+343",
+       "min": "+370",
+       "p2": 0.036,
+       "fair2": "+2672",
+       "min2": "+2838",
+       "adj": [
+        [
+         "opp",
+         0.9019354838709678
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 0,
+        "new": true
+       },
+       "partners": [
+        {
          "name": "Nicolas Roy",
          "jersey": 10,
          "pp": 1,
-         "n": 1,
+         "n": 0,
+         "both": 0,
+         "either": 0
+        },
+        {
+         "name": "Zachary L'Heureux",
+         "jersey": 68,
+         "pp": null,
+         "n": 0,
          "both": 0,
          "either": 0
         }
@@ -7509,7 +7615,7 @@
          "heater": false
         }
        },
-       "pos": "LW",
+       "pos": "RW",
        "gtd": false,
        "role": "other",
        "bias": null,
@@ -7556,126 +7662,20 @@
        },
        "partners": [
         {
-         "name": "Parker Kelly",
-         "jersey": 17,
-         "pp": null,
-         "n": 4,
-         "both": 1,
-         "either": 1
-        },
-        {
          "name": "Matthew DiMarsico",
          "jersey": null,
          "pp": null,
          "n": 0,
          "both": 0,
          "either": 0
-        }
-       ]
-      },
-      {
-       "name": "Matthew DiMarsico",
-       "jersey": null,
-       "team": "COL",
-       "opp": "NYI",
-       "section": "F",
-       "home": true,
-       "line": 4,
-       "pp": null,
-       "sneaky": true,
-       "form": {
-        "points": {
-         "k": 0,
-         "k5": 0,
-         "n5": 0,
-         "k10": 0,
-         "n10": 0,
-         "p": 0.22548387096774195,
-         "p_hot": 0.22548387096774195,
-         "heater": false
-        },
-        "goals": {
-         "k": 0,
-         "k5": 0,
-         "n5": 0,
-         "k10": 0,
-         "n10": 0,
-         "p": 0.10823225806451613,
-         "p_hot": 0.10823225806451613,
-         "heater": false
-        },
-        "assists": {
-         "k": 0,
-         "k5": 0,
-         "n5": 0,
-         "k10": 0,
-         "n10": 0,
-         "p": 0.13529032258064516,
-         "p_hot": 0.13529032258064516,
-         "heater": false
-        }
-       },
-       "pos": "RW",
-       "gtd": false,
-       "role": "other",
-       "bias": null,
-       "gp": 0,
-       "pt_games": 0,
-       "l5": [
-        0,
-        0
-       ],
-       "ast_games": 0,
-       "goal_games": 0,
-       "two_games": 0,
-       "home_split": [
-        0,
-        0
-       ],
-       "away_split": [
-        0,
-        0
-       ],
-       "l5_venue": [
-        0,
-        0
-       ],
-       "l5_venue_two": 0,
-       "pp_toi": 0.0,
-       "toi": 0.0,
-       "p": 0.225,
-       "fair": "+343",
-       "min": "+370",
-       "p2": 0.036,
-       "fair2": "+2672",
-       "min2": "+2838",
-       "adj": [
-        [
-         "opp",
-         0.9019354838709678
-        ]
-       ],
-       "move": {
-        "ev": 0,
-        "pp": 0,
-        "new": true
-       },
-       "partners": [
-        {
-         "name": "Zachary L'Heureux",
-         "jersey": 68,
-         "pp": null,
-         "n": 0,
-         "both": 0,
-         "either": 0
         },
         {
-         "name": "Parker Kelly",
-         "jersey": 17,
-         "pp": null,
-         "n": 0,
+         "name": "Nicolas Roy",
+         "jersey": 10,
+         "pp": 1,
+         "n": 3,
          "both": 0,
-         "either": 0
+         "either": 1
         }
        ]
       },
@@ -7768,12 +7768,12 @@
        },
        "partners": [
         {
-         "name": "Mike Reilly",
-         "jersey": 5,
+         "name": "Noah Juulsen",
+         "jersey": 47,
          "pp": null,
-         "n": 6,
-         "both": 0,
-         "either": 1
+         "n": 8,
+         "both": 1,
+         "either": 3
         }
        ]
       },
@@ -7876,8 +7876,8 @@
        ]
       },
       {
-       "name": "Mike Reilly",
-       "jersey": 5,
+       "name": "Noah Juulsen",
+       "jersey": 47,
        "team": "COL",
        "opp": "NYI",
        "section": "D",
@@ -7887,13 +7887,13 @@
        "sneaky": true,
        "form": {
         "points": {
-         "k": 0,
-         "k5": 0,
+         "k": 3,
+         "k5": 1,
          "n5": 5,
-         "k10": 0,
-         "n10": 7,
-         "p": 0.11063741935483871,
-         "p_hot": 0.08297806451612903,
+         "k10": 1,
+         "n10": 10,
+         "p": 0.14081831425598335,
+         "p_hot": 0.15058401122019635,
          "heater": false
         },
         "goals": {
@@ -7901,19 +7901,19 @@
          "k5": 0,
          "n5": 5,
          "k10": 0,
-         "n10": 7,
-         "p": 0.02886193548387097,
-         "p_hot": 0.02164645161290323,
+         "n10": 10,
+         "p": 0.013965452653485953,
+         "p_hot": 0.018823001402524544,
          "heater": false
         },
         "assists": {
-         "k": 0,
-         "k5": 0,
+         "k": 3,
+         "k5": 1,
          "n5": 5,
-         "k10": 0,
-         "n10": 7,
-         "p": 0.08658580645161292,
-         "p_hot": 0.06493935483870968,
+         "k10": 1,
+         "n10": 10,
+         "p": 0.12918043704474505,
+         "p_hot": 0.13489817671809257,
          "heater": false
         }
        },
@@ -7921,34 +7921,34 @@
        "gtd": false,
        "role": "d",
        "bias": null,
-       "gp": 7,
-       "pt_games": 0,
+       "gp": 23,
+       "pt_games": 3,
        "l5": [
-        0,
+        1,
         5
        ],
-       "ast_games": 0,
+       "ast_games": 3,
        "goal_games": 0,
        "two_games": 0,
        "home_split": [
-        0,
-        3
+        2,
+        10
        ],
        "away_split": [
-        0,
-        4
+        1,
+        13
        ],
        "l5_venue": [
-        0,
-        3
+        2,
+        5
        ],
        "l5_venue_two": 0,
        "pp_toi": 0.0,
-       "toi": 11.8,
-       "p": 0.111,
-       "fair": "+804",
-       "min": "+858",
-       "p2": 0.014,
+       "toi": 11.5,
+       "p": 0.141,
+       "fair": "+610",
+       "min": "+653",
+       "p2": 0.007,
        "fair2": "+4900",
        "min2": "+4900",
        "adj": [
@@ -7960,16 +7960,16 @@
        "move": {
         "ev": 0,
         "pp": 0,
-        "new": false
+        "new": true
        },
        "partners": [
         {
          "name": "Brent Burns",
          "jersey": 84,
          "pp": null,
-         "n": 6,
-         "both": 0,
-         "either": 1
+         "n": 8,
+         "both": 1,
+         "either": 3
         }
        ]
       }
@@ -8009,8 +8009,8 @@
      "ppga_rk": 1,
      "l5_gf": 2.0,
      "l5_ga": 4.2,
-     "lineup_as_of": "2026-12-15T15:14:43.967Z",
-     "lineup_checked": "2026-12-16T16:30:40.943076+00:00",
+     "lineup_as_of": "2026-12-17T01:51:12.024Z",
+     "lineup_checked": "2026-12-17T01:54:48.204360+00:00",
      "lineup_stale": false,
      "out": [
       {
@@ -9212,12 +9212,12 @@
        },
        "partners": [
         {
-         "name": "Tom Willander",
+         "name": "Cameron Crotty",
          "jersey": 5,
          "pp": null,
-         "n": 15,
-         "both": 1,
-         "either": 5
+         "n": 4,
+         "both": 0,
+         "either": 1
         }
        ]
       },
@@ -9630,6 +9630,104 @@
        ]
       },
       {
+       "name": "Cameron Crotty",
+       "jersey": 5,
+       "team": "VAN",
+       "opp": "ANA",
+       "section": "D",
+       "home": false,
+       "line": 2,
+       "pp": null,
+       "sneaky": true,
+       "form": {
+        "points": {
+         "k": 0,
+         "k5": 0,
+         "n5": 5,
+         "k10": 0,
+         "n10": 5,
+         "p": 0.1598014888337469,
+         "p_hot": 0.11541218637992831,
+         "heater": false
+        },
+        "goals": {
+         "k": 0,
+         "k5": 0,
+         "n5": 5,
+         "k10": 0,
+         "n10": 5,
+         "p": 0.041687344913151354,
+         "p_hot": 0.030107526881720425,
+         "heater": false
+        },
+        "assists": {
+         "k": 0,
+         "k5": 0,
+         "n5": 5,
+         "k10": 0,
+         "n10": 5,
+         "p": 0.12506203473945407,
+         "p_hot": 0.09032258064516129,
+         "heater": false
+        }
+       },
+       "pos": "RD",
+       "gtd": false,
+       "role": "d",
+       "bias": null,
+       "gp": 5,
+       "pt_games": 0,
+       "l5": [
+        0,
+        5
+       ],
+       "ast_games": 0,
+       "goal_games": 0,
+       "two_games": 0,
+       "home_split": [
+        0,
+        1
+       ],
+       "away_split": [
+        0,
+        4
+       ],
+       "l5_venue": [
+        0,
+        4
+       ],
+       "l5_venue_two": 0,
+       "pp_toi": 0.0,
+       "toi": 9.2,
+       "p": 0.16,
+       "fair": "+526",
+       "min": "+563",
+       "p2": 0.021,
+       "fair2": "+4698",
+       "min2": "+4900",
+       "adj": [
+        [
+         "opp",
+         1.129032258064516
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 0,
+        "new": true
+       },
+       "partners": [
+        {
+         "name": "Jamie Oleksiak",
+         "jersey": 4,
+         "pp": null,
+         "n": 4,
+         "both": 0,
+         "either": 1
+        }
+       ]
+      },
+      {
        "name": "Chase Wouters",
        "jersey": 21,
        "team": "VAN",
@@ -9830,104 +9928,6 @@
          "n": 6,
          "both": 0,
          "either": 1
-        }
-       ]
-      },
-      {
-       "name": "Tom Willander",
-       "jersey": 5,
-       "team": "VAN",
-       "opp": "ANA",
-       "section": "D",
-       "home": false,
-       "line": 2,
-       "pp": null,
-       "sneaky": true,
-       "form": {
-        "points": {
-         "k": 3,
-         "k5": 0,
-         "n5": 5,
-         "k10": 0,
-         "n10": 10,
-         "p": 0.13661290322580644,
-         "p_hot": 0.09032258064516129,
-         "heater": false
-        },
-        "goals": {
-         "k": 0,
-         "k5": 0,
-         "n5": 5,
-         "k10": 0,
-         "n10": 10,
-         "p": 0.013548387096774193,
-         "p_hot": 0.023562412342215986,
-         "heater": false
-        },
-        "assists": {
-         "k": 3,
-         "k5": 0,
-         "n5": 5,
-         "k10": 0,
-         "n10": 10,
-         "p": 0.12532258064516127,
-         "p_hot": 0.07068723702664795,
-         "heater": false
-        }
-       },
-       "pos": "RD",
-       "gtd": false,
-       "role": "d",
-       "bias": null,
-       "gp": 32,
-       "pt_games": 3,
-       "l5": [
-        0,
-        5
-       ],
-       "ast_games": 3,
-       "goal_games": 0,
-       "two_games": 1,
-       "home_split": [
-        2,
-        14
-       ],
-       "away_split": [
-        1,
-        18
-       ],
-       "l5_venue": [
-        0,
-        5
-       ],
-       "l5_venue_two": 0,
-       "pp_toi": 0.6,
-       "toi": 19.2,
-       "p": 0.137,
-       "fair": "+632",
-       "min": "+676",
-       "p2": 0.035,
-       "fair2": "+2757",
-       "min2": "+2929",
-       "adj": [
-        [
-         "opp",
-         1.129032258064516
-        ]
-       ],
-       "move": {
-        "ev": 0,
-        "pp": -1,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Jamie Oleksiak",
-         "jersey": 4,
-         "pp": null,
-         "n": 15,
-         "both": 1,
-         "either": 5
         }
        ]
       }

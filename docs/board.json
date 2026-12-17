@@ -21314,7 +21314,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-17T01:49:45.285434+00:00",
+ "generated_utc": "2026-12-17T01:54:52.709135+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -25230,8 +25230,8 @@
     "goalie_source": "Conor McGahey",
     "sv": "0.905",
     "gaa": "2.32",
-    "lineup_as_of": "2026-12-16T19:18:53.072Z",
-    "lineup_checked": "2026-12-16T23:10:55.545894+00:00",
+    "lineup_as_of": "2026-12-17T01:52:30.827Z",
+    "lineup_checked": "2026-12-17T01:54:48.089186+00:00",
     "lineup_stale": false,
     "ga_rk": 27,
     "gf_rk": 3,
@@ -25246,6 +25246,16 @@
       "at": "2026-12-16T23:10:55.548675+00:00",
       "kind": "out",
       "text": "OUT: Logan O'Connor (was L4) \u2192 OUT"
+     },
+     {
+      "at": "2026-12-17T01:54:48.091559+00:00",
+      "kind": "in",
+      "text": "IN: Noah Juulsen \u2192 L3"
+     },
+     {
+      "at": "2026-12-17T01:54:48.091559+00:00",
+      "kind": "out",
+      "text": "OUT: Mike Reilly (was L3)"
      }
     ],
     "rates": {
@@ -25290,7 +25300,7 @@
      "away": "-112",
      "home": "-108",
      "provider": "Daily Faceoff",
-     "as_of": "2026-12-16T19:18:53.072Z"
+     "as_of": "2026-12-17T01:52:30.827Z"
     },
     "total": {
      "line": null,
@@ -27403,11 +27413,11 @@
     },
     "home": {
      "team": "COL",
-     "as_of": "2026-12-16T19:18:53.072Z",
-     "checked": "2026-12-16T23:10:55.545894+00:00",
+     "as_of": "2026-12-17T01:52:30.827Z",
+     "checked": "2026-12-17T01:54:48.089186+00:00",
      "stale": false,
-     "source": "Aarif Deen",
-     "updated_dfo": "2026-12-16T19:18:53.072Z",
+     "source": "Colleen Flynn",
+     "updated_dfo": "2026-12-17T01:52:30.827Z",
      "forwards": [
       [
        {
@@ -27719,9 +27729,71 @@
         }
        },
        {
+        "name": "Parker Kelly",
+        "jersey": 17,
+        "pos": "RW",
+        "slot": null,
+        "player_id": 8480448,
+        "dfo_id": 4600,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": 1,
+        "bias": "A",
+        "season": {
+         "a": 8,
+         "g": 6,
+         "gp": 33,
+         "p": 14,
+         "ppp": 0,
+         "sog": 44,
+         "toi_s": 26114
+        },
+        "last5": {
+         "a": 0,
+         "g": 0,
+         "gp": 5,
+         "p": 0,
+         "ppp": 0,
+         "sog": 11,
+         "toi_s": 3928
+        },
+        "l5_point_games": 0,
+        "gp": 33,
+        "move": {
+         "ev": 1,
+         "pp": 0,
+         "new": false
+        }
+       }
+      ],
+      [
+       {
+        "name": "Matthew DiMarsico",
+        "jersey": null,
+        "pos": "LW",
+        "slot": null,
+        "player_id": null,
+        "dfo_id": 33777,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": null,
+        "bias": null,
+        "season": {},
+        "last5": {},
+        "l5_point_games": 0,
+        "gp": 0,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": true
+        }
+       },
+       {
         "name": "Nicolas Roy",
         "jersey": 10,
-        "pos": "RW",
+        "pos": "C",
         "slot": null,
         "player_id": 8478462,
         "dfo_id": 3818,
@@ -27751,17 +27823,15 @@
         "l5_point_games": 0,
         "gp": 27,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
-       }
-      ],
-      [
+       },
        {
         "name": "Zachary L'Heureux",
         "jersey": 68,
-        "pos": "LW",
+        "pos": "RW",
         "slot": null,
         "player_id": 8482742,
         "dfo_id": 31229,
@@ -27794,66 +27864,6 @@
          "ev": 0,
          "pp": 0,
          "new": false
-        }
-       },
-       {
-        "name": "Parker Kelly",
-        "jersey": 17,
-        "pos": "C",
-        "slot": null,
-        "player_id": 8480448,
-        "dfo_id": 4600,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": 1,
-        "bias": "A",
-        "season": {
-         "a": 8,
-         "g": 6,
-         "gp": 33,
-         "p": 14,
-         "ppp": 0,
-         "sog": 44,
-         "toi_s": 26114
-        },
-        "last5": {
-         "a": 0,
-         "g": 0,
-         "gp": 5,
-         "p": 0,
-         "ppp": 0,
-         "sog": 11,
-         "toi_s": 3928
-        },
-        "l5_point_games": 0,
-        "gp": 33,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
-        "name": "Matthew DiMarsico",
-        "jersey": null,
-        "pos": "RW",
-        "slot": null,
-        "player_id": null,
-        "dfo_id": 33777,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": null,
-        "bias": null,
-        "season": {},
-        "last5": {},
-        "l5_point_games": 0,
-        "gp": 0,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": true
         }
        }
       ]
@@ -28017,41 +28027,41 @@
       ],
       [
        {
-        "name": "Mike Reilly",
-        "jersey": 5,
+        "name": "Noah Juulsen",
+        "jersey": 47,
         "pos": "LD",
         "slot": null,
-        "player_id": 8476422,
-        "dfo_id": 2469,
+        "player_id": 8478454,
+        "dfo_id": 2500,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 2,
+         "a": 3,
          "g": 0,
-         "gp": 15,
-         "p": 2,
+         "gp": 23,
+         "p": 3,
          "ppp": 0,
-         "sog": 11,
-         "toi_s": 11300
+         "sog": 10,
+         "toi_s": 17069
         },
         "last5": {
-         "a": 0,
+         "a": 1,
          "g": 0,
          "gp": 5,
-         "p": 0,
+         "p": 1,
          "ppp": 0,
-         "sog": 1,
-         "toi_s": 3527
+         "sog": 2,
+         "toi_s": 3450
         },
-        "l5_point_games": 0,
-        "gp": 7,
+        "l5_point_games": 1,
+        "gp": 23,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -28293,7 +28303,7 @@
         "l5_point_games": 0,
         "gp": 27,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -28603,7 +28613,7 @@
         "l5_point_games": 0,
         "gp": 33,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -28757,7 +28767,7 @@
         "l5_point_games": 0,
         "gp": 27,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -28906,12 +28916,12 @@
        "rating": 75.8675366476384
       },
       "d2": {
-       "rank": 13,
+       "rank": 12,
        "rating": 73.9048795137604
       },
       "d3": {
        "rank": 3,
-       "rating": 75.0102967553457
+       "rating": 74.66498255284536
       },
       "d4": {
        "rank": 1,
@@ -28926,12 +28936,12 @@
        "rating": 75.41854828251842
       },
       "f3": {
-       "rank": 5,
-       "rating": 74.93358044733586
+       "rank": 3,
+       "rating": 77.0022204858443
       },
       "f4": {
-       "rank": 27,
-       "rating": 0
+       "rank": 7,
+       "rating": 72.8649404088274
       },
       "g": {
        "rank": 3,
@@ -28977,13 +28987,24 @@
     "goalie_source": "Iain MacIntyre",
     "sv": "0.875",
     "gaa": "3.78",
-    "lineup_as_of": "2026-12-15T15:14:43.967Z",
-    "lineup_checked": "2026-12-16T16:30:40.943076+00:00",
+    "lineup_as_of": "2026-12-17T01:51:12.024Z",
+    "lineup_checked": "2026-12-17T01:54:48.204360+00:00",
     "lineup_stale": false,
     "ga_rk": 1,
     "gf_rk": 28,
     "ppga_rk": 1,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-17T01:54:48.206603+00:00",
+      "kind": "in",
+      "text": "IN: Cameron Crotty \u2192 L2"
+     },
+     {
+      "at": "2026-12-17T01:54:48.206603+00:00",
+      "kind": "out",
+      "text": "OUT: Tom Willander (was L2)"
+     }
+    ],
     "rates": {
      "gp": 36,
      "pp_gp": 36,
@@ -29774,11 +29795,11 @@
    "lineup": {
     "away": {
      "team": "VAN",
-     "as_of": "2026-12-15T15:14:43.967Z",
-     "checked": "2026-12-16T16:30:40.943076+00:00",
+     "as_of": "2026-12-17T01:51:12.024Z",
+     "checked": "2026-12-17T01:54:48.204360+00:00",
      "stale": false,
-     "source": "Last Game (2026-12-14)",
-     "updated_dfo": "2026-12-15T15:14:43.967Z",
+     "source": "Brendan Batchelor",
+     "updated_dfo": "2026-12-17T01:51:12.024Z",
      "forwards": [
       [
        {
@@ -30364,25 +30385,25 @@
         }
        },
        {
-        "name": "Tom Willander",
-        "jersey": 5,
+        "name": "Cameron Crotty",
+        "jersey": 51,
         "pos": "RD",
         "slot": null,
-        "player_id": 8484240,
-        "dfo_id": 38455,
+        "player_id": 8480075,
+        "dfo_id": 28075,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 4,
+         "a": 0,
          "g": 0,
-         "gp": 32,
-         "p": 4,
+         "gp": 8,
+         "p": 0,
          "ppp": 0,
-         "sog": 27,
-         "toi_s": 38097
+         "sog": 1,
+         "toi_s": 4756
         },
         "last5": {
          "a": 0,
@@ -30390,15 +30411,15 @@
          "gp": 5,
          "p": 0,
          "ppp": 0,
-         "sog": 3,
-         "toi_s": 5747
+         "sog": 1,
+         "toi_s": 2749
         },
         "l5_point_games": 0,
-        "gp": 32,
+        "gp": 5,
         "move": {
          "ev": 0,
-         "pp": -1,
-         "new": false
+         "pp": 0,
+         "new": true
         }
        }
       ],
@@ -31293,11 +31314,11 @@
        "rating": 71.1851359118453
       },
       "d2": {
-       "rank": 27,
+       "rank": 28,
        "rating": 71.40584302949271
       },
       "d3": {
-       "rank": 22,
+       "rank": 23,
        "rating": 69.36025608855621
       },
       "d4": {
@@ -31305,7 +31326,7 @@
        "rating": 0
       },
       "f1": {
-       "rank": 12,
+       "rank": 11,
        "rating": 75.92035397674816
       },
       "f2": {
@@ -31313,7 +31334,7 @@
        "rating": 0
       },
       "f3": {
-       "rank": 24,
+       "rank": 25,
        "rating": 0
       },
       "f4": {
