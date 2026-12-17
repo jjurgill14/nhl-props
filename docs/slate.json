@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generated_utc": "2026-12-17T01:39:32.401450+00:00",
+ "generated_utc": "2026-12-17T01:44:39.061499+00:00",
  "games": [
   {
    "game_id": 2026020547,
@@ -4024,8 +4024,8 @@
      "ppga_rk": 30,
      "l5_gf": 2.0,
      "l5_ga": 2.4,
-     "lineup_as_of": "2026-12-14T00:13:17.955Z",
-     "lineup_checked": "2026-12-16T16:30:40.580919+00:00",
+     "lineup_as_of": "2026-12-17T01:44:02.676Z",
+     "lineup_checked": "2026-12-17T01:44:36.157912+00:00",
      "lineup_stale": false,
      "out": [
       {
@@ -4047,6 +4047,11 @@
        "player": "Anthony Duclair",
        "status": "OUT",
        "news": "Duclair will be out for the next 4-6 weeks with a lower-body injury."
+      },
+      {
+       "player": "Tony DeAngelo",
+       "status": "DTD",
+       "news": "DeAngelo (undisclosed) will not play Wednesday in Colorado."
       }
      ],
      "lines": {
@@ -4063,10 +4068,10 @@
       "3": [
        "Ondrej Palat",
        "Jean-Gabriel Pageau",
-       "Matias Maccelli"
+       "Quinn Finley"
       ],
       "4": [
-       "Quinn Finley",
+       "Matias Maccelli",
        "Casey Cizikas",
        "Mitchell Chaffee"
       ]
@@ -4082,8 +4087,7 @@
       "Victor Eklund",
       "Brayden Schenn",
       "Emil Heineman",
-      "Quinn Finley",
-      "Tony DeAngelo"
+      "Quinn Finley"
      ],
      "players": [
       {
@@ -4415,7 +4419,7 @@
        "opp": "COL",
        "section": "F",
        "home": false,
-       "line": 3,
+       "line": 4,
        "pp": 1,
        "sneaky": false,
        "form": {
@@ -4450,7 +4454,7 @@
          "heater": false
         }
        },
-       "pos": "RW",
+       "pos": "LW",
        "gtd": false,
        "role": "pp1",
        "bias": "A",
@@ -4495,26 +4499,26 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": -1,
         "pp": 0,
         "new": false
        },
        "partners": [
         {
-         "name": "Ondrej Palat",
-         "jersey": 18,
-         "pp": null,
-         "n": 9,
-         "both": 0,
-         "either": 6
-        },
-        {
-         "name": "Jean-Gabriel Pageau",
-         "jersey": 44,
+         "name": "Casey Cizikas",
+         "jersey": 53,
          "pp": null,
          "n": 6,
-         "both": 1,
-         "either": 3
+         "both": 0,
+         "either": 5
+        },
+        {
+         "name": "Mitchell Chaffee",
+         "jersey": 41,
+         "pp": null,
+         "n": 2,
+         "both": 2,
+         "either": 2
         }
        ]
       },
@@ -5059,12 +5063,12 @@
          "either": 7
         },
         {
-         "name": "Matias Maccelli",
-         "jersey": 63,
-         "pp": 1,
-         "n": 6,
-         "both": 1,
-         "either": 3
+         "name": "Quinn Finley",
+         "jersey": 12,
+         "pp": 2,
+         "n": 0,
+         "both": 0,
+         "either": 0
         }
        ]
       },
@@ -5175,81 +5179,81 @@
        ]
       },
       {
-       "name": "Tony DeAngelo",
-       "jersey": 77,
+       "name": "Matthew Kessel",
+       "jersey": 4,
        "team": "NYI",
        "opp": "COL",
        "section": "D",
        "home": false,
        "line": 2,
-       "pp": 2,
+       "pp": null,
        "sneaky": true,
        "form": {
         "points": {
-         "k": 8,
+         "k": 6,
          "k5": 1,
          "n5": 5,
-         "k10": 2,
+         "k10": 3,
          "n10": 10,
-         "p": 0.18402890322580645,
-         "p_hot": 0.1613586760168303,
+         "p": 0.20038702795698923,
+         "p_hot": 0.19469724544179523,
          "heater": false
         },
         "goals": {
-         "k": 3,
+         "k": 0,
          "k5": 0,
          "n5": 5,
-         "k10": 1,
+         "k10": 0,
          "n10": 10,
-         "p": 0.06508339260424863,
-         "p_hot": 0.049341082748948106,
+         "p": 0.012268593548387097,
+         "p_hot": 0.01600251332398317,
          "heater": false
         },
         "assists": {
-         "k": 7,
+         "k": 6,
          "k5": 1,
          "n5": 5,
-         "k10": 1,
+         "k10": 3,
          "n10": 10,
-         "p": 0.15784592918961446,
-         "p_hot": 0.11468467882187938,
+         "p": 0.19016319999999998,
+         "p_hot": 0.18136181767180923,
          "heater": false
         }
        },
        "pos": "RD",
        "gtd": false,
        "role": "d",
-       "bias": null,
-       "gp": 33,
-       "pt_games": 8,
+       "bias": "A",
+       "gp": 22,
+       "pt_games": 6,
        "l5": [
         1,
         5
        ],
-       "ast_games": 7,
-       "goal_games": 3,
-       "two_games": 2,
+       "ast_games": 6,
+       "goal_games": 0,
+       "two_games": 1,
        "home_split": [
         5,
-        17
+        12
        ],
        "away_split": [
-        3,
-        16
+        1,
+        10
        ],
        "l5_venue": [
         1,
         5
        ],
        "l5_venue_two": 0,
-       "pp_toi": 1.8,
-       "toi": 20.4,
-       "p": 0.184,
-       "fair": "+443",
-       "min": "+476",
-       "p2": 0.038,
-       "fair2": "+2532",
-       "min2": "+2690",
+       "pp_toi": 0.0,
+       "toi": 15.8,
+       "p": 0.2,
+       "fair": "+399",
+       "min": "+429",
+       "p2": 0.029,
+       "fair2": "+3379",
+       "min2": "+3588",
        "adj": [
         [
          "opp",
@@ -5263,16 +5267,16 @@
        "move": {
         "ev": 0,
         "pp": 0,
-        "new": false
+        "new": true
        },
        "partners": [
         {
          "name": "Adam Pelech",
          "jersey": 3,
          "pp": null,
-         "n": 8,
+         "n": 2,
          "both": 0,
-         "either": 3
+         "either": 1
         }
        ]
       },
@@ -5369,12 +5373,12 @@
        },
        "partners": [
         {
-         "name": "Quinn Finley",
-         "jersey": 12,
-         "pp": 2,
-         "n": 1,
-         "both": 0,
-         "either": 0
+         "name": "Matias Maccelli",
+         "jersey": 63,
+         "pp": 1,
+         "n": 2,
+         "both": 2,
+         "either": 2
         },
         {
          "name": "Casey Cizikas",
@@ -5487,12 +5491,12 @@
          "either": 7
         },
         {
-         "name": "Matias Maccelli",
-         "jersey": 63,
-         "pp": 1,
-         "n": 9,
+         "name": "Quinn Finley",
+         "jersey": 12,
+         "pp": 2,
+         "n": 0,
          "both": 0,
-         "either": 6
+         "either": 0
         }
        ]
       },
@@ -5605,7 +5609,7 @@
        "opp": "COL",
        "section": "F",
        "home": false,
-       "line": 4,
+       "line": 3,
        "pp": 2,
        "sneaky": true,
        "form": {
@@ -5640,7 +5644,7 @@
          "heater": false
         }
        },
-       "pos": "LW",
+       "pos": "RW",
        "gtd": false,
        "role": "other",
        "bias": null,
@@ -5685,24 +5689,24 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": 1,
         "pp": 0,
         "new": false
        },
        "partners": [
         {
-         "name": "Casey Cizikas",
-         "jersey": 53,
+         "name": "Ondrej Palat",
+         "jersey": 18,
          "pp": null,
-         "n": 1,
+         "n": 0,
          "both": 0,
          "either": 0
         },
         {
-         "name": "Mitchell Chaffee",
-         "jersey": 41,
+         "name": "Jean-Gabriel Pageau",
+         "jersey": 44,
          "pp": null,
-         "n": 1,
+         "n": 0,
          "both": 0,
          "either": 0
         }
@@ -5801,12 +5805,12 @@
        },
        "partners": [
         {
-         "name": "Quinn Finley",
-         "jersey": 12,
-         "pp": 2,
-         "n": 1,
+         "name": "Matias Maccelli",
+         "jersey": 63,
+         "pp": 1,
+         "n": 6,
          "both": 0,
-         "either": 0
+         "either": 5
         },
         {
          "name": "Mitchell Chaffee",
@@ -5911,12 +5915,12 @@
        },
        "partners": [
         {
-         "name": "Tony DeAngelo",
-         "jersey": 77,
-         "pp": 2,
-         "n": 8,
+         "name": "Matthew Kessel",
+         "jersey": 4,
+         "pp": null,
+         "n": 2,
          "both": 0,
-         "either": 3
+         "either": 1
         }
        ]
       },

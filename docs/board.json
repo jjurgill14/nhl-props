@@ -21314,7 +21314,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-17T01:39:33.228876+00:00",
+ "generated_utc": "2026-12-17T01:44:39.878032+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -25161,13 +25161,24 @@
     "goalie_source": "Stefen Rosner",
     "sv": "0.895",
     "gaa": "2.87",
-    "lineup_as_of": "2026-12-14T00:13:17.955Z",
-    "lineup_checked": "2026-12-16T16:30:40.580919+00:00",
+    "lineup_as_of": "2026-12-17T01:44:02.676Z",
+    "lineup_checked": "2026-12-17T01:44:36.157912+00:00",
     "lineup_stale": false,
     "ga_rk": 26,
     "gf_rk": 25,
     "ppga_rk": 30,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-17T01:44:36.160333+00:00",
+      "kind": "in",
+      "text": "IN: Matthew Kessel \u2192 L2"
+     },
+     {
+      "at": "2026-12-17T01:44:36.160333+00:00",
+      "kind": "out",
+      "text": "OUT: Tony DeAngelo (was L2) \u2192 DTD"
+     }
+    ],
     "rates": {
      "gp": 33,
      "pp_gp": 33,
@@ -25817,11 +25828,11 @@
    "lineup": {
     "away": {
      "team": "NYI",
-     "as_of": "2026-12-14T00:13:17.955Z",
-     "checked": "2026-12-16T16:30:40.580919+00:00",
+     "as_of": "2026-12-17T01:44:02.676Z",
+     "checked": "2026-12-17T01:44:36.157912+00:00",
      "stale": false,
-     "source": "Stefen Rosner",
-     "updated_dfo": "2026-12-14T00:13:17.955Z",
+     "source": "Andrew Gross",
+     "updated_dfo": "2026-12-17T01:44:02.676Z",
      "forwards": [
       [
        {
@@ -26133,49 +26144,9 @@
         }
        },
        {
-        "name": "Matias Maccelli",
-        "jersey": 63,
-        "pos": "RW",
-        "slot": null,
-        "player_id": 8481711,
-        "dfo_id": 30063,
-        "gtd": false,
-        "injury": null,
-        "pp": 1,
-        "pk": null,
-        "bias": "A",
-        "season": {
-         "a": 11,
-         "g": 3,
-         "gp": 24,
-         "p": 14,
-         "ppp": 5,
-         "sog": 35,
-         "toi_s": 21656
-        },
-        "last5": {
-         "a": 1,
-         "g": 0,
-         "gp": 5,
-         "p": 1,
-         "ppp": 1,
-         "sog": 4,
-         "toi_s": 4687
-        },
-        "l5_point_games": 1,
-        "gp": 24,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       }
-      ],
-      [
-       {
         "name": "Quinn Finley",
         "jersey": 12,
-        "pos": "LW",
+        "pos": "RW",
         "slot": null,
         "player_id": 8483441,
         "dfo_id": 33764,
@@ -26205,7 +26176,47 @@
         "l5_point_games": 0,
         "gp": 2,
         "move": {
-         "ev": 0,
+         "ev": 1,
+         "pp": 0,
+         "new": false
+        }
+       }
+      ],
+      [
+       {
+        "name": "Matias Maccelli",
+        "jersey": 63,
+        "pos": "LW",
+        "slot": null,
+        "player_id": 8481711,
+        "dfo_id": 30063,
+        "gtd": false,
+        "injury": null,
+        "pp": 1,
+        "pk": null,
+        "bias": "A",
+        "season": {
+         "a": 11,
+         "g": 3,
+         "gp": 24,
+         "p": 14,
+         "ppp": 5,
+         "sog": 35,
+         "toi_s": 21656
+        },
+        "last5": {
+         "a": 1,
+         "g": 0,
+         "gp": 5,
+         "p": 1,
+         "ppp": 1,
+         "sog": 4,
+         "toi_s": 4687
+        },
+        "l5_point_games": 1,
+        "gp": 24,
+        "move": {
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -26407,25 +26418,25 @@
         }
        },
        {
-        "name": "Tony DeAngelo",
-        "jersey": 77,
+        "name": "Matthew Kessel",
+        "jersey": 4,
         "pos": "RD",
         "slot": null,
-        "player_id": 8477950,
-        "dfo_id": 2664,
+        "player_id": 8482516,
+        "dfo_id": 30737,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": null,
         "pk": null,
-        "bias": null,
+        "bias": "A",
         "season": {
-         "a": 7,
-         "g": 3,
-         "gp": 33,
-         "p": 10,
-         "ppp": 2,
-         "sog": 49,
-         "toi_s": 36587
+         "a": 6,
+         "g": 0,
+         "gp": 22,
+         "p": 6,
+         "ppp": 0,
+         "sog": 17,
+         "toi_s": 18869
         },
         "last5": {
          "a": 1,
@@ -26433,15 +26444,15 @@
          "gp": 5,
          "p": 1,
          "ppp": 0,
-         "sog": 11,
-         "toi_s": 6116
+         "sog": 2,
+         "toi_s": 4753
         },
         "l5_point_games": 1,
-        "gp": 33,
+        "gp": 22,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        }
       ],
@@ -26723,7 +26734,7 @@
         "l5_point_games": 1,
         "gp": 24,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -26953,40 +26964,40 @@
         "l5_point_games": 0,
         "gp": 2,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
        },
        {
-        "name": "Tony DeAngelo",
-        "jersey": 77,
+        "name": "Matthew Schaefer",
+        "jersey": 48,
         "pos": null,
         "slot": 5,
-        "player_id": 8477950,
-        "dfo_id": 2664,
+        "player_id": 8485366,
+        "dfo_id": 38474,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": 1,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 7,
-         "g": 3,
+         "a": 19,
+         "g": 9,
          "gp": 33,
-         "p": 10,
-         "ppp": 2,
-         "sog": 49,
-         "toi_s": 36587
+         "p": 28,
+         "ppp": 7,
+         "sog": 113,
+         "toi_s": 53519
         },
         "last5": {
-         "a": 1,
+         "a": 2,
          "g": 0,
          "gp": 5,
-         "p": 1,
+         "p": 2,
          "ppp": 0,
-         "sog": 11,
-         "toi_s": 6116
+         "sog": 22,
+         "toi_s": 8689
         },
         "l5_point_games": 1,
         "gp": 33,
@@ -27328,6 +27339,11 @@
        "player": "Anthony Duclair",
        "status": "OUT",
        "news": "Duclair will be out for the next 4-6 weeks with a lower-body injury."
+      },
+      {
+       "player": "Tony DeAngelo",
+       "status": "DTD",
+       "news": "DeAngelo (undisclosed) will not play Wednesday in Colorado."
       }
      ],
      "unit_ratings": {
@@ -27336,11 +27352,11 @@
        "rating": 0
       },
       "d2": {
-       "rank": 11,
-       "rating": 74.04184643933615
+       "rank": 19,
+       "rating": 72.89063066486271
       },
       "d3": {
-       "rank": 10,
+       "rank": 11,
        "rating": 72.77989310149604
       },
       "d4": {
@@ -27348,7 +27364,7 @@
        "rating": 0
       },
       "f1": {
-       "rank": 13,
+       "rank": 12,
        "rating": 75.82764838799709
       },
       "f2": {
@@ -27356,11 +27372,11 @@
        "rating": 76.62900944860871
       },
       "f3": {
-       "rank": 15,
+       "rank": 16,
        "rating": 72.70576364811642
       },
       "f4": {
-       "rank": 20,
+       "rank": 18,
        "rating": 71.20953870218761
       },
       "g": {
