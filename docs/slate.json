@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "generated_utc": "2026-12-17T22:55:36.353921+00:00",
+ "generated_utc": "2026-12-17T23:10:55.635162+00:00",
  "games": [
   {
    "game_id": 2026020551,
@@ -17,12 +17,12 @@
      "home": false,
      "b2b": false,
      "goalie": "Joel Hofer",
-     "goalie_status": "",
-     "goalie_news": "",
-     "goalie_source": "",
+     "goalie_status": "Confirmed",
+     "goalie_news": "Hofer will start in Boston on Thursday.",
+     "goalie_source": "Jeremy Rutherford",
      "sv": "0.918",
      "gaa": "2.4",
-     "ml": "-198",
+     "ml": "-205",
      "gp": 35,
      "gf": 3.1714285714285713,
      "gf_rk": 15,
@@ -1959,7 +1959,7 @@
      "goalie_source": "Scott McLaughlin",
      "sv": "0.891",
      "gaa": "3.06",
-     "ml": "164",
+     "ml": "170",
      "gp": 33,
      "gf": 3.4545454545454546,
      "gf_rk": 8,
@@ -29238,8 +29238,8 @@
      "ppga_rk": 5,
      "l5_gf": 3.2,
      "l5_ga": 2.2,
-     "lineup_as_of": "2026-12-16T16:39:49.302Z",
-     "lineup_checked": "2026-12-17T09:39:47.368278+00:00",
+     "lineup_as_of": "2026-12-17T18:30:35.156Z",
+     "lineup_checked": "2026-12-17T23:10:41.376029+00:00",
      "lineup_stale": false,
      "out": [
       {
@@ -29250,7 +29250,7 @@
       {
        "player": "Mikhail Sergachev",
        "status": "DTD",
-       "news": "The Mammoth have placed Mikhail Sergachev (lower-body) on IR."
+       "news": "Sergachev (lower-body) will be a game-time decision vs. Carolina on Thursday."
       }
      ],
      "lines": {
@@ -29272,22 +29272,22 @@
       "4": [
        "Yegor Borikov",
        "Kevin Stenlund",
-       "Kailer Yamamoto"
+       "Liam O'Brien"
       ]
      },
      "pp1": [
       "Dylan Guenther",
       "Logan Cooley",
       "Nick Schmaltz",
-      "Clayton Keller",
-      "Dmitri Simashev"
+      "Mikhail Sergachev",
+      "Clayton Keller"
      ],
      "pp2": [
-      "Kailer Yamamoto",
-      "Barrett Hayton",
       "Anders Lee",
-      "Zac Jones",
-      "Vincent Trocheck"
+      "Barrett Hayton",
+      "Vincent Trocheck",
+      "John Marino",
+      "Dmitri Simashev"
      ],
      "players": [
       {
@@ -29605,6 +29605,104 @@
          "n": 9,
          "both": 3,
          "either": 7
+        }
+       ]
+      },
+      {
+       "name": "Mikhail Sergachev",
+       "jersey": 98,
+       "team": "UTA",
+       "opp": "CAR",
+       "section": "D",
+       "home": true,
+       "line": 1,
+       "pp": 1,
+       "sneaky": false,
+       "form": {
+        "points": {
+         "k": 18,
+         "k5": 3,
+         "n5": 5,
+         "k10": 4,
+         "n10": 10,
+         "p": 0.5226666666666666,
+         "p_hot": 0.41634782608695653,
+         "heater": false
+        },
+        "goals": {
+         "k": 7,
+         "k5": 1,
+         "n5": 5,
+         "k10": 2,
+         "n10": 10,
+         "p": 0.1913333333333333,
+         "p_hot": 0.15339130434782608,
+         "heater": false
+        },
+        "assists": {
+         "k": 15,
+         "k5": 3,
+         "n5": 5,
+         "k10": 4,
+         "n10": 10,
+         "p": 0.4396,
+         "p_hot": 0.395895652173913,
+         "heater": true
+        }
+       },
+       "pos": "LD",
+       "gtd": true,
+       "role": "d_pp1",
+       "bias": "A",
+       "gp": 28,
+       "pt_games": 18,
+       "l5": [
+        3,
+        5
+       ],
+       "ast_games": 15,
+       "goal_games": 7,
+       "two_games": 7,
+       "home_split": [
+        7,
+        11
+       ],
+       "away_split": [
+        11,
+        17
+       ],
+       "l5_venue": [
+        1,
+        5
+       ],
+       "l5_venue_two": 1,
+       "pp_toi": 2.0,
+       "toi": 22.6,
+       "p": 0.523,
+       "fair": "-109",
+       "min": "+103",
+       "p2": 0.186,
+       "fair2": "+438",
+       "min2": "+471",
+       "adj": [
+        [
+         "opp",
+         0.84
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 0,
+        "new": true
+       },
+       "partners": [
+        {
+         "name": "MacKenzie Weegar",
+         "jersey": 52,
+         "pp": null,
+         "n": 20,
+         "both": 4,
+         "either": 16
         }
        ]
       },
@@ -29927,112 +30025,6 @@
        ]
       },
       {
-       "name": "Kailer Yamamoto",
-       "jersey": 56,
-       "team": "UTA",
-       "opp": "CAR",
-       "section": "F",
-       "home": true,
-       "line": 4,
-       "pp": 2,
-       "sneaky": true,
-       "form": {
-        "points": {
-         "k": 11,
-         "k5": 1,
-         "n5": 5,
-         "k10": 2,
-         "n10": 10,
-         "p": 0.3309090909090909,
-         "p_hot": 0.1826086956521739,
-         "heater": false
-        },
-        "goals": {
-         "k": 3,
-         "k5": 0,
-         "n5": 5,
-         "k10": 0,
-         "n10": 10,
-         "p": 0.10079999999999999,
-         "p_hot": 0.03506086956521739,
-         "heater": false
-        },
-        "assists": {
-         "k": 9,
-         "k5": 1,
-         "n5": 5,
-         "k10": 2,
-         "n10": 10,
-         "p": 0.2596363636363636,
-         "p_hot": 0.15339130434782608,
-         "heater": false
-        }
-       },
-       "pos": "RW",
-       "gtd": false,
-       "role": "other",
-       "bias": null,
-       "gp": 25,
-       "pt_games": 11,
-       "l5": [
-        1,
-        5
-       ],
-       "ast_games": 9,
-       "goal_games": 3,
-       "two_games": 2,
-       "home_split": [
-        7,
-        14
-       ],
-       "away_split": [
-        4,
-        11
-       ],
-       "l5_venue": [
-        1,
-        5
-       ],
-       "l5_venue_two": 0,
-       "pp_toi": 1.2,
-       "toi": 13.9,
-       "p": 0.331,
-       "fair": "+202",
-       "min": "+220",
-       "p2": 0.059,
-       "fair2": "+1593",
-       "min2": "+1695",
-       "adj": [
-        [
-         "opp",
-         0.84
-        ]
-       ],
-       "move": {
-        "ev": 0,
-        "pp": 0,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Yegor Borikov",
-         "jersey": 65,
-         "pp": null,
-         "n": 5,
-         "both": 0,
-         "either": 1
-        },
-        {
-         "name": "Kevin Stenlund",
-         "jersey": 82,
-         "pp": null,
-         "n": 4,
-         "both": 0,
-         "either": 2
-        }
-       ]
-      },
-      {
        "name": "Barrett Hayton",
        "jersey": 27,
        "team": "UTA",
@@ -30145,9 +30137,9 @@
        "opp": "CAR",
        "section": "D",
        "home": true,
-       "line": 1,
-       "pp": 1,
-       "sneaky": false,
+       "line": 2,
+       "pp": 2,
+       "sneaky": true,
        "form": {
         "points": {
          "k": 11,
@@ -30155,8 +30147,8 @@
          "n5": 5,
          "k10": 4,
          "n10": 10,
-         "p": 0.29400000000000004,
-         "p_hot": 0.3798260869565217,
+         "p": 0.24512727272727272,
+         "p_hot": 0.28633043478260867,
          "heater": false
         },
         "goals": {
@@ -30165,8 +30157,8 @@
          "n5": 5,
          "k10": 2,
          "n10": 10,
-         "p": 0.15654545454545452,
-         "p_hot": 0.18991304347826085,
+         "p": 0.1428,
+         "p_hot": 0.16361739130434785,
          "heater": true
         },
         "assists": {
@@ -30175,14 +30167,14 @@
          "n5": 5,
          "k10": 2,
          "n10": 10,
-         "p": 0.14967272727272726,
-         "p_hot": 0.21328695652173912,
+         "p": 0.10385454545454545,
+         "p_hot": 0.12563478260869565,
          "heater": false
         }
        },
        "pos": "LD",
        "gtd": false,
-       "role": "d_pp1",
+       "role": "d",
        "bias": "G",
        "gp": 36,
        "pt_games": 11,
@@ -30208,12 +30200,12 @@
        "l5_venue_two": 0,
        "pp_toi": 3.8,
        "toi": 22.9,
-       "p": 0.294,
-       "fair": "+240",
-       "min": "+261",
-       "p2": 0.057,
-       "fair2": "+1670",
-       "min2": "+1776",
+       "p": 0.245,
+       "fair": "+308",
+       "min": "+332",
+       "p2": 0.043,
+       "fair2": "+2238",
+       "min2": "+2379",
        "adj": [
         [
          "opp",
@@ -30221,18 +30213,18 @@
         ]
        ],
        "move": {
-        "ev": 0,
-        "pp": 0,
+        "ev": -1,
+        "pp": -1,
         "new": false
        },
        "partners": [
         {
-         "name": "MacKenzie Weegar",
-         "jersey": 52,
+         "name": "Andrew Peeke",
+         "jersey": 20,
          "pp": null,
-         "n": 15,
+         "n": 12,
          "both": 3,
-         "either": 5
+         "either": 7
         }
        ]
       },
@@ -30243,7 +30235,7 @@
        "opp": "CAR",
        "section": "D",
        "home": true,
-       "line": 3,
+       "line": 2,
        "pp": null,
        "sneaky": true,
        "form": {
@@ -30319,18 +30311,18 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": 1,
         "pp": 0,
         "new": false
        },
        "partners": [
         {
-         "name": "Zac Jones",
-         "jersey": 15,
+         "name": "Dmitri Simashev",
+         "jersey": 26,
          "pp": 2,
-         "n": 8,
-         "both": 0,
-         "either": 2
+         "n": 12,
+         "both": 3,
+         "either": 7
         }
        ]
       },
@@ -30341,8 +30333,8 @@
        "opp": "CAR",
        "section": "D",
        "home": true,
-       "line": 2,
-       "pp": null,
+       "line": 3,
+       "pp": 2,
        "sneaky": true,
        "form": {
         "points": {
@@ -30417,8 +30409,8 @@
         ]
        ],
        "move": {
-        "ev": 0,
-        "pp": 0,
+        "ev": -1,
+        "pp": 1,
         "new": false
        },
        "partners": [
@@ -30627,12 +30619,12 @@
        },
        "partners": [
         {
-         "name": "Dmitri Simashev",
-         "jersey": 26,
+         "name": "Mikhail Sergachev",
+         "jersey": 98,
          "pp": 1,
-         "n": 15,
-         "both": 3,
-         "either": 5
+         "n": 20,
+         "both": 4,
+         "either": 16
         }
        ]
       },
@@ -30839,110 +30831,12 @@
          "either": 3
         },
         {
-         "name": "Kailer Yamamoto",
-         "jersey": 56,
-         "pp": 2,
-         "n": 4,
-         "both": 0,
-         "either": 2
-        }
-       ]
-      },
-      {
-       "name": "Zac Jones",
-       "jersey": 15,
-       "team": "UTA",
-       "opp": "CAR",
-       "section": "D",
-       "home": true,
-       "line": 3,
-       "pp": 2,
-       "sneaky": true,
-       "form": {
-        "points": {
-         "k": 4,
-         "k5": 2,
-         "n5": 5,
-         "k10": 3,
-         "n10": 10,
-         "p": 0.19622399999999998,
-         "p_hot": 0.2498086956521739,
-         "heater": false
-        },
-        "goals": {
-         "k": 2,
-         "k5": 1,
-         "n5": 5,
-         "k10": 1,
-         "n10": 10,
-         "p": 0.083328,
-         "p_hot": 0.09057391304347825,
-         "heater": false
-        },
-        "assists": {
-         "k": 2,
-         "k5": 1,
-         "n5": 5,
-         "k10": 2,
-         "n10": 10,
-         "p": 0.11558399999999999,
-         "p_hot": 0.1621565217391304,
-         "heater": false
-        }
-       },
-       "pos": "LD",
-       "gtd": false,
-       "role": "d",
-       "bias": "A",
-       "gp": 17,
-       "pt_games": 4,
-       "l5": [
-        2,
-        5
-       ],
-       "ast_games": 2,
-       "goal_games": 2,
-       "two_games": 1,
-       "home_split": [
-        2,
-        9
-       ],
-       "away_split": [
-        2,
-        8
-       ],
-       "l5_venue": [
-        1,
-        5
-       ],
-       "l5_venue_two": 0,
-       "pp_toi": 1.5,
-       "toi": 14.9,
-       "p": 0.196,
-       "fair": "+410",
-       "min": "+440",
-       "p2": 0.042,
-       "fair2": "+2300",
-       "min2": "+2444",
-       "adj": [
-        [
-         "opp",
-         0.84
-        ]
-       ],
-       "move": {
-        "ev": 0,
-        "pp": 0,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Andrew Peeke",
-         "jersey": 20,
+         "name": "Liam O'Brien",
+         "jersey": 38,
          "pp": null,
-         "n": 8,
-         "both": 0,
-         "either": 2
+         "n": 15,
+         "both": 1,
+         "either": 3
         }
        ]
       },
@@ -31043,12 +30937,12 @@
          "either": 3
         },
         {
-         "name": "Kailer Yamamoto",
-         "jersey": 56,
-         "pp": 2,
-         "n": 5,
+         "name": "Liam O'Brien",
+         "jersey": 38,
+         "pp": null,
+         "n": 0,
          "both": 0,
-         "either": 1
+         "either": 0
         }
        ]
       },
@@ -31059,7 +30953,7 @@
        "opp": "CAR",
        "section": "D",
        "home": true,
-       "line": 2,
+       "line": 3,
        "pp": null,
        "sneaky": true,
        "form": {
@@ -31135,7 +31029,7 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": -1,
         "pp": 0,
         "new": false
        },
@@ -31143,10 +31037,116 @@
         {
          "name": "John Marino",
          "jersey": 6,
-         "pp": null,
+         "pp": 2,
          "n": 13,
          "both": 0,
          "either": 5
+        }
+       ]
+      },
+      {
+       "name": "Liam O'Brien",
+       "jersey": 38,
+       "team": "UTA",
+       "opp": "CAR",
+       "section": "F",
+       "home": true,
+       "line": 4,
+       "pp": null,
+       "sneaky": true,
+       "form": {
+        "points": {
+         "k": 1,
+         "k5": 0,
+         "n5": 5,
+         "k10": 1,
+         "n10": 10,
+         "p": 0.10079999999999999,
+         "p_hot": 0.10956521739130434,
+         "heater": false
+        },
+        "goals": {
+         "k": 1,
+         "k5": 0,
+         "n5": 5,
+         "k10": 1,
+         "n10": 10,
+         "p": 0.065856,
+         "p_hot": 0.07158260869565217,
+         "heater": false
+        },
+        "assists": {
+         "k": 0,
+         "k5": 0,
+         "n5": 5,
+         "k10": 0,
+         "n10": 10,
+         "p": 0.04032,
+         "p_hot": 0.04382608695652174,
+         "heater": false
+        }
+       },
+       "pos": "RW",
+       "gtd": false,
+       "role": "other",
+       "bias": null,
+       "gp": 17,
+       "pt_games": 1,
+       "l5": [
+        0,
+        5
+       ],
+       "ast_games": 0,
+       "goal_games": 1,
+       "two_games": 0,
+       "home_split": [
+        1,
+        7
+       ],
+       "away_split": [
+        0,
+        10
+       ],
+       "l5_venue": [
+        1,
+        5
+       ],
+       "l5_venue_two": 0,
+       "pp_toi": 0.0,
+       "toi": 10.4,
+       "p": 0.101,
+       "fair": "+892",
+       "min": "+952",
+       "p2": 0.011,
+       "fair2": "+4900",
+       "min2": "+4900",
+       "adj": [
+        [
+         "opp",
+         0.84
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 0,
+        "new": true
+       },
+       "partners": [
+        {
+         "name": "Yegor Borikov",
+         "jersey": 65,
+         "pp": null,
+         "n": 0,
+         "both": 0,
+         "either": 0
+        },
+        {
+         "name": "Kevin Stenlund",
+         "jersey": 82,
+         "pp": null,
+         "n": 15,
+         "both": 1,
+         "either": 3
         }
        ]
       }
