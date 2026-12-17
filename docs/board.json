@@ -34468,7 +34468,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-17T21:24:53.899704+00:00",
+ "generated_utc": "2026-12-17T21:40:02.552971+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -54172,13 +54172,24 @@
     "goalie_source": "Amanda Stein",
     "sv": "0.911",
     "gaa": "2.31",
-    "lineup_as_of": "2026-12-16T16:24:12.914Z",
-    "lineup_checked": "2026-12-17T09:39:47.018002+00:00",
+    "lineup_as_of": "2026-12-17T16:16:58.060Z",
+    "lineup_checked": "2026-12-17T21:39:57.714413+00:00",
     "lineup_stale": false,
     "ga_rk": 25,
     "gf_rk": 2,
     "ppga_rk": 14,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-17T21:39:57.716221+00:00",
+      "kind": "in",
+      "text": "IN: Lenni Hameenaho \u2192 L4"
+     },
+     {
+      "at": "2026-12-17T21:39:57.716221+00:00",
+      "kind": "out",
+      "text": "OUT: Ben Steeves (was L4)"
+     }
+    ],
     "rates": {
      "gp": 34,
      "pp_gp": 34,
@@ -54221,7 +54232,7 @@
      "away": "-142",
      "home": "+120",
      "provider": "Daily Faceoff",
-     "as_of": "2026-12-16T16:24:12.914Z"
+     "as_of": "2026-12-17T16:16:58.060Z"
     },
     "total": {
      "line": null,
@@ -54406,17 +54417,17 @@
       ]
      },
      {
-      "selection": "Auston Matthews \u00b7 1+ assist",
-      "prob": 0.384,
-      "fair": "+160",
-      "need": "+176",
-      "rationale": "Assist in 15 of 35 this season \u00b7 0 of L5",
-      "player": "Auston Matthews",
-      "team": "TOR",
-      "pp": 1,
-      "line": 1,
+      "selection": "Lenni Hameenaho \u00b7 1+ assist",
+      "prob": 0.389,
+      "fair": "+157",
+      "need": "+172",
+      "rationale": "Assist in 5 of 9 this season \u00b7 3 of L5",
+      "player": "Lenni Hameenaho",
+      "team": "NJD",
+      "pp": null,
+      "line": 4,
       "players": [
-       8479318
+       8484177
       ]
      }
     ],
@@ -54524,6 +54535,21 @@
      }
     ],
     "sneaky_assist": [
+     {
+      "selection": "Lenni Hameenaho \u00b7 1+ assist",
+      "prob": 0.446,
+      "fair": "+124",
+      "need": "+138",
+      "rationale": "L4 \u00b7 3 of L5 \u00b7 5 of L10 \u00b7 5 of 9 season",
+      "player": "Lenni Hameenaho",
+      "team": "NJD",
+      "pp": null,
+      "line": 4,
+      "players": [
+       8484177
+      ],
+      "sneaky": true
+     },
      {
       "selection": "Jonas Siegenthaler \u00b7 1+ assist",
       "prob": 0.392,
@@ -56396,11 +56422,11 @@
     },
     "home": {
      "team": "NJD",
-     "as_of": "2026-12-16T16:24:12.914Z",
-     "checked": "2026-12-17T09:39:47.018002+00:00",
+     "as_of": "2026-12-17T16:16:58.060Z",
+     "checked": "2026-12-17T21:39:57.714413+00:00",
      "stale": false,
-     "source": "Last Game (2026-12-15)",
-     "updated_dfo": "2026-12-16T16:24:12.914Z",
+     "source": "Amanda Stein",
+     "updated_dfo": "2026-12-17T16:16:58.060Z",
      "forwards": [
       [
        {
@@ -56752,37 +56778,37 @@
       ],
       [
        {
-        "name": "Ben Steeves",
-        "jersey": 68,
+        "name": "Jesper Boqvist",
+        "jersey": 70,
         "pos": "LW",
         "slot": null,
-        "player_id": 8484834,
-        "dfo_id": 36159,
+        "player_id": 8480003,
+        "dfo_id": 28107,
         "gtd": false,
         "injury": null,
         "pp": null,
-        "pk": null,
-        "bias": null,
+        "pk": 2,
+        "bias": "A",
         "season": {
-         "a": 1,
-         "g": 0,
-         "gp": 3,
-         "p": 1,
-         "ppp": 0,
-         "sog": 4,
-         "toi_s": 1432
+         "a": 7,
+         "g": 8,
+         "gp": 32,
+         "p": 15,
+         "ppp": 1,
+         "sog": 41,
+         "toi_s": 21855
         },
         "last5": {
-         "a": 3,
-         "g": 0,
+         "a": 1,
+         "g": 1,
          "gp": 5,
-         "p": 3,
+         "p": 2,
          "ppp": 0,
-         "sog": 5,
-         "toi_s": 3153
+         "sog": 9,
+         "toi_s": 3375
         },
-        "l5_point_games": 1,
-        "gp": 3,
+        "l5_point_games": 2,
+        "gp": 32,
         "move": {
          "ev": 0,
          "pp": 0,
@@ -56828,41 +56854,41 @@
         }
        },
        {
-        "name": "Jesper Boqvist",
-        "jersey": 70,
+        "name": "Lenni Hameenaho",
+        "jersey": 29,
         "pos": "RW",
         "slot": null,
-        "player_id": 8480003,
-        "dfo_id": 28107,
+        "player_id": 8484177,
+        "dfo_id": 38454,
         "gtd": false,
         "injury": null,
         "pp": null,
-        "pk": 2,
+        "pk": null,
         "bias": "A",
         "season": {
-         "a": 7,
-         "g": 8,
-         "gp": 32,
-         "p": 15,
-         "ppp": 1,
-         "sog": 41,
-         "toi_s": 21855
+         "a": 6,
+         "g": 2,
+         "gp": 9,
+         "p": 8,
+         "ppp": 0,
+         "sog": 10,
+         "toi_s": 5701
         },
         "last5": {
-         "a": 1,
-         "g": 1,
+         "a": 3,
+         "g": 0,
          "gp": 5,
-         "p": 2,
+         "p": 3,
          "ppp": 0,
-         "sog": 9,
-         "toi_s": 3375
+         "sog": 5,
+         "toi_s": 3405
         },
-        "l5_point_games": 2,
-        "gp": 32,
+        "l5_point_games": 3,
+        "gp": 9,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        }
       ]
@@ -57914,7 +57940,7 @@
        "rating": 79.10485523338372
       },
       "d3": {
-       "rank": 22,
+       "rank": 23,
        "rating": 70.2003683430604
       },
       "d4": {
@@ -57922,11 +57948,11 @@
        "rating": 0
       },
       "f1": {
-       "rank": 21,
+       "rank": 22,
        "rating": 73.13806832834695
       },
       "f2": {
-       "rank": 19,
+       "rank": 18,
        "rating": 73.4800384353913
       },
       "f3": {
@@ -57934,11 +57960,11 @@
        "rating": 74.15658605501007
       },
       "f4": {
-       "rank": 24,
+       "rank": 23,
        "rating": 70.0407200607546
       },
       "g": {
-       "rank": 12,
+       "rank": 11,
        "rating": 68.17484580440706
       },
       "pk1": {
