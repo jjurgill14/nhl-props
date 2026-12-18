@@ -34468,7 +34468,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-18T00:07:19.975968+00:00",
+ "generated_utc": "2026-12-18T00:12:27.876292+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -42383,7 +42383,7 @@
    "id": "03",
    "game_id": 2026020554,
    "start_utc": "2026-12-18T00:00:00Z",
-   "status": "PRE",
+   "status": "LIVE",
    "venue": "PPG Paints Arena",
    "away": {
     "abbr": "LAK",
@@ -46239,7 +46239,7 @@
    "id": "04",
    "game_id": 2026020555,
    "start_utc": "2026-12-18T00:00:00Z",
-   "status": "PRE",
+   "status": "LIVE",
    "venue": "Capital One Arena",
    "away": {
     "abbr": "DET",
@@ -50242,7 +50242,7 @@
    "id": "05",
    "game_id": 2026020556,
    "start_utc": "2026-12-18T00:00:00Z",
-   "status": "PRE",
+   "status": "LIVE",
    "venue": "Nationwide Arena",
    "away": {
     "abbr": "SEA",
@@ -54229,8 +54229,8 @@
     "goalie_source": "David Alter",
     "sv": "0.909",
     "gaa": "2.69",
-    "lineup_as_of": "2026-12-16T16:37:19.992Z",
-    "lineup_checked": "2026-12-17T09:39:47.311170+00:00",
+    "lineup_as_of": "2026-12-18T00:11:34.524Z",
+    "lineup_checked": "2026-12-18T00:12:23.679838+00:00",
     "lineup_stale": false,
     "ga_rk": 10,
     "gf_rk": 21,
@@ -54932,19 +54932,19 @@
       ]
      },
      {
-      "selection": "Marchenko + McKenna \u00b7 PP1 mates \u00b7 both 1+ point",
-      "prob": 0.229,
-      "fair": "+336",
-      "need": "+363",
-      "rationale": "Both scored 1 of 5 games together \u00b7 independent 25% \u00b7 new pair",
+      "selection": "Matthews + Marchenko \u00b7 PP1 mates \u00b7 both 1+ point",
+      "prob": 0.398,
+      "fair": "+151",
+      "need": "+166",
+      "rationale": "Both scored 3 of 6 games together \u00b7 independent 30% \u00b7 correlated",
       "team": "TOR",
-      "line": 3,
-      "read": "new pair",
-      "both": 1,
-      "n": 5,
+      "line": 1,
+      "read": "correlated",
+      "both": 3,
+      "n": 6,
       "players": [
-       8480893,
-       8486067
+       8479318,
+       8480893
       ]
      }
     ],
@@ -54962,11 +54962,11 @@
    "lineup": {
     "away": {
      "team": "TOR",
-     "as_of": "2026-12-16T16:37:19.992Z",
-     "checked": "2026-12-17T09:39:47.311170+00:00",
+     "as_of": "2026-12-18T00:11:34.524Z",
+     "checked": "2026-12-18T00:12:23.679838+00:00",
      "stale": false,
-     "source": "Last Game (2026-12-15)",
-     "updated_dfo": "2026-12-16T16:37:19.992Z",
+     "source": "David Alter",
+     "updated_dfo": "2026-12-18T00:11:34.524Z",
      "forwards": [
       [
        {
@@ -55046,39 +55046,39 @@
         }
        },
        {
-        "name": "Jack Roslovic",
-        "jersey": 96,
+        "name": "Kirill Marchenko",
+        "jersey": 86,
         "pos": "RW",
         "slot": null,
-        "player_id": 8478458,
-        "dfo_id": 2499,
+        "player_id": 8480893,
+        "dfo_id": 29119,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": 1,
         "pk": null,
-        "bias": null,
+        "bias": "A",
         "season": {
-         "a": 15,
-         "g": 11,
-         "gp": 32,
-         "p": 26,
-         "ppp": 2,
-         "sog": 76,
-         "toi_s": 33011
+         "a": 11,
+         "g": 6,
+         "gp": 23,
+         "p": 17,
+         "ppp": 9,
+         "sog": 53,
+         "toi_s": 23964
         },
         "last5": {
-         "a": 1,
-         "g": 1,
+         "a": 2,
+         "g": 0,
          "gp": 5,
          "p": 2,
          "ppp": 0,
-         "sog": 10,
-         "toi_s": 4866
+         "sog": 8,
+         "toi_s": 5020
         },
-        "l5_point_games": 2,
-        "gp": 31,
+        "l5_point_games": 1,
+        "gp": 23,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -55086,39 +55086,39 @@
       ],
       [
        {
-        "name": "Nick Paul",
-        "jersey": 20,
+        "name": "Gavin McKenna",
+        "jersey": 92,
         "pos": "LW",
         "slot": null,
-        "player_id": 8477426,
-        "dfo_id": 2357,
+        "player_id": 8486067,
+        "dfo_id": 37717,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": 1,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 8,
-         "g": 4,
-         "gp": 35,
-         "p": 12,
-         "ppp": 1,
-         "sog": 44,
-         "toi_s": 33660
+         "a": 12,
+         "g": 9,
+         "gp": 33,
+         "p": 21,
+         "ppp": 8,
+         "sog": 50,
+         "toi_s": 28312
         },
         "last5": {
-         "a": 1,
-         "g": 1,
+         "a": 2,
+         "g": 2,
          "gp": 5,
-         "p": 2,
-         "ppp": 1,
+         "p": 4,
+         "ppp": 2,
          "sog": 6,
-         "toi_s": 4634
+         "toi_s": 4878
         },
-        "l5_point_games": 2,
-        "gp": 34,
+        "l5_point_games": 4,
+        "gp": 33,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -55162,12 +55162,12 @@
         }
        },
        {
-        "name": "William Nylander",
-        "jersey": 88,
+        "name": "Jack Roslovic",
+        "jersey": 96,
         "pos": "RW",
         "slot": null,
-        "player_id": 8477939,
-        "dfo_id": 2375,
+        "player_id": 8478458,
+        "dfo_id": 2499,
         "gtd": false,
         "injury": null,
         "pp": 2,
@@ -55175,12 +55175,12 @@
         "bias": null,
         "season": {
          "a": 15,
-         "g": 12,
-         "gp": 35,
-         "p": 27,
-         "ppp": 9,
-         "sog": 82,
-         "toi_s": 40308
+         "g": 11,
+         "gp": 32,
+         "p": 26,
+         "ppp": 2,
+         "sog": 76,
+         "toi_s": 33011
         },
         "last5": {
          "a": 1,
@@ -55188,13 +55188,13 @@
          "gp": 5,
          "p": 2,
          "ppp": 0,
-         "sog": 9,
-         "toi_s": 5291
+         "sog": 10,
+         "toi_s": 4866
         },
         "l5_point_games": 2,
-        "gp": 35,
+        "gp": 31,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -55202,39 +55202,39 @@
       ],
       [
        {
-        "name": "Gavin McKenna",
-        "jersey": 92,
+        "name": "Nick Paul",
+        "jersey": 20,
         "pos": "LW",
         "slot": null,
-        "player_id": 8486067,
-        "dfo_id": 37717,
+        "player_id": 8477426,
+        "dfo_id": 2357,
         "gtd": false,
         "injury": null,
-        "pp": 1,
+        "pp": 2,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 12,
-         "g": 9,
-         "gp": 33,
-         "p": 21,
-         "ppp": 8,
-         "sog": 50,
-         "toi_s": 28312
+         "a": 8,
+         "g": 4,
+         "gp": 35,
+         "p": 12,
+         "ppp": 1,
+         "sog": 44,
+         "toi_s": 33660
         },
         "last5": {
-         "a": 2,
-         "g": 2,
+         "a": 1,
+         "g": 1,
          "gp": 5,
-         "p": 4,
-         "ppp": 2,
+         "p": 2,
+         "ppp": 1,
          "sog": 6,
-         "toi_s": 4878
+         "toi_s": 4634
         },
-        "l5_point_games": 4,
-        "gp": 33,
+        "l5_point_games": 2,
+        "gp": 34,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -55278,39 +55278,39 @@
         }
        },
        {
-        "name": "Kirill Marchenko",
-        "jersey": 86,
+        "name": "William Nylander",
+        "jersey": 88,
         "pos": "RW",
         "slot": null,
-        "player_id": 8480893,
-        "dfo_id": 29119,
+        "player_id": 8477939,
+        "dfo_id": 2375,
         "gtd": false,
         "injury": null,
-        "pp": 1,
+        "pp": 2,
         "pk": null,
-        "bias": "A",
+        "bias": null,
         "season": {
-         "a": 11,
-         "g": 6,
-         "gp": 23,
-         "p": 17,
+         "a": 15,
+         "g": 12,
+         "gp": 35,
+         "p": 27,
          "ppp": 9,
-         "sog": 53,
-         "toi_s": 23964
+         "sog": 82,
+         "toi_s": 40308
         },
         "last5": {
-         "a": 2,
-         "g": 0,
+         "a": 1,
+         "g": 1,
          "gp": 5,
          "p": 2,
          "ppp": 0,
-         "sog": 8,
-         "toi_s": 5020
+         "sog": 9,
+         "toi_s": 5291
         },
-        "l5_point_games": 1,
-        "gp": 23,
+        "l5_point_games": 2,
+        "gp": 35,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -55792,7 +55792,7 @@
         "l5_point_games": 1,
         "gp": 23,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -55868,7 +55868,7 @@
         "l5_point_games": 4,
         "gp": 33,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -56022,7 +56022,7 @@
         "l5_point_games": 2,
         "gp": 34,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -56060,7 +56060,7 @@
         "l5_point_games": 2,
         "gp": 31,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -56136,7 +56136,7 @@
         "l5_point_games": 2,
         "gp": 35,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -56498,23 +56498,23 @@
        "rating": 0
       },
       "f1": {
-       "rank": 9,
-       "rating": 76.87026378419155
+       "rank": 2,
+       "rating": 82.3017248634196
       },
       "f2": {
-       "rank": 11,
-       "rating": 74.9617259209629
+       "rank": 13,
+       "rating": 74.50626726977436
       },
       "f3": {
-       "rank": 24,
-       "rating": 69.5727390720297
+       "rank": 17,
+       "rating": 72.2947283334444
       },
       "f4": {
        "rank": 28,
        "rating": 0
       },
       "g": {
-       "rank": 10,
+       "rank": 9,
        "rating": 68.33161799957561
       },
       "pk1": {
@@ -58237,8 +58237,8 @@
    },
    "markets": {
     "moneyline": {
-     "away": "-285",
-     "home": "+230",
+     "away": "+225",
+     "home": "-278",
      "provider": "Daily Faceoff",
      "as_of": "2026-12-16T17:17:10.444Z"
     },
