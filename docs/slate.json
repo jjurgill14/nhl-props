@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "generated_utc": "2026-12-18T23:54:35.244907+00:00",
+ "generated_utc": "2026-12-18T23:59:43.507858+00:00",
  "games": [
   {
    "game_id": 2026020560,
@@ -7823,24 +7823,14 @@
      "ppga_rk": 9,
      "l5_gf": 3.2,
      "l5_ga": 3.4,
-     "lineup_as_of": "2026-12-18T17:17:07.933Z",
-     "lineup_checked": "2026-12-18T23:18:35.561286+00:00",
+     "lineup_as_of": "2026-12-18T23:59:13.509Z",
+     "lineup_checked": "2026-12-18T23:59:39.578053+00:00",
      "lineup_stale": false,
      "out": [
       {
        "player": "Mason Appleton",
        "status": "OUT",
        "news": "Appleton (undisclosed) will be out vs. Calgary on Tuesday."
-      },
-      {
-       "player": "Michael Rasmussen",
-       "status": "OUT",
-       "news": "Rasmussen (lower-body) is out vs. Boston on Saturday and considered day-to-day."
-      },
-      {
-       "player": "John Gibson",
-       "status": "DTD",
-       "news": "Gibson will return and start in Philadelphia on Friday."
       }
      ],
      "lines": {
@@ -7855,14 +7845,14 @@
        "Lucas Raymond"
       ],
       "3": [
-       "Marco Kasper",
-       "Nate Danielson",
-       "Carter Mazur"
-      ],
-      "4": [
        "J.T. Compher",
        "Kirby Dach",
        "Keegan Kolesar"
+      ],
+      "4": [
+       "Michael Rasmussen",
+       "Marco Kasper",
+       "Carter Mazur"
       ]
      },
      "pp1": [
@@ -8539,7 +8529,7 @@
        "opp": "PHI",
        "section": "F",
        "home": false,
-       "line": 3,
+       "line": 4,
        "pp": 2,
        "sneaky": true,
        "form": {
@@ -8574,7 +8564,7 @@
          "heater": true
         }
        },
-       "pos": "LW",
+       "pos": "C",
        "gtd": false,
        "role": "other",
        "bias": "A",
@@ -8619,18 +8609,18 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": -1,
         "pp": 0,
         "new": false
        },
        "partners": [
         {
-         "name": "Nate Danielson",
-         "jersey": 29,
+         "name": "Michael Rasmussen",
+         "jersey": 27,
          "pp": null,
-         "n": 4,
+         "n": 2,
          "both": 0,
-         "either": 3
+         "either": 0
         },
         {
          "name": "Carter Mazur",
@@ -8649,7 +8639,7 @@
        "opp": "PHI",
        "section": "F",
        "home": false,
-       "line": 4,
+       "line": 3,
        "pp": 2,
        "sneaky": true,
        "form": {
@@ -8729,7 +8719,7 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": 1,
         "pp": 0,
         "new": false
        },
@@ -9067,115 +9057,13 @@
        ]
       },
       {
-       "name": "William Wallinder",
-       "jersey": 54,
-       "team": "DET",
-       "opp": "PHI",
-       "section": "D",
-       "home": false,
-       "line": 3,
-       "pp": null,
-       "sneaky": true,
-       "form": {
-        "points": {
-         "k": 7,
-         "k5": 1,
-         "n5": 5,
-         "k10": 3,
-         "n10": 10,
-         "p": 0.2716230122358176,
-         "p_hot": 0.22625454137447407,
-         "heater": false
-        },
-        "goals": {
-         "k": 2,
-         "k5": 0,
-         "n5": 5,
-         "k10": 0,
-         "n10": 10,
-         "p": 0.07620193103448275,
-         "p_hot": 0.018596263674614304,
-         "heater": false
-        },
-        "assists": {
-         "k": 5,
-         "k5": 1,
-         "n5": 5,
-         "k10": 3,
-         "n10": 10,
-         "p": 0.19787920800889877,
-         "p_hot": 0.21075765497896212,
-         "heater": false
-        }
-       },
-       "pos": "RD",
-       "gtd": false,
-       "role": "d",
-       "bias": "A",
-       "gp": 21,
-       "pt_games": 7,
-       "l5": [
-        1,
-        5
-       ],
-       "ast_games": 5,
-       "goal_games": 2,
-       "two_games": 0,
-       "home_split": [
-        4,
-        10
-       ],
-       "away_split": [
-        3,
-        11
-       ],
-       "l5_venue": [
-        2,
-        5
-       ],
-       "l5_venue_two": 0,
-       "pp_toi": 0.0,
-       "toi": 9.4,
-       "p": 0.272,
-       "fair": "+268",
-       "min": "+290",
-       "p2": 0.007,
-       "fair2": "+4900",
-       "min2": "+4900",
-       "adj": [
-        [
-         "opp",
-         1.0361290322580645
-        ],
-        [
-         "b2b",
-         0.86
-        ]
-       ],
-       "move": {
-        "ev": 0,
-        "pp": 0,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Ben Chiarot",
-         "jersey": 8,
-         "pp": null,
-         "n": 3,
-         "both": 0,
-         "either": 1
-        }
-       ]
-      },
-      {
        "name": "Carter Mazur",
        "jersey": 43,
        "team": "DET",
        "opp": "PHI",
        "section": "F",
        "home": false,
-       "line": 3,
+       "line": 4,
        "pp": null,
        "sneaky": true,
        "form": {
@@ -9255,11 +9143,19 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": -1,
         "pp": 0,
         "new": false
        },
        "partners": [
+        {
+         "name": "Michael Rasmussen",
+         "jersey": 27,
+         "pp": null,
+         "n": 3,
+         "both": 0,
+         "either": 0
+        },
         {
          "name": "Marco Kasper",
          "jersey": null,
@@ -9267,14 +9163,108 @@
          "n": 4,
          "both": 1,
          "either": 3
+        }
+       ]
+      },
+      {
+       "name": "Anton Johansson",
+       "jersey": 42,
+       "team": "DET",
+       "opp": "PHI",
+       "section": "D",
+       "home": false,
+       "line": 3,
+       "pp": null,
+       "sneaky": true,
+       "form": {
+        "points": {
+         "k": 6,
+         "k5": 0,
+         "n5": 5,
+         "k10": 1,
+         "n10": 10,
+         "p": 0.17464990967741936,
+         "p_hot": 0.11002789340813464,
+         "heater": false
         },
+        "goals": {
+         "k": 2,
+         "k5": 0,
+         "n5": 5,
+         "k10": 0,
+         "n10": 10,
+         "p": 0.0552464,
+         "p_hot": 0.018596263674614304,
+         "heater": false
+        },
+        "assists": {
+         "k": 4,
+         "k5": 0,
+         "n5": 5,
+         "k10": 1,
+         "n10": 10,
+         "p": 0.1211856516129032,
+         "p_hot": 0.09453100701262272,
+         "heater": false
+        }
+       },
+       "pos": "RD",
+       "gtd": false,
+       "role": "d",
+       "bias": null,
+       "gp": 32,
+       "pt_games": 6,
+       "l5": [
+        0,
+        5
+       ],
+       "ast_games": 4,
+       "goal_games": 2,
+       "two_games": 0,
+       "home_split": [
+        4,
+        18
+       ],
+       "away_split": [
+        2,
+        14
+       ],
+       "l5_venue": [
+        0,
+        5
+       ],
+       "l5_venue_two": 0,
+       "pp_toi": 0.0,
+       "toi": 12.0,
+       "p": 0.175,
+       "fair": "+473",
+       "min": "+507",
+       "p2": 0.005,
+       "fair2": "+4900",
+       "min2": "+4900",
+       "adj": [
+        [
+         "opp",
+         1.0361290322580645
+        ],
+        [
+         "b2b",
+         0.86
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 0,
+        "new": true
+       },
+       "partners": [
         {
-         "name": "Nate Danielson",
-         "jersey": 29,
+         "name": "Ben Chiarot",
+         "jersey": 8,
          "pp": null,
-         "n": 7,
-         "both": 1,
-         "either": 2
+         "n": 3,
+         "both": 0,
+         "either": 1
         }
        ]
       },
@@ -9381,6 +9371,116 @@
        ]
       },
       {
+       "name": "Michael Rasmussen",
+       "jersey": 27,
+       "team": "DET",
+       "opp": "PHI",
+       "section": "F",
+       "home": false,
+       "line": 4,
+       "pp": null,
+       "sneaky": true,
+       "form": {
+        "points": {
+         "k": 4,
+         "k5": 0,
+         "n5": 5,
+         "k10": 0,
+         "n10": 10,
+         "p": 0.15275502304147465,
+         "p_hot": 0.07748443197755961,
+         "heater": false
+        },
+        "goals": {
+         "k": 1,
+         "k5": 0,
+         "n5": 5,
+         "k10": 0,
+         "n10": 10,
+         "p": 0.04989997419354839,
+         "p_hot": 0.03719252734922861,
+         "heater": false
+        },
+        "assists": {
+         "k": 3,
+         "k5": 0,
+         "n5": 5,
+         "k10": 0,
+         "n10": 10,
+         "p": 0.10692851612903227,
+         "p_hot": 0.04649065918653576,
+         "heater": false
+        }
+       },
+       "pos": "LW",
+       "gtd": false,
+       "role": "other",
+       "bias": null,
+       "gp": 27,
+       "pt_games": 4,
+       "l5": [
+        0,
+        5
+       ],
+       "ast_games": 3,
+       "goal_games": 1,
+       "two_games": 0,
+       "home_split": [
+        3,
+        16
+       ],
+       "away_split": [
+        1,
+        11
+       ],
+       "l5_venue": [
+        0,
+        5
+       ],
+       "l5_venue_two": 0,
+       "pp_toi": 0.0,
+       "toi": 10.4,
+       "p": 0.153,
+       "fair": "+555",
+       "min": "+594",
+       "p2": 0.007,
+       "fair2": "+4900",
+       "min2": "+4900",
+       "adj": [
+        [
+         "opp",
+         1.0361290322580645
+        ],
+        [
+         "b2b",
+         0.86
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 0,
+        "new": true
+       },
+       "partners": [
+        {
+         "name": "Marco Kasper",
+         "jersey": null,
+         "pp": 2,
+         "n": 2,
+         "both": 0,
+         "either": 0
+        },
+        {
+         "name": "Carter Mazur",
+         "jersey": 43,
+         "pp": null,
+         "n": 3,
+         "both": 0,
+         "either": 0
+        }
+       ]
+      },
+      {
        "name": "Ben Chiarot",
        "jersey": 8,
        "team": "DET",
@@ -9473,122 +9573,12 @@
        },
        "partners": [
         {
-         "name": "William Wallinder",
-         "jersey": 54,
+         "name": "Anton Johansson",
+         "jersey": 42,
          "pp": null,
          "n": 3,
          "both": 0,
          "either": 1
-        }
-       ]
-      },
-      {
-       "name": "Nate Danielson",
-       "jersey": 29,
-       "team": "DET",
-       "opp": "PHI",
-       "section": "F",
-       "home": false,
-       "line": 3,
-       "pp": null,
-       "sneaky": true,
-       "form": {
-        "points": {
-         "k": 2,
-         "k5": 0,
-         "n5": 5,
-         "k10": 0,
-         "n10": 10,
-         "p": 0.132010513739546,
-         "p_hot": 0.07748443197755961,
-         "heater": false
-        },
-        "goals": {
-         "k": 0,
-         "k5": 0,
-         "n5": 5,
-         "k10": 0,
-         "n10": 10,
-         "p": 0.03168252329749104,
-         "p_hot": 0.03719252734922861,
-         "heater": false
-        },
-        "assists": {
-         "k": 2,
-         "k5": 0,
-         "n5": 5,
-         "k10": 0,
-         "n10": 10,
-         "p": 0.1056084109916368,
-         "p_hot": 0.04649065918653576,
-         "heater": false
-        }
-       },
-       "pos": "C",
-       "gtd": false,
-       "role": "other",
-       "bias": null,
-       "gp": 19,
-       "pt_games": 2,
-       "l5": [
-        0,
-        5
-       ],
-       "ast_games": 2,
-       "goal_games": 0,
-       "two_games": 0,
-       "home_split": [
-        2,
-        12
-       ],
-       "away_split": [
-        0,
-        7
-       ],
-       "l5_venue": [
-        0,
-        5
-       ],
-       "l5_venue_two": 0,
-       "pp_toi": 0.0,
-       "toi": 9.9,
-       "p": 0.132,
-       "fair": "+658",
-       "min": "+703",
-       "p2": 0.01,
-       "fair2": "+4900",
-       "min2": "+4900",
-       "adj": [
-        [
-         "opp",
-         1.0361290322580645
-        ],
-        [
-         "b2b",
-         0.86
-        ]
-       ],
-       "move": {
-        "ev": 0,
-        "pp": 0,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Marco Kasper",
-         "jersey": null,
-         "pp": 2,
-         "n": 4,
-         "both": 0,
-         "either": 3
-        },
-        {
-         "name": "Carter Mazur",
-         "jersey": 43,
-         "pp": null,
-         "n": 7,
-         "both": 1,
-         "either": 2
         }
        ]
       },
@@ -9599,7 +9589,7 @@
        "opp": "PHI",
        "section": "F",
        "home": false,
-       "line": 4,
+       "line": 3,
        "pp": null,
        "sneaky": true,
        "form": {
@@ -9679,7 +9669,7 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": 1,
         "pp": 0,
         "new": false
        },
@@ -9709,7 +9699,7 @@
        "opp": "PHI",
        "section": "F",
        "home": false,
-       "line": 4,
+       "line": 3,
        "pp": 2,
        "sneaky": true,
        "form": {
@@ -9789,7 +9779,7 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": 1,
         "pp": 0,
         "new": false
        },
@@ -15816,7 +15806,7 @@
    "start_et": "7:30 PM",
    "away": "MTL",
    "home": "BUF",
-   "state": "FUT",
+   "state": "PRE",
    "venue": "KeyBank Center",
    "teams": {
     "away": {
