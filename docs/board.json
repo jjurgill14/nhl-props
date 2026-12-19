@@ -38053,7 +38053,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-19T23:47:40.750879+00:00",
+ "generated_utc": "2026-12-19T23:52:47.325208+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -45911,7 +45911,7 @@
    "id": "03",
    "game_id": 2026020569,
    "start_utc": "2026-12-19T20:30:00Z",
-   "status": "FINAL",
+   "status": "OFF",
    "venue": "Rogers Place",
    "away": {
     "abbr": "UTA",
@@ -65601,13 +65601,24 @@
     "goalie_source": "Jamie Thomas",
     "sv": "0.891",
     "gaa": "3.12",
-    "lineup_as_of": "2026-12-18T19:04:30.949Z",
-    "lineup_checked": "2026-12-19T09:39:33.960798+00:00",
+    "lineup_as_of": "2026-12-19T23:47:36.018Z",
+    "lineup_checked": "2026-12-19T23:52:43.782985+00:00",
     "lineup_stale": false,
     "ga_rk": 17,
     "gf_rk": 19,
     "ppga_rk": 15,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-19T23:52:43.786190+00:00",
+      "kind": "in",
+      "text": "IN: Vladislav Namestnikov \u2192 L4"
+     },
+     {
+      "at": "2026-12-19T23:52:43.786190+00:00",
+      "kind": "out",
+      "text": "OUT: Tyrel Bauer (was L4)"
+     }
+    ],
     "rates": {
      "gp": 36,
      "pp_gp": 36,
@@ -65650,7 +65661,7 @@
      "away": "+180",
      "home": "-218",
      "provider": "Daily Faceoff",
-     "as_of": "2026-12-18T19:04:30.949Z"
+     "as_of": "2026-12-19T23:47:36.018Z"
     },
     "total": {
      "line": 5.5,
@@ -67908,11 +67919,11 @@
     },
     "home": {
      "team": "WPG",
-     "as_of": "2026-12-18T19:04:30.949Z",
-     "checked": "2026-12-19T09:39:33.960798+00:00",
+     "as_of": "2026-12-19T23:47:36.018Z",
+     "checked": "2026-12-19T23:52:43.782985+00:00",
      "stale": false,
-     "source": "Mitchell Clinton",
-     "updated_dfo": "2026-12-18T19:04:30.949Z",
+     "source": "Connor Hrabchak",
+     "updated_dfo": "2026-12-19T23:47:36.018Z",
      "forwards": [
       [
        {
@@ -68302,9 +68313,47 @@
         }
        },
        {
+        "name": "Vladislav Namestnikov",
+        "jersey": 7,
+        "pos": "C",
+        "slot": null,
+        "player_id": 8476480,
+        "dfo_id": 1865,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": 2,
+         "g": 0,
+         "gp": 10,
+         "p": 2,
+         "ppp": 0,
+         "sog": 13,
+         "toi_s": 7144
+        },
+        "last5": {
+         "a": 2,
+         "g": 0,
+         "gp": 5,
+         "p": 2,
+         "ppp": 0,
+         "sog": 6,
+         "toi_s": 3599
+        },
+        "l5_point_games": 2,
+        "gp": 10,
+        "move": {
+         "ev": 0,
+         "pp": -1,
+         "new": false
+        }
+       },
+       {
         "name": "Brayden Yager",
         "jersey": 29,
-        "pos": "C",
+        "pos": "RW",
         "slot": null,
         "player_id": 8484242,
         "dfo_id": 33533,
@@ -68337,44 +68386,6 @@
          "ev": 0,
          "pp": 0,
          "new": false
-        }
-       },
-       {
-        "name": "Tyrel Bauer",
-        "jersey": 77,
-        "pos": "RW",
-        "slot": null,
-        "player_id": 8482459,
-        "dfo_id": 29948,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": null,
-        "bias": null,
-        "season": {
-         "a": 1,
-         "g": 1,
-         "gp": 26,
-         "p": 2,
-         "ppp": 0,
-         "sog": 9,
-         "toi_s": 12321
-        },
-        "last5": {
-         "a": 0,
-         "g": 0,
-         "gp": 5,
-         "p": 0,
-         "ppp": 0,
-         "sog": 0,
-         "toi_s": 1357
-        },
-        "l5_point_games": 0,
-        "gp": 26,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": true
         }
        }
       ]
@@ -68538,47 +68549,9 @@
       ],
       [
        {
-        "name": "Haydn Fleury",
-        "jersey": 24,
-        "pos": "LD",
-        "slot": null,
-        "player_id": 8477938,
-        "dfo_id": 2369,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": null,
-        "bias": "A",
-        "season": {
-         "a": 3,
-         "g": 0,
-         "gp": 16,
-         "p": 3,
-         "ppp": 2,
-         "sog": 20,
-         "toi_s": 13612
-        },
-        "last5": {
-         "a": 2,
-         "g": 0,
-         "gp": 5,
-         "p": 2,
-         "ppp": 2,
-         "sog": 11,
-         "toi_s": 3477
-        },
-        "l5_point_games": 2,
-        "gp": 16,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
         "name": "Mario Ferraro",
         "jersey": 38,
-        "pos": "RD",
+        "pos": "LD",
         "slot": null,
         "player_id": 8479983,
         "dfo_id": 27666,
@@ -68607,6 +68580,44 @@
         },
         "l5_point_games": 1,
         "gp": 36,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": false
+        }
+       },
+       {
+        "name": "Haydn Fleury",
+        "jersey": 24,
+        "pos": "RD",
+        "slot": null,
+        "player_id": 8477938,
+        "dfo_id": 2369,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": null,
+        "bias": "A",
+        "season": {
+         "a": 3,
+         "g": 0,
+         "gp": 16,
+         "p": 3,
+         "ppp": 2,
+         "sog": 20,
+         "toi_s": 13612
+        },
+        "last5": {
+         "a": 2,
+         "g": 0,
+         "gp": 5,
+         "p": 2,
+         "ppp": 2,
+         "sog": 11,
+         "toi_s": 3477
+        },
+        "l5_point_games": 2,
+        "gp": 16,
         "move": {
          "ev": 0,
          "pp": 0,
@@ -69429,7 +69440,7 @@
        "rating": 0
       },
       "f1": {
-       "rank": 9,
+       "rank": 8,
        "rating": 78.19079076592516
       },
       "f2": {
@@ -69437,12 +69448,12 @@
        "rating": 73.21813276989161
       },
       "f3": {
-       "rank": 22,
+       "rank": 24,
        "rating": 71.18457224957761
       },
       "f4": {
-       "rank": 24,
-       "rating": 0
+       "rank": 11,
+       "rating": 71.9535184402118
       },
       "g": {
        "rank": 19,
