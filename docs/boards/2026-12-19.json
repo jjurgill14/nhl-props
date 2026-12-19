@@ -38053,7 +38053,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-19T22:46:33.168389+00:00",
+ "generated_utc": "2026-12-19T23:01:45.724346+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -53799,18 +53799,34 @@
     "record": "18-14-4",
     "b2b": false,
     "goalie": "Joel Hofer",
-    "goalie_status": "",
-    "goalie_news": "",
-    "goalie_source": "",
+    "goalie_status": "Confirmed",
+    "goalie_news": "Hofer will start in Washington on Saturday.",
+    "goalie_source": "Jeremy Rutherford",
     "sv": "0.918",
     "gaa": "2.42",
-    "lineup_as_of": "2026-12-18T22:29:50.049Z",
-    "lineup_checked": "2026-12-19T09:39:33.674086+00:00",
+    "lineup_as_of": "2026-12-19T22:50:07.252Z",
+    "lineup_checked": "2026-12-19T23:01:35.936344+00:00",
     "lineup_stale": false,
     "ga_rk": 11,
     "gf_rk": 13,
     "ppga_rk": 18,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-19T23:01:35.939172+00:00",
+      "kind": "in",
+      "text": "IN: Otto Stenberg \u2192 L3"
+     },
+     {
+      "at": "2026-12-19T23:01:35.939172+00:00",
+      "kind": "out",
+      "text": "OUT: Pavel Buchnevich (was L3) \u2192 DTD"
+     },
+     {
+      "at": "2026-12-19T23:01:35.939172+00:00",
+      "kind": "move",
+      "text": "Mason McTavish: PP2\u2192PP1"
+     }
+    ],
     "rates": {
      "gp": 36,
      "pp_gp": 36,
@@ -54206,13 +54222,13 @@
      },
      {
       "selection": "Mason McTavish \u00b7 1+ goal",
-      "prob": 0.285,
-      "fair": "+251",
-      "need": "+272",
+      "prob": 0.303,
+      "fair": "+230",
+      "need": "+250",
       "rationale": "Goal in 10 of 36 this season \u00b7 2 of L5",
       "player": "Mason McTavish",
       "team": "STL",
-      "pp": 2,
+      "pp": 1,
       "line": 2,
       "players": [
        8482745
@@ -54579,11 +54595,11 @@
    "lineup": {
     "away": {
      "team": "STL",
-     "as_of": "2026-12-18T22:29:50.049Z",
-     "checked": "2026-12-19T09:39:33.674086+00:00",
+     "as_of": "2026-12-19T22:50:07.252Z",
+     "checked": "2026-12-19T23:01:35.936344+00:00",
      "stale": false,
-     "source": "Last Game (2026-12-16)",
-     "updated_dfo": "2026-12-18T22:29:50.049Z",
+     "source": "Chris Pinkert",
+     "updated_dfo": "2026-12-19T22:50:07.252Z",
      "forwards": [
       [
        {
@@ -54749,7 +54765,7 @@
         "dfo_id": 30834,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": 1,
         "pk": null,
         "bias": "G",
         "season": {
@@ -54774,7 +54790,7 @@
         "gp": 36,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        },
@@ -54895,41 +54911,41 @@
         }
        },
        {
-        "name": "Pavel Buchnevich",
-        "jersey": 89,
+        "name": "Otto Stenberg",
+        "jersey": 28,
         "pos": "RW",
         "slot": null,
-        "player_id": 8477402,
-        "dfo_id": 2673,
-        "gtd": true,
+        "player_id": 8484230,
+        "dfo_id": 38119,
+        "gtd": false,
         "injury": null,
-        "pp": 1,
-        "pk": 2,
+        "pp": null,
+        "pk": null,
         "bias": "A",
         "season": {
-         "a": 10,
-         "g": 7,
-         "gp": 32,
-         "p": 17,
-         "ppp": 5,
-         "sog": 43,
-         "toi_s": 32917
+         "a": 3,
+         "g": 1,
+         "gp": 12,
+         "p": 4,
+         "ppp": 0,
+         "sog": 14,
+         "toi_s": 8657
         },
         "last5": {
-         "a": 2,
-         "g": 0,
+         "a": 1,
+         "g": 1,
          "gp": 5,
          "p": 2,
-         "ppp": 2,
-         "sog": 3,
-         "toi_s": 5036
+         "ppp": 0,
+         "sog": 8,
+         "toi_s": 3776
         },
         "l5_point_games": 2,
-        "gp": 32,
+        "gp": 12,
         "move": {
          "ev": 0,
-         "pp": 1,
-         "new": false
+         "pp": 0,
+         "new": true
         }
        }
       ],
@@ -54981,7 +54997,7 @@
         "dfo_id": 32940,
         "gtd": false,
         "injury": null,
-        "pp": null,
+        "pp": 2,
         "pk": 1,
         "bias": null,
         "season": {
@@ -55020,7 +55036,7 @@
         "gtd": false,
         "injury": null,
         "pp": null,
-        "pk": null,
+        "pk": 2,
         "bias": null,
         "season": {
          "a": 1,
@@ -55453,37 +55469,37 @@
         }
        },
        {
-        "name": "Pavel Buchnevich",
-        "jersey": 89,
+        "name": "Mason McTavish",
+        "jersey": 83,
         "pos": null,
         "slot": 3,
-        "player_id": 8477402,
-        "dfo_id": 2673,
-        "gtd": true,
+        "player_id": 8482745,
+        "dfo_id": 30834,
+        "gtd": false,
         "injury": null,
         "pp": 1,
-        "pk": 2,
-        "bias": "A",
+        "pk": null,
+        "bias": "G",
         "season": {
-         "a": 10,
-         "g": 7,
-         "gp": 32,
-         "p": 17,
-         "ppp": 5,
-         "sog": 43,
-         "toi_s": 32917
+         "a": 7,
+         "g": 12,
+         "gp": 36,
+         "p": 19,
+         "ppp": 3,
+         "sog": 78,
+         "toi_s": 34130
         },
         "last5": {
-         "a": 2,
-         "g": 0,
+         "a": 0,
+         "g": 3,
          "gp": 5,
-         "p": 2,
-         "ppp": 2,
-         "sog": 3,
-         "toi_s": 5036
+         "p": 3,
+         "ppp": 0,
+         "sog": 10,
+         "toi_s": 4924
         },
         "l5_point_games": 2,
-        "gp": 32,
+        "gp": 36,
         "move": {
          "ev": 0,
          "pp": 1,
@@ -55645,40 +55661,40 @@
         }
        },
        {
-        "name": "Mason McTavish",
-        "jersey": 83,
+        "name": "Pius Suter",
+        "jersey": 22,
         "pos": null,
         "slot": 3,
-        "player_id": 8482745,
-        "dfo_id": 30834,
+        "player_id": 8480459,
+        "dfo_id": 32940,
         "gtd": false,
         "injury": null,
         "pp": 2,
-        "pk": null,
-        "bias": "G",
+        "pk": 1,
+        "bias": null,
         "season": {
-         "a": 7,
-         "g": 12,
+         "a": 8,
+         "g": 7,
          "gp": 36,
-         "p": 19,
-         "ppp": 3,
-         "sog": 78,
-         "toi_s": 34130
+         "p": 15,
+         "ppp": 1,
+         "sog": 44,
+         "toi_s": 30282
         },
         "last5": {
-         "a": 0,
-         "g": 3,
+         "a": 2,
+         "g": 0,
          "gp": 5,
-         "p": 3,
+         "p": 2,
          "ppp": 0,
-         "sog": 10,
-         "toi_s": 4924
+         "sog": 4,
+         "toi_s": 4252
         },
-        "l5_point_games": 2,
+        "l5_point_games": 1,
         "gp": 36,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": -1,
          "new": false
         }
        },
@@ -55771,7 +55787,7 @@
         "dfo_id": 32940,
         "gtd": false,
         "injury": null,
-        "pp": null,
+        "pp": 2,
         "pk": 1,
         "bias": null,
         "season": {
@@ -55917,40 +55933,40 @@
       ],
       [
        {
-        "name": "Pavel Buchnevich",
-        "jersey": 89,
+        "name": "Ross Johnston",
+        "jersey": 49,
         "pos": null,
         "slot": 1,
-        "player_id": 8477402,
-        "dfo_id": 2673,
-        "gtd": true,
+        "player_id": 8477527,
+        "dfo_id": 3759,
+        "gtd": false,
         "injury": null,
-        "pp": 1,
+        "pp": null,
         "pk": 2,
-        "bias": "A",
+        "bias": null,
         "season": {
-         "a": 10,
-         "g": 7,
-         "gp": 32,
-         "p": 17,
-         "ppp": 5,
-         "sog": 43,
-         "toi_s": 32917
+         "a": 1,
+         "g": 1,
+         "gp": 23,
+         "p": 2,
+         "ppp": 0,
+         "sog": 13,
+         "toi_s": 12301
         },
         "last5": {
-         "a": 2,
-         "g": 0,
+         "a": 0,
+         "g": 1,
          "gp": 5,
-         "p": 2,
-         "ppp": 2,
-         "sog": 3,
-         "toi_s": 5036
+         "p": 1,
+         "ppp": 0,
+         "sog": 1,
+         "toi_s": 2590
         },
-        "l5_point_games": 2,
-        "gp": 32,
+        "l5_point_games": 1,
+        "gp": 23,
         "move": {
          "ev": 0,
-         "pp": 1,
+         "pp": 0,
          "new": false
         }
        },
@@ -56079,7 +56095,7 @@
       {
        "player": "Pavel Buchnevich",
        "status": "DTD",
-       "news": "Buchnevich left Thursday\u2019s game vs. Boston with an undisclosed injury and did not return."
+       "news": "Buchnevich (lower body) will not play on Saturday."
       }
      ],
      "unit_ratings": {
@@ -56092,7 +56108,7 @@
        "rating": 74.8968031654723
       },
       "d3": {
-       "rank": 24,
+       "rank": 26,
        "rating": 0
       },
       "d4": {
@@ -56104,15 +56120,15 @@
        "rating": 72.7230974244413
       },
       "f2": {
-       "rank": 30,
+       "rank": 29,
        "rating": 0
       },
       "f3": {
-       "rank": 11,
-       "rating": 73.98693235638241
+       "rank": 28,
+       "rating": 0
       },
       "f4": {
-       "rank": 23,
+       "rank": 21,
        "rating": 67.31580141901081
       },
       "g": {
