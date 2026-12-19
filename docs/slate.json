@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "generated_utc": "2026-12-19T19:59:49.956574+00:00",
+ "generated_utc": "2026-12-19T20:04:55.866989+00:00",
  "games": [
   {
    "game_id": 2026020567,
@@ -7815,9 +7815,9 @@
      "home": false,
      "b2b": false,
      "goalie": "Karel Vejmelka",
-     "goalie_status": "",
-     "goalie_news": "",
-     "goalie_source": "",
+     "goalie_status": "Confirmed",
+     "goalie_news": "Vejmelka will start in Edmonton on Saturday.",
+     "goalie_source": "Catherine Bogart",
      "sv": "0.887",
      "gaa": "2.82",
      "ml": "-258",
@@ -7832,25 +7832,30 @@
      "ppga_rk": 6,
      "l5_gf": 3.2,
      "l5_ga": 1.4,
-     "lineup_as_of": "2026-12-18T21:11:39.151Z",
-     "lineup_checked": "2026-12-19T09:39:33.838817+00:00",
+     "lineup_as_of": "2026-12-19T20:04:26.467Z",
+     "lineup_checked": "2026-12-19T20:04:53.238006+00:00",
      "lineup_stale": false,
      "out": [
       {
        "player": "Michael Carcone",
        "status": "OUT",
        "news": "Carcone (upper-body) is expected to be out for the next 3-4 months."
+      },
+      {
+       "player": "Logan Cooley",
+       "status": "DTD",
+       "news": "Cooley (lower body) will not play on Saturday."
       }
      ],
      "lines": {
       "1": [
-       "Clayton Keller",
-       "Vincent Trocheck",
-       "Nick Schmaltz"
+       "Yegor Borikov",
+       "Nick Schmaltz",
+       "Clayton Keller"
       ],
       "2": [
        "Anders Lee",
-       "Logan Cooley",
+       "Vincent Trocheck",
        "Dylan Guenther"
       ],
       "3": [
@@ -7859,14 +7864,14 @@
        "Lawson Crouse"
       ],
       "4": [
-       "Yegor Borikov",
+       "Liam O'Brien",
        "Kevin Stenlund",
        "Kailer Yamamoto"
       ]
      },
      "pp1": [
       "Dylan Guenther",
-      "Logan Cooley",
+      "Vincent Trocheck",
       "Nick Schmaltz",
       "Mikhail Sergachev",
       "Clayton Keller"
@@ -7874,117 +7879,11 @@
      "pp2": [
       "Anders Lee",
       "Barrett Hayton",
-      "Vincent Trocheck",
+      "Lawson Crouse",
       "Kailer Yamamoto",
       "Dmitri Simashev"
      ],
      "players": [
-      {
-       "name": "Logan Cooley",
-       "jersey": 92,
-       "team": "UTA",
-       "opp": "EDM",
-       "section": "F",
-       "home": false,
-       "line": 2,
-       "pp": 1,
-       "sneaky": false,
-       "form": {
-        "points": {
-         "k": 24,
-         "k5": 4,
-         "n5": 5,
-         "k10": 7,
-         "n10": 10,
-         "p": 0.6016050354051928,
-         "p_hot": 0.5801402524544179,
-         "heater": true
-        },
-        "goals": {
-         "k": 12,
-         "k5": 2,
-         "n5": 5,
-         "k10": 4,
-         "n10": 10,
-         "p": 0.30250196695515347,
-         "p_hot": 0.31203366058906035,
-         "heater": true
-        },
-        "assists": {
-         "k": 18,
-         "k5": 3,
-         "n5": 5,
-         "k10": 4,
-         "n10": 10,
-         "p": 0.448654602675059,
-         "p_hot": 0.38322580645161297,
-         "heater": true
-        }
-       },
-       "pos": "C",
-       "gtd": false,
-       "role": "pp1",
-       "bias": null,
-       "gp": 33,
-       "pt_games": 24,
-       "l5": [
-        4,
-        5
-       ],
-       "ast_games": 18,
-       "goal_games": 12,
-       "two_games": 10,
-       "home_split": [
-        9,
-        13
-       ],
-       "away_split": [
-        15,
-        20
-       ],
-       "l5_venue": [
-        4,
-        5
-       ],
-       "l5_venue_two": 1,
-       "pp_toi": 3.7,
-       "toi": 14.8,
-       "p": 0.602,
-       "fair": "-151",
-       "min": "-131",
-       "p2": 0.246,
-       "fair2": "+306",
-       "min2": "+330",
-       "adj": [
-        [
-         "opp",
-         0.8709677419354839
-        ]
-       ],
-       "move": {
-        "ev": 0,
-        "pp": 0,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Anders Lee",
-         "jersey": 72,
-         "pp": 2,
-         "n": 16,
-         "both": 8,
-         "either": 14
-        },
-        {
-         "name": "Dylan Guenther",
-         "jersey": 11,
-         "pp": 1,
-         "n": 23,
-         "both": 12,
-         "either": 18
-        }
-       ]
-      },
       {
        "name": "Clayton Keller",
        "jersey": 9,
@@ -8027,7 +7926,7 @@
          "heater": true
         }
        },
-       "pos": "LW",
+       "pos": "RW",
        "gtd": false,
        "role": "pp1",
        "bias": "A",
@@ -8074,12 +7973,12 @@
        },
        "partners": [
         {
-         "name": "Vincent Trocheck",
-         "jersey": 16,
-         "pp": 2,
-         "n": 22,
-         "both": 7,
-         "either": 17
+         "name": "Yegor Borikov",
+         "jersey": 65,
+         "pp": null,
+         "n": 0,
+         "both": 0,
+         "either": 0
         },
         {
          "name": "Nick Schmaltz",
@@ -8231,7 +8130,7 @@
          "heater": false
         }
        },
-       "pos": "RW",
+       "pos": "C",
        "gtd": false,
        "role": "pp1",
        "bias": null,
@@ -8278,20 +8177,20 @@
        },
        "partners": [
         {
+         "name": "Yegor Borikov",
+         "jersey": 65,
+         "pp": null,
+         "n": 0,
+         "both": 0,
+         "either": 0
+        },
+        {
          "name": "Clayton Keller",
          "jersey": 9,
          "pp": 1,
          "n": 20,
          "both": 12,
          "either": 18
-        },
-        {
-         "name": "Vincent Trocheck",
-         "jersey": 16,
-         "pp": 2,
-         "n": 10,
-         "both": 3,
-         "either": 7
         }
        ]
       },
@@ -8392,12 +8291,12 @@
          "either": 14
         },
         {
-         "name": "Logan Cooley",
-         "jersey": 92,
+         "name": "Vincent Trocheck",
+         "jersey": 16,
          "pp": 1,
-         "n": 23,
-         "both": 12,
-         "either": 18
+         "n": 7,
+         "both": 3,
+         "either": 4
         }
        ]
       },
@@ -8408,8 +8307,8 @@
        "opp": "EDM",
        "section": "F",
        "home": false,
-       "line": 1,
-       "pp": 2,
+       "line": 2,
+       "pp": 1,
        "sneaky": false,
        "form": {
         "points": {
@@ -8418,8 +8317,8 @@
          "n5": 5,
          "k10": 3,
          "n10": 10,
-         "p": 0.40103225806451614,
-         "p_hot": 0.2544740532959327,
+         "p": 0.432,
+         "p_hot": 0.3150631136044881,
          "heater": false
         },
         "goals": {
@@ -8428,8 +8327,8 @@
          "n5": 5,
          "k10": 3,
          "n10": 10,
-         "p": 0.20361290322580644,
-         "p_hot": 0.2090322580645161,
+         "p": 0.2175483870967742,
+         "p_hot": 0.23629733520336607,
          "heater": false
         },
         "assists": {
@@ -8438,14 +8337,14 @@
          "n5": 5,
          "k10": 1,
          "n10": 10,
-         "p": 0.25006451612903224,
-         "p_hot": 0.11057503506311361,
+         "p": 0.27329032258064523,
+         "p_hot": 0.15601683029453017,
          "heater": false
         }
        },
        "pos": "C",
        "gtd": false,
-       "role": "top6",
+       "role": "pp1",
        "bias": "G",
        "gp": 37,
        "pt_games": 18,
@@ -8471,12 +8370,12 @@
        "l5_venue_two": 0,
        "pp_toi": 1.1,
        "toi": 13.9,
-       "p": 0.401,
-       "fair": "+149",
-       "min": "+164",
-       "p2": 0.07,
-       "fair2": "+1319",
-       "min2": "+1405",
+       "p": 0.432,
+       "fair": "+131",
+       "min": "+145",
+       "p2": 0.089,
+       "fair2": "+1023",
+       "min2": "+1091",
        "adj": [
         [
          "opp",
@@ -8484,26 +8383,26 @@
         ]
        ],
        "move": {
-        "ev": 0,
-        "pp": 0,
+        "ev": -1,
+        "pp": 1,
         "new": false
        },
        "partners": [
         {
-         "name": "Clayton Keller",
-         "jersey": 9,
-         "pp": 1,
-         "n": 22,
-         "both": 7,
-         "either": 17
+         "name": "Anders Lee",
+         "jersey": 72,
+         "pp": 2,
+         "n": 2,
+         "both": 0,
+         "either": 1
         },
         {
-         "name": "Nick Schmaltz",
-         "jersey": 8,
+         "name": "Dylan Guenther",
+         "jersey": 11,
          "pp": 1,
-         "n": 10,
+         "n": 7,
          "both": 3,
-         "either": 7
+         "either": 4
         }
        ]
       },
@@ -8596,12 +8495,12 @@
        },
        "partners": [
         {
-         "name": "Logan Cooley",
-         "jersey": 92,
+         "name": "Vincent Trocheck",
+         "jersey": 16,
          "pp": 1,
-         "n": 16,
-         "both": 8,
-         "either": 14
+         "n": 2,
+         "both": 0,
+         "either": 1
         },
         {
          "name": "Dylan Guenther",
@@ -8702,12 +8601,12 @@
        },
        "partners": [
         {
-         "name": "Yegor Borikov",
-         "jersey": 65,
+         "name": "Liam O'Brien",
+         "jersey": 38,
          "pp": null,
-         "n": 6,
+         "n": 0,
          "both": 0,
-         "either": 1
+         "either": 0
         },
         {
          "name": "Kevin Stenlund",
@@ -8818,7 +8717,7 @@
         {
          "name": "Lawson Crouse",
          "jersey": 67,
-         "pp": null,
+         "pp": 2,
          "n": 10,
          "both": 2,
          "either": 5
@@ -9029,7 +8928,7 @@
        "section": "F",
        "home": false,
        "line": 3,
-       "pp": null,
+       "pp": 2,
        "sneaky": true,
        "form": {
         "points": {
@@ -9105,7 +9004,7 @@
        ],
        "move": {
         "ev": 0,
-        "pp": 0,
+        "pp": 1,
         "new": false
        },
        "partners": [
@@ -9422,7 +9321,7 @@
         {
          "name": "Lawson Crouse",
          "jersey": 67,
-         "pp": null,
+         "pp": 2,
          "n": 16,
          "both": 2,
          "either": 7
@@ -9518,11 +9417,11 @@
        },
        "partners": [
         {
-         "name": "Yegor Borikov",
-         "jersey": 65,
+         "name": "Liam O'Brien",
+         "jersey": 38,
          "pp": null,
-         "n": 8,
-         "both": 0,
+         "n": 15,
+         "both": 1,
          "either": 3
         },
         {
@@ -9542,9 +9441,9 @@
        "opp": "EDM",
        "section": "F",
        "home": false,
-       "line": 4,
+       "line": 1,
        "pp": null,
-       "sneaky": true,
+       "sneaky": false,
        "form": {
         "points": {
          "k": 1,
@@ -9552,8 +9451,8 @@
          "n5": 5,
          "k10": 1,
          "n10": 10,
-         "p": 0.14516129032258063,
-         "p_hot": 0.11360448807854137,
+         "p": 0.18,
+         "p_hot": 0.1408695652173913,
          "heater": false
         },
         "goals": {
@@ -9562,8 +9461,8 @@
          "n5": 5,
          "k10": 1,
          "n10": 10,
-         "p": 0.09483870967741935,
-         "p_hot": 0.07422159887798037,
+         "p": 0.12193548387096775,
+         "p_hot": 0.09542776998597476,
          "heater": false
         },
         "assists": {
@@ -9572,14 +9471,14 @@
          "n5": 5,
          "k10": 0,
          "n10": 10,
-         "p": 0.05806451612903226,
-         "p_hot": 0.045441795231416546,
+         "p": 0.0929032258064516,
+         "p_hot": 0.07270687237026648,
          "heater": false
         }
        },
        "pos": "LW",
        "gtd": false,
-       "role": "other",
+       "role": "top6",
        "bias": null,
        "gp": 10,
        "pt_games": 1,
@@ -9605,12 +9504,12 @@
        "l5_venue_two": 0,
        "pp_toi": 0.0,
        "toi": 8.9,
-       "p": 0.145,
-       "fair": "+589",
-       "min": "+630",
-       "p2": 0.015,
-       "fair2": "+4900",
-       "min2": "+4900",
+       "p": 0.18,
+       "fair": "+456",
+       "min": "+489",
+       "p2": 0.031,
+       "fair2": "+3129",
+       "min2": "+3323",
        "adj": [
         [
          "opp",
@@ -9618,26 +9517,26 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": 1,
         "pp": 0,
         "new": false
        },
        "partners": [
         {
-         "name": "Kevin Stenlund",
-         "jersey": 82,
-         "pp": null,
-         "n": 8,
+         "name": "Nick Schmaltz",
+         "jersey": 8,
+         "pp": 1,
+         "n": 0,
          "both": 0,
-         "either": 3
+         "either": 0
         },
         {
-         "name": "Kailer Yamamoto",
-         "jersey": 56,
-         "pp": 2,
-         "n": 6,
+         "name": "Clayton Keller",
+         "jersey": 9,
+         "pp": 1,
+         "n": 0,
          "both": 0,
-         "either": 1
+         "either": 0
         }
        ]
       },
@@ -9736,6 +9635,112 @@
          "n": 14,
          "both": 0,
          "either": 5
+        }
+       ]
+      },
+      {
+       "name": "Liam O'Brien",
+       "jersey": 38,
+       "team": "UTA",
+       "opp": "EDM",
+       "section": "F",
+       "home": false,
+       "line": 4,
+       "pp": null,
+       "sneaky": true,
+       "form": {
+        "points": {
+         "k": 1,
+         "k5": 0,
+         "n5": 5,
+         "k10": 1,
+         "n10": 10,
+         "p": 0.10451612903225806,
+         "p_hot": 0.11360448807854137,
+         "heater": false
+        },
+        "goals": {
+         "k": 1,
+         "k5": 0,
+         "n5": 5,
+         "k10": 1,
+         "n10": 10,
+         "p": 0.06828387096774194,
+         "p_hot": 0.07422159887798037,
+         "heater": false
+        },
+        "assists": {
+         "k": 0,
+         "k5": 0,
+         "n5": 5,
+         "k10": 0,
+         "n10": 10,
+         "p": 0.04180645161290323,
+         "p_hot": 0.045441795231416546,
+         "heater": false
+        }
+       },
+       "pos": "LW",
+       "gtd": false,
+       "role": "other",
+       "bias": null,
+       "gp": 17,
+       "pt_games": 1,
+       "l5": [
+        0,
+        5
+       ],
+       "ast_games": 0,
+       "goal_games": 1,
+       "two_games": 0,
+       "home_split": [
+        1,
+        7
+       ],
+       "away_split": [
+        0,
+        10
+       ],
+       "l5_venue": [
+        0,
+        5
+       ],
+       "l5_venue_two": 0,
+       "pp_toi": 0.0,
+       "toi": 10.4,
+       "p": 0.105,
+       "fair": "+857",
+       "min": "+914",
+       "p2": 0.011,
+       "fair2": "+4900",
+       "min2": "+4900",
+       "adj": [
+        [
+         "opp",
+         0.8709677419354839
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 0,
+        "new": true
+       },
+       "partners": [
+        {
+         "name": "Kevin Stenlund",
+         "jersey": 82,
+         "pp": null,
+         "n": 15,
+         "both": 1,
+         "either": 3
+        },
+        {
+         "name": "Kailer Yamamoto",
+         "jersey": 56,
+         "pp": 2,
+         "n": 0,
+         "both": 0,
+         "either": 0
         }
        ]
       }
