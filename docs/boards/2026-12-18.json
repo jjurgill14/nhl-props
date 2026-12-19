@@ -34648,7 +34648,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-19T02:37:51.983418+00:00",
+ "generated_utc": "2026-12-19T02:42:59.886547+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -62000,8 +62000,8 @@
     "goalie_source": "Stefen Rosner",
     "sv": "0.917",
     "gaa": "2.43",
-    "lineup_as_of": "2026-12-18T19:03:57.773Z",
-    "lineup_checked": "2026-12-19T02:06:56.784598+00:00",
+    "lineup_as_of": "2026-12-19T02:38:52.021Z",
+    "lineup_checked": "2026-12-19T02:42:54.734557+00:00",
     "lineup_stale": false,
     "ga_rk": 25,
     "gf_rk": 24,
@@ -62323,7 +62323,7 @@
       "player": "Matias Maccelli",
       "team": "NYI",
       "pp": 1,
-      "line": 3,
+      "line": 4,
       "players": [
        8481711
       ]
@@ -62531,6 +62531,22 @@
       ]
      },
      {
+      "selection": "Maccelli + Chaffee \u00b7 both 1+ point",
+      "prob": 0.412,
+      "fair": "+142",
+      "need": "+157",
+      "rationale": "Both scored 3 of 3 games together \u00b7 independent 12% \u00b7 new pair",
+      "team": "NYI",
+      "line": 4,
+      "read": "new pair",
+      "both": 3,
+      "n": 3,
+      "players": [
+       8481711,
+       8482070
+      ]
+     },
+     {
       "selection": "Eichel + Barbashev \u00b7 both 1+ point",
       "prob": 0.38,
       "fair": "+163",
@@ -62544,22 +62560,6 @@
       "players": [
        8478403,
        8477964
-      ]
-     },
-     {
-      "selection": "Horvat + Holmstrom \u00b7 both 1+ point",
-      "prob": 0.362,
-      "fair": "+176",
-      "need": "+193",
-      "rationale": "Both scored 9 of 23 games together \u00b7 independent 25% \u00b7 correlated",
-      "team": "NYI",
-      "line": 1,
-      "read": "correlated",
-      "both": 9,
-      "n": 23,
-      "players": [
-       8477500,
-       8481601
       ]
      }
     ],
@@ -62715,11 +62715,11 @@
    "lineup": {
     "away": {
      "team": "NYI",
-     "as_of": "2026-12-18T19:03:57.773Z",
-     "checked": "2026-12-19T02:06:56.784598+00:00",
+     "as_of": "2026-12-19T02:38:52.021Z",
+     "checked": "2026-12-19T02:42:54.734557+00:00",
      "stale": false,
-     "source": "Andrew Gross",
-     "updated_dfo": "2026-12-18T19:03:57.773Z",
+     "source": "Stefen Rosner",
+     "updated_dfo": "2026-12-19T02:38:52.021Z",
      "forwards": [
       [
        {
@@ -63031,49 +63031,9 @@
         }
        },
        {
-        "name": "Matias Maccelli",
-        "jersey": 63,
-        "pos": "RW",
-        "slot": null,
-        "player_id": 8481711,
-        "dfo_id": 30063,
-        "gtd": false,
-        "injury": null,
-        "pp": 1,
-        "pk": null,
-        "bias": null,
-        "season": {
-         "a": 11,
-         "g": 4,
-         "gp": 25,
-         "p": 15,
-         "ppp": 5,
-         "sog": 37,
-         "toi_s": 22551
-        },
-        "last5": {
-         "a": 0,
-         "g": 1,
-         "gp": 5,
-         "p": 1,
-         "ppp": 0,
-         "sog": 5,
-         "toi_s": 4520
-        },
-        "l5_point_games": 1,
-        "gp": 25,
-        "move": {
-         "ev": 1,
-         "pp": 0,
-         "new": false
-        }
-       }
-      ],
-      [
-       {
         "name": "Quinn Finley",
         "jersey": 12,
-        "pos": "LW",
+        "pos": "RW",
         "slot": null,
         "player_id": 8483441,
         "dfo_id": 33764,
@@ -63103,7 +63063,47 @@
         "l5_point_games": 0,
         "gp": 3,
         "move": {
-         "ev": -1,
+         "ev": 0,
+         "pp": 0,
+         "new": false
+        }
+       }
+      ],
+      [
+       {
+        "name": "Matias Maccelli",
+        "jersey": 63,
+        "pos": "LW",
+        "slot": null,
+        "player_id": 8481711,
+        "dfo_id": 30063,
+        "gtd": false,
+        "injury": null,
+        "pp": 1,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": 11,
+         "g": 4,
+         "gp": 25,
+         "p": 15,
+         "ppp": 5,
+         "sog": 37,
+         "toi_s": 22551
+        },
+        "last5": {
+         "a": 0,
+         "g": 1,
+         "gp": 5,
+         "p": 1,
+         "ppp": 0,
+         "sog": 5,
+         "toi_s": 4520
+        },
+        "l5_point_games": 1,
+        "gp": 25,
+        "move": {
+         "ev": 0,
          "pp": 0,
          "new": false
         }
@@ -63621,7 +63621,7 @@
         "l5_point_games": 1,
         "gp": 25,
         "move": {
-         "ev": 1,
+         "ev": 0,
          "pp": 0,
          "new": false
         }
@@ -63851,7 +63851,7 @@
         "l5_point_games": 0,
         "gp": 3,
         "move": {
-         "ev": -1,
+         "ev": 0,
          "pp": 0,
          "new": false
         }
