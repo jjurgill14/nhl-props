@@ -34648,7 +34648,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-18T23:59:45.084998+00:00",
+ "generated_utc": "2026-12-19T00:04:55.806458+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -62035,8 +62035,8 @@
     "goalie_source": "Stefen Rosner",
     "sv": "0.917",
     "gaa": "2.43",
-    "lineup_as_of": "2026-12-17T15:06:36.707Z",
-    "lineup_checked": "2026-12-18T09:39:47.952162+00:00",
+    "lineup_as_of": "2026-12-18T19:03:57.773Z",
+    "lineup_checked": "2026-12-19T00:04:48.303217+00:00",
     "lineup_stale": false,
     "ga_rk": 25,
     "gf_rk": 24,
@@ -62094,7 +62094,7 @@
     "sv": "0.883",
     "gaa": "2.87",
     "lineup_as_of": "2026-12-17T15:13:05.157Z",
-    "lineup_checked": "2026-12-18T09:39:48.270411+00:00",
+    "lineup_checked": "2026-12-19T00:04:48.357970+00:00",
     "lineup_stale": false,
     "ga_rk": 23,
     "gf_rk": 9,
@@ -62358,7 +62358,7 @@
       "player": "Matias Maccelli",
       "team": "NYI",
       "pp": 1,
-      "line": 4,
+      "line": 3,
       "players": [
        8481711
       ]
@@ -62566,22 +62566,6 @@
       ]
      },
      {
-      "selection": "Maccelli + Chaffee \u00b7 both 1+ point",
-      "prob": 0.412,
-      "fair": "+142",
-      "need": "+157",
-      "rationale": "Both scored 3 of 3 games together \u00b7 independent 12% \u00b7 new pair",
-      "team": "NYI",
-      "line": 4,
-      "read": "new pair",
-      "both": 3,
-      "n": 3,
-      "players": [
-       8481711,
-       8482070
-      ]
-     },
-     {
       "selection": "Eichel + Barbashev \u00b7 both 1+ point",
       "prob": 0.38,
       "fair": "+163",
@@ -62595,6 +62579,22 @@
       "players": [
        8478403,
        8477964
+      ]
+     },
+     {
+      "selection": "Horvat + Holmstrom \u00b7 both 1+ point",
+      "prob": 0.362,
+      "fair": "+176",
+      "need": "+193",
+      "rationale": "Both scored 9 of 23 games together \u00b7 independent 25% \u00b7 correlated",
+      "team": "NYI",
+      "line": 1,
+      "read": "correlated",
+      "both": 9,
+      "n": 23,
+      "players": [
+       8477500,
+       8481601
       ]
      }
     ],
@@ -62750,11 +62750,11 @@
    "lineup": {
     "away": {
      "team": "NYI",
-     "as_of": "2026-12-17T15:06:36.707Z",
-     "checked": "2026-12-18T09:39:47.952162+00:00",
+     "as_of": "2026-12-18T19:03:57.773Z",
+     "checked": "2026-12-19T00:04:48.303217+00:00",
      "stale": false,
-     "source": "Last Game (2026-12-16)",
-     "updated_dfo": "2026-12-17T15:06:36.707Z",
+     "source": "Andrew Gross",
+     "updated_dfo": "2026-12-18T19:03:57.773Z",
      "forwards": [
       [
        {
@@ -63066,49 +63066,9 @@
         }
        },
        {
-        "name": "Quinn Finley",
-        "jersey": 12,
-        "pos": "RW",
-        "slot": null,
-        "player_id": 8483441,
-        "dfo_id": 33764,
-        "gtd": false,
-        "injury": null,
-        "pp": 2,
-        "pk": null,
-        "bias": null,
-        "season": {
-         "a": 0,
-         "g": 0,
-         "gp": 3,
-         "p": 0,
-         "ppp": 0,
-         "sog": 4,
-         "toi_s": 2117
-        },
-        "last5": {
-         "a": 0,
-         "g": 0,
-         "gp": 5,
-         "p": 0,
-         "ppp": 0,
-         "sog": 4,
-         "toi_s": 2117
-        },
-        "l5_point_games": 0,
-        "gp": 3,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       }
-      ],
-      [
-       {
         "name": "Matias Maccelli",
         "jersey": 63,
-        "pos": "LW",
+        "pos": "RW",
         "slot": null,
         "player_id": 8481711,
         "dfo_id": 30063,
@@ -63138,7 +63098,47 @@
         "l5_point_games": 1,
         "gp": 25,
         "move": {
-         "ev": 0,
+         "ev": 1,
+         "pp": 0,
+         "new": false
+        }
+       }
+      ],
+      [
+       {
+        "name": "Quinn Finley",
+        "jersey": 12,
+        "pos": "LW",
+        "slot": null,
+        "player_id": 8483441,
+        "dfo_id": 33764,
+        "gtd": false,
+        "injury": null,
+        "pp": 2,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": 0,
+         "g": 0,
+         "gp": 3,
+         "p": 0,
+         "ppp": 0,
+         "sog": 4,
+         "toi_s": 2117
+        },
+        "last5": {
+         "a": 0,
+         "g": 0,
+         "gp": 5,
+         "p": 0,
+         "ppp": 0,
+         "sog": 4,
+         "toi_s": 2117
+        },
+        "l5_point_games": 0,
+        "gp": 3,
+        "move": {
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -63656,7 +63656,7 @@
         "l5_point_games": 1,
         "gp": 25,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -63886,7 +63886,7 @@
         "l5_point_games": 0,
         "gp": 3,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -64286,11 +64286,11 @@
        "rating": 0
       },
       "f1": {
-       "rank": 12,
+       "rank": 13,
        "rating": 75.82764838799709
       },
       "f2": {
-       "rank": 5,
+       "rank": 4,
        "rating": 76.62900944860871
       },
       "f3": {
@@ -64298,11 +64298,11 @@
        "rating": 72.70576364811642
       },
       "f4": {
-       "rank": 19,
+       "rank": 16,
        "rating": 71.20953870218761
       },
       "g": {
-       "rank": 12,
+       "rank": 11,
        "rating": 67.86146524136251
       },
       "pk1": {
@@ -64326,7 +64326,7 @@
     "home": {
      "team": "VGK",
      "as_of": "2026-12-17T15:13:05.157Z",
-     "checked": "2026-12-18T09:39:48.270411+00:00",
+     "checked": "2026-12-19T00:04:48.357970+00:00",
      "stale": false,
      "source": "Last Game (2026-12-16)",
      "updated_dfo": "2026-12-17T15:13:05.157Z",
@@ -65825,7 +65825,7 @@
       {
        "player": "Victor Olofsson",
        "status": "DTD",
-       "news": "Olofsson (undisclosed) will not play Wednesday vs. the Sharks."
+       "news": "Olofsson (undisclosed) will remain out vs. New York on Friday and is considered day-to-day."
       }
      ],
      "unit_ratings": {
@@ -65846,7 +65846,7 @@
        "rating": 0
       },
       "f1": {
-       "rank": 9,
+       "rank": 10,
        "rating": 76.89433849785067
       },
       "f2": {
@@ -65858,11 +65858,11 @@
        "rating": 77.31039701343191
       },
       "f4": {
-       "rank": 17,
+       "rank": 14,
        "rating": 71.77406311806222
       },
       "g": {
-       "rank": 8,
+       "rank": 7,
        "rating": 68.54846694730762
       },
       "pk1": {
