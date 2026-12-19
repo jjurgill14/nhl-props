@@ -38053,7 +38053,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-19T23:22:08.372075+00:00",
+ "generated_utc": "2026-12-19T23:27:14.740402+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -61709,13 +61709,29 @@
     "goalie_source": "Michael Russo",
     "sv": "0.91",
     "gaa": "2.27",
-    "lineup_as_of": "2026-12-19T16:26:49.855Z",
-    "lineup_checked": "2026-12-19T21:00:41.786198+00:00",
+    "lineup_as_of": "2026-12-19T23:24:54.685Z",
+    "lineup_checked": "2026-12-19T23:27:11.204847+00:00",
     "lineup_stale": false,
     "ga_rk": 31,
     "gf_rk": 7,
     "ppga_rk": 14,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-19T23:27:11.207794+00:00",
+      "kind": "in",
+      "text": "IN: Kirill Kaprizov (was IR) \u2192 L1, PP1"
+     },
+     {
+      "at": "2026-12-19T23:27:11.207794+00:00",
+      "kind": "out",
+      "text": "OUT: Dylan Gambrell (was L4)"
+     },
+     {
+      "at": "2026-12-19T23:27:11.207794+00:00",
+      "kind": "move",
+      "text": "Ryan Hartman: PP1\u2192PP2"
+     }
+    ],
     "rates": {
      "gp": 37,
      "pp_gp": 37,
@@ -61758,7 +61774,7 @@
      "away": "-185",
      "home": "+154",
      "provider": "Daily Faceoff",
-     "as_of": "2026-12-19T16:26:49.855Z"
+     "as_of": "2026-12-19T23:24:54.685Z"
     },
     "total": {
      "line": 5.5,
@@ -61819,6 +61835,21 @@
       ]
      },
      {
+      "selection": "Kirill Kaprizov \u00b7 1+ point",
+      "prob": 0.618,
+      "fair": "-162",
+      "need": "-140",
+      "rationale": "Point in 27 of 34 this season \u00b7 3 of L5 \u00b7 1 of L5 home \u00b7 B2B",
+      "player": "Kirill Kaprizov",
+      "team": "MIN",
+      "pp": 1,
+      "line": 1,
+      "bias": "A",
+      "players": [
+       8478864
+      ]
+     },
+     {
       "selection": "Matt Boldy \u00b7 1+ point",
       "prob": 0.522,
       "fair": "-109",
@@ -61842,7 +61873,7 @@
       "player": "Maxim Shabanov",
       "team": "MIN",
       "pp": 1,
-      "line": 2,
+      "line": 3,
       "bias": "A",
       "players": [
        8485702
@@ -61877,21 +61908,6 @@
       "players": [
        8478493
       ]
-     },
-     {
-      "selection": "Lane Hutson \u00b7 1+ point",
-      "prob": 0.422,
-      "fair": "+137",
-      "need": "+151",
-      "rationale": "Point in 21 of 36 this season \u00b7 4 of L5 \u00b7 2 of L5 away \u00b7 B2B",
-      "player": "Lane Hutson",
-      "team": "MTL",
-      "pp": 1,
-      "line": 2,
-      "bias": "A",
-      "players": [
-       8483457
-      ]
      }
     ],
     "assist": [
@@ -61907,6 +61923,20 @@
       "line": 1,
       "players": [
        8480800
+      ]
+     },
+     {
+      "selection": "Kirill Kaprizov \u00b7 1+ assist",
+      "prob": 0.437,
+      "fair": "+129",
+      "need": "+143",
+      "rationale": "Assist in 19 of 34 this season \u00b7 1 of L5 \u00b7 B2B",
+      "player": "Kirill Kaprizov",
+      "team": "MIN",
+      "pp": 1,
+      "line": 1,
+      "players": [
+       8478864
       ]
      },
      {
@@ -61964,23 +61994,23 @@
       "players": [
        8478493
       ]
-     },
-     {
-      "selection": "Juraj Slafkovsky \u00b7 1+ assist",
-      "prob": 0.281,
-      "fair": "+256",
-      "need": "+278",
-      "rationale": "Assist in 13 of 34 this season \u00b7 3 of L5 \u00b7 B2B",
-      "player": "Juraj Slafkovsky",
-      "team": "MTL",
-      "pp": 1,
-      "line": 1,
-      "players": [
-       8483515
-      ]
      }
     ],
     "goal": [
+     {
+      "selection": "Kirill Kaprizov \u00b7 1+ goal",
+      "prob": 0.38,
+      "fair": "+163",
+      "need": "+179",
+      "rationale": "Goal in 17 of 34 this season \u00b7 2 of L5 \u00b7 B2B",
+      "player": "Kirill Kaprizov",
+      "team": "MIN",
+      "pp": 1,
+      "line": 1,
+      "players": [
+       8478864
+      ]
+     },
      {
       "selection": "Nick Suzuki \u00b7 1+ goal",
       "prob": 0.293,
@@ -62004,7 +62034,7 @@
       "player": "Maxim Shabanov",
       "team": "MIN",
       "pp": 1,
-      "line": 2,
+      "line": 3,
       "players": [
        8485702
       ]
@@ -62046,23 +62076,9 @@
       "player": "Blake Coleman",
       "team": "MIN",
       "pp": 2,
-      "line": 1,
-      "players": [
-       8476399
-      ]
-     },
-     {
-      "selection": "Dylan Larkin \u00b7 1+ goal",
-      "prob": 0.228,
-      "fair": "+338",
-      "need": "+365",
-      "rationale": "Goal in 4 of 12 this season \u00b7 4 of L5 \u00b7 B2B",
-      "player": "Dylan Larkin",
-      "team": "MTL",
-      "pp": 1,
       "line": 2,
       "players": [
-       8477946
+       8476399
       ]
      }
     ],
@@ -62118,6 +62134,38 @@
     ],
     "pair": [
      {
+      "selection": "Kaprizov + Boldy \u00b7 both 1+ point",
+      "prob": 0.562,
+      "fair": "-129",
+      "need": "-113",
+      "rationale": "Both scored 20 of 33 games together \u00b7 independent 32% \u00b7 correlated",
+      "team": "MIN",
+      "line": 1,
+      "read": "correlated",
+      "both": 20,
+      "n": 33,
+      "players": [
+       8478864,
+       8481557
+      ]
+     },
+     {
+      "selection": "Kaprizov + Ek \u00b7 both 1+ point",
+      "prob": 0.535,
+      "fair": "-115",
+      "need": "-102",
+      "rationale": "Both scored 17 of 29 games together \u00b7 independent 29% \u00b7 correlated",
+      "team": "MIN",
+      "line": 1,
+      "read": "correlated",
+      "both": 17,
+      "n": 29,
+      "players": [
+       8478864,
+       8478493
+      ]
+     },
+     {
       "selection": "Boldy + Ek \u00b7 both 1+ point",
       "prob": 0.429,
       "fair": "+133",
@@ -62164,41 +62212,23 @@
        8480018,
        8481540
       ]
-     },
-     {
-      "selection": "Shabanov + Hartman \u00b7 both 1+ point",
-      "prob": 0.352,
-      "fair": "+184",
-      "need": "+202",
-      "rationale": "Both scored 5 of 11 games together \u00b7 independent 16% \u00b7 correlated",
-      "team": "MIN",
-      "line": 2,
-      "read": "correlated",
-      "both": 5,
-      "n": 11,
-      "players": [
-       8485702,
-       8477451
-      ]
-     },
-     {
-      "selection": "Shabanov + Brink \u00b7 both 1+ point",
-      "prob": 0.339,
-      "fair": "+195",
-      "need": "+213",
-      "rationale": "Both scored 2 of 3 games together \u00b7 independent 18% \u00b7 new pair",
-      "team": "MIN",
-      "line": 2,
-      "read": "new pair",
-      "both": 2,
-      "n": 3,
-      "players": [
-       8485702,
-       8481553
-      ]
      }
     ],
     "two": [
+     {
+      "selection": "Kirill Kaprizov \u00b7 2+ points",
+      "prob": 0.297,
+      "fair": "+237",
+      "need": "+257",
+      "rationale": "2+ in 15 of 34 this season \u00b7 1 of L5 home \u00b7 B2B",
+      "player": "Kirill Kaprizov",
+      "team": "MIN",
+      "pp": 1,
+      "line": 1,
+      "players": [
+       8478864
+      ]
+     },
      {
       "selection": "Quinn Hughes \u00b7 2+ points",
       "prob": 0.231,
@@ -62254,23 +62284,41 @@
       "players": [
        8483457
       ]
-     },
-     {
-      "selection": "Joel Eriksson Ek \u00b7 2+ points",
-      "prob": 0.144,
-      "fair": "+594",
-      "need": "+636",
-      "rationale": "2+ in 7 of 37 this season \u00b7 0 of L5 home \u00b7 B2B",
-      "player": "Joel Eriksson Ek",
-      "team": "MIN",
-      "pp": 1,
-      "line": 1,
-      "players": [
-       8478493
-      ]
      }
     ],
     "pp1": [
+     {
+      "selection": "Kaprizov + Boldy \u00b7 PP1 mates \u00b7 both 1+ point",
+      "prob": 0.562,
+      "fair": "-129",
+      "need": "-113",
+      "rationale": "Both scored 20 of 33 games together \u00b7 independent 32% \u00b7 correlated",
+      "team": "MIN",
+      "line": 1,
+      "read": "correlated",
+      "both": 20,
+      "n": 33,
+      "players": [
+       8478864,
+       8481557
+      ]
+     },
+     {
+      "selection": "Kaprizov + Ek \u00b7 PP1 mates \u00b7 both 1+ point",
+      "prob": 0.535,
+      "fair": "-115",
+      "need": "-102",
+      "rationale": "Both scored 17 of 29 games together \u00b7 independent 29% \u00b7 correlated",
+      "team": "MIN",
+      "line": 1,
+      "read": "correlated",
+      "both": 17,
+      "n": 29,
+      "players": [
+       8478864,
+       8478493
+      ]
+     },
      {
       "selection": "Boldy + Ek \u00b7 PP1 mates \u00b7 both 1+ point",
       "prob": 0.429,
@@ -62301,22 +62349,6 @@
       "players": [
        8480018,
        8481540
-      ]
-     },
-     {
-      "selection": "Shabanov + Hartman \u00b7 PP1 mates \u00b7 both 1+ point",
-      "prob": 0.352,
-      "fair": "+184",
-      "need": "+202",
-      "rationale": "Both scored 5 of 11 games together \u00b7 independent 16% \u00b7 correlated",
-      "team": "MIN",
-      "line": 2,
-      "read": "correlated",
-      "both": 5,
-      "n": 11,
-      "players": [
-       8485702,
-       8477451
       ]
      }
     ],
@@ -63894,49 +63926,49 @@
     },
     "home": {
      "team": "MIN",
-     "as_of": "2026-12-19T16:26:49.855Z",
-     "checked": "2026-12-19T21:00:41.786198+00:00",
+     "as_of": "2026-12-19T23:24:54.685Z",
+     "checked": "2026-12-19T23:27:11.204847+00:00",
      "stale": false,
-     "source": "Last Game (2026-12-18)",
-     "updated_dfo": "2026-12-19T16:26:49.855Z",
+     "source": "Projected",
+     "updated_dfo": "2026-12-19T23:24:54.685Z",
      "forwards": [
       [
        {
-        "name": "Blake Coleman",
-        "jersey": 20,
+        "name": "Kirill Kaprizov",
+        "jersey": 97,
         "pos": "LW",
         "slot": null,
-        "player_id": 8476399,
-        "dfo_id": 2728,
+        "player_id": 8478864,
+        "dfo_id": 26611,
         "gtd": false,
         "injury": null,
-        "pp": 2,
-        "pk": 1,
-        "bias": null,
+        "pp": 1,
+        "pk": null,
+        "bias": "A",
         "season": {
-         "a": 10,
-         "g": 14,
-         "gp": 37,
-         "p": 24,
-         "ppp": 4,
-         "sog": 75,
-         "toi_s": 36337
+         "a": 31,
+         "g": 21,
+         "gp": 34,
+         "p": 52,
+         "ppp": 15,
+         "sog": 90,
+         "toi_s": 43953
         },
         "last5": {
-         "a": 2,
+         "a": 1,
          "g": 2,
          "gp": 5,
-         "p": 4,
-         "ppp": 1,
-         "sog": 8,
-         "toi_s": 5384
+         "p": 3,
+         "ppp": 0,
+         "sog": 9,
+         "toi_s": 6300
         },
-        "l5_point_games": 4,
-        "gp": 37,
+        "l5_point_games": 3,
+        "gp": 34,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -64018,39 +64050,39 @@
       ],
       [
        {
-        "name": "Maxim Shabanov",
-        "jersey": 49,
+        "name": "Blake Coleman",
+        "jersey": 20,
         "pos": "LW",
         "slot": null,
-        "player_id": 8485702,
-        "dfo_id": 38466,
+        "player_id": 8476399,
+        "dfo_id": 2728,
         "gtd": false,
         "injury": null,
-        "pp": 1,
-        "pk": null,
-        "bias": "A",
+        "pp": 2,
+        "pk": 1,
+        "bias": null,
         "season": {
-         "a": 11,
-         "g": 12,
-         "gp": 36,
-         "p": 23,
-         "ppp": 12,
-         "sog": 55,
-         "toi_s": 32545
+         "a": 10,
+         "g": 14,
+         "gp": 37,
+         "p": 24,
+         "ppp": 4,
+         "sog": 75,
+         "toi_s": 36337
         },
         "last5": {
-         "a": 4,
-         "g": 1,
+         "a": 2,
+         "g": 2,
          "gp": 5,
-         "p": 5,
-         "ppp": 3,
-         "sog": 9,
-         "toi_s": 4717
+         "p": 4,
+         "ppp": 1,
+         "sog": 8,
+         "toi_s": 5384
         },
-        "l5_point_games": 3,
-        "gp": 36,
+        "l5_point_games": 4,
+        "gp": 37,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -64064,7 +64096,7 @@
         "dfo_id": 2161,
         "gtd": false,
         "injury": null,
-        "pp": 1,
+        "pp": 2,
         "pk": null,
         "bias": null,
         "season": {
@@ -64089,7 +64121,7 @@
         "gp": 37,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": -1,
          "new": false
         }
        },
@@ -64134,39 +64166,39 @@
       ],
       [
        {
-        "name": "Marcus Foligno",
-        "jersey": 17,
+        "name": "Maxim Shabanov",
+        "jersey": 49,
         "pos": "LW",
         "slot": null,
-        "player_id": 8475220,
-        "dfo_id": 1689,
+        "player_id": 8485702,
+        "dfo_id": 38466,
         "gtd": false,
         "injury": null,
-        "pp": null,
+        "pp": 1,
         "pk": null,
-        "bias": null,
+        "bias": "A",
         "season": {
-         "a": 3,
-         "g": 1,
-         "gp": 23,
-         "p": 4,
-         "ppp": 0,
-         "sog": 21,
-         "toi_s": 15112
+         "a": 11,
+         "g": 12,
+         "gp": 36,
+         "p": 23,
+         "ppp": 12,
+         "sog": 55,
+         "toi_s": 32545
         },
         "last5": {
-         "a": 2,
-         "g": 0,
+         "a": 4,
+         "g": 1,
          "gp": 5,
-         "p": 2,
-         "ppp": 0,
-         "sog": 6,
-         "toi_s": 3802
+         "p": 5,
+         "ppp": 3,
+         "sog": 9,
+         "toi_s": 4717
         },
-        "l5_point_games": 1,
-        "gp": 23,
+        "l5_point_games": 3,
+        "gp": 36,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -64250,9 +64282,47 @@
       ],
       [
        {
+        "name": "Marcus Foligno",
+        "jersey": 17,
+        "pos": "LW",
+        "slot": null,
+        "player_id": 8475220,
+        "dfo_id": 1689,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": 3,
+         "g": 1,
+         "gp": 23,
+         "p": 4,
+         "ppp": 0,
+         "sog": 21,
+         "toi_s": 15112
+        },
+        "last5": {
+         "a": 2,
+         "g": 0,
+         "gp": 5,
+         "p": 2,
+         "ppp": 0,
+         "sog": 6,
+         "toi_s": 3802
+        },
+        "l5_point_games": 1,
+        "gp": 23,
+        "move": {
+         "ev": -1,
+         "pp": 0,
+         "new": false
+        }
+       },
+       {
         "name": "Nico Sturm",
         "jersey": 78,
-        "pos": "LW",
+        "pos": "C",
         "slot": null,
         "player_id": 8481477,
         "dfo_id": 27037,
@@ -64281,44 +64351,6 @@
         },
         "l5_point_games": 0,
         "gp": 23,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
-        "name": "Dylan Gambrell",
-        "jersey": 23,
-        "pos": "C",
-        "slot": null,
-        "player_id": 8479580,
-        "dfo_id": 4648,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": null,
-        "bias": null,
-        "season": {
-         "a": 0,
-         "g": 0,
-         "gp": 4,
-         "p": 0,
-         "ppp": 0,
-         "sog": 1,
-         "toi_s": 2209
-        },
-        "last5": {
-         "a": 0,
-         "g": 0,
-         "gp": 5,
-         "p": 0,
-         "ppp": 0,
-         "sog": 2,
-         "toi_s": 3283
-        },
-        "l5_point_games": 0,
-        "gp": 4,
         "move": {
          "ev": 0,
          "pp": 0,
@@ -64492,7 +64524,7 @@
         "dfo_id": 1557,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": null,
         "pk": 1,
         "bias": null,
         "season": {
@@ -64517,7 +64549,7 @@
         "gp": 28,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": -1,
          "new": false
         }
        }
@@ -64692,36 +64724,36 @@
      "pp": [
       [
        {
-        "name": "Ryan Hartman",
-        "jersey": 38,
+        "name": "Matt Boldy",
+        "jersey": 12,
         "pos": null,
         "slot": 1,
-        "player_id": 8477451,
-        "dfo_id": 2161,
+        "player_id": 8481557,
+        "dfo_id": 30421,
         "gtd": false,
         "injury": null,
         "pp": 1,
         "pk": null,
-        "bias": null,
+        "bias": "A",
         "season": {
-         "a": 11,
-         "g": 7,
+         "a": 24,
+         "g": 17,
          "gp": 37,
-         "p": 18,
-         "ppp": 4,
-         "sog": 57,
-         "toi_s": 30740
+         "p": 41,
+         "ppp": 11,
+         "sog": 132,
+         "toi_s": 47365
         },
         "last5": {
          "a": 3,
-         "g": 3,
+         "g": 1,
          "gp": 5,
-         "p": 6,
-         "ppp": 3,
-         "sog": 17,
-         "toi_s": 5036
+         "p": 4,
+         "ppp": 2,
+         "sog": 15,
+         "toi_s": 6255
         },
-        "l5_point_games": 4,
+        "l5_point_games": 3,
         "gp": 37,
         "move": {
          "ev": 0,
@@ -64800,7 +64832,7 @@
         "l5_point_games": 3,
         "gp": 36,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -64844,41 +64876,41 @@
         }
        },
        {
-        "name": "Matt Boldy",
-        "jersey": 12,
+        "name": "Kirill Kaprizov",
+        "jersey": 97,
         "pos": null,
         "slot": 5,
-        "player_id": 8481557,
-        "dfo_id": 30421,
+        "player_id": 8478864,
+        "dfo_id": 26611,
         "gtd": false,
         "injury": null,
         "pp": 1,
         "pk": null,
         "bias": "A",
         "season": {
-         "a": 24,
-         "g": 17,
-         "gp": 37,
-         "p": 41,
-         "ppp": 11,
-         "sog": 132,
-         "toi_s": 47365
+         "a": 31,
+         "g": 21,
+         "gp": 34,
+         "p": 52,
+         "ppp": 15,
+         "sog": 90,
+         "toi_s": 43953
         },
         "last5": {
-         "a": 3,
-         "g": 1,
+         "a": 1,
+         "g": 2,
          "gp": 5,
-         "p": 4,
-         "ppp": 2,
-         "sog": 15,
-         "toi_s": 6255
+         "p": 3,
+         "ppp": 0,
+         "sog": 9,
+         "toi_s": 6300
         },
         "l5_point_games": 3,
-        "gp": 37,
+        "gp": 34,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        }
       ],
@@ -64916,7 +64948,7 @@
         "l5_point_games": 4,
         "gp": 37,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -64960,40 +64992,40 @@
         }
        },
        {
-        "name": "Bobby Brink",
-        "jersey": 10,
+        "name": "Ryan Hartman",
+        "jersey": 38,
         "pos": null,
         "slot": 3,
-        "player_id": 8481553,
-        "dfo_id": 30223,
+        "player_id": 8477451,
+        "dfo_id": 2161,
         "gtd": false,
         "injury": null,
         "pp": 2,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 13,
+         "a": 11,
          "g": 7,
          "gp": 37,
-         "p": 20,
-         "ppp": 5,
-         "sog": 58,
-         "toi_s": 29988
+         "p": 18,
+         "ppp": 4,
+         "sog": 57,
+         "toi_s": 30740
         },
         "last5": {
          "a": 3,
-         "g": 2,
+         "g": 3,
          "gp": 5,
-         "p": 5,
-         "ppp": 1,
-         "sog": 7,
-         "toi_s": 4401
+         "p": 6,
+         "ppp": 3,
+         "sog": 17,
+         "toi_s": 5036
         },
         "l5_point_games": 4,
         "gp": 37,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": -1,
          "new": false
         }
        },
@@ -65036,37 +65068,37 @@
         }
        },
        {
-        "name": "Jared Spurgeon",
-        "jersey": 46,
+        "name": "Bobby Brink",
+        "jersey": 10,
         "pos": null,
         "slot": 5,
-        "player_id": 8474716,
-        "dfo_id": 1557,
+        "player_id": 8481553,
+        "dfo_id": 30223,
         "gtd": false,
         "injury": null,
         "pp": 2,
-        "pk": 1,
+        "pk": null,
         "bias": null,
         "season": {
-         "a": 10,
-         "g": 2,
-         "gp": 28,
-         "p": 12,
-         "ppp": 1,
-         "sog": 28,
-         "toi_s": 33336
+         "a": 13,
+         "g": 7,
+         "gp": 37,
+         "p": 20,
+         "ppp": 5,
+         "sog": 58,
+         "toi_s": 29988
         },
         "last5": {
-         "a": 2,
-         "g": 0,
+         "a": 3,
+         "g": 2,
          "gp": 5,
-         "p": 2,
-         "ppp": 0,
-         "sog": 3,
-         "toi_s": 5600
+         "p": 5,
+         "ppp": 1,
+         "sog": 7,
+         "toi_s": 4401
         },
-        "l5_point_games": 1,
-        "gp": 28,
+        "l5_point_games": 4,
+        "gp": 37,
         "move": {
          "ev": 0,
          "pp": 0,
@@ -65148,7 +65180,7 @@
         "l5_point_games": 4,
         "gp": 37,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -65200,7 +65232,7 @@
         "dfo_id": 1557,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": null,
         "pk": 1,
         "bias": null,
         "season": {
@@ -65225,7 +65257,7 @@
         "gp": 28,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": -1,
          "new": false
         }
        }
@@ -65387,11 +65419,6 @@
      ],
      "injuries": [
       {
-       "player": "Kirill Kaprizov",
-       "status": "IR",
-       "news": "Kaprizov (lower body) has been activated from IR and is expected to play on Saturday."
-      },
-      {
        "player": "Yakov Trenin",
        "status": "OUT",
        "news": "Trenin (lower body) requires surgery and will miss 10-12 weeks."
@@ -65415,20 +65442,20 @@
        "rating": 0
       },
       "f1": {
-       "rank": 26,
-       "rating": 72.39820787193656
+       "rank": 28,
+       "rating": 71.5629880288299
       },
       "f2": {
-       "rank": 27,
-       "rating": 71.15303045293722
+       "rank": 25,
+       "rating": 72.19322908399022
       },
       "f3": {
-       "rank": 28,
-       "rating": 69.72127174936315
+       "rank": 27,
+       "rating": 67.7130507041415
       },
       "f4": {
-       "rank": 13,
-       "rating": 71.66611652359951
+       "rank": 9,
+       "rating": 72.46071073772558
       },
       "g": {
        "rank": 19,
