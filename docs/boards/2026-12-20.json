@@ -38035,7 +38035,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-20T19:54:14.392060+00:00",
+ "generated_utc": "2026-12-20T20:09:22.889419+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -53857,7 +53857,7 @@
     "sv": "0.0",
     "gaa": "0.0",
     "lineup_as_of": "2026-12-19T23:39:52.837Z",
-    "lineup_checked": "2026-12-20T09:39:38.093976+00:00",
+    "lineup_checked": "2026-12-20T20:09:17.531760+00:00",
     "lineup_stale": false,
     "ga_rk": 11,
     "gf_rk": 21,
@@ -53914,13 +53914,24 @@
     "goalie_source": "Rachel Lenzi",
     "sv": "0.886",
     "gaa": "3.13",
-    "lineup_as_of": "2026-12-19T16:13:14.225Z",
-    "lineup_checked": "2026-12-20T09:39:37.753929+00:00",
+    "lineup_as_of": "2026-12-20T15:13:59.935Z",
+    "lineup_checked": "2026-12-20T20:09:17.582745+00:00",
     "lineup_stale": false,
     "ga_rk": 10,
     "gf_rk": 15,
     "ppga_rk": 7,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-20T20:09:17.584768+00:00",
+      "kind": "in",
+      "text": "IN: Justin Danforth \u2192 L4"
+     },
+     {
+      "at": "2026-12-20T20:09:17.584768+00:00",
+      "kind": "out",
+      "text": "OUT: Jason Zucker (was L2) \u2192 OUT"
+     }
+    ],
     "rates": {
      "gp": 35,
      "pp_gp": 35,
@@ -53963,7 +53974,7 @@
      "away": "-185",
      "home": "+154",
      "provider": "Daily Faceoff",
-     "as_of": "2026-12-19T16:13:14.225Z"
+     "as_of": "2026-12-20T15:13:59.935Z"
     },
     "total": {
      "line": 6.5,
@@ -54617,7 +54628,7 @@
     "away": {
      "team": "LAK",
      "as_of": "2026-12-19T23:39:52.837Z",
-     "checked": "2026-12-20T09:39:38.093976+00:00",
+     "checked": "2026-12-20T20:09:17.531760+00:00",
      "stale": false,
      "source": "Zach Dooley",
      "updated_dfo": "2026-12-19T23:39:52.837Z",
@@ -55326,53 +55337,10 @@
      "goalies": [
       [
        {
-        "name": "Anton Forsberg",
-        "jersey": 31,
-        "pos": "G",
-        "slot": 1,
-        "player_id": 8476341,
-        "dfo_id": 2394,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": null,
-        "bias": null,
-        "season": {
-         "a": null,
-         "g": null,
-         "gp": 14,
-         "p": null,
-         "ppp": null,
-         "sog": null,
-         "toi_s": 0
-        },
-        "last5": {
-         "a": null,
-         "g": null,
-         "gp": 5,
-         "p": null,
-         "ppp": null,
-         "sog": null,
-         "toi_s": 0
-        },
-        "l5_point_games": 0,
-        "gp": 0,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        },
-        "record": "3-8-2",
-        "sv_pct": "0.903",
-        "starts": 12
-       }
-      ],
-      [
-       {
         "name": "Carter George",
         "jersey": null,
         "pos": "G",
-        "slot": 2,
+        "slot": 1,
         "player_id": null,
         "dfo_id": 37038,
         "gtd": false,
@@ -55408,6 +55376,49 @@
         "record": null,
         "sv_pct": null,
         "starts": 0
+       }
+      ],
+      [
+       {
+        "name": "Anton Forsberg",
+        "jersey": 31,
+        "pos": "G",
+        "slot": 2,
+        "player_id": 8476341,
+        "dfo_id": 2394,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": null,
+         "g": null,
+         "gp": 14,
+         "p": null,
+         "ppp": null,
+         "sog": null,
+         "toi_s": 0
+        },
+        "last5": {
+         "a": null,
+         "g": null,
+         "gp": 5,
+         "p": null,
+         "ppp": null,
+         "sog": null,
+         "toi_s": 0
+        },
+        "l5_point_games": 0,
+        "gp": 0,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": false
+        },
+        "record": "3-8-2",
+        "sv_pct": "0.903",
+        "starts": 12
        }
       ]
      ],
@@ -56132,7 +56143,7 @@
        "rating": 0
       },
       "f1": {
-       "rank": 11,
+       "rank": 10,
        "rating": 76.3627668181256
       },
       "f2": {
@@ -56148,7 +56159,7 @@
        "rating": 72.5428831235671
       },
       "g": {
-       "rank": 17,
+       "rank": 16,
        "rating": 64.6565372833039
       },
       "pk1": {
@@ -56171,11 +56182,11 @@
     },
     "home": {
      "team": "BUF",
-     "as_of": "2026-12-19T16:13:14.225Z",
-     "checked": "2026-12-20T09:39:37.753929+00:00",
+     "as_of": "2026-12-20T15:13:59.935Z",
+     "checked": "2026-12-20T20:09:17.582745+00:00",
      "stale": false,
-     "source": "Last Game (2026-12-18)",
-     "updated_dfo": "2026-12-19T16:13:14.225Z",
+     "source": "Rachel Lenzi",
+     "updated_dfo": "2026-12-20T15:13:59.935Z",
      "forwards": [
       [
        {
@@ -56295,39 +56306,39 @@
       ],
       [
        {
-        "name": "Jason Zucker",
-        "jersey": 17,
+        "name": "Tyson Kozak",
+        "jersey": 48,
         "pos": "LW",
         "slot": null,
-        "player_id": 8475722,
-        "dfo_id": 1898,
-        "gtd": true,
+        "player_id": 8482896,
+        "dfo_id": 32822,
+        "gtd": false,
         "injury": null,
-        "pp": 2,
-        "pk": null,
-        "bias": "A",
+        "pp": null,
+        "pk": 1,
+        "bias": null,
         "season": {
-         "a": 5,
-         "g": 4,
-         "gp": 26,
-         "p": 9,
-         "ppp": 1,
-         "sog": 37,
-         "toi_s": 19550
-        },
-        "last5": {
-         "a": 1,
-         "g": 2,
-         "gp": 5,
-         "p": 3,
+         "a": 3,
+         "g": 1,
+         "gp": 20,
+         "p": 4,
          "ppp": 0,
          "sog": 9,
-         "toi_s": 3734
+         "toi_s": 12729
         },
-        "l5_point_games": 2,
-        "gp": 26,
+        "last5": {
+         "a": 0,
+         "g": 0,
+         "gp": 5,
+         "p": 0,
+         "ppp": 0,
+         "sog": 2,
+         "toi_s": 2906
+        },
+        "l5_point_games": 0,
+        "gp": 20,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -56419,7 +56430,7 @@
         "dfo_id": 28684,
         "gtd": false,
         "injury": null,
-        "pp": null,
+        "pp": 2,
         "pk": null,
         "bias": null,
         "season": {
@@ -56444,7 +56455,7 @@
         "gp": 35,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        },
@@ -56565,25 +56576,25 @@
         }
        },
        {
-        "name": "Tyson Kozak",
-        "jersey": 48,
+        "name": "Justin Danforth",
+        "jersey": 15,
         "pos": "C",
         "slot": null,
-        "player_id": 8482896,
-        "dfo_id": 32822,
+        "player_id": 8479941,
+        "dfo_id": 28122,
         "gtd": false,
         "injury": null,
         "pp": null,
-        "pk": 1,
+        "pk": null,
         "bias": null,
         "season": {
-         "a": 3,
-         "g": 1,
-         "gp": 20,
-         "p": 4,
+         "a": 0,
+         "g": 0,
+         "gp": 8,
+         "p": 0,
          "ppp": 0,
-         "sog": 9,
-         "toi_s": 12729
+         "sog": 3,
+         "toi_s": 4506
         },
         "last5": {
          "a": 0,
@@ -56592,14 +56603,14 @@
          "p": 0,
          "ppp": 0,
          "sog": 2,
-         "toi_s": 2906
+         "toi_s": 2690
         },
         "l5_point_games": 0,
-        "gp": 20,
+        "gp": 8,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -57161,40 +57172,40 @@
       ],
       [
        {
-        "name": "Jason Zucker",
-        "jersey": 17,
+        "name": "Peyton Krebs",
+        "jersey": 19,
         "pos": null,
         "slot": 1,
-        "player_id": 8475722,
-        "dfo_id": 1898,
-        "gtd": true,
+        "player_id": 8481522,
+        "dfo_id": 28684,
+        "gtd": false,
         "injury": null,
         "pp": 2,
         "pk": null,
-        "bias": "A",
+        "bias": null,
         "season": {
-         "a": 5,
-         "g": 4,
-         "gp": 26,
-         "p": 9,
-         "ppp": 1,
-         "sog": 37,
-         "toi_s": 19550
+         "a": 12,
+         "g": 2,
+         "gp": 35,
+         "p": 14,
+         "ppp": 0,
+         "sog": 23,
+         "toi_s": 30537
         },
         "last5": {
-         "a": 1,
-         "g": 2,
+         "a": 0,
+         "g": 1,
          "gp": 5,
-         "p": 3,
+         "p": 1,
          "ppp": 0,
-         "sog": 9,
-         "toi_s": 3734
+         "sog": 3,
+         "toi_s": 3918
         },
-        "l5_point_games": 2,
-        "gp": 26,
+        "l5_point_games": 1,
+        "gp": 35,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        },
@@ -57387,7 +57398,7 @@
         "l5_point_games": 0,
         "gp": 20,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -57675,8 +57686,8 @@
       },
       {
        "player": "Jason Zucker",
-       "status": "DTD",
-       "news": "Zucker (upper-body) left Friday\u2019s game vs. Montreal and did not return."
+       "status": "OUT",
+       "news": "Zucker is week-to-week with an upper-body injury."
       },
       {
        "player": "Noah Ostlund",
@@ -57706,11 +57717,11 @@
        "rating": 68.48613547072291
       },
       "f2": {
-       "rank": 10,
-       "rating": 74.63197555734001
+       "rank": 27,
+       "rating": 0
       },
       "f3": {
-       "rank": 28,
+       "rank": 27,
        "rating": 0
       },
       "f4": {
@@ -57718,7 +57729,7 @@
        "rating": 72.94508353370126
       },
       "g": {
-       "rank": 19,
+       "rank": 18,
        "rating": 0
       },
       "pk1": {
