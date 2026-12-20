@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "generated_utc": "2026-12-20T09:39:06.692448+00:00",
+ "generated_utc": "2026-12-20T09:39:41.721228+00:00",
  "games": [
   {
    "game_id": 2026020577,
@@ -16,13 +16,13 @@
      "opp": "CHI",
      "home": false,
      "b2b": false,
-     "goalie": null,
-     "goalie_status": null,
-     "goalie_news": null,
-     "goalie_source": null,
-     "sv": null,
-     "gaa": null,
-     "ml": null,
+     "goalie": "Linus Ullmark",
+     "goalie_status": "",
+     "goalie_news": "",
+     "goalie_source": "",
+     "sv": "0.928",
+     "gaa": "1.77",
+     "ml": "-105",
      "gp": 37,
      "gf": 3.108108108108108,
      "gf_rk": 17,
@@ -34,9 +34,9 @@
      "ppga_rk": 19,
      "l5_gf": 3.0,
      "l5_ga": 2.6,
-     "lineup_as_of": "2026-12-17T18:39:12.592Z",
-     "lineup_checked": "2026-12-18T09:39:48.058907+00:00",
-     "lineup_stale": true,
+     "lineup_as_of": "2026-12-19T16:15:45.568Z",
+     "lineup_checked": "2026-12-20T09:39:38.340049+00:00",
+     "lineup_stale": false,
      "out": [
       {
        "player": "William Eklund",
@@ -1953,13 +1953,13 @@
      "opp": "OTT",
      "home": true,
      "b2b": false,
-     "goalie": null,
-     "goalie_status": null,
-     "goalie_news": null,
-     "goalie_source": null,
-     "sv": null,
-     "gaa": null,
-     "ml": null,
+     "goalie": "Drew Commesso",
+     "goalie_status": "",
+     "goalie_news": "",
+     "goalie_source": "",
+     "sv": "0.917",
+     "gaa": "2.27",
+     "ml": "-115",
      "gp": 35,
      "gf": 2.5142857142857142,
      "gf_rk": 31,
@@ -1971,14 +1971,14 @@
      "ppga_rk": 22,
      "l5_gf": 2.6,
      "l5_ga": 4.4,
-     "lineup_as_of": "2026-12-16T15:41:15.128Z",
-     "lineup_checked": "2026-12-18T09:39:47.606236+00:00",
-     "lineup_stale": true,
+     "lineup_as_of": "2026-12-19T16:14:52.072Z",
+     "lineup_checked": "2026-12-20T09:39:37.815880+00:00",
+     "lineup_stale": false,
      "out": [
       {
        "player": "Bowen Byram",
        "status": "IR",
-       "news": "Byram (upper-body) has a high chance to return vs. Ottawa in Germany on Friday."
+       "news": "Byram (upper-body) will not play on Friday, the Blackhawks are hopeful he will play Sunday."
       },
       {
        "player": "Connor Bedard",
@@ -1988,7 +1988,7 @@
       {
        "player": "Patrick Kane",
        "status": "OUT",
-       "news": "Kane (lower body) will remain out on Saturday."
+       "news": "Kane (lower-body) will remain out on Friday, the Blackhawks are hopeful he'll play on Sunday."
       }
      ],
      "lines": {
@@ -2005,7 +2005,7 @@
       "3": [
        "Jordan Greenway",
        "Ryan Greene",
-       "Dillon Boucher"
+       "Teuvo Teravainen"
       ],
       "4": [
        "Cole Smith",
@@ -2017,15 +2017,15 @@
       "Tyler Bertuzzi",
       "Frank Nazar",
       "Roman Kantserov",
-      "Bowen Byram",
+      "Sam Rinzel",
       "Anton Frondell"
      ],
      "pp2": [
       "Andrew Mangiapane",
       "Ryan Donato",
-      "Ryan Greene",
-      "Sam Rinzel",
-      "Artyom Levshunov"
+      "Oliver Moore",
+      "Artyom Levshunov",
+      "Teuvo Teravainen"
      ],
      "players": [
       {
@@ -2225,7 +2225,7 @@
         {
          "name": "Oliver Moore",
          "jersey": 11,
-         "pp": null,
+         "pp": 2,
          "n": 24,
          "both": 5,
          "either": 13
@@ -2237,6 +2237,104 @@
          "n": 16,
          "both": 2,
          "either": 5
+        }
+       ]
+      },
+      {
+       "name": "Sam Rinzel",
+       "jersey": 6,
+       "team": "CHI",
+       "opp": "OTT",
+       "section": "D",
+       "home": true,
+       "line": 1,
+       "pp": 1,
+       "sneaky": false,
+       "form": {
+        "points": {
+         "k": 14,
+         "k5": 2,
+         "n5": 5,
+         "k10": 3,
+         "n10": 10,
+         "p": 0.3860890937019969,
+         "p_hot": 0.360179523141655,
+         "heater": false
+        },
+        "goals": {
+         "k": 3,
+         "k5": 1,
+         "n5": 5,
+         "k10": 1,
+         "n10": 10,
+         "p": 0.08812903225806452,
+         "p_hot": 0.12261430575035064,
+         "heater": false
+        },
+        "assists": {
+         "k": 12,
+         "k5": 1,
+         "n5": 5,
+         "k10": 2,
+         "n10": 10,
+         "p": 0.3323723502304147,
+         "p_hot": 0.26208807854137445,
+         "heater": false
+        }
+       },
+       "pos": "RD",
+       "gtd": false,
+       "role": "d_pp1",
+       "bias": "A",
+       "gp": 34,
+       "pt_games": 14,
+       "l5": [
+        2,
+        5
+       ],
+       "ast_games": 12,
+       "goal_games": 3,
+       "two_games": 5,
+       "home_split": [
+        6,
+        17
+       ],
+       "away_split": [
+        8,
+        17
+       ],
+       "l5_venue": [
+        2,
+        5
+       ],
+       "l5_venue_two": 1,
+       "pp_toi": 2.6,
+       "toi": 18.4,
+       "p": 0.386,
+       "fair": "+159",
+       "min": "+175",
+       "p2": 0.125,
+       "fair2": "+700",
+       "min2": "+748",
+       "adj": [
+        [
+         "opp",
+         0.8812903225806452
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 1,
+        "new": false
+       },
+       "partners": [
+        {
+         "name": "Alex Vlasic",
+         "jersey": 72,
+         "pp": null,
+         "n": 12,
+         "both": 0,
+         "either": 10
         }
        ]
       },
@@ -2453,209 +2551,13 @@
        ]
       },
       {
-       "name": "Bowen Byram",
-       "jersey": 24,
-       "team": "CHI",
-       "opp": "OTT",
-       "section": "D",
-       "home": true,
-       "line": 2,
-       "pp": 1,
-       "sneaky": false,
-       "form": {
-        "points": {
-         "k": 1,
-         "k5": 1,
-         "n5": 5,
-         "k10": 1,
-         "n10": 6,
-         "p": 0.33992626728110603,
-         "p_hot": 0.2968556876061121,
-         "heater": false
-        },
-        "goals": {
-         "k": 0,
-         "k5": 0,
-         "n5": 5,
-         "k10": 0,
-         "n10": 6,
-         "p": 0.07553917050691245,
-         "p_hot": 0.05566044142614601,
-         "heater": false
-        },
-        "assists": {
-         "k": 1,
-         "k5": 1,
-         "n5": 5,
-         "k10": 1,
-         "n10": 6,
-         "p": 0.30467465437788016,
-         "p_hot": 0.27088081494057725,
-         "heater": false
-        }
-       },
-       "pos": "LD",
-       "gtd": true,
-       "role": "d_pp1",
-       "bias": null,
-       "gp": 6,
-       "pt_games": 1,
-       "l5": [
-        1,
-        5
-       ],
-       "ast_games": 1,
-       "goal_games": 0,
-       "two_games": 0,
-       "home_split": [
-        1,
-        3
-       ],
-       "away_split": [
-        0,
-        3
-       ],
-       "l5_venue": [
-        1,
-        3
-       ],
-       "l5_venue_two": 0,
-       "pp_toi": 3.3,
-       "toi": 24.6,
-       "p": 0.34,
-       "fair": "+194",
-       "min": "+212",
-       "p2": 0.06,
-       "fair2": "+1555",
-       "min2": "+1654",
-       "adj": [
-        [
-         "opp",
-         0.8812903225806452
-        ]
-       ],
-       "move": {
-        "ev": 0,
-        "pp": 0,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Ian Cole",
-         "jersey": 28,
-         "pp": null,
-         "n": 0,
-         "both": 0,
-         "either": 0
-        }
-       ]
-      },
-      {
-       "name": "Sam Rinzel",
-       "jersey": 6,
-       "team": "CHI",
-       "opp": "OTT",
-       "section": "D",
-       "home": true,
-       "line": 1,
-       "pp": 2,
-       "sneaky": true,
-       "form": {
-        "points": {
-         "k": 14,
-         "k5": 2,
-         "n5": 5,
-         "k10": 3,
-         "n10": 10,
-         "p": 0.3323723502304147,
-         "p_hot": 0.26208807854137445,
-         "heater": false
-        },
-        "goals": {
-         "k": 3,
-         "k5": 1,
-         "n5": 5,
-         "k10": 1,
-         "n10": 10,
-         "p": 0.07302119815668202,
-         "p_hot": 0.09502608695652175,
-         "heater": false
-        },
-        "assists": {
-         "k": 12,
-         "k5": 1,
-         "n5": 5,
-         "k10": 2,
-         "n10": 10,
-         "p": 0.28201290322580647,
-         "p_hot": 0.17012734922861147,
-         "heater": false
-        }
-       },
-       "pos": "RD",
-       "gtd": false,
-       "role": "d",
-       "bias": "A",
-       "gp": 34,
-       "pt_games": 14,
-       "l5": [
-        2,
-        5
-       ],
-       "ast_games": 12,
-       "goal_games": 3,
-       "two_games": 5,
-       "home_split": [
-        6,
-        17
-       ],
-       "away_split": [
-        8,
-        17
-       ],
-       "l5_venue": [
-        2,
-        5
-       ],
-       "l5_venue_two": 1,
-       "pp_toi": 2.6,
-       "toi": 18.4,
-       "p": 0.332,
-       "fair": "+201",
-       "min": "+219",
-       "p2": 0.11,
-       "fair2": "+809",
-       "min2": "+864",
-       "adj": [
-        [
-         "opp",
-         0.8812903225806452
-        ]
-       ],
-       "move": {
-        "ev": 0,
-        "pp": 0,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Alex Vlasic",
-         "jersey": 72,
-         "pp": null,
-         "n": 12,
-         "both": 0,
-         "either": 10
-        }
-       ]
-      },
-      {
        "name": "Wyatt Kaiser",
        "jersey": null,
        "team": "CHI",
        "opp": "OTT",
        "section": "D",
        "home": true,
-       "line": 3,
+       "line": 2,
        "pp": null,
        "sneaky": true,
        "form": {
@@ -2731,18 +2633,18 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": 1,
         "pp": 0,
         "new": false
        },
        "partners": [
         {
-         "name": "Artyom Levshunov",
-         "jersey": 55,
-         "pp": 2,
-         "n": 13,
-         "both": 0,
-         "either": 4
+         "name": "Ian Cole",
+         "jersey": 28,
+         "pp": null,
+         "n": 5,
+         "both": 1,
+         "either": 2
         }
        ]
       },
@@ -2837,7 +2739,7 @@
         {
          "name": "Oliver Moore",
          "jersey": 11,
-         "pp": null,
+         "pp": 2,
          "n": 17,
          "both": 2,
          "either": 5
@@ -2849,6 +2751,112 @@
          "n": 16,
          "both": 2,
          "either": 5
+        }
+       ]
+      },
+      {
+       "name": "Teuvo Teravainen",
+       "jersey": 86,
+       "team": "CHI",
+       "opp": "OTT",
+       "section": "F",
+       "home": true,
+       "line": 3,
+       "pp": 2,
+       "sneaky": true,
+       "form": {
+        "points": {
+         "k": 9,
+         "k5": 2,
+         "n5": 5,
+         "k10": 4,
+         "n10": 10,
+         "p": 0.2485690653432589,
+         "p_hot": 0.3065357643758766,
+         "heater": false
+        },
+        "goals": {
+         "k": 4,
+         "k5": 2,
+         "n5": 5,
+         "k10": 3,
+         "n10": 10,
+         "p": 0.11208205128205129,
+         "p_hot": 0.2283691444600281,
+         "heater": true
+        },
+        "assists": {
+         "k": 8,
+         "k5": 1,
+         "n5": 5,
+         "k10": 3,
+         "n10": 10,
+         "p": 0.20789412737799837,
+         "p_hot": 0.1992482468443198,
+         "heater": false
+        }
+       },
+       "pos": "RW",
+       "gtd": false,
+       "role": "other",
+       "bias": null,
+       "gp": 31,
+       "pt_games": 9,
+       "l5": [
+        2,
+        5
+       ],
+       "ast_games": 8,
+       "goal_games": 4,
+       "two_games": 4,
+       "home_split": [
+        6,
+        16
+       ],
+       "away_split": [
+        3,
+        15
+       ],
+       "l5_venue": [
+        2,
+        5
+       ],
+       "l5_venue_two": 1,
+       "pp_toi": 1.3,
+       "toi": 11.1,
+       "p": 0.249,
+       "fair": "+302",
+       "min": "+326",
+       "p2": 0.098,
+       "fair2": "+924",
+       "min2": "+986",
+       "adj": [
+        [
+         "opp",
+         0.8812903225806452
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 0,
+        "new": true
+       },
+       "partners": [
+        {
+         "name": "Jordan Greenway",
+         "jersey": 12,
+         "pp": null,
+         "n": 5,
+         "both": 0,
+         "either": 2
+        },
+        {
+         "name": "Ryan Greene",
+         "jersey": 20,
+         "pp": null,
+         "n": 7,
+         "both": 2,
+         "either": 2
         }
        ]
       },
@@ -2966,7 +2974,7 @@
        "section": "F",
        "home": true,
        "line": 2,
-       "pp": null,
+       "pp": 2,
        "sneaky": false,
        "form": {
         "points": {
@@ -3042,7 +3050,7 @@
        ],
        "move": {
         "ev": 0,
-        "pp": 0,
+        "pp": 1,
         "new": false
        },
        "partners": [
@@ -3178,7 +3186,7 @@
        "section": "F",
        "home": true,
        "line": 3,
-       "pp": 2,
+       "pp": null,
        "sneaky": true,
        "form": {
         "points": {
@@ -3254,7 +3262,7 @@
        ],
        "move": {
         "ev": 0,
-        "pp": 0,
+        "pp": -1,
         "new": false
        },
        "partners": [
@@ -3267,11 +3275,11 @@
          "either": 6
         },
         {
-         "name": "Dillon Boucher",
-         "jersey": 36,
-         "pp": null,
+         "name": "Teuvo Teravainen",
+         "jersey": 86,
+         "pp": 2,
          "n": 7,
-         "both": 1,
+         "both": 2,
          "either": 2
         }
        ]
@@ -3473,116 +3481,10 @@
         {
          "name": "Sam Rinzel",
          "jersey": 6,
-         "pp": 2,
+         "pp": 1,
          "n": 12,
          "both": 0,
          "either": 10
-        }
-       ]
-      },
-      {
-       "name": "Dillon Boucher",
-       "jersey": 36,
-       "team": "CHI",
-       "opp": "OTT",
-       "section": "F",
-       "home": true,
-       "line": 3,
-       "pp": null,
-       "sneaky": true,
-       "form": {
-        "points": {
-         "k": 1,
-         "k5": 1,
-         "n5": 5,
-         "k10": 1,
-         "n10": 10,
-         "p": 0.14688172043010753,
-         "p_hot": 0.1532678821879383,
-         "heater": false
-        },
-        "goals": {
-         "k": 0,
-         "k5": 0,
-         "n5": 5,
-         "k10": 0,
-         "n10": 10,
-         "p": 0.04700215053763441,
-         "p_hot": 0.03678429172510519,
-         "heater": false
-        },
-        "assists": {
-         "k": 1,
-         "k5": 1,
-         "n5": 5,
-         "k10": 1,
-         "n10": 10,
-         "p": 0.10771326164874553,
-         "p_hot": 0.12261430575035064,
-         "heater": false
-        }
-       },
-       "pos": "RW",
-       "gtd": false,
-       "role": "other",
-       "bias": null,
-       "gp": 10,
-       "pt_games": 1,
-       "l5": [
-        1,
-        5
-       ],
-       "ast_games": 1,
-       "goal_games": 0,
-       "two_games": 0,
-       "home_split": [
-        0,
-        3
-       ],
-       "away_split": [
-        1,
-        7
-       ],
-       "l5_venue": [
-        0,
-        3
-       ],
-       "l5_venue_two": 0,
-       "pp_toi": 0.1,
-       "toi": 8.0,
-       "p": 0.147,
-       "fair": "+581",
-       "min": "+622",
-       "p2": 0.016,
-       "fair2": "+4900",
-       "min2": "+4900",
-       "adj": [
-        [
-         "opp",
-         0.8812903225806452
-        ]
-       ],
-       "move": {
-        "ev": 0,
-        "pp": 0,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Jordan Greenway",
-         "jersey": 12,
-         "pp": null,
-         "n": 4,
-         "both": 0,
-         "either": 1
-        },
-        {
-         "name": "Ryan Greene",
-         "jersey": 20,
-         "pp": 2,
-         "n": 7,
-         "both": 1,
-         "either": 2
         }
        ]
       },
@@ -3675,12 +3577,110 @@
        },
        "partners": [
         {
-         "name": "Wyatt Kaiser",
-         "jersey": null,
+         "name": "Ethan Del Mastro",
+         "jersey": 38,
          "pp": null,
-         "n": 13,
+         "n": 6,
          "both": 0,
-         "either": 4
+         "either": 3
+        }
+       ]
+      },
+      {
+       "name": "Ethan Del Mastro",
+       "jersey": 38,
+       "team": "CHI",
+       "opp": "OTT",
+       "section": "D",
+       "home": true,
+       "line": 3,
+       "pp": null,
+       "sneaky": true,
+       "form": {
+        "points": {
+         "k": 3,
+         "k5": 0,
+         "n5": 5,
+         "k10": 1,
+         "n10": 10,
+         "p": 0.1332951612903226,
+         "p_hot": 0.10882019635343619,
+         "heater": false
+        },
+        "goals": {
+         "k": 0,
+         "k5": 0,
+         "n5": 5,
+         "k10": 0,
+         "n10": 10,
+         "p": 0.013219354838709677,
+         "p_hot": 0.018392145862552594,
+         "heater": false
+        },
+        "assists": {
+         "k": 3,
+         "k5": 0,
+         "n5": 5,
+         "k10": 1,
+         "n10": 10,
+         "p": 0.12227903225806451,
+         "p_hot": 0.09349340813464237,
+         "heater": false
+        }
+       },
+       "pos": "LD",
+       "gtd": false,
+       "role": "d",
+       "bias": null,
+       "gp": 24,
+       "pt_games": 3,
+       "l5": [
+        0,
+        5
+       ],
+       "ast_games": 3,
+       "goal_games": 0,
+       "two_games": 1,
+       "home_split": [
+        0,
+        12
+       ],
+       "away_split": [
+        3,
+        12
+       ],
+       "l5_venue": [
+        0,
+        5
+       ],
+       "l5_venue_two": 0,
+       "pp_toi": 0.1,
+       "toi": 10.1,
+       "p": 0.133,
+       "fair": "+650",
+       "min": "+695",
+       "p2": 0.034,
+       "fair2": "+2828",
+       "min2": "+3004",
+       "adj": [
+        [
+         "opp",
+         0.8812903225806452
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 0,
+        "new": true
+       },
+       "partners": [
+        {
+         "name": "Artyom Levshunov",
+         "jersey": 55,
+         "pp": 2,
+         "n": 6,
+         "both": 0,
+         "either": 3
         }
        ]
       },
@@ -3775,18 +3775,18 @@
         {
          "name": "Ryan Greene",
          "jersey": 20,
-         "pp": 2,
+         "pp": null,
          "n": 17,
          "both": 1,
          "either": 6
         },
         {
-         "name": "Dillon Boucher",
-         "jersey": 36,
-         "pp": null,
-         "n": 4,
+         "name": "Teuvo Teravainen",
+         "jersey": 86,
+         "pp": 2,
+         "n": 5,
          "both": 0,
-         "either": 1
+         "either": 2
         }
        ]
       },
@@ -3879,12 +3879,12 @@
        },
        "partners": [
         {
-         "name": "Bowen Byram",
-         "jersey": 24,
-         "pp": 1,
-         "n": 0,
-         "both": 0,
-         "either": 0
+         "name": "Wyatt Kaiser",
+         "jersey": null,
+         "pp": null,
+         "n": 5,
+         "both": 1,
+         "either": 2
         }
        ]
       }
@@ -3906,13 +3906,13 @@
      "opp": "BOS",
      "home": false,
      "b2b": false,
-     "goalie": null,
-     "goalie_status": null,
-     "goalie_news": null,
-     "goalie_source": null,
-     "sv": null,
-     "gaa": null,
-     "ml": null,
+     "goalie": "Joseph Woll",
+     "goalie_status": "",
+     "goalie_news": "",
+     "goalie_source": "",
+     "sv": "0.896",
+     "gaa": "2.92",
+     "ml": "230",
      "gp": 37,
      "gf": 2.7027027027027026,
      "gf_rk": 27,
@@ -3924,9 +3924,9 @@
      "ppga_rk": 13,
      "l5_gf": 3.8,
      "l5_ga": 2.2,
-     "lineup_as_of": "2026-12-17T18:35:59.202Z",
-     "lineup_checked": "2026-12-18T09:39:48.108030+00:00",
-     "lineup_stale": true,
+     "lineup_as_of": "2026-12-19T16:20:54.898Z",
+     "lineup_checked": "2026-12-20T09:39:38.397585+00:00",
+     "lineup_stale": false,
      "out": [
       {
        "player": "Nikita Grebenkin",
@@ -5843,13 +5843,13 @@
      "opp": "PHI",
      "home": true,
      "b2b": true,
-     "goalie": null,
-     "goalie_status": null,
-     "goalie_news": null,
-     "goalie_source": null,
-     "sv": null,
-     "gaa": null,
-     "ml": null,
+     "goalie": "Jeremy Swayman",
+     "goalie_status": "",
+     "goalie_news": "",
+     "goalie_source": "",
+     "sv": "0.885",
+     "gaa": "3.2",
+     "ml": "-285",
      "gp": 35,
      "gf": 3.4,
      "gf_rk": 8,
@@ -5862,8 +5862,8 @@
      "l5_gf": 2.6,
      "l5_ga": 4.4,
      "lineup_as_of": "2026-12-18T19:03:28.266Z",
-     "lineup_checked": "2026-12-19T09:39:32.892803+00:00",
-     "lineup_stale": true,
+     "lineup_checked": "2026-12-20T09:39:37.708258+00:00",
+     "lineup_stale": false,
      "out": [
       {
        "player": "Elias Lindholm",
@@ -6727,7 +6727,7 @@
          "heater": false
         }
        },
-       "pos": "RD",
+       "pos": "LD",
        "gtd": false,
        "role": "d",
        "bias": "A",
@@ -6778,10 +6778,10 @@
        },
        "partners": [
         {
-         "name": "Jordan Harris",
-         "jersey": 43,
+         "name": "Henri Jokiharju",
+         "jersey": 20,
          "pp": null,
-         "n": 0,
+         "n": 1,
          "both": 0,
          "either": 0
         }
@@ -7542,8 +7542,8 @@
        ]
       },
       {
-       "name": "Jordan Harris",
-       "jersey": 43,
+       "name": "Henri Jokiharju",
+       "jersey": 20,
        "team": "BOS",
        "opp": "PHI",
        "section": "D",
@@ -7555,43 +7555,43 @@
         "points": {
          "k": 0,
          "k5": 0,
-         "n5": 0,
+         "n5": 1,
          "k10": 0,
-         "n10": 0,
-         "p": 0.20086270967741934,
-         "p_hot": 0.20086270967741934,
+         "n10": 1,
+         "p": 0.17854463082437275,
+         "p_hot": 0.16069016774193545,
          "heater": false
         },
         "goals": {
          "k": 0,
          "k5": 0,
-         "n5": 0,
+         "n5": 1,
          "k10": 0,
-         "n10": 0,
-         "p": 0.052398967741935476,
-         "p_hot": 0.052398967741935476,
+         "n10": 1,
+         "p": 0.04657686021505376,
+         "p_hot": 0.04191917419354838,
          "heater": false
         },
         "assists": {
          "k": 0,
          "k5": 0,
-         "n5": 0,
+         "n5": 1,
          "k10": 0,
-         "n10": 0,
-         "p": 0.15719690322580643,
-         "p_hot": 0.15719690322580643,
+         "n10": 1,
+         "p": 0.13973058064516128,
+         "p_hot": 0.12575752258064513,
          "heater": false
         }
        },
-       "pos": "LD",
+       "pos": "RD",
        "gtd": false,
        "role": "d",
        "bias": null,
-       "gp": 0,
+       "gp": 1,
        "pt_games": 0,
        "l5": [
         0,
-        0
+        1
        ],
        "ast_games": 0,
        "goal_games": 0,
@@ -7602,7 +7602,7 @@
        ],
        "away_split": [
         0,
-        0
+        1
        ],
        "l5_venue": [
         0,
@@ -7611,12 +7611,12 @@
        "l5_venue_two": 0,
        "pp_toi": 0.0,
        "toi": 0.0,
-       "p": 0.201,
-       "fair": "+398",
-       "min": "+428",
-       "p2": 0.024,
-       "fair2": "+4108",
-       "min2": "+4361",
+       "p": 0.179,
+       "fair": "+460",
+       "min": "+494",
+       "p2": 0.021,
+       "fair2": "+4634",
+       "min2": "+4900",
        "adj": [
         [
          "opp",
@@ -7630,14 +7630,14 @@
        "move": {
         "ev": 0,
         "pp": 0,
-        "new": false
+        "new": true
        },
        "partners": [
         {
          "name": "Mason Lohrei",
          "jersey": 6,
          "pp": null,
-         "n": 0,
+         "n": 1,
          "both": 0,
          "either": 0
         }
@@ -7873,13 +7873,13 @@
      "opp": "DET",
      "home": false,
      "b2b": true,
-     "goalie": null,
-     "goalie_status": null,
-     "goalie_news": null,
-     "goalie_source": null,
-     "sv": null,
-     "gaa": null,
-     "ml": null,
+     "goalie": "Dennis Hildeby",
+     "goalie_status": "",
+     "goalie_news": "",
+     "goalie_source": "",
+     "sv": "0.883",
+     "gaa": "2.98",
+     "ml": "195",
      "gp": 35,
      "gf": 3.2285714285714286,
      "gf_rk": 13,
@@ -7892,8 +7892,8 @@
      "l5_gf": 3.8,
      "l5_ga": 2.6,
      "lineup_as_of": "2026-12-19T23:43:24.093Z",
-     "lineup_checked": "2026-12-19T23:47:35.690632+00:00",
-     "lineup_stale": true,
+     "lineup_checked": "2026-12-20T09:39:38.495470+00:00",
+     "lineup_stale": false,
      "out": [
       {
        "player": "Brandon Hagel",
@@ -9902,13 +9902,13 @@
      "opp": "TBL",
      "home": true,
      "b2b": false,
-     "goalie": null,
-     "goalie_status": null,
-     "goalie_news": null,
-     "goalie_source": null,
-     "sv": null,
-     "gaa": null,
-     "ml": null,
+     "goalie": "John Gibson",
+     "goalie_status": "",
+     "goalie_news": "",
+     "goalie_source": "",
+     "sv": "0.856",
+     "gaa": "3.49",
+     "ml": "-238",
      "gp": 35,
      "gf": 2.5428571428571427,
      "gf_rk": 29,
@@ -9920,9 +9920,9 @@
      "ppga_rk": 10,
      "l5_gf": 3.4,
      "l5_ga": 3.0,
-     "lineup_as_of": "2026-12-18T23:59:13.509Z",
-     "lineup_checked": "2026-12-18T23:59:39.578053+00:00",
-     "lineup_stale": true,
+     "lineup_as_of": "2026-12-19T16:19:44.079Z",
+     "lineup_checked": "2026-12-20T09:39:38.002389+00:00",
+     "lineup_stale": false,
      "out": [
       {
        "player": "Mason Appleton",
@@ -9954,13 +9954,13 @@
      },
      "pp1": [
       "Viktor Arvidsson",
-      "Andrew Copp",
+      "Emmitt Finnie",
       "Lucas Raymond",
       "Alex DeBrincat",
       "Moritz Seider"
      ],
      "pp2": [
-      "Emmitt Finnie",
+      "Andrew Copp",
       "J.T. Compher",
       "Marco Kasper",
       "Kirby Dach",
@@ -10066,7 +10066,7 @@
         {
          "name": "Andrew Copp",
          "jersey": 18,
-         "pp": 1,
+         "pp": 2,
          "n": 25,
          "both": 9,
          "either": 17
@@ -10080,7 +10080,7 @@
        "opp": "TBL",
        "section": "F",
        "home": true,
-       "line": 1,
+       "line": 2,
        "pp": 1,
        "sneaky": false,
        "form": {
@@ -10098,7 +10098,7 @@
          "k": 10,
          "k5": 3,
          "n5": 5,
-         "k10": 3,
+         "k10": 5,
          "n10": 10,
          "p": 0.26555198799699925,
          "p_hot": 0.33422272089761573,
@@ -10164,7 +10164,7 @@
         {
          "name": "Emmitt Finnie",
          "jersey": null,
-         "pp": 2,
+         "pp": 1,
          "n": 25,
          "both": 10,
          "either": 14
@@ -10270,7 +10270,7 @@
         {
          "name": "Andrew Copp",
          "jersey": 18,
-         "pp": 1,
+         "pp": 2,
          "n": 5,
          "both": 2,
          "either": 4
@@ -10334,7 +10334,7 @@
        "gp": 35,
        "pt_games": 15,
        "l5": [
-        2,
+        3,
         5
        ],
        "ast_games": 14,
@@ -10391,7 +10391,7 @@
        "section": "F",
        "home": true,
        "line": 1,
-       "pp": 2,
+       "pp": 1,
        "sneaky": false,
        "form": {
         "points": {
@@ -10400,8 +10400,8 @@
          "n5": 5,
          "k10": 4,
          "n10": 10,
-         "p": 0.3844429107276819,
-         "p_hot": 0.39425301542777,
+         "p": 0.4191555888972243,
+         "p_hot": 0.4591506311360449,
          "heater": true
         },
         "goals": {
@@ -10410,8 +10410,8 @@
          "n5": 5,
          "k10": 2,
          "n10": 10,
-         "p": 0.27162670667666916,
-         "p_hot": 0.18333576437587656,
+         "p": 0.2872474118529632,
+         "p_hot": 0.2125396914446003,
          "heater": false
         },
         "assists": {
@@ -10420,14 +10420,14 @@
          "n5": 5,
          "k10": 2,
          "n10": 10,
-         "p": 0.19352318079519878,
-         "p_hot": 0.2401211781206171,
+         "p": 0.21955768942235562,
+         "p_hot": 0.28879438990182327,
          "heater": true
         }
        },
        "pos": "C",
        "gtd": false,
-       "role": "top6",
+       "role": "pp1",
        "bias": null,
        "gp": 35,
        "pt_games": 15,
@@ -10453,12 +10453,12 @@
        "l5_venue_two": 0,
        "pp_toi": 1.1,
        "toi": 11.7,
-       "p": 0.384,
-       "fair": "+160",
-       "min": "+176",
-       "p2": 0.079,
-       "fair2": "+1166",
-       "min2": "+1242",
+       "p": 0.419,
+       "fair": "+139",
+       "min": "+153",
+       "p2": 0.1,
+       "fair2": "+902",
+       "min2": "+962",
        "adj": [
         [
          "opp",
@@ -10467,7 +10467,7 @@
        ],
        "move": {
         "ev": 0,
-        "pp": 0,
+        "pp": 1,
         "new": false
        },
        "partners": [
@@ -10497,7 +10497,7 @@
        "section": "F",
        "home": true,
        "line": 2,
-       "pp": 1,
+       "pp": 2,
        "sneaky": false,
        "form": {
         "points": {
@@ -10506,8 +10506,8 @@
          "n5": 5,
          "k10": 4,
          "n10": 10,
-         "p": 0.3757647411852963,
-         "p_hot": 0.4185896213183731,
+         "p": 0.3410520630157539,
+         "p_hot": 0.35369200561009817,
          "heater": false
         },
         "goals": {
@@ -10516,8 +10516,8 @@
          "n5": 5,
          "k10": 3,
          "n10": 10,
-         "p": 0.17877029257314328,
-         "p_hot": 0.2531007012622721,
+         "p": 0.1631495873968492,
+         "p_hot": 0.22389677419354836,
          "heater": false
         },
         "assists": {
@@ -10526,19 +10526,19 @@
          "n5": 5,
          "k10": 1,
          "n10": 10,
-         "p": 0.2412531132783196,
-         "p_hot": 0.20767237026647967,
+         "p": 0.21521860465116277,
+         "p_hot": 0.1589991584852735,
          "heater": false
         }
        },
        "pos": "C",
        "gtd": false,
-       "role": "pp1",
+       "role": "top6",
        "bias": "G",
        "gp": 35,
        "pt_games": 13,
        "l5": [
-        2,
+        4,
         5
        ],
        "ast_games": 8,
@@ -10559,12 +10559,12 @@
        "l5_venue_two": 0,
        "pp_toi": 1.4,
        "toi": 12.0,
-       "p": 0.376,
-       "fair": "+166",
-       "min": "+182",
-       "p2": 0.121,
-       "fair2": "+723",
-       "min2": "+772",
+       "p": 0.341,
+       "fair": "+193",
+       "min": "+211",
+       "p2": 0.101,
+       "fair2": "+893",
+       "min2": "+953",
        "adj": [
         [
          "opp",
@@ -10573,7 +10573,7 @@
        ],
        "move": {
         "ev": 0,
-        "pp": 0,
+        "pp": -1,
         "new": false
        },
        "partners": [
@@ -10653,6 +10653,116 @@
        "home_split": [
         4,
         14
+       ],
+       "away_split": [
+        7,
+        14
+       ],
+       "l5_venue": [
+        1,
+        5
+       ],
+       "l5_venue_two": 0,
+       "pp_toi": 0.5,
+       "toi": 8.9,
+       "p": 0.337,
+       "fair": "+197",
+       "min": "+215",
+       "p2": 0.06,
+       "fair2": "+1563",
+       "min2": "+1663",
+       "adj": [
+        [
+         "opp",
+         0.9329032258064516
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 0,
+        "new": false
+       },
+       "partners": [
+        {
+         "name": "Kirby Dach",
+         "jersey": 17,
+         "pp": 2,
+         "n": 9,
+         "both": 1,
+         "either": 3
+        },
+        {
+         "name": "Keegan Kolesar",
+         "jersey": 55,
+         "pp": null,
+         "n": 5,
+         "both": 1,
+         "either": 1
+        }
+       ]
+      },
+      {
+       "name": "Marco Kasper",
+       "jersey": null,
+       "team": "DET",
+       "opp": "TBL",
+       "section": "F",
+       "home": true,
+       "line": 4,
+       "pp": 2,
+       "sneaky": true,
+       "form": {
+        "points": {
+         "k": 7,
+         "k5": 3,
+         "n5": 5,
+         "k10": 4,
+         "n10": 10,
+         "p": 0.3229280397022332,
+         "p_hot": 0.36504908835904626,
+         "heater": true
+        },
+        "goals": {
+         "k": 2,
+         "k5": 1,
+         "n5": 5,
+         "k10": 1,
+         "n10": 10,
+         "p": 0.10620744416873448,
+         "p_hot": 0.12006058906030855,
+         "heater": false
+        },
+        "assists": {
+         "k": 5,
+         "k5": 2,
+         "n5": 5,
+         "k10": 3,
+         "n10": 10,
+         "p": 0.22246153846153846,
+         "p_hot": 0.2514782608695652,
+         "heater": true
+        }
+       },
+       "pos": "C",
+       "gtd": false,
+       "role": "other",
+       "bias": "A",
+       "gp": 18,
+       "pt_games": 7,
+       "l5": [
+        3,
+        5
+       ],
+       "ast_games": 5,
+       "goal_games": 2,
+       "two_games": 0,
+       "home_split": [
+        4,
+        10
+       ],
+       "away_split": [
+        3,
+        8
        ],
        "away_split": [
         7,
@@ -10906,7 +11016,7 @@
         {
          "name": "Emmitt Finnie",
          "jersey": null,
-         "pp": 2,
+         "pp": 1,
          "n": 13,
          "both": 4,
          "either": 9
@@ -11845,13 +11955,13 @@
      "opp": "WPG",
      "home": false,
      "b2b": true,
-     "goalie": null,
-     "goalie_status": null,
-     "goalie_news": null,
-     "goalie_source": null,
-     "sv": null,
-     "gaa": null,
-     "ml": null,
+     "goalie": "Jake Oettinger",
+     "goalie_status": "",
+     "goalie_news": "",
+     "goalie_source": "",
+     "sv": "0.907",
+     "gaa": "2.17",
+     "ml": "200",
      "gp": 34,
      "gf": 2.9705882352941178,
      "gf_rk": 20,
@@ -11864,8 +11974,8 @@
      "l5_gf": 3.0,
      "l5_ga": 3.2,
      "lineup_as_of": "2026-12-19T23:46:58.586Z",
-     "lineup_checked": "2026-12-19T23:47:36.240813+00:00",
-     "lineup_stale": true,
+     "lineup_checked": "2026-12-20T09:39:37.956168+00:00",
+     "lineup_stale": false,
      "out": [
       {
        "player": "Matt Duchene",
@@ -13869,13 +13979,13 @@
      "opp": "DAL",
      "home": true,
      "b2b": true,
-     "goalie": null,
-     "goalie_status": null,
-     "goalie_news": null,
-     "goalie_source": null,
-     "sv": null,
-     "gaa": null,
-     "ml": null,
+     "goalie": "Stuart Skinner",
+     "goalie_status": "",
+     "goalie_news": "",
+     "goalie_source": "",
+     "sv": "0.893",
+     "gaa": "3.07",
+     "ml": "-245",
      "gp": 37,
      "gf": 3.054054054054054,
      "gf_rk": 18,
@@ -13888,8 +13998,8 @@
      "l5_gf": 3.0,
      "l5_ga": 2.2,
      "lineup_as_of": "2026-12-19T23:47:36.018Z",
-     "lineup_checked": "2026-12-19T23:52:43.782985+00:00",
-     "lineup_stale": true,
+     "lineup_checked": "2026-12-20T09:39:38.544012+00:00",
+     "lineup_stale": false,
      "out": [
       {
        "player": "Nick Bjugstad",
@@ -15897,13 +16007,13 @@
      "opp": "BUF",
      "home": false,
      "b2b": true,
-     "goalie": null,
-     "goalie_status": null,
-     "goalie_news": null,
-     "goalie_source": null,
-     "sv": null,
-     "gaa": null,
-     "ml": null,
+     "goalie": "Anton Forsberg",
+     "goalie_status": "",
+     "goalie_news": "",
+     "goalie_source": "",
+     "sv": "0.9",
+     "gaa": "2.66",
+     "ml": "-185",
      "gp": 33,
      "gf": 2.9393939393939394,
      "gf_rk": 21,
@@ -15915,9 +16025,9 @@
      "ppga_rk": 5,
      "l5_gf": 2.4,
      "l5_ga": 3.6,
-     "lineup_as_of": "2026-12-18T18:31:44.386Z",
-     "lineup_checked": "2026-12-19T09:39:33.277367+00:00",
-     "lineup_stale": true,
+     "lineup_as_of": "2026-12-19T23:39:52.837Z",
+     "lineup_checked": "2026-12-20T09:39:38.093976+00:00",
+     "lineup_stale": false,
      "out": [
       {
        "player": "Darcy Kuemper",
@@ -17901,13 +18011,13 @@
      "opp": "LAK",
      "home": true,
      "b2b": false,
-     "goalie": null,
-     "goalie_status": null,
-     "goalie_news": null,
-     "goalie_source": null,
-     "sv": null,
-     "gaa": null,
-     "ml": null,
+     "goalie": "Colten Ellis",
+     "goalie_status": "",
+     "goalie_news": "",
+     "goalie_source": "",
+     "sv": "0.876",
+     "gaa": "3.21",
+     "ml": "154",
      "gp": 35,
      "gf": 3.2,
      "gf_rk": 15,
@@ -17919,9 +18029,9 @@
      "ppga_rk": 7,
      "l5_gf": 3.2,
      "l5_ga": 2.8,
-     "lineup_as_of": "2026-12-17T16:36:42.717Z",
-     "lineup_checked": "2026-12-18T09:39:47.389162+00:00",
-     "lineup_stale": true,
+     "lineup_as_of": "2026-12-19T16:13:14.225Z",
+     "lineup_checked": "2026-12-20T09:39:37.753929+00:00",
+     "lineup_stale": false,
      "out": [
       {
        "player": "Matt Grzelcyk",
@@ -17932,6 +18042,11 @@
        "player": "Mattias Samuelsson",
        "status": "OUT",
        "news": "Samuelsson will miss at least one month with a lower-body injury."
+      },
+      {
+       "player": "Jason Zucker",
+       "status": "DTD",
+       "news": "Zucker (upper-body) left Friday\u2019s game vs. Montreal and did not return."
       },
       {
        "player": "Noah Ostlund",
@@ -18961,7 +19076,7 @@
         }
        },
        "pos": "LW",
-       "gtd": false,
+       "gtd": true,
        "role": "top6",
        "bias": "A",
        "gp": 26,
@@ -19233,6 +19348,104 @@
        ]
       },
       {
+       "name": "Zach Metsa",
+       "jersey": 73,
+       "team": "BUF",
+       "opp": "LAK",
+       "section": "D",
+       "home": true,
+       "line": 3,
+       "pp": null,
+       "sneaky": true,
+       "form": {
+        "points": {
+         "k": 5,
+         "k5": 3,
+         "n5": 5,
+         "k10": 3,
+         "n10": 10,
+         "p": 0.23317211238293445,
+         "p_hot": 0.3602221598877981,
+         "heater": true
+        },
+        "goals": {
+         "k": 1,
+         "k5": 1,
+         "n5": 5,
+         "k10": 1,
+         "n10": 10,
+         "p": 0.05045244536940688,
+         "p_hot": 0.11394782608695653,
+         "heater": false
+        },
+        "assists": {
+         "k": 4,
+         "k5": 2,
+         "n5": 5,
+         "k10": 2,
+         "n10": 10,
+         "p": 0.1854468262226847,
+         "p_hot": 0.2499500701262272,
+         "heater": true
+        }
+       },
+       "pos": "RD",
+       "gtd": false,
+       "role": "d",
+       "bias": "A",
+       "gp": 23,
+       "pt_games": 5,
+       "l5": [
+        3,
+        5
+       ],
+       "ast_games": 4,
+       "goal_games": 1,
+       "two_games": 0,
+       "home_split": [
+        2,
+        12
+       ],
+       "away_split": [
+        3,
+        11
+       ],
+       "l5_venue": [
+        1,
+        5
+       ],
+       "l5_venue_two": 0,
+       "pp_toi": 0.0,
+       "toi": 11.7,
+       "p": 0.233,
+       "fair": "+329",
+       "min": "+355",
+       "p2": 0.008,
+       "fair2": "+4900",
+       "min2": "+4900",
+       "adj": [
+        [
+         "opp",
+         1.0567741935483872
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 0,
+        "new": true
+       },
+       "partners": [
+        {
+         "name": "Conor Timmins",
+         "jersey": 21,
+         "pp": null,
+         "n": 1,
+         "both": 0,
+         "either": 1
+        }
+       ]
+      },
+      {
        "name": "Tyson Kozak",
        "jersey": 48,
        "team": "BUF",
@@ -19427,10 +19640,10 @@
        },
        "partners": [
         {
-         "name": "Louis Crevier",
-         "jersey": 46,
+         "name": "Zach Metsa",
+         "jersey": 73,
          "pp": null,
-         "n": 3,
+         "n": 1,
          "both": 0,
          "either": 1
         }
@@ -19745,104 +19958,6 @@
          "either": 3
         }
        ]
-      },
-      {
-       "name": "Louis Crevier",
-       "jersey": 46,
-       "team": "BUF",
-       "opp": "LAK",
-       "section": "D",
-       "home": true,
-       "line": 3,
-       "pp": null,
-       "sneaky": true,
-       "form": {
-        "points": {
-         "k": 2,
-         "k5": 0,
-         "n5": 5,
-         "k10": 1,
-         "n10": 10,
-         "p": 0.11272258064516129,
-         "p_hot": 0.13048863955119216,
-         "heater": false
-        },
-        "goals": {
-         "k": 0,
-         "k5": 0,
-         "n5": 5,
-         "k10": 0,
-         "n10": 10,
-         "p": 0.014090322580645161,
-         "p_hot": 0.022054417952314165,
-         "heater": false
-        },
-        "assists": {
-         "k": 2,
-         "k5": 0,
-         "n5": 5,
-         "k10": 1,
-         "n10": 10,
-         "p": 0.10098064516129034,
-         "p_hot": 0.11210995792426369,
-         "heater": false
-        }
-       },
-       "pos": "RD",
-       "gtd": false,
-       "role": "d",
-       "bias": null,
-       "gp": 28,
-       "pt_games": 2,
-       "l5": [
-        0,
-        5
-       ],
-       "ast_games": 2,
-       "goal_games": 0,
-       "two_games": 0,
-       "home_split": [
-        1,
-        12
-       ],
-       "away_split": [
-        1,
-        16
-       ],
-       "l5_venue": [
-        0,
-        5
-       ],
-       "l5_venue_two": 0,
-       "pp_toi": 0.0,
-       "toi": 9.9,
-       "p": 0.113,
-       "fair": "+787",
-       "min": "+840",
-       "p2": 0.007,
-       "fair2": "+4900",
-       "min2": "+4900",
-       "adj": [
-        [
-         "opp",
-         1.0567741935483872
-        ]
-       ],
-       "move": {
-        "ev": 0,
-        "pp": 0,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Conor Timmins",
-         "jersey": 21,
-         "pp": null,
-         "n": 3,
-         "both": 0,
-         "either": 1
-        }
-       ]
       }
      ]
     }
@@ -19862,13 +19977,13 @@
      "opp": "NJD",
      "home": false,
      "b2b": false,
-     "goalie": null,
-     "goalie_status": null,
-     "goalie_news": null,
-     "goalie_source": null,
-     "sv": null,
-     "gaa": null,
-     "ml": null,
+     "goalie": "Justus Annunen",
+     "goalie_status": "",
+     "goalie_news": "",
+     "goalie_source": "",
+     "sv": "0.868",
+     "gaa": "3.89",
+     "ml": "-192",
      "gp": 35,
      "gf": 3.2285714285714286,
      "gf_rk": 14,
@@ -19880,9 +19995,9 @@
      "ppga_rk": 32,
      "l5_gf": 4.0,
      "l5_ga": 3.6,
-     "lineup_as_of": "2026-12-16T16:36:35.994Z",
-     "lineup_checked": "2026-12-18T09:39:47.885024+00:00",
-     "lineup_stale": true,
+     "lineup_as_of": "2026-12-19T16:17:08.016Z",
+     "lineup_checked": "2026-12-20T09:39:38.185973+00:00",
+     "lineup_stale": false,
      "out": [],
      "lines": {
       "1": [
@@ -20842,12 +20957,12 @@
        },
        "partners": [
         {
-         "name": "Nick Perbix",
-         "jersey": 48,
+         "name": "Daemon Hunt",
+         "jersey": 52,
          "pp": null,
-         "n": 32,
-         "both": 3,
-         "either": 11
+         "n": 1,
+         "both": 0,
+         "either": 1
         }
        ]
       },
@@ -21684,8 +21799,8 @@
        ]
       },
       {
-       "name": "Nick Perbix",
-       "jersey": 48,
+       "name": "Daemon Hunt",
+       "jersey": 52,
        "team": "NSH",
        "opp": "NJD",
        "section": "D",
@@ -21695,32 +21810,32 @@
        "sneaky": true,
        "form": {
         "points": {
-         "k": 4,
+         "k": 1,
          "k5": 0,
          "n5": 5,
          "k10": 0,
          "n10": 10,
-         "p": 0.12847081038552322,
+         "p": 0.12807483870967742,
          "p_hot": 0.07215483870967743,
          "heater": false
         },
         "goals": {
-         "k": 2,
+         "k": 0,
          "k5": 0,
          "n5": 5,
          "k10": 0,
          "n10": 10,
-         "p": 0.05455609756097561,
+         "p": 0.02164645161290323,
          "p_hot": 0.018823001402524544,
          "heater": false
         },
         "assists": {
-         "k": 2,
+         "k": 1,
          "k5": 0,
          "n5": 5,
          "k10": 0,
          "n10": 10,
-         "p": 0.0756745869394178,
+         "p": 0.11003612903225807,
          "p_hot": 0.05646900420757363,
          "heater": false
         }
@@ -21729,36 +21844,36 @@
        "gtd": false,
        "role": "d",
        "bias": null,
-       "gp": 33,
-       "pt_games": 4,
+       "gp": 12,
+       "pt_games": 1,
        "l5": [
         0,
         5
        ],
-       "ast_games": 2,
-       "goal_games": 2,
-       "two_games": 1,
+       "ast_games": 1,
+       "goal_games": 0,
+       "two_games": 0,
        "home_split": [
-        4,
-        17
+        1,
+        6
        ],
        "away_split": [
         0,
-        16
+        6
        ],
        "l5_venue": [
         0,
         5
        ],
        "l5_venue_two": 0,
-       "pp_toi": 0.1,
-       "toi": 15.6,
+       "pp_toi": 0.0,
+       "toi": 10.5,
        "p": 0.128,
-       "fair": "+678",
-       "min": "+725",
-       "p2": 0.027,
-       "fair2": "+3566",
-       "min2": "+3786",
+       "fair": "+681",
+       "min": "+728",
+       "p2": 0.011,
+       "fair2": "+4900",
+       "min2": "+4900",
        "adj": [
         [
          "opp",
@@ -21768,16 +21883,16 @@
        "move": {
         "ev": 0,
         "pp": 0,
-        "new": false
+        "new": true
        },
        "partners": [
         {
          "name": "Brady Skjei",
          "jersey": 76,
          "pp": 2,
-         "n": 32,
-         "both": 3,
-         "either": 11
+         "n": 1,
+         "both": 0,
+         "either": 1
         }
        ]
       }
@@ -21788,13 +21903,13 @@
      "opp": "NSH",
      "home": true,
      "b2b": true,
-     "goalie": null,
-     "goalie_status": null,
-     "goalie_news": null,
-     "goalie_source": null,
-     "sv": null,
-     "gaa": null,
-     "ml": null,
+     "goalie": "Connor Hellebuyck",
+     "goalie_status": "",
+     "goalie_news": "",
+     "goalie_source": "",
+     "sv": "0.913",
+     "gaa": "2.24",
+     "ml": "160",
      "gp": 36,
      "gf": 4.055555555555555,
      "gf_rk": 2,
@@ -21806,24 +21921,24 @@
      "ppga_rk": 14,
      "l5_gf": 4.2,
      "l5_ga": 2.0,
-     "lineup_as_of": "2026-12-18T16:33:39.953Z",
-     "lineup_checked": "2026-12-19T09:39:33.472925+00:00",
-     "lineup_stale": true,
+     "lineup_as_of": "2026-12-19T16:58:22.429Z",
+     "lineup_checked": "2026-12-20T09:39:38.136330+00:00",
+     "lineup_stale": false,
      "out": [
       {
        "player": "Johnathan Kovacevic",
        "status": "IR",
-       "news": "Kovacevic (ankle sprain) is expected to miss the next 4-6 weeks."
+       "news": "Kovacevic (ankle) is expected to miss the rest of December."
       },
       {
        "player": "Brett Pesce",
        "status": "IR",
-       "news": "Pesce is considered week-to-week with a fractured throat."
+       "news": "Pesce (throat) is expected to miss the rest of December."
       },
       {
        "player": "Cody Glass",
        "status": "IR",
-       "news": "Glass (lower-body) is close to returning to New Jersey's lineup."
+       "news": "Glass (lower-body) is nearing a return to the Devils' lineup but will not play Saturday."
       }
      ],
      "lines": {
@@ -21845,7 +21960,7 @@
       "4": [
        "Jesper Boqvist",
        "Amadeus Lombardi",
-       "Lenni Hameenaho"
+       "Stefan Noesen"
       ]
      },
      "pp1": [
@@ -22736,116 +22851,6 @@
        ]
       },
       {
-       "name": "Lenni Hameenaho",
-       "jersey": 29,
-       "team": "NJD",
-       "opp": "NSH",
-       "section": "F",
-       "home": true,
-       "line": 4,
-       "pp": null,
-       "sneaky": true,
-       "form": {
-        "points": {
-         "k": 6,
-         "k5": 2,
-         "n5": 5,
-         "k10": 6,
-         "n10": 10,
-         "p": 0.36052186379928314,
-         "p_hot": 0.35268443197755955,
-         "heater": false
-        },
-        "goals": {
-         "k": 2,
-         "k5": 0,
-         "n5": 5,
-         "k10": 2,
-         "n10": 10,
-         "p": 0.13339308960573476,
-         "p_hot": 0.10439459186535764,
-         "heater": false
-        },
-        "assists": {
-         "k": 5,
-         "k5": 2,
-         "n5": 5,
-         "k10": 5,
-         "n10": 10,
-         "p": 0.2794044444444444,
-         "p_hot": 0.2892012342215989,
-         "heater": false
-        }
-       },
-       "pos": "RW",
-       "gtd": false,
-       "role": "other",
-       "bias": "A",
-       "gp": 10,
-       "pt_games": 6,
-       "l5": [
-        2,
-        5
-       ],
-       "ast_games": 5,
-       "goal_games": 2,
-       "two_games": 1,
-       "home_split": [
-        2,
-        4
-       ],
-       "away_split": [
-        4,
-        6
-       ],
-       "l5_venue": [
-        2,
-        4
-       ],
-       "l5_venue_two": 0,
-       "pp_toi": 0.5,
-       "toi": 9.4,
-       "p": 0.361,
-       "fair": "+177",
-       "min": "+194",
-       "p2": 0.054,
-       "fair2": "+1753",
-       "min2": "+1865",
-       "adj": [
-        [
-         "opp",
-         0.9432258064516129
-        ],
-        [
-         "b2b",
-         0.86
-        ]
-       ],
-       "move": {
-        "ev": 0,
-        "pp": 0,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Jesper Boqvist",
-         "jersey": 70,
-         "pp": null,
-         "n": 7,
-         "both": 3,
-         "either": 5
-        },
-        {
-         "name": "Amadeus Lombardi",
-         "jersey": 93,
-         "pp": null,
-         "n": 1,
-         "both": 0,
-         "either": 0
-        }
-       ]
-      },
-      {
        "name": "Dougie Hamilton",
        "jersey": 7,
        "team": "NJD",
@@ -23158,12 +23163,12 @@
          "either": 4
         },
         {
-         "name": "Lenni Hameenaho",
-         "jersey": 29,
+         "name": "Stefan Noesen",
+         "jersey": 11,
          "pp": null,
-         "n": 7,
-         "both": 3,
-         "either": 5
+         "n": 3,
+         "both": 0,
+         "either": 0
         }
        ]
       },
@@ -23380,6 +23385,116 @@
        ]
       },
       {
+       "name": "Stefan Noesen",
+       "jersey": 11,
+       "team": "NJD",
+       "opp": "NSH",
+       "section": "F",
+       "home": true,
+       "line": 4,
+       "pp": null,
+       "sneaky": true,
+       "form": {
+        "points": {
+         "k": 5,
+         "k5": 0,
+         "n5": 5,
+         "k10": 1,
+         "n10": 10,
+         "p": 0.2183930521091811,
+         "p_hot": 0.10580532959326787,
+         "heater": false
+        },
+        "goals": {
+         "k": 3,
+         "k5": 0,
+         "n5": 5,
+         "k10": 1,
+         "n10": 10,
+         "p": 0.12354806947890819,
+         "p_hot": 0.06912614866760168,
+         "heater": false
+        },
+        "assists": {
+         "k": 2,
+         "k5": 0,
+         "n5": 5,
+         "k10": 0,
+         "n10": 10,
+         "p": 0.09983682382133995,
+         "p_hot": 0.042322131837307146,
+         "heater": false
+        }
+       },
+       "pos": "RW",
+       "gtd": false,
+       "role": "other",
+       "bias": null,
+       "gp": 18,
+       "pt_games": 5,
+       "l5": [
+        0,
+        5
+       ],
+       "ast_games": 2,
+       "goal_games": 3,
+       "two_games": 0,
+       "home_split": [
+        3,
+        10
+       ],
+       "away_split": [
+        2,
+        8
+       ],
+       "l5_venue": [
+        1,
+        5
+       ],
+       "l5_venue_two": 0,
+       "pp_toi": 0.7,
+       "toi": 10.2,
+       "p": 0.218,
+       "fair": "+358",
+       "min": "+385",
+       "p2": 0.009,
+       "fair2": "+4900",
+       "min2": "+4900",
+       "adj": [
+        [
+         "opp",
+         0.9432258064516129
+        ],
+        [
+         "b2b",
+         0.86
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 0,
+        "new": true
+       },
+       "partners": [
+        {
+         "name": "Jesper Boqvist",
+         "jersey": 70,
+         "pp": null,
+         "n": 3,
+         "both": 0,
+         "either": 0
+        },
+        {
+         "name": "Amadeus Lombardi",
+         "jersey": 93,
+         "pp": null,
+         "n": 3,
+         "both": 0,
+         "either": 0
+        }
+       ]
+      },
+      {
        "name": "Declan Chisholm",
        "jersey": 47,
        "team": "NJD",
@@ -23582,10 +23697,10 @@
          "either": 4
         },
         {
-         "name": "Lenni Hameenaho",
-         "jersey": 29,
+         "name": "Stefan Noesen",
+         "jersey": 11,
          "pp": null,
-         "n": 1,
+         "n": 3,
          "both": 0,
          "either": 0
         }
@@ -23813,13 +23928,13 @@
      "opp": "NYI",
      "home": false,
      "b2b": false,
-     "goalie": null,
-     "goalie_status": null,
-     "goalie_news": null,
-     "goalie_source": null,
-     "sv": null,
-     "gaa": null,
-     "ml": null,
+     "goalie": "Dylan Garand",
+     "goalie_status": "",
+     "goalie_news": "",
+     "goalie_source": "",
+     "sv": "0.901",
+     "gaa": "2.69",
+     "ml": "-238",
      "gp": 36,
      "gf": 2.75,
      "gf_rk": 26,
@@ -23831,9 +23946,9 @@
      "ppga_rk": 23,
      "l5_gf": 2.6,
      "l5_ga": 3.2,
-     "lineup_as_of": "2026-12-18T18:59:59.359Z",
-     "lineup_checked": "2026-12-18T21:01:47.743913+00:00",
-     "lineup_stale": true,
+     "lineup_as_of": "2026-12-19T18:17:34.080Z",
+     "lineup_checked": "2026-12-20T09:39:38.303505+00:00",
+     "lineup_stale": false,
      "out": [
       {
        "player": "Igor Shesterkin",
@@ -23851,9 +23966,9 @@
        "news": "Tolvanen will miss the next 3.5-4 months with a lower-body injury."
       },
       {
-       "player": "Gabriel Perreault",
+       "player": "Oliver Bjorkstrand",
        "status": "IR",
-       "news": "Perreault (lower-body) returned to practice in a non-contact jersey on Friday."
+       "news": "Bjorkstrand (upper-body) will miss 2-to-3 months."
       },
       {
        "player": "Alberts Smits",
@@ -23861,50 +23976,50 @@
        "news": "\u0160mits (upper-body) will miss 2-to-3 months."
       },
       {
-       "player": "Oliver Bjorkstrand",
-       "status": "IR",
-       "news": "Bjorkstrand (upper-body) will miss 2-to-3 months."
+       "player": "Gabriel Perreault",
+       "status": "DTD",
+       "news": "Perreault (lower body) will be a game-time decision on Sunday."
       },
       {
        "player": "Pavel Dorofeyev",
-       "status": "IR",
-       "news": "Dorofeyev (lower-body) practiced in a regular jersey on Friday."
+       "status": "DTD",
+       "news": "Dorofeyev (lower body) will be a game-time decision on Sunday."
       }
      ],
      "lines": {
       "1": [
-       "Vladimir Tarasenko",
+       "Gabriel Perreault",
        "Mika Zibanejad",
        "Alexis Lafreni\u00e8re"
       ],
       "2": [
        "Tye Kartye",
        "J.T. Miller",
-       "Will Cuylle"
+       "Pavel Dorofeyev"
       ],
       "3": [
-       "Max Sasson",
+       "Will Cuylle",
        "Ryan McLeod",
-       "Jaroslav Chmelar"
+       "Vladimir Tarasenko"
       ],
       "4": [
-       "Taylor Raddysh",
+       "Max Sasson",
        "Noah Laba",
-       "Matt Rempe"
+       "Jaroslav Chmelar"
       ]
      },
      "pp1": [
       "Alexis Lafreni\u00e8re",
       "J.T. Miller",
-      "Vladimir Tarasenko",
+      "Gabriel Perreault",
       "Mika Zibanejad",
       "Adam Fox"
      ],
      "pp2": [
       "Will Cuylle",
-      "Ryan McLeod",
       "Tye Kartye",
-      "Vladislav Gavrikov",
+      "Vladimir Tarasenko",
+      "Pavel Dorofeyev",
       "Sean Durzi"
      ],
      "players": [
@@ -23999,7 +24114,7 @@
         {
          "name": "Vladislav Gavrikov",
          "jersey": 44,
-         "pp": 2,
+         "pp": null,
          "n": 35,
          "both": 8,
          "either": 26
@@ -24095,12 +24210,12 @@
        },
        "partners": [
         {
-         "name": "Vladimir Tarasenko",
-         "jersey": 91,
+         "name": "Gabriel Perreault",
+         "jersey": 94,
          "pp": 1,
-         "n": 5,
-         "both": 2,
-         "either": 5
+         "n": 0,
+         "both": 0,
+         "either": 0
         },
         {
          "name": "Alexis Lafreni\u00e8re",
@@ -24209,12 +24324,118 @@
          "either": 22
         },
         {
-         "name": "Will Cuylle",
-         "jersey": 50,
+         "name": "Pavel Dorofeyev",
+         "jersey": 16,
          "pp": 2,
-         "n": 7,
-         "both": 3,
-         "either": 6
+         "n": 13,
+         "both": 4,
+         "either": 9
+        }
+       ]
+      },
+      {
+       "name": "Gabriel Perreault",
+       "jersey": 94,
+       "team": "NYR",
+       "opp": "NYI",
+       "section": "F",
+       "home": false,
+       "line": 1,
+       "pp": 1,
+       "sneaky": false,
+       "form": {
+        "points": {
+         "k": 0,
+         "k5": 0,
+         "n5": 0,
+         "k10": 0,
+         "n10": 0,
+         "p": 0.4926193548387097,
+         "p_hot": 0.4926193548387097,
+         "heater": false
+        },
+        "goals": {
+         "k": 0,
+         "k5": 0,
+         "n5": 0,
+         "k10": 0,
+         "n10": 0,
+         "p": 0.25543225806451614,
+         "p_hot": 0.25543225806451614,
+         "heater": false
+        },
+        "assists": {
+         "k": 0,
+         "k5": 0,
+         "n5": 0,
+         "k10": 0,
+         "n10": 0,
+         "p": 0.3557806451612903,
+         "p_hot": 0.3557806451612903,
+         "heater": false
+        }
+       },
+       "pos": "LW",
+       "gtd": true,
+       "role": "pp1",
+       "bias": null,
+       "gp": 0,
+       "pt_games": 0,
+       "l5": [
+        0,
+        0
+       ],
+       "ast_games": 0,
+       "goal_games": 0,
+       "two_games": 0,
+       "home_split": [
+        0,
+        0
+       ],
+       "away_split": [
+        0,
+        0
+       ],
+       "l5_venue": [
+        0,
+        0
+       ],
+       "l5_venue_two": 0,
+       "pp_toi": 0.0,
+       "toi": 0.0,
+       "p": 0.493,
+       "fair": "+103",
+       "min": "+115",
+       "p2": 0.182,
+       "fair2": "+448",
+       "min2": "+481",
+       "adj": [
+        [
+         "opp",
+         0.912258064516129
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 0,
+        "new": true
+       },
+       "partners": [
+        {
+         "name": "Mika Zibanejad",
+         "jersey": 93,
+         "pp": 1,
+         "n": 0,
+         "both": 0,
+         "either": 0
+        },
+        {
+         "name": "Alexis Lafreni\u00e8re",
+         "jersey": 13,
+         "pp": 1,
+         "n": 0,
+         "both": 0,
+         "either": 0
         }
        ]
       },
@@ -24307,8 +24528,8 @@
        },
        "partners": [
         {
-         "name": "Vladimir Tarasenko",
-         "jersey": 91,
+         "name": "Gabriel Perreault",
+         "jersey": 94,
          "pp": 1,
          "n": 0,
          "both": 0,
@@ -24325,81 +24546,81 @@
        ]
       },
       {
-       "name": "Vladimir Tarasenko",
-       "jersey": 91,
+       "name": "Pavel Dorofeyev",
+       "jersey": 16,
        "team": "NYR",
        "opp": "NYI",
        "section": "F",
        "home": false,
-       "line": 1,
-       "pp": 1,
+       "line": 2,
+       "pp": 2,
        "sneaky": false,
        "form": {
         "points": {
-         "k": 3,
-         "k5": 3,
+         "k": 11,
+         "k5": 2,
          "n5": 5,
-         "k10": 3,
-         "n10": 7,
-         "p": 0.44518193548387097,
-         "p_hot": 0.4707251612903226,
-         "heater": true
+         "k10": 6,
+         "n10": 10,
+         "p": 0.4172060215053764,
+         "p_hot": 0.42519158485273495,
+         "heater": false
         },
         "goals": {
-         "k": 1,
+         "k": 6,
          "k5": 1,
          "n5": 5,
-         "k10": 1,
-         "n10": 7,
-         "p": 0.19704774193548388,
-         "p_hot": 0.19339870967741937,
+         "k10": 4,
+         "n10": 10,
+         "p": 0.22867268817204298,
+         "p_hot": 0.2586053295932678,
          "heater": false
         },
         "assists": {
-         "k": 2,
-         "k5": 2,
+         "k": 6,
+         "k5": 1,
          "n5": 5,
          "k10": 2,
-         "n10": 7,
-         "p": 0.31138408602150536,
-         "p_hot": 0.3247638709677419,
-         "heater": true
+         "n10": 10,
+         "p": 0.24083612903225807,
+         "p_hot": 0.1951438990182328,
+         "heater": false
         }
        },
-       "pos": "LW",
-       "gtd": false,
-       "role": "pp1",
-       "bias": "A",
-       "gp": 7,
-       "pt_games": 3,
+       "pos": "RW",
+       "gtd": true,
+       "role": "top6",
+       "bias": "G",
+       "gp": 22,
+       "pt_games": 11,
        "l5": [
+        2,
+        5
+       ],
+       "ast_games": 6,
+       "goal_games": 6,
+       "two_games": 1,
+       "home_split": [
+        5,
+        11
+       ],
+       "away_split": [
+        6,
+        11
+       ],
+       "l5_venue": [
         3,
         5
        ],
-       "ast_games": 2,
-       "goal_games": 1,
-       "two_games": 1,
-       "home_split": [
-        1,
-        3
-       ],
-       "away_split": [
-        2,
-        4
-       ],
-       "l5_venue": [
-        2,
-        4
-       ],
-       "l5_venue_two": 1,
-       "pp_toi": 2.7,
-       "toi": 14.3,
-       "p": 0.445,
-       "fair": "+125",
-       "min": "+138",
-       "p2": 0.158,
-       "fair2": "+532",
-       "min2": "+570",
+       "l5_venue_two": 0,
+       "pp_toi": 2.4,
+       "toi": 15.4,
+       "p": 0.417,
+       "fair": "+140",
+       "min": "+154",
+       "p2": 0.05,
+       "fair2": "+1905",
+       "min2": "+2026",
        "adj": [
         [
          "opp",
@@ -24409,24 +24630,24 @@
        "move": {
         "ev": 0,
         "pp": 0,
-        "new": false
+        "new": true
        },
        "partners": [
         {
-         "name": "Mika Zibanejad",
-         "jersey": 93,
-         "pp": 1,
-         "n": 5,
-         "both": 2,
+         "name": "Tye Kartye",
+         "jersey": 24,
+         "pp": 2,
+         "n": 9,
+         "both": 3,
          "either": 5
         },
         {
-         "name": "Alexis Lafreni\u00e8re",
-         "jersey": 13,
+         "name": "J.T. Miller",
+         "jersey": 10,
          "pp": 1,
-         "n": 0,
-         "both": 0,
-         "either": 0
+         "n": 13,
+         "both": 4,
+         "either": 9
         }
        ]
       },
@@ -24527,12 +24748,12 @@
          "either": 22
         },
         {
-         "name": "Will Cuylle",
-         "jersey": 50,
+         "name": "Pavel Dorofeyev",
+         "jersey": 16,
          "pp": 2,
-         "n": 7,
-         "both": 1,
-         "either": 3
+         "n": 9,
+         "both": 3,
+         "either": 5
         }
        ]
       },
@@ -24543,9 +24764,9 @@
        "opp": "NYI",
        "section": "F",
        "home": false,
-       "line": 2,
+       "line": 3,
        "pp": 2,
-       "sneaky": false,
+       "sneaky": true,
        "form": {
         "points": {
          "k": 13,
@@ -24553,8 +24774,8 @@
          "n5": 5,
          "k10": 5,
          "n10": 10,
-         "p": 0.32592492668621703,
-         "p_hot": 0.42519158485273495,
+         "p": 0.31099706744868033,
+         "p_hot": 0.3966339410939691,
          "heater": true
         },
         "goals": {
@@ -24563,8 +24784,8 @@
          "n5": 5,
          "k10": 4,
          "n10": 10,
-         "p": 0.19737947214076243,
-         "p_hot": 0.2982687237026648,
+         "p": 0.18576891495601172,
+         "p_hot": 0.2760572230014025,
          "heater": true
         },
         "assists": {
@@ -24573,14 +24794,14 @@
          "n5": 5,
          "k10": 3,
          "n10": 10,
-         "p": 0.20567272727272728,
-         "p_hot": 0.2744706872370266,
+         "p": 0.19074486803519058,
+         "p_hot": 0.24591304347826087,
          "heater": true
         }
        },
-       "pos": "RW",
+       "pos": "LW",
        "gtd": false,
-       "role": "top6",
+       "role": "other",
        "bias": "G",
        "gp": 36,
        "pt_games": 13,
@@ -24606,12 +24827,12 @@
        "l5_venue_two": 1,
        "pp_toi": 0.7,
        "toi": 13.3,
-       "p": 0.326,
-       "fair": "+207",
-       "min": "+225",
-       "p2": 0.138,
-       "fair2": "+626",
-       "min2": "+670",
+       "p": 0.311,
+       "fair": "+222",
+       "min": "+241",
+       "p2": 0.131,
+       "fair2": "+663",
+       "min2": "+709",
        "adj": [
         [
          "opp",
@@ -24619,26 +24840,132 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": -1,
         "pp": 0,
         "new": false
        },
        "partners": [
         {
-         "name": "Tye Kartye",
-         "jersey": 24,
-         "pp": 2,
-         "n": 7,
-         "both": 1,
-         "either": 3
+         "name": "Ryan McLeod",
+         "jersey": 71,
+         "pp": null,
+         "n": 0,
+         "both": 0,
+         "either": 0
         },
         {
-         "name": "J.T. Miller",
-         "jersey": 10,
-         "pp": 1,
-         "n": 7,
-         "both": 3,
-         "either": 6
+         "name": "Vladimir Tarasenko",
+         "jersey": 91,
+         "pp": 2,
+         "n": 3,
+         "both": 1,
+         "either": 1
+        }
+       ]
+      },
+      {
+       "name": "Vladimir Tarasenko",
+       "jersey": 91,
+       "team": "NYR",
+       "opp": "NYI",
+       "section": "F",
+       "home": false,
+       "line": 3,
+       "pp": 2,
+       "sneaky": true,
+       "form": {
+        "points": {
+         "k": 3,
+         "k5": 3,
+         "n5": 5,
+         "k10": 3,
+         "n10": 7,
+         "p": 0.30408602150537634,
+         "p_hot": 0.3649032258064516,
+         "heater": true
+        },
+        "goals": {
+         "k": 1,
+         "k5": 1,
+         "n5": 5,
+         "k10": 1,
+         "n10": 7,
+         "p": 0.11920172043010752,
+         "p_hot": 0.1350141935483871,
+         "heater": false
+        },
+        "assists": {
+         "k": 2,
+         "k5": 2,
+         "n5": 5,
+         "k10": 2,
+         "n10": 7,
+         "p": 0.19461505376344088,
+         "p_hot": 0.23718709677419356,
+         "heater": true
+        }
+       },
+       "pos": "RW",
+       "gtd": false,
+       "role": "other",
+       "bias": "A",
+       "gp": 7,
+       "pt_games": 3,
+       "l5": [
+        3,
+        5
+       ],
+       "ast_games": 2,
+       "goal_games": 1,
+       "two_games": 1,
+       "home_split": [
+        1,
+        3
+       ],
+       "away_split": [
+        2,
+        4
+       ],
+       "l5_venue": [
+        2,
+        4
+       ],
+       "l5_venue_two": 1,
+       "pp_toi": 2.7,
+       "toi": 14.3,
+       "p": 0.304,
+       "fair": "+229",
+       "min": "+249",
+       "p2": 0.08,
+       "fair2": "+1146",
+       "min2": "+1220",
+       "adj": [
+        [
+         "opp",
+         0.912258064516129
+        ]
+       ],
+       "move": {
+        "ev": -1,
+        "pp": -1,
+        "new": false
+       },
+       "partners": [
+        {
+         "name": "Will Cuylle",
+         "jersey": 50,
+         "pp": 2,
+         "n": 3,
+         "both": 1,
+         "either": 1
+        },
+        {
+         "name": "Ryan McLeod",
+         "jersey": 71,
+         "pp": null,
+         "n": 0,
+         "both": 0,
+         "either": 0
         }
        ]
       },
@@ -24650,7 +24977,7 @@
        "section": "D",
        "home": false,
        "line": 1,
-       "pp": 2,
+       "pp": null,
        "sneaky": true,
        "form": {
         "points": {
@@ -24726,7 +25053,7 @@
        ],
        "move": {
         "ev": 0,
-        "pp": 0,
+        "pp": -1,
         "new": false
        },
        "partners": [
@@ -24783,7 +25110,7 @@
         }
        },
        "pos": "RD",
-       "gtd": false,
+       "gtd": true,
        "role": "d",
        "bias": null,
        "gp": 28,
@@ -24927,126 +25254,20 @@
        },
        "partners": [
         {
-         "name": "Taylor Raddysh",
-         "jersey": 14,
+         "name": "Max Sasson",
+         "jersey": 63,
          "pp": null,
-         "n": 5,
-         "both": 0,
-         "either": 0
+         "n": 2,
+         "both": 1,
+         "either": 2
         },
         {
-         "name": "Matt Rempe",
-         "jersey": 73,
-         "pp": null,
-         "n": 5,
-         "both": 0,
-         "either": 1
-        }
-       ]
-      },
-      {
-       "name": "Taylor Raddysh",
-       "jersey": 14,
-       "team": "NYR",
-       "opp": "NYI",
-       "section": "F",
-       "home": false,
-       "line": 4,
-       "pp": null,
-       "sneaky": true,
-       "form": {
-        "points": {
-         "k": 3,
-         "k5": 0,
-         "n5": 5,
-         "k10": 1,
-         "n10": 10,
-         "p": 0.16893667861409795,
-         "p_hot": 0.11899018232819074,
-         "heater": false
-        },
-        "goals": {
-         "k": 0,
-         "k5": 0,
-         "n5": 5,
-         "k10": 0,
-         "n10": 10,
-         "p": 0.03243584229390681,
-         "p_hot": 0.03807685834502103,
-         "heater": false
-        },
-        "assists": {
-         "k": 3,
-         "k5": 0,
-         "n5": 5,
-         "k10": 1,
-         "n10": 10,
-         "p": 0.1419068100358423,
-         "p_hot": 0.08725946704067321,
-         "heater": false
-        }
-       },
-       "pos": "LW",
-       "gtd": false,
-       "role": "other",
-       "bias": null,
-       "gp": 19,
-       "pt_games": 3,
-       "l5": [
-        0,
-        5
-       ],
-       "ast_games": 3,
-       "goal_games": 0,
-       "two_games": 0,
-       "home_split": [
-        2,
-        10
-       ],
-       "away_split": [
-        1,
-        9
-       ],
-       "l5_venue": [
-        0,
-        5
-       ],
-       "l5_venue_two": 0,
-       "pp_toi": 0.4,
-       "toi": 6.0,
-       "p": 0.169,
-       "fair": "+492",
-       "min": "+527",
-       "p2": 0.011,
-       "fair2": "+4900",
-       "min2": "+4900",
-       "adj": [
-        [
-         "opp",
-         0.912258064516129
-        ]
-       ],
-       "move": {
-        "ev": 0,
-        "pp": 0,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Noah Laba",
-         "jersey": 42,
-         "pp": null,
-         "n": 5,
-         "both": 0,
-         "either": 0
-        },
-        {
-         "name": "Matt Rempe",
-         "jersey": 73,
+         "name": "Jaroslav Chmelar",
+         "jersey": 49,
          "pp": null,
          "n": 8,
-         "both": 0,
-         "either": 1
+         "both": 1,
+         "either": 2
         }
        ]
       },
@@ -25155,7 +25376,7 @@
        "opp": "NYI",
        "section": "F",
        "home": false,
-       "line": 3,
+       "line": 4,
        "pp": null,
        "sneaky": true,
        "form": {
@@ -25231,7 +25452,7 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": -1,
         "pp": 0,
         "new": false
        },
@@ -25245,12 +25466,12 @@
          "either": 0
         },
         {
-         "name": "Ryan McLeod",
-         "jersey": 71,
-         "pp": 2,
-         "n": 5,
-         "both": 0,
-         "either": 0
+         "name": "Noah Laba",
+         "jersey": 42,
+         "pp": null,
+         "n": 8,
+         "both": 1,
+         "either": 2
         }
        ]
       },
@@ -25360,7 +25581,7 @@
        "section": "F",
        "home": false,
        "line": 3,
-       "pp": 2,
+       "pp": null,
        "sneaky": true,
        "form": {
         "points": {
@@ -25436,23 +25657,23 @@
        ],
        "move": {
         "ev": 0,
-        "pp": 0,
+        "pp": -1,
         "new": false
        },
        "partners": [
         {
-         "name": "Max Sasson",
-         "jersey": 63,
-         "pp": null,
-         "n": 5,
+         "name": "Will Cuylle",
+         "jersey": 50,
+         "pp": 2,
+         "n": 0,
          "both": 0,
          "either": 0
         },
         {
-         "name": "Jaroslav Chmelar",
-         "jersey": 49,
-         "pp": null,
-         "n": 5,
+         "name": "Vladimir Tarasenko",
+         "jersey": 91,
+         "pp": 2,
+         "n": 0,
          "both": 0,
          "either": 0
         }
@@ -25465,7 +25686,7 @@
        "opp": "NYI",
        "section": "F",
        "home": false,
-       "line": 3,
+       "line": 4,
        "pp": null,
        "sneaky": true,
        "form": {
@@ -25541,18 +25762,18 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": -1,
         "pp": 0,
         "new": false
        },
        "partners": [
         {
-         "name": "Ryan McLeod",
-         "jersey": 71,
-         "pp": 2,
-         "n": 5,
-         "both": 0,
-         "either": 0
+         "name": "Noah Laba",
+         "jersey": 42,
+         "pp": null,
+         "n": 2,
+         "both": 1,
+         "either": 2
         },
         {
          "name": "Jaroslav Chmelar",
@@ -25661,112 +25882,6 @@
          "either": 2
         }
        ]
-      },
-      {
-       "name": "Matt Rempe",
-       "jersey": 73,
-       "team": "NYR",
-       "opp": "NYI",
-       "section": "F",
-       "home": false,
-       "line": 4,
-       "pp": null,
-       "sneaky": true,
-       "form": {
-        "points": {
-         "k": 0,
-         "k5": 0,
-         "n5": 5,
-         "k10": 0,
-         "n10": 10,
-         "p": 0.07298064516129033,
-         "p_hot": 0.07932678821879383,
-         "heater": false
-        },
-        "goals": {
-         "k": 0,
-         "k5": 0,
-         "n5": 5,
-         "k10": 0,
-         "n10": 10,
-         "p": 0.03503070967741935,
-         "p_hot": 0.03807685834502103,
-         "heater": false
-        },
-        "assists": {
-         "k": 0,
-         "k5": 0,
-         "n5": 5,
-         "k10": 0,
-         "n10": 10,
-         "p": 0.04378838709677419,
-         "p_hot": 0.047596072931276295,
-         "heater": false
-        }
-       },
-       "pos": "RW",
-       "gtd": false,
-       "role": "other",
-       "bias": null,
-       "gp": 17,
-       "pt_games": 0,
-       "l5": [
-        0,
-        5
-       ],
-       "ast_games": 0,
-       "goal_games": 0,
-       "two_games": 0,
-       "home_split": [
-        0,
-        12
-       ],
-       "away_split": [
-        0,
-        5
-       ],
-       "l5_venue": [
-        0,
-        5
-       ],
-       "l5_venue_two": 0,
-       "pp_toi": 0.0,
-       "toi": 6.0,
-       "p": 0.073,
-       "fair": "+1270",
-       "min": "+1352",
-       "p2": 0.012,
-       "fair2": "+4900",
-       "min2": "+4900",
-       "adj": [
-        [
-         "opp",
-         0.912258064516129
-        ]
-       ],
-       "move": {
-        "ev": 0,
-        "pp": 0,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Taylor Raddysh",
-         "jersey": 14,
-         "pp": null,
-         "n": 8,
-         "both": 0,
-         "either": 1
-        },
-        {
-         "name": "Noah Laba",
-         "jersey": 42,
-         "pp": null,
-         "n": 5,
-         "both": 0,
-         "either": 1
-        }
-       ]
       }
      ]
     },
@@ -25775,13 +25890,13 @@
      "opp": "NYR",
      "home": true,
      "b2b": false,
-     "goalie": null,
-     "goalie_status": null,
-     "goalie_news": null,
-     "goalie_source": null,
-     "sv": null,
-     "gaa": null,
-     "ml": null,
+     "goalie": "Ilya Sorokin",
+     "goalie_status": "",
+     "goalie_news": "",
+     "goalie_source": "",
+     "sv": "0.919",
+     "gaa": "2.41",
+     "ml": "195",
      "gp": 35,
      "gf": 2.8285714285714287,
      "gf_rk": 24,
@@ -25793,9 +25908,9 @@
      "ppga_rk": 28,
      "l5_gf": 2.6,
      "l5_ga": 3.0,
-     "lineup_as_of": "2026-12-19T02:38:52.021Z",
-     "lineup_checked": "2026-12-19T02:42:54.734557+00:00",
-     "lineup_stale": true,
+     "lineup_as_of": "2026-12-19T16:28:54.629Z",
+     "lineup_checked": "2026-12-20T09:39:38.252117+00:00",
+     "lineup_stale": false,
      "out": [
       {
        "player": "Alexander Romanov",
@@ -25809,7 +25924,7 @@
       },
       {
        "player": "Ryan Pulock",
-       "status": "OUT",
+       "status": "IR",
        "news": "Pulock (shoulder) will not travel on the Islanders' three-game road trip."
       },
       {
@@ -25821,6 +25936,16 @@
        "player": "Tony DeAngelo",
        "status": "DTD",
        "news": "DeAngelo (undisclosed) will not play Wednesday in Colorado."
+      },
+      {
+       "player": "Bo Horvat",
+       "status": "DTD",
+       "news": "Horvat (lower-body) left Fridays game vs. Vegas and did not return."
+      },
+      {
+       "player": "Mitchell Chaffee",
+       "status": "DTD",
+       "news": "Chaffee (lower-body) left Fridays game vs. Vegas and did not return."
       }
      ],
      "lines": {
@@ -25856,8 +25981,7 @@
       "Victor Eklund",
       "Brayden Schenn",
       "Emil Heineman",
-      "Quinn Finley",
-      "Matthew Kessel"
+      "Quinn Finley"
      ],
      "players": [
       {
@@ -25903,7 +26027,7 @@
         }
        },
        "pos": "C",
-       "gtd": false,
+       "gtd": true,
        "role": "pp1",
        "bias": null,
        "gp": 35,
@@ -26912,7 +27036,7 @@
        "section": "D",
        "home": true,
        "line": 2,
-       "pp": 2,
+       "pp": null,
        "sneaky": true,
        "form": {
         "points": {
@@ -26988,7 +27112,7 @@
        ],
        "move": {
         "ev": 0,
-        "pp": 0,
+        "pp": -1,
         "new": false
        },
        "partners": [
@@ -27151,7 +27275,7 @@
         }
        },
        "pos": "RW",
-       "gtd": false,
+       "gtd": true,
        "role": "other",
        "bias": "G",
        "gp": 20,
@@ -27615,7 +27739,7 @@
         {
          "name": "Matthew Kessel",
          "jersey": 4,
-         "pp": 2,
+         "pp": null,
          "n": 4,
          "both": 0,
          "either": 2
@@ -27738,13 +27862,13 @@
      "opp": "EDM",
      "home": false,
      "b2b": false,
-     "goalie": null,
-     "goalie_status": null,
-     "goalie_news": null,
-     "goalie_source": null,
-     "sv": null,
-     "gaa": null,
-     "ml": null,
+     "goalie": "Ville Husso",
+     "goalie_status": "",
+     "goalie_news": "",
+     "goalie_source": "",
+     "sv": "0.868",
+     "gaa": "3.24",
+     "ml": "-205",
      "gp": 37,
      "gf": 3.6486486486486487,
      "gf_rk": 4,
@@ -27756,9 +27880,9 @@
      "ppga_rk": 3,
      "l5_gf": 3.2,
      "l5_ga": 2.8,
-     "lineup_as_of": "2026-12-18T20:16:13.944Z",
-     "lineup_checked": "2026-12-18T22:02:34.072987+00:00",
-     "lineup_stale": true,
+     "lineup_as_of": "2026-12-19T16:25:18.853Z",
+     "lineup_checked": "2026-12-20T09:39:37.652301+00:00",
+     "lineup_stale": false,
      "out": [
       {
        "player": "Tim Washe",
@@ -27810,7 +27934,7 @@
       "Ryan Poehling",
       "Judd Caulfield",
       "Stian Solberg",
-      "Nico Myatovic"
+      "Tristan Luneau"
      ],
      "players": [
       {
@@ -28426,7 +28550,7 @@
         {
          "name": "Tristan Luneau",
          "jersey": 67,
-         "pp": null,
+         "pp": 2,
          "n": 15,
          "both": 4,
          "either": 10
@@ -28441,7 +28565,7 @@
        "section": "D",
        "home": false,
        "line": 2,
-       "pp": null,
+       "pp": 2,
        "sneaky": true,
        "form": {
         "points": {
@@ -28517,7 +28641,7 @@
        ],
        "move": {
         "ev": 0,
-        "pp": 0,
+        "pp": 1,
         "new": false
        },
        "partners": [
@@ -28728,7 +28852,7 @@
         {
          "name": "Nico Myatovic",
          "jersey": 48,
-         "pp": 2,
+         "pp": null,
          "n": 1,
          "both": 0,
          "either": 1
@@ -28834,7 +28958,7 @@
         {
          "name": "Nico Myatovic",
          "jersey": 48,
-         "pp": 2,
+         "pp": null,
          "n": 1,
          "both": 0,
          "either": 1
@@ -29371,7 +29495,7 @@
        "section": "F",
        "home": false,
        "line": 3,
-       "pp": 2,
+       "pp": null,
        "sneaky": true,
        "form": {
         "points": {
@@ -29447,7 +29571,7 @@
        ],
        "move": {
         "ev": 0,
-        "pp": 0,
+        "pp": -1,
         "new": false
        },
        "partners": [
@@ -29680,13 +29804,13 @@
      "opp": "ANA",
      "home": true,
      "b2b": true,
-     "goalie": null,
-     "goalie_status": null,
-     "goalie_news": null,
-     "goalie_source": null,
-     "sv": null,
-     "gaa": null,
-     "ml": null,
+     "goalie": "Devon Levi",
+     "goalie_status": "",
+     "goalie_news": "",
+     "goalie_source": "",
+     "sv": "0.903",
+     "gaa": "2.49",
+     "ml": "170",
      "gp": 38,
      "gf": 3.5789473684210527,
      "gf_rk": 5,
@@ -29699,8 +29823,8 @@
      "l5_gf": 2.6,
      "l5_ga": 1.6,
      "lineup_as_of": "2026-12-19T20:07:24.753Z",
-     "lineup_checked": "2026-12-19T20:09:59.321791+00:00",
-     "lineup_stale": true,
+     "lineup_checked": "2026-12-20T09:39:38.048975+00:00",
+     "lineup_stale": false,
      "out": [
       {
        "player": "Alec Regula",
@@ -31710,13 +31834,13 @@
      "opp": "COL",
      "home": false,
      "b2b": false,
-     "goalie": null,
-     "goalie_status": null,
-     "goalie_news": null,
-     "goalie_source": null,
-     "sv": null,
-     "gaa": null,
-     "ml": null,
+     "goalie": "Joey Daccord",
+     "goalie_status": "",
+     "goalie_news": "",
+     "goalie_source": "",
+     "sv": "0.874",
+     "gaa": "3.95",
+     "ml": "105",
      "gp": 34,
      "gf": 3.3529411764705883,
      "gf_rk": 10,
@@ -31728,9 +31852,9 @@
      "ppga_rk": 4,
      "l5_gf": 4.0,
      "l5_ga": 4.0,
-     "lineup_as_of": "2026-12-18T23:39:51.759Z",
-     "lineup_checked": "2026-12-18T23:44:15.958036+00:00",
-     "lineup_stale": true,
+     "lineup_as_of": "2026-12-19T16:22:20.829Z",
+     "lineup_checked": "2026-12-20T09:39:38.442333+00:00",
+     "lineup_stale": false,
      "out": [
       {
        "player": "Berkly Catton",
@@ -31766,18 +31890,18 @@
       ]
      },
      "pp1": [
-      "Kaapo Kakko",
+      "Jordan Eberle",
       "Matty Beniers",
       "Jared McCann",
-      "Jagger Firkus",
-      "Brandon Montour"
+      "Chandler Stephenson",
+      "Vince Dunn"
      ],
      "pp2": [
       "Bobby McMann",
-      "Chandler Stephenson",
-      "Jordan Eberle",
       "Matthew Wood",
-      "Vince Dunn"
+      "Kaapo Kakko",
+      "Jagger Firkus",
+      "Brandon Montour"
      ],
      "players": [
       {
@@ -31788,7 +31912,7 @@
        "section": "F",
        "home": false,
        "line": 1,
-       "pp": 2,
+       "pp": 1,
        "sneaky": false,
        "form": {
         "points": {
@@ -31797,8 +31921,8 @@
          "n5": 5,
          "k10": 7,
          "n10": 10,
-         "p": 0.5247778801843318,
-         "p_hot": 0.4931007012622721,
+         "p": 0.5587440860215054,
+         "p_hot": 0.5551259467040673,
          "heater": false
         },
         "goals": {
@@ -31807,8 +31931,8 @@
          "n5": 5,
          "k10": 4,
          "n10": 10,
-         "p": 0.28701443932411674,
-         "p_hot": 0.2915186535764376,
+         "p": 0.30229923195084485,
+         "p_hot": 0.31943001402524546,
          "heater": true
         },
         "assists": {
@@ -31817,14 +31941,14 @@
          "n5": 5,
          "k10": 5,
          "n10": 10,
-         "p": 0.31673486943164364,
-         "p_hot": 0.3845565217391304,
+         "p": 0.3422095238095238,
+         "p_hot": 0.4310754558204769,
          "heater": true
         }
        },
        "pos": "RW",
        "gtd": false,
-       "role": "top6",
+       "role": "pp1",
        "bias": null,
        "gp": 34,
        "pt_games": 22,
@@ -31850,12 +31974,12 @@
        "l5_venue_two": 2,
        "pp_toi": 0.4,
        "toi": 9.5,
-       "p": 0.525,
-       "fair": "-110",
-       "min": "+102",
-       "p2": 0.077,
-       "fair2": "+1194",
-       "min2": "+1272",
+       "p": 0.559,
+       "fair": "-127",
+       "min": "-111",
+       "p2": 0.098,
+       "fair2": "+924",
+       "min2": "+985",
        "adj": [
         [
          "opp",
@@ -31864,14 +31988,14 @@
        ],
        "move": {
         "ev": 0,
-        "pp": 0,
+        "pp": 1,
         "new": false
        },
        "partners": [
         {
          "name": "Kaapo Kakko",
          "jersey": 84,
-         "pp": 1,
+         "pp": 2,
          "n": 5,
          "both": 2,
          "either": 5
@@ -31883,104 +32007,6 @@
          "n": 13,
          "both": 6,
          "either": 9
-        }
-       ]
-      },
-      {
-       "name": "Brandon Montour",
-       "jersey": 62,
-       "team": "SEA",
-       "opp": "COL",
-       "section": "D",
-       "home": false,
-       "line": 2,
-       "pp": 1,
-       "sneaky": false,
-       "form": {
-        "points": {
-         "k": 19,
-         "k5": 2,
-         "n5": 5,
-         "k10": 7,
-         "n10": 10,
-         "p": 0.5088717545239968,
-         "p_hot": 0.519461430575035,
-         "heater": false
-        },
-        "goals": {
-         "k": 7,
-         "k5": 0,
-         "n5": 5,
-         "k10": 4,
-         "n10": 10,
-         "p": 0.17832258064516127,
-         "p_hot": 0.2015820476858345,
-         "heater": false
-        },
-        "assists": {
-         "k": 16,
-         "k5": 2,
-         "n5": 5,
-         "k10": 6,
-         "n10": 10,
-         "p": 0.43145365853658535,
-         "p_hot": 0.4589868162692847,
-         "heater": false
-        }
-       },
-       "pos": "RD",
-       "gtd": false,
-       "role": "d_pp1",
-       "bias": null,
-       "gp": 33,
-       "pt_games": 19,
-       "l5": [
-        2,
-        5
-       ],
-       "ast_games": 16,
-       "goal_games": 7,
-       "two_games": 7,
-       "home_split": [
-        12,
-        18
-       ],
-       "away_split": [
-        7,
-        15
-       ],
-       "l5_venue": [
-        4,
-        5
-       ],
-       "l5_venue_two": 1,
-       "pp_toi": 0.5,
-       "toi": 14.2,
-       "p": 0.509,
-       "fair": "-104",
-       "min": "+108",
-       "p2": 0.173,
-       "fair2": "+478",
-       "min2": "+512",
-       "adj": [
-        [
-         "opp",
-         0.8916129032258064
-        ]
-       ],
-       "move": {
-        "ev": 0,
-        "pp": 0,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Joshua Mahura",
-         "jersey": 28,
-         "pp": null,
-         "n": 0,
-         "both": 0,
-         "either": 0
         }
        ]
       },
@@ -32075,7 +32101,7 @@
         {
          "name": "Kaapo Kakko",
          "jersey": 84,
-         "pp": 1,
+         "pp": 2,
          "n": 19,
          "both": 7,
          "either": 15
@@ -32083,222 +32109,10 @@
         {
          "name": "Jordan Eberle",
          "jersey": 7,
-         "pp": 2,
+         "pp": 1,
          "n": 13,
          "both": 6,
          "either": 9
-        }
-       ]
-      },
-      {
-       "name": "Kaapo Kakko",
-       "jersey": 84,
-       "team": "SEA",
-       "opp": "COL",
-       "section": "F",
-       "home": false,
-       "line": 1,
-       "pp": 1,
-       "sneaky": false,
-       "form": {
-        "points": {
-         "k": 18,
-         "k5": 4,
-         "n5": 5,
-         "k10": 5,
-         "n10": 10,
-         "p": 0.4738285714285715,
-         "p_hot": 0.5163601683029453,
-         "heater": true
-        },
-        "goals": {
-         "k": 7,
-         "k5": 1,
-         "n5": 5,
-         "k10": 1,
-         "n10": 10,
-         "p": 0.19615483870967743,
-         "p_hot": 0.16436690042075736,
-         "heater": false
-        },
-        "assists": {
-         "k": 13,
-         "k5": 3,
-         "n5": 5,
-         "k10": 4,
-         "n10": 10,
-         "p": 0.3422095238095238,
-         "p_hot": 0.3923096774193549,
-         "heater": true
-        }
-       },
-       "pos": "LW",
-       "gtd": false,
-       "role": "pp1",
-       "bias": "A",
-       "gp": 34,
-       "pt_games": 18,
-       "l5": [
-        4,
-        5
-       ],
-       "ast_games": 13,
-       "goal_games": 7,
-       "two_games": 7,
-       "home_split": [
-        8,
-        18
-       ],
-       "away_split": [
-        10,
-        16
-       ],
-       "l5_venue": [
-        3,
-        5
-       ],
-       "l5_venue_two": 2,
-       "pp_toi": 0.5,
-       "toi": 9.4,
-       "p": 0.474,
-       "fair": "+111",
-       "min": "+124",
-       "p2": 0.183,
-       "fair2": "+448",
-       "min2": "+481",
-       "adj": [
-        [
-         "opp",
-         0.8916129032258064
-        ]
-       ],
-       "move": {
-        "ev": 0,
-        "pp": 0,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Matty Beniers",
-         "jersey": 10,
-         "pp": 1,
-         "n": 19,
-         "both": 7,
-         "either": 15
-        },
-        {
-         "name": "Jordan Eberle",
-         "jersey": 7,
-         "pp": 2,
-         "n": 5,
-         "both": 2,
-         "either": 5
-        }
-       ]
-      },
-      {
-       "name": "Jagger Firkus",
-       "jersey": 57,
-       "team": "SEA",
-       "opp": "COL",
-       "section": "F",
-       "home": false,
-       "line": 3,
-       "pp": 1,
-       "sneaky": false,
-       "form": {
-        "points": {
-         "k": 5,
-         "k5": 3,
-         "n5": 5,
-         "k10": 5,
-         "n10": 10,
-         "p": 0.4616573476702509,
-         "p_hot": 0.47759438990182335,
-         "heater": true
-        },
-        "goals": {
-         "k": 1,
-         "k5": 1,
-         "n5": 5,
-         "k10": 1,
-         "n10": 10,
-         "p": 0.1604903225806452,
-         "p_hot": 0.16436690042075736,
-         "heater": false
-        },
-        "assists": {
-         "k": 4,
-         "k5": 2,
-         "n5": 5,
-         "k10": 4,
-         "n10": 10,
-         "p": 0.35268243727598564,
-         "p_hot": 0.35354389901823285,
-         "heater": false
-        }
-       },
-       "pos": "RW",
-       "gtd": false,
-       "role": "pp1",
-       "bias": "A",
-       "gp": 10,
-       "pt_games": 5,
-       "l5": [
-        3,
-        5
-       ],
-       "ast_games": 4,
-       "goal_games": 1,
-       "two_games": 1,
-       "home_split": [
-        3,
-        4
-       ],
-       "away_split": [
-        2,
-        6
-       ],
-       "l5_venue": [
-        2,
-        5
-       ],
-       "l5_venue_two": 1,
-       "pp_toi": 0.5,
-       "toi": 7.8,
-       "p": 0.462,
-       "fair": "+117",
-       "min": "+130",
-       "p2": 0.129,
-       "fair2": "+676",
-       "min2": "+723",
-       "adj": [
-        [
-         "opp",
-         0.8916129032258064
-        ]
-       ],
-       "move": {
-        "ev": 0,
-        "pp": 0,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Ryan Winterton",
-         "jersey": 26,
-         "pp": null,
-         "n": 8,
-         "both": 3,
-         "either": 7
-        },
-        {
-         "name": "Matthew Wood",
-         "jersey": 71,
-         "pp": 2,
-         "n": 8,
-         "both": 2,
-         "either": 7
         }
        ]
       },
@@ -32393,7 +32207,7 @@
         {
          "name": "Chandler Stephenson",
          "jersey": 9,
-         "pp": 2,
+         "pp": 1,
          "n": 1,
          "both": 0,
          "either": 0
@@ -32411,6 +32225,736 @@
       {
        "name": "Vince Dunn",
        "jersey": 29,
+       "team": "SEA",
+       "opp": "COL",
+       "section": "D",
+       "home": false,
+       "line": 1,
+       "pp": 1,
+       "sneaky": false,
+       "form": {
+        "points": {
+         "k": 17,
+         "k5": 4,
+         "n5": 5,
+         "k10": 6,
+         "n10": 10,
+         "p": 0.4542980030721966,
+         "p_hot": 0.5582272089761571,
+         "heater": true
+        },
+        "goals": {
+         "k": 8,
+         "k5": 2,
+         "n5": 5,
+         "k10": 3,
+         "n10": 10,
+         "p": 0.19530568356374806,
+         "p_hot": 0.2403478260869565,
+         "heater": true
+        },
+        "assists": {
+         "k": 10,
+         "k5": 2,
+         "n5": 5,
+         "k10": 3,
+         "n10": 10,
+         "p": 0.2938076804915514,
+         "p_hot": 0.3426894810659186,
+         "heater": true
+        }
+       },
+       "pos": "LD",
+       "gtd": false,
+       "role": "d_pp1",
+       "bias": null,
+       "gp": 34,
+       "pt_games": 17,
+       "l5": [
+        4,
+        5
+       ],
+       "ast_games": 10,
+       "goal_games": 8,
+       "two_games": 2,
+       "home_split": [
+        9,
+        18
+       ],
+       "away_split": [
+        8,
+        16
+       ],
+       "l5_venue": [
+        3,
+        5
+       ],
+       "l5_venue_two": 0,
+       "pp_toi": 0.3,
+       "toi": 11.3,
+       "p": 0.454,
+       "fair": "+120",
+       "min": "+133",
+       "p2": 0.063,
+       "fair2": "+1491",
+       "min2": "+1587",
+       "adj": [
+        [
+         "opp",
+         0.8916129032258064
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 1,
+        "new": false
+       },
+       "partners": [
+        {
+         "name": "Ryker Evans",
+         "jersey": 41,
+         "pp": null,
+         "n": 4,
+         "both": 1,
+         "either": 3
+        }
+       ]
+      },
+      {
+       "name": "Brandon Montour",
+       "jersey": 62,
+       "team": "SEA",
+       "opp": "COL",
+       "section": "D",
+       "home": false,
+       "line": 2,
+       "pp": 2,
+       "sneaky": true,
+       "form": {
+        "points": {
+         "k": 19,
+         "k5": 2,
+         "n5": 5,
+         "k10": 7,
+         "n10": 10,
+         "p": 0.45320031471282457,
+         "p_hot": 0.4202210378681627,
+         "heater": false
+        },
+        "goals": {
+         "k": 7,
+         "k5": 0,
+         "n5": 5,
+         "k10": 4,
+         "n10": 10,
+         "p": 0.1626649881982691,
+         "p_hot": 0.17367068723702667,
+         "heater": false
+        },
+        "assists": {
+         "k": 16,
+         "k5": 2,
+         "n5": 5,
+         "k10": 6,
+         "n10": 10,
+         "p": 0.37926168371361135,
+         "p_hot": 0.36594894810659184,
+         "heater": false
+        }
+       },
+       "pos": "RD",
+       "gtd": false,
+       "role": "d",
+       "bias": null,
+       "gp": 33,
+       "pt_games": 19,
+       "l5": [
+        2,
+        5
+       ],
+       "ast_games": 16,
+       "goal_games": 7,
+       "two_games": 7,
+       "home_split": [
+        12,
+        18
+       ],
+       "away_split": [
+        7,
+        15
+       ],
+       "l5_venue": [
+        4,
+        5
+       ],
+       "l5_venue_two": 1,
+       "pp_toi": 0.5,
+       "toi": 14.2,
+       "p": 0.453,
+       "fair": "+121",
+       "min": "+134",
+       "p2": 0.157,
+       "fair2": "+535",
+       "min2": "+573",
+       "adj": [
+        [
+         "opp",
+         0.8916129032258064
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": -1,
+        "new": false
+       },
+       "partners": [
+        {
+         "name": "Joshua Mahura",
+         "jersey": 28,
+         "pp": null,
+         "n": 0,
+         "both": 0,
+         "either": 0
+        }
+       ]
+      },
+      {
+       "name": "Kaapo Kakko",
+       "jersey": 84,
+       "team": "SEA",
+       "opp": "COL",
+       "section": "F",
+       "home": false,
+       "line": 1,
+       "pp": 2,
+       "sneaky": false,
+       "form": {
+        "points": {
+         "k": 18,
+         "k5": 4,
+         "n5": 5,
+         "k10": 5,
+         "n10": 10,
+         "p": 0.4398623655913978,
+         "p_hot": 0.45433492286115007,
+         "heater": true
+        },
+        "goals": {
+         "k": 7,
+         "k5": 1,
+         "n5": 5,
+         "k10": 1,
+         "n10": 10,
+         "p": 0.1808700460829493,
+         "p_hot": 0.1364555399719495,
+         "heater": false
+        },
+        "assists": {
+         "k": 13,
+         "k5": 3,
+         "n5": 5,
+         "k10": 4,
+         "n10": 10,
+         "p": 0.31673486943164364,
+         "p_hot": 0.3457907433380084,
+         "heater": true
+        }
+       },
+       "pos": "LW",
+       "gtd": false,
+       "role": "top6",
+       "bias": "A",
+       "gp": 34,
+       "pt_games": 18,
+       "l5": [
+        4,
+        5
+       ],
+       "ast_games": 13,
+       "goal_games": 7,
+       "two_games": 7,
+       "home_split": [
+        8,
+        18
+       ],
+       "away_split": [
+        10,
+        16
+       ],
+       "l5_venue": [
+        3,
+        5
+       ],
+       "l5_venue_two": 2,
+       "pp_toi": 0.5,
+       "toi": 9.4,
+       "p": 0.44,
+       "fair": "+127",
+       "min": "+141",
+       "p2": 0.162,
+       "fair2": "+517",
+       "min2": "+554",
+       "adj": [
+        [
+         "opp",
+         0.8916129032258064
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": -1,
+        "new": false
+       },
+       "partners": [
+        {
+         "name": "Matty Beniers",
+         "jersey": 10,
+         "pp": 1,
+         "n": 19,
+         "both": 7,
+         "either": 15
+        },
+        {
+         "name": "Jordan Eberle",
+         "jersey": 7,
+         "pp": 1,
+         "n": 5,
+         "both": 2,
+         "either": 5
+        }
+       ]
+      },
+      {
+       "name": "Chandler Stephenson",
+       "jersey": 9,
+       "team": "SEA",
+       "opp": "COL",
+       "section": "F",
+       "home": false,
+       "line": 2,
+       "pp": 1,
+       "sneaky": false,
+       "form": {
+        "points": {
+         "k": 14,
+         "k5": 1,
+         "n5": 5,
+         "k10": 2,
+         "n10": 10,
+         "p": 0.42780436251920123,
+         "p_hot": 0.31214204768583453,
+         "heater": false
+        },
+        "goals": {
+         "k": 3,
+         "k5": 0,
+         "n5": 5,
+         "k10": 1,
+         "n10": 10,
+         "p": 0.12236325652841783,
+         "p_hot": 0.13816123422159887,
+         "heater": false
+        },
+        "assists": {
+         "k": 13,
+         "k5": 1,
+         "n5": 5,
+         "k10": 2,
+         "n10": 10,
+         "p": 0.3764304761904762,
+         "p_hot": 0.26097122019635344,
+         "heater": false
+        }
+       },
+       "pos": "C",
+       "gtd": false,
+       "role": "pp1",
+       "bias": "A",
+       "gp": 34,
+       "pt_games": 14,
+       "l5": [
+        1,
+        5
+       ],
+       "ast_games": 13,
+       "goal_games": 3,
+       "two_games": 3,
+       "home_split": [
+        4,
+        18
+       ],
+       "away_split": [
+        10,
+        16
+       ],
+       "l5_venue": [
+        2,
+        5
+       ],
+       "l5_venue_two": 1,
+       "pp_toi": 0.4,
+       "toi": 9.9,
+       "p": 0.428,
+       "fair": "+134",
+       "min": "+148",
+       "p2": 0.107,
+       "fair2": "+831",
+       "min2": "+887",
+       "adj": [
+        [
+         "opp",
+         0.8916129032258064
+        ],
+        [
+         "venue",
+         1.1
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 1,
+        "new": false
+       },
+       "partners": [
+        {
+         "name": "Jared McCann",
+         "jersey": 19,
+         "pp": 1,
+         "n": 1,
+         "both": 0,
+         "either": 0
+        },
+        {
+         "name": "Frederick Gaudreau",
+         "jersey": 89,
+         "pp": null,
+         "n": 0,
+         "both": 0,
+         "either": 0
+        }
+       ]
+      },
+      {
+       "name": "Matthew Wood",
+       "jersey": 71,
+       "team": "SEA",
+       "opp": "COL",
+       "section": "F",
+       "home": false,
+       "line": 3,
+       "pp": 2,
+       "sneaky": true,
+       "form": {
+        "points": {
+         "k": 10,
+         "k5": 2,
+         "n5": 5,
+         "k10": 5,
+         "n10": 10,
+         "p": 0.38211981566820274,
+         "p_hot": 0.3488920056100982,
+         "heater": false
+        },
+        "goals": {
+         "k": 5,
+         "k5": 2,
+         "n5": 5,
+         "k10": 4,
+         "n10": 10,
+         "p": 0.18978617511520737,
+         "p_hot": 0.2698098176718092,
+         "heater": true
+        },
+        "assists": {
+         "k": 6,
+         "k5": 0,
+         "n5": 5,
+         "k10": 2,
+         "n10": 10,
+         "p": 0.2292718894009217,
+         "p_hot": 0.12405049088359046,
+         "heater": false
+        }
+       },
+       "pos": "C",
+       "gtd": false,
+       "role": "other",
+       "bias": null,
+       "gp": 20,
+       "pt_games": 10,
+       "l5": [
+        2,
+        5
+       ],
+       "ast_games": 6,
+       "goal_games": 5,
+       "two_games": 2,
+       "home_split": [
+        6,
+        12
+       ],
+       "away_split": [
+        4,
+        8
+       ],
+       "l5_venue": [
+        3,
+        5
+       ],
+       "l5_venue_two": 1,
+       "pp_toi": 0.5,
+       "toi": 8.0,
+       "p": 0.382,
+       "fair": "+162",
+       "min": "+177",
+       "p2": 0.074,
+       "fair2": "+1254",
+       "min2": "+1335",
+       "adj": [
+        [
+         "opp",
+         0.8916129032258064
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 0,
+        "new": false
+       },
+       "partners": [
+        {
+         "name": "Ryan Winterton",
+         "jersey": 26,
+         "pp": null,
+         "n": 9,
+         "both": 4,
+         "either": 7
+        },
+        {
+         "name": "Jagger Firkus",
+         "jersey": 57,
+         "pp": 2,
+         "n": 8,
+         "both": 2,
+         "either": 7
+        }
+       ]
+      },
+      {
+       "name": "Jagger Firkus",
+       "jersey": 57,
+       "team": "SEA",
+       "opp": "COL",
+       "section": "F",
+       "home": false,
+       "line": 3,
+       "pp": 2,
+       "sneaky": true,
+       "form": {
+        "points": {
+         "k": 5,
+         "k5": 3,
+         "n5": 5,
+         "k10": 5,
+         "n10": 10,
+         "p": 0.34673835125448027,
+         "p_hot": 0.3876577840112202,
+         "heater": true
+        },
+        "goals": {
+         "k": 1,
+         "k5": 1,
+         "n5": 5,
+         "k10": 1,
+         "n10": 10,
+         "p": 0.09708673835125448,
+         "p_hot": 0.11474670406732118,
+         "heater": false
+        },
+        "assists": {
+         "k": 4,
+         "k5": 2,
+         "n5": 5,
+         "k10": 4,
+         "n10": 10,
+         "p": 0.25757706093189964,
+         "p_hot": 0.27911360448807854,
+         "heater": false
+        }
+       },
+       "pos": "RW",
+       "gtd": false,
+       "role": "other",
+       "bias": "A",
+       "gp": 10,
+       "pt_games": 5,
+       "l5": [
+        3,
+        5
+       ],
+       "ast_games": 4,
+       "goal_games": 1,
+       "two_games": 1,
+       "home_split": [
+        3,
+        4
+       ],
+       "away_split": [
+        2,
+        6
+       ],
+       "l5_venue": [
+        2,
+        5
+       ],
+       "l5_venue_two": 1,
+       "pp_toi": 0.5,
+       "toi": 7.8,
+       "p": 0.347,
+       "fair": "+188",
+       "min": "+206",
+       "p2": 0.065,
+       "fair2": "+1429",
+       "min2": "+1521",
+       "adj": [
+        [
+         "opp",
+         0.8916129032258064
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": -1,
+        "new": false
+       },
+       "partners": [
+        {
+         "name": "Ryan Winterton",
+         "jersey": 26,
+         "pp": null,
+         "n": 8,
+         "both": 3,
+         "either": 7
+        },
+        {
+         "name": "Matthew Wood",
+         "jersey": 71,
+         "pp": 2,
+         "n": 8,
+         "both": 2,
+         "either": 7
+        }
+       ]
+      },
+      {
+       "name": "Frederick Gaudreau",
+       "jersey": 89,
+       "team": "SEA",
+       "opp": "COL",
+       "section": "F",
+       "home": false,
+       "line": 2,
+       "pp": null,
+       "sneaky": false,
+       "form": {
+        "points": {
+         "k": 0,
+         "k5": 0,
+         "n5": 0,
+         "k10": 0,
+         "n10": 0,
+         "p": 0.3031483870967742,
+         "p_hot": 0.3031483870967742,
+         "heater": false
+        },
+        "goals": {
+         "k": 0,
+         "k5": 0,
+         "n5": 0,
+         "k10": 0,
+         "n10": 0,
+         "p": 0.1694064516129032,
+         "p_hot": 0.1694064516129032,
+         "heater": false
+        },
+        "assists": {
+         "k": 0,
+         "k5": 0,
+         "n5": 0,
+         "k10": 0,
+         "n10": 0,
+         "p": 0.21398709677419353,
+         "p_hot": 0.21398709677419353,
+         "heater": false
+        }
+       },
+       "pos": "RW",
+       "gtd": false,
+       "role": "top6",
+       "bias": null,
+       "gp": 0,
+       "pt_games": 0,
+       "l5": [
+        0,
+        0
+       ],
+       "ast_games": 0,
+       "goal_games": 0,
+       "two_games": 0,
+       "home_split": [
+        0,
+        0
+       ],
+       "away_split": [
+        0,
+        0
+       ],
+       "l5_venue": [
+        0,
+        0
+       ],
+       "l5_venue_two": 0,
+       "pp_toi": 0.0,
+       "toi": 0.0,
+       "p": 0.303,
+       "fair": "+230",
+       "min": "+250",
+       "p2": 0.071,
+       "fair2": "+1302",
+       "min2": "+1386",
+       "adj": [
+        [
+         "opp",
+         0.8916129032258064
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 0,
+        "new": false
+       },
+       "partners": [
+        {
+         "name": "Jared McCann",
+         "jersey": 19,
+         "pp": 1,
+         "n": 0,
+         "both": 0,
+         "either": 0
+        },
+        {
+         "name": "Chandler Stephenson",
+         "jersey": 9,
+         "pp": 1,
+         "n": 0,
+         "both": 0,
+         "either": 0
+        }
+       ]
+      },
+      {
+       "name": "Ryker Evans",
+       "jersey": 41,
        "team": "SEA",
        "opp": "COL",
        "section": "D",
@@ -33362,6 +33906,528 @@
        "sneaky": true,
        "form": {
         "points": {
+         "k": 12,
+         "k5": 1,
+         "n5": 5,
+         "k10": 3,
+         "n10": 10,
+         "p": 0.2938076804915514,
+         "p_hot": 0.2263921458625526,
+         "heater": false
+        },
+        "goals": {
+         "k": 4,
+         "k5": 0,
+         "n5": 5,
+         "k10": 0,
+         "n10": 10,
+         "p": 0.09510537634408603,
+         "p_hot": 0.01860757363253857,
+         "heater": false
+        },
+        "assists": {
+         "k": 8,
+         "k5": 1,
+         "n5": 5,
+         "k10": 3,
+         "n10": 10,
+         "p": 0.2004006144393241,
+         "p_hot": 0.21088583450210377,
+         "heater": false
+        }
+       },
+       "pos": "RD",
+       "gtd": false,
+       "role": "d",
+       "bias": "A",
+       "gp": 34,
+       "pt_games": 12,
+       "l5": [
+        1,
+        5
+       ],
+       "ast_games": 8,
+       "goal_games": 4,
+       "two_games": 0,
+       "home_split": [
+        6,
+        18
+       ],
+       "away_split": [
+        6,
+        16
+       ],
+       "l5_venue": [
+        2,
+        5
+       ],
+       "l5_venue_two": 0,
+       "pp_toi": 0.0,
+       "toi": 13.3,
+       "p": 0.294,
+       "fair": "+240",
+       "min": "+261",
+       "p2": 0.005,
+       "fair2": "+4900",
+       "min2": "+4900",
+       "adj": [
+        [
+         "opp",
+         0.8916129032258064
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 0,
+        "new": false
+       },
+       "partners": [
+        {
+         "name": "Vince Dunn",
+         "jersey": 29,
+         "pp": 1,
+         "n": 4,
+         "both": 1,
+         "either": 3
+        }
+       ]
+      },
+      {
+       "name": "Bobby McMann",
+       "jersey": 74,
+       "team": "SEA",
+       "opp": "COL",
+       "section": "F",
+       "home": false,
+       "line": 4,
+       "pp": 2,
+       "sneaky": true,
+       "form": {
+        "points": {
+         "k": 10,
+         "k5": 2,
+         "n5": 5,
+         "k10": 4,
+         "n10": 10,
+         "p": 0.28156196943972833,
+         "p_hot": 0.31012622720897615,
+         "heater": false
+        },
+        "goals": {
+         "k": 5,
+         "k5": 2,
+         "n5": 5,
+         "k10": 2,
+         "n10": 10,
+         "p": 0.13984244482173175,
+         "p_hot": 0.1922782608695652,
+         "heater": true
+        },
+        "assists": {
+         "k": 6,
+         "k5": 1,
+         "n5": 5,
+         "k10": 3,
+         "n10": 10,
+         "p": 0.168937181663837,
+         "p_hot": 0.2015820476858345,
+         "heater": false
+        }
+       },
+       "pos": "LW",
+       "gtd": false,
+       "role": "other",
+       "bias": "A",
+       "gp": 30,
+       "pt_games": 10,
+       "l5": [
+        2,
+        5
+       ],
+       "ast_games": 6,
+       "goal_games": 5,
+       "two_games": 2,
+       "home_split": [
+        4,
+        15
+       ],
+       "away_split": [
+        6,
+        15
+       ],
+       "l5_venue": [
+        2,
+        5
+       ],
+       "l5_venue_two": 2,
+       "pp_toi": 0.3,
+       "toi": 8.4,
+       "p": 0.282,
+       "fair": "+255",
+       "min": "+276",
+       "p2": 0.054,
+       "fair2": "+1737",
+       "min2": "+1847",
+       "adj": [
+        [
+         "opp",
+         0.8916129032258064
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 0,
+        "new": false
+       },
+       "partners": [
+        {
+         "name": "Ben Meyers",
+         "jersey": 59,
+         "pp": null,
+         "n": 1,
+         "both": 0,
+         "either": 0
+        },
+        {
+         "name": "Jacob Melanson",
+         "jersey": 63,
+         "pp": null,
+         "n": 1,
+         "both": 0,
+         "either": 1
+        }
+       ]
+      },
+      {
+       "name": "Ryan Winterton",
+       "jersey": 26,
+       "team": "SEA",
+       "opp": "COL",
+       "section": "F",
+       "home": false,
+       "line": 3,
+       "pp": null,
+       "sneaky": true,
+       "form": {
+        "points": {
+         "k": 11,
+         "k5": 3,
+         "n5": 5,
+         "k10": 6,
+         "n10": 10,
+         "p": 0.2759754224270353,
+         "p_hot": 0.42642356241234225,
+         "heater": true
+        },
+        "goals": {
+         "k": 6,
+         "k5": 1,
+         "n5": 5,
+         "k10": 3,
+         "n10": 10,
+         "p": 0.14775299539170506,
+         "p_hot": 0.1922782608695652,
+         "heater": false
+        },
+        "assists": {
+         "k": 6,
+         "k5": 2,
+         "n5": 5,
+         "k10": 3,
+         "n10": 10,
+         "p": 0.1528479262672811,
+         "p_hot": 0.2403478260869565,
+         "heater": true
+        }
+       },
+       "pos": "LW",
+       "gtd": false,
+       "role": "other",
+       "bias": "G",
+       "gp": 34,
+       "pt_games": 11,
+       "l5": [
+        3,
+        5
+       ],
+       "ast_games": 6,
+       "goal_games": 6,
+       "two_games": 4,
+       "home_split": [
+        3,
+        18
+       ],
+       "away_split": [
+        8,
+        16
+       ],
+       "l5_venue": [
+        3,
+        5
+       ],
+       "l5_venue_two": 1,
+       "pp_toi": 0.0,
+       "toi": 8.8,
+       "p": 0.276,
+       "fair": "+262",
+       "min": "+284",
+       "p2": 0.092,
+       "fair2": "+990",
+       "min2": "+1056",
+       "adj": [
+        [
+         "opp",
+         0.8916129032258064
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 0,
+        "new": false
+       },
+       "partners": [
+        {
+         "name": "Matthew Wood",
+         "jersey": 71,
+         "pp": 2,
+         "n": 9,
+         "both": 4,
+         "either": 7
+        },
+        {
+         "name": "Jagger Firkus",
+         "jersey": 57,
+         "pp": 2,
+         "n": 8,
+         "both": 3,
+         "either": 7
+        }
+       ]
+      },
+      {
+       "name": "Jacob Melanson",
+       "jersey": 63,
+       "team": "SEA",
+       "opp": "COL",
+       "section": "F",
+       "home": false,
+       "line": 4,
+       "pp": null,
+       "sneaky": true,
+       "form": {
+        "points": {
+         "k": 5,
+         "k5": 2,
+         "n5": 5,
+         "k10": 4,
+         "n10": 10,
+         "p": 0.24965161290322582,
+         "p_hot": 0.31012622720897615,
+         "heater": false
+        },
+        "goals": {
+         "k": 3,
+         "k5": 2,
+         "n5": 5,
+         "k10": 3,
+         "n10": 10,
+         "p": 0.14123148387096773,
+         "p_hot": 0.23104403927068726,
+         "heater": true
+        },
+        "assists": {
+         "k": 3,
+         "k5": 1,
+         "n5": 5,
+         "k10": 2,
+         "n10": 10,
+         "p": 0.14979096774193548,
+         "p_hot": 0.1628162692847125,
+         "heater": false
+        }
+       },
+       "pos": "RW",
+       "gtd": false,
+       "role": "other",
+       "bias": "G",
+       "gp": 17,
+       "pt_games": 5,
+       "l5": [
+        2,
+        5
+       ],
+       "ast_games": 3,
+       "goal_games": 3,
+       "two_games": 1,
+       "home_split": [
+        2,
+        9
+       ],
+       "away_split": [
+        3,
+        8
+       ],
+       "l5_venue": [
+        2,
+        5
+       ],
+       "l5_venue_two": 0,
+       "pp_toi": 0.0,
+       "toi": 8.1,
+       "p": 0.25,
+       "fair": "+301",
+       "min": "+325",
+       "p2": 0.047,
+       "fair2": "+2024",
+       "min2": "+2152",
+       "adj": [
+        [
+         "opp",
+         0.8916129032258064
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 0,
+        "new": false
+       },
+       "partners": [
+        {
+         "name": "Bobby McMann",
+         "jersey": 74,
+         "pp": 2,
+         "n": 1,
+         "both": 0,
+         "either": 1
+        },
+        {
+         "name": "Ben Meyers",
+         "jersey": 59,
+         "pp": null,
+         "n": 15,
+         "both": 3,
+         "either": 7
+        }
+       ]
+      },
+      {
+       "name": "Ben Meyers",
+       "jersey": 59,
+       "team": "SEA",
+       "opp": "COL",
+       "section": "F",
+       "home": false,
+       "line": 4,
+       "pp": null,
+       "sneaky": true,
+       "form": {
+        "points": {
+         "k": 8,
+         "k5": 1,
+         "n5": 5,
+         "k10": 4,
+         "n10": 10,
+         "p": 0.2229032258064516,
+         "p_hot": 0.27136044880785415,
+         "heater": false
+        },
+        "goals": {
+         "k": 2,
+         "k5": 0,
+         "n5": 5,
+         "k10": 0,
+         "n10": 10,
+         "p": 0.06597935483870968,
+         "p_hot": 0.03721514726507714,
+         "heater": false
+        },
+        "assists": {
+         "k": 7,
+         "k5": 1,
+         "n5": 5,
+         "k10": 4,
+         "n10": 10,
+         "p": 0.1827806451612903,
+         "p_hot": 0.2403478260869565,
+         "heater": false
+        }
+       },
+       "pos": "C",
+       "gtd": false,
+       "role": "other",
+       "bias": "A",
+       "gp": 32,
+       "pt_games": 8,
+       "l5": [
+        1,
+        5
+       ],
+       "ast_games": 7,
+       "goal_games": 2,
+       "two_games": 2,
+       "home_split": [
+        5,
+        17
+       ],
+       "away_split": [
+        3,
+        15
+       ],
+       "l5_venue": [
+        1,
+        5
+       ],
+       "l5_venue_two": 0,
+       "pp_toi": 0.0,
+       "toi": 8.2,
+       "p": 0.223,
+       "fair": "+349",
+       "min": "+376",
+       "p2": 0.052,
+       "fair2": "+1834",
+       "min2": "+1950",
+       "adj": [
+        [
+         "opp",
+         0.8916129032258064
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 0,
+        "new": false
+       },
+       "partners": [
+        {
+         "name": "Bobby McMann",
+         "jersey": 74,
+         "pp": 2,
+         "n": 1,
+         "both": 0,
+         "either": 0
+        },
+        {
+         "name": "Jacob Melanson",
+         "jersey": 63,
+         "pp": null,
+         "n": 15,
+         "both": 3,
+         "either": 7
+        }
+       ]
+      },
+      {
+       "name": "Joshua Mahura",
+       "jersey": 28,
+       "team": "SEA",
+       "opp": "COL",
+       "section": "D",
+       "home": false,
+       "line": 2,
+       "pp": null,
+       "sneaky": true,
+       "form": {
+        "points": {
          "k": 0,
          "k5": 0,
          "n5": 0,
@@ -33441,7 +34507,7 @@
         {
          "name": "Brandon Montour",
          "jersey": 62,
-         "pp": 1,
+         "pp": 2,
          "n": 0,
          "both": 0,
          "either": 0
@@ -33651,13 +34717,13 @@
      "opp": "SEA",
      "home": true,
      "b2b": false,
-     "goalie": null,
-     "goalie_status": null,
-     "goalie_news": null,
-     "goalie_source": null,
-     "sv": null,
-     "gaa": null,
-     "ml": null,
+     "goalie": "Ilya Nabokov",
+     "goalie_status": "Confirmed",
+     "goalie_news": "Nabokov will start vs. Seattle on Sunday.",
+     "goalie_source": "Evan Rawal",
+     "sv": "0.906",
+     "gaa": "2.49",
+     "ml": "-125",
      "gp": 35,
      "gf": 3.7714285714285714,
      "gf_rk": 3,
@@ -33669,9 +34735,9 @@
      "ppga_rk": 30,
      "l5_gf": 2.4,
      "l5_ga": 3.4,
-     "lineup_as_of": "2026-12-19T01:44:10.598Z",
-     "lineup_checked": "2026-12-19T02:06:56.673388+00:00",
-     "lineup_stale": true,
+     "lineup_as_of": "2026-12-19T16:08:27.109Z",
+     "lineup_checked": "2026-12-20T09:39:37.900746+00:00",
+     "lineup_stale": false,
      "out": [
       {
        "player": "Josh Manson",
@@ -33681,7 +34747,7 @@
       {
        "player": "Nathan MacKinnon",
        "status": "IR",
-       "news": "MacKinnon (lower-body) has a good chance to return for the Winter Classic on December 31st."
+       "news": "MacKinnon (lower body) was a full participant at Saturday's practice."
       },
       {
        "player": "Mackenzie Blackwood",
@@ -33708,12 +34774,12 @@
       "3": [
        "Jaden Schwartz",
        "Fedor Svechkov",
-       "Fabian Lysell"
+       "Parker Kelly"
       ],
       "4": [
        "Zachary L'Heureux",
        "Nicolas Roy",
-       "Parker Kelly"
+       "Fabian Lysell"
       ]
      },
      "pp1": [
@@ -34660,12 +35726,12 @@
          "either": 1
         },
         {
-         "name": "Parker Kelly",
-         "jersey": 17,
+         "name": "Fabian Lysell",
+         "jersey": 23,
          "pp": null,
-         "n": 7,
-         "both": 2,
-         "either": 4
+         "n": 0,
+         "both": 0,
+         "either": 0
         }
        ]
       },
@@ -34864,12 +35930,12 @@
          "either": 7
         },
         {
-         "name": "Fabian Lysell",
-         "jersey": 23,
+         "name": "Parker Kelly",
+         "jersey": 17,
          "pp": null,
-         "n": 0,
-         "both": 0,
-         "either": 0
+         "n": 4,
+         "both": 1,
+         "either": 3
         }
        ]
       },
@@ -34880,7 +35946,7 @@
        "opp": "SEA",
        "section": "F",
        "home": true,
-       "line": 4,
+       "line": 3,
        "pp": null,
        "sneaky": true,
        "form": {
@@ -34956,26 +36022,26 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": 1,
         "pp": 0,
         "new": false
        },
        "partners": [
         {
-         "name": "Zachary L'Heureux",
-         "jersey": 68,
-         "pp": null,
+         "name": "Jaden Schwartz",
+         "jersey": 71,
+         "pp": 2,
          "n": 4,
          "both": 1,
-         "either": 1
+         "either": 3
         },
         {
-         "name": "Nicolas Roy",
-         "jersey": 10,
-         "pp": 1,
-         "n": 7,
-         "both": 2,
-         "either": 4
+         "name": "Fedor Svechkov",
+         "jersey": 9,
+         "pp": null,
+         "n": 15,
+         "both": 1,
+         "either": 10
         }
        ]
       },
@@ -35076,12 +36142,12 @@
          "either": 7
         },
         {
-         "name": "Fabian Lysell",
-         "jersey": 23,
+         "name": "Parker Kelly",
+         "jersey": 17,
          "pp": null,
-         "n": 0,
-         "both": 0,
-         "either": 0
+         "n": 15,
+         "both": 1,
+         "either": 10
         }
        ]
       },
@@ -35190,7 +36256,7 @@
        "opp": "SEA",
        "section": "F",
        "home": true,
-       "line": 3,
+       "line": 4,
        "pp": null,
        "sneaky": true,
        "form": {
@@ -35266,23 +36332,23 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": -1,
         "pp": 0,
         "new": false
        },
        "partners": [
         {
-         "name": "Jaden Schwartz",
-         "jersey": 71,
-         "pp": 2,
-         "n": 0,
+         "name": "Zachary L'Heureux",
+         "jersey": 68,
+         "pp": null,
+         "n": 1,
          "both": 0,
          "either": 0
         },
         {
-         "name": "Fedor Svechkov",
-         "jersey": 9,
-         "pp": null,
+         "name": "Nicolas Roy",
+         "jersey": 10,
+         "pp": 1,
          "n": 0,
          "both": 0,
          "either": 0
@@ -35386,12 +36452,12 @@
          "either": 1
         },
         {
-         "name": "Parker Kelly",
-         "jersey": 17,
+         "name": "Fabian Lysell",
+         "jersey": 23,
          "pp": null,
-         "n": 4,
-         "both": 1,
-         "either": 1
+         "n": 1,
+         "both": 0,
+         "either": 0
         }
        ]
       },
