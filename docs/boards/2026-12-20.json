@@ -38035,7 +38035,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-20T23:54:00.641313+00:00",
+ "generated_utc": "2026-12-20T23:59:08.225876+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -65572,11 +65572,11 @@
     "goalie": "Lukas Dostal",
     "goalie_status": "Confirmed",
     "goalie_news": "Dostal will start in Edmonton on Sunday.",
-    "goalie_source": "NHL Report",
+    "goalie_source": "Derek Lee",
     "sv": "0.847",
     "gaa": "4.05",
-    "lineup_as_of": "2026-12-19T16:25:18.853Z",
-    "lineup_checked": "2026-12-20T09:39:37.652301+00:00",
+    "lineup_as_of": "2026-12-20T23:56:52.469Z",
+    "lineup_checked": "2026-12-20T23:59:03.739390+00:00",
     "lineup_stale": false,
     "ga_rk": 3,
     "gf_rk": 4,
@@ -65586,6 +65586,16 @@
       "at": "2026-12-20T23:53:56.073911+00:00",
       "kind": "goalie",
       "text": "G: Lukas Dostal (Confirmed) replaces Ville Husso"
+     },
+     {
+      "at": "2026-12-20T23:59:03.744058+00:00",
+      "kind": "in",
+      "text": "IN: Frank Vatrano \u2192 L4"
+     },
+     {
+      "at": "2026-12-20T23:59:03.744058+00:00",
+      "kind": "out",
+      "text": "OUT: Sam Colangelo (was L4)"
      }
     ],
     "rates": {
@@ -65998,6 +66008,21 @@
     ],
     "sneaky_point": [
      {
+      "selection": "Frank Vatrano \u00b7 1+ point",
+      "prob": 0.412,
+      "fair": "+143",
+      "need": "+158",
+      "rationale": "L4 \u00b7 4 of L5 \u00b7 5 of L10 \u00b7 8 of 17 season",
+      "player": "Frank Vatrano",
+      "team": "ANA",
+      "pp": null,
+      "line": 4,
+      "players": [
+       8478366
+      ],
+      "sneaky": true
+     },
+     {
       "selection": "Ryan Poehling \u00b7 1+ point",
       "prob": 0.374,
       "fair": "+167",
@@ -66026,6 +66051,21 @@
       "line": 2,
       "players": [
        8484859
+      ],
+      "sneaky": true
+     },
+     {
+      "selection": "Frank Vatrano \u00b7 1+ assist",
+      "prob": 0.307,
+      "fair": "+226",
+      "need": "+245",
+      "rationale": "L4 \u00b7 3 of L5 \u00b7 4 of L10 \u00b7 5 of 17 season",
+      "player": "Frank Vatrano",
+      "team": "ANA",
+      "pp": null,
+      "line": 4,
+      "players": [
+       8478366
       ],
       "sneaky": true
      },
@@ -66264,11 +66304,11 @@
    "lineup": {
     "away": {
      "team": "ANA",
-     "as_of": "2026-12-19T16:25:18.853Z",
-     "checked": "2026-12-20T09:39:37.652301+00:00",
+     "as_of": "2026-12-20T23:56:52.469Z",
+     "checked": "2026-12-20T23:59:03.739390+00:00",
      "stale": false,
-     "source": "Last Game (2026-12-18)",
-     "updated_dfo": "2026-12-19T16:25:18.853Z",
+     "source": "NHL.com",
+     "updated_dfo": "2026-12-20T23:56:52.469Z",
      "forwards": [
       [
        {
@@ -66696,41 +66736,41 @@
         }
        },
        {
-        "name": "Sam Colangelo",
-        "jersey": 12,
+        "name": "Frank Vatrano",
+        "jersey": 77,
         "pos": "RW",
         "slot": null,
-        "player_id": 8482118,
-        "dfo_id": 32857,
+        "player_id": 8478366,
+        "dfo_id": 2545,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": null,
         "bias": "A",
         "season": {
-         "a": 6,
-         "g": 2,
-         "gp": 24,
+         "a": 5,
+         "g": 3,
+         "gp": 17,
          "p": 8,
          "ppp": 0,
-         "sog": 31,
-         "toi_s": 15205
+         "sog": 18,
+         "toi_s": 11439
         },
         "last5": {
-         "a": 1,
-         "g": 0,
+         "a": 3,
+         "g": 1,
          "gp": 5,
-         "p": 1,
+         "p": 4,
          "ppp": 0,
-         "sog": 7,
-         "toi_s": 3236
+         "sog": 8,
+         "toi_s": 3262
         },
-        "l5_point_games": 1,
-        "gp": 24,
+        "l5_point_games": 4,
+        "gp": 17,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        }
       ]
@@ -67782,11 +67822,11 @@
        "rating": 0
       },
       "d3": {
-       "rank": 24,
+       "rank": 22,
        "rating": 0
       },
       "d4": {
-       "rank": 1,
+       "rank": 2,
        "rating": 0
       },
       "f1": {
@@ -67794,19 +67834,19 @@
        "rating": 0
       },
       "f2": {
-       "rank": 16,
+       "rank": 15,
        "rating": 73.62896874124655
       },
       "f3": {
-       "rank": 18,
+       "rank": 19,
        "rating": 72.81359360009601
       },
       "f4": {
-       "rank": 12,
-       "rating": 71.93440139502842
+       "rank": 11,
+       "rating": 72.17729128048526
       },
       "g": {
-       "rank": 19,
+       "rank": 18,
        "rating": 0
       },
       "pk1": {
