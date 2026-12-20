@@ -38053,7 +38053,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-19T23:57:52.947675+00:00",
+ "generated_utc": "2026-12-20T00:03:01.467021+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -61671,8 +61671,8 @@
     "goalie_source": "Renaud Lavoie",
     "sv": "0.907",
     "gaa": "2.55",
-    "lineup_as_of": "2026-12-19T16:11:53.890Z",
-    "lineup_checked": "2026-12-19T21:00:41.737098+00:00",
+    "lineup_as_of": "2026-12-20T00:01:31.110Z",
+    "lineup_checked": "2026-12-20T00:02:55.831767+00:00",
     "lineup_stale": false,
     "ga_rk": 20,
     "gf_rk": 23,
@@ -61687,6 +61687,16 @@
       "at": "2026-12-19T21:00:41.739463+00:00",
       "kind": "out",
       "text": "OUT: Adam Engstrom (was L3)"
+     },
+     {
+      "at": "2026-12-20T00:02:55.835331+00:00",
+      "kind": "in",
+      "text": "IN: Adam Engstrom \u2192 L3"
+     },
+     {
+      "at": "2026-12-20T00:02:55.835331+00:00",
+      "kind": "out",
+      "text": "OUT: David Reinbacher (was L2)"
      }
     ],
     "rates": {
@@ -61740,8 +61750,8 @@
     "goalie_source": "Michael Russo",
     "sv": "0.91",
     "gaa": "2.27",
-    "lineup_as_of": "2026-12-19T23:24:54.685Z",
-    "lineup_checked": "2026-12-19T23:27:11.204847+00:00",
+    "lineup_as_of": "2026-12-20T00:02:31.380Z",
+    "lineup_checked": "2026-12-20T00:02:55.877504+00:00",
     "lineup_stale": false,
     "ga_rk": 31,
     "gf_rk": 7,
@@ -61805,7 +61815,7 @@
      "away": "-185",
      "home": "+154",
      "provider": "Daily Faceoff",
-     "as_of": "2026-12-19T23:24:54.685Z"
+     "as_of": "2026-12-20T00:02:31.380Z"
     },
     "total": {
      "line": 5.5,
@@ -61904,7 +61914,7 @@
       "player": "Maxim Shabanov",
       "team": "MIN",
       "pp": 1,
-      "line": 3,
+      "line": 2,
       "bias": "A",
       "players": [
        8485702
@@ -62065,7 +62075,7 @@
       "player": "Maxim Shabanov",
       "team": "MIN",
       "pp": 1,
-      "line": 3,
+      "line": 2,
       "players": [
        8485702
       ]
@@ -62100,33 +62110,49 @@
      },
      {
       "selection": "Blake Coleman \u00b7 1+ goal",
-      "prob": 0.249,
-      "fair": "+302",
-      "need": "+326",
+      "prob": 0.239,
+      "fair": "+319",
+      "need": "+344",
       "rationale": "Goal in 12 of 37 this season \u00b7 2 of L5 \u00b7 B2B",
       "player": "Blake Coleman",
       "team": "MIN",
       "pp": 2,
-      "line": 2,
+      "line": 3,
       "players": [
        8476399
       ]
      }
     ],
-    "sneaky_point": [],
+    "sneaky_point": [
+     {
+      "selection": "Blake Coleman \u00b7 1+ point",
+      "prob": 0.469,
+      "fair": "+113",
+      "need": "+126",
+      "rationale": "L3 \u00b7 PP2 \u00b7 4 of L5 \u00b7 7 of L10 \u00b7 19 of 37 season \u00b7 B2B",
+      "player": "Blake Coleman",
+      "team": "MIN",
+      "pp": 2,
+      "line": 3,
+      "players": [
+       8476399
+      ],
+      "sneaky": true
+     }
+    ],
     "sneaky_assist": [
      {
-      "selection": "David Reinbacher \u00b7 1+ assist",
-      "prob": 0.225,
-      "fair": "+344",
-      "need": "+371",
-      "rationale": "D2 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 3 of 10 season \u00b7 B2B",
-      "player": "David Reinbacher",
-      "team": "MTL",
-      "pp": null,
-      "line": 2,
+      "selection": "Blake Coleman \u00b7 1+ assist",
+      "prob": 0.259,
+      "fair": "+285",
+      "need": "+308",
+      "rationale": "L3 \u00b7 PP2 \u00b7 2 of L5 \u00b7 4 of L10 \u00b7 9 of 37 season \u00b7 B2B",
+      "player": "Blake Coleman",
+      "team": "MIN",
+      "pp": 2,
+      "line": 3,
       "players": [
-       8484220
+       8476399
       ],
       "sneaky": true
      },
@@ -62147,6 +62173,21 @@
      }
     ],
     "sneaky_goal": [
+     {
+      "selection": "Blake Coleman \u00b7 1+ goal",
+      "prob": 0.251,
+      "fair": "+299",
+      "need": "+323",
+      "rationale": "L3 \u00b7 PP2 \u00b7 2 of L5 \u00b7 4 of L10 \u00b7 12 of 37 season \u00b7 B2B",
+      "player": "Blake Coleman",
+      "team": "MIN",
+      "pp": 2,
+      "line": 3,
+      "players": [
+       8476399
+      ],
+      "sneaky": true
+     },
      {
       "selection": "Michael McCarron \u00b7 1+ goal",
       "prob": 0.215,
@@ -62397,11 +62438,11 @@
    "lineup": {
     "away": {
      "team": "MTL",
-     "as_of": "2026-12-19T16:11:53.890Z",
-     "checked": "2026-12-19T21:00:41.737098+00:00",
+     "as_of": "2026-12-20T00:01:31.110Z",
+     "checked": "2026-12-20T00:02:55.831767+00:00",
      "stale": false,
-     "source": "Last Game (2026-12-18)",
-     "updated_dfo": "2026-12-19T16:11:53.890Z",
+     "source": "Montreal Canadiens",
+     "updated_dfo": "2026-12-20T00:01:31.110Z",
      "forwards": [
       [
        {
@@ -62909,39 +62950,39 @@
         }
        },
        {
-        "name": "Noah Dobson",
-        "jersey": 53,
+        "name": "Alexandre Carrier",
+        "jersey": 45,
         "pos": "RD",
         "slot": null,
-        "player_id": 8480865,
-        "dfo_id": 4789,
+        "player_id": 8478851,
+        "dfo_id": 2732,
         "gtd": false,
         "injury": null,
-        "pp": 2,
-        "pk": 2,
+        "pp": null,
+        "pk": 1,
         "bias": null,
         "season": {
-         "a": 9,
-         "g": 2,
+         "a": 7,
+         "g": 1,
          "gp": 36,
-         "p": 11,
-         "ppp": 1,
-         "sog": 74,
-         "toi_s": 45339
+         "p": 8,
+         "ppp": 0,
+         "sog": 23,
+         "toi_s": 43712
         },
         "last5": {
          "a": 0,
-         "g": 1,
+         "g": 0,
          "gp": 5,
-         "p": 1,
+         "p": 0,
          "ppp": 0,
-         "sog": 11,
-         "toi_s": 6220
+         "sog": 3,
+         "toi_s": 5514
         },
-        "l5_point_games": 1,
+        "l5_point_games": 0,
         "gp": 36,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -62987,41 +63028,41 @@
         }
        },
        {
-        "name": "David Reinbacher",
-        "jersey": 64,
+        "name": "Noah Dobson",
+        "jersey": 53,
         "pos": "RD",
         "slot": null,
-        "player_id": 8484220,
-        "dfo_id": 37747,
+        "player_id": 8480865,
+        "dfo_id": 4789,
         "gtd": false,
         "injury": null,
-        "pp": null,
-        "pk": null,
-        "bias": "A",
+        "pp": 2,
+        "pk": 2,
+        "bias": null,
         "season": {
-         "a": 3,
-         "g": 0,
-         "gp": 10,
-         "p": 3,
-         "ppp": 0,
-         "sog": 9,
-         "toi_s": 8767
+         "a": 9,
+         "g": 2,
+         "gp": 36,
+         "p": 11,
+         "ppp": 1,
+         "sog": 74,
+         "toi_s": 45339
         },
         "last5": {
-         "a": 2,
-         "g": 0,
+         "a": 0,
+         "g": 1,
          "gp": 5,
-         "p": 2,
+         "p": 1,
          "ppp": 0,
-         "sog": 3,
-         "toi_s": 4414
+         "sog": 11,
+         "toi_s": 6220
         },
-        "l5_point_games": 2,
-        "gp": 10,
+        "l5_point_games": 1,
+        "gp": 36,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
-         "new": true
+         "new": false
         }
        }
       ],
@@ -63065,25 +63106,25 @@
         }
        },
        {
-        "name": "Alexandre Carrier",
-        "jersey": 45,
+        "name": "Adam Engstrom",
+        "jersey": 42,
         "pos": "RD",
         "slot": null,
-        "player_id": 8478851,
-        "dfo_id": 2732,
+        "player_id": 8483686,
+        "dfo_id": 36434,
         "gtd": false,
         "injury": null,
         "pp": null,
-        "pk": 1,
+        "pk": null,
         "bias": null,
         "season": {
-         "a": 7,
+         "a": 1,
          "g": 1,
-         "gp": 36,
-         "p": 8,
+         "gp": 24,
+         "p": 2,
          "ppp": 0,
-         "sog": 23,
-         "toi_s": 43712
+         "sog": 18,
+         "toi_s": 18354
         },
         "last5": {
          "a": 0,
@@ -63091,13 +63132,13 @@
          "gp": 5,
          "p": 0,
          "ppp": 0,
-         "sog": 3,
-         "toi_s": 5514
+         "sog": 2,
+         "toi_s": 4223
         },
         "l5_point_games": 0,
-        "gp": 36,
+        "gp": 24,
         "move": {
-         "ev": -1,
+         "ev": 0,
          "pp": 0,
          "new": false
         }
@@ -63533,7 +63574,7 @@
         "l5_point_games": 1,
         "gp": 36,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -63727,7 +63768,7 @@
         "l5_point_games": 0,
         "gp": 36,
         "move": {
-         "ev": -1,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -63881,7 +63922,7 @@
         "l5_point_games": 1,
         "gp": 36,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -63902,16 +63943,16 @@
      ],
      "unit_ratings": {
       "d1": {
-       "rank": 24,
-       "rating": 71.95085369482292
+       "rank": 22,
+       "rating": 72.85751703800612
       },
       "d2": {
-       "rank": 29,
-       "rating": 0
+       "rank": 25,
+       "rating": 71.5857849960372
       },
       "d3": {
-       "rank": 8,
-       "rating": 73.39911168240361
+       "rank": 24,
+       "rating": 0
       },
       "d4": {
        "rank": 1,
@@ -63926,7 +63967,7 @@
        "rating": 76.43950170343481
       },
       "f3": {
-       "rank": 15,
+       "rank": 14,
        "rating": 73.3582089013433
       },
       "f4": {
@@ -63957,11 +63998,11 @@
     },
     "home": {
      "team": "MIN",
-     "as_of": "2026-12-19T23:24:54.685Z",
-     "checked": "2026-12-19T23:27:11.204847+00:00",
+     "as_of": "2026-12-20T00:02:31.380Z",
+     "checked": "2026-12-20T00:02:55.877504+00:00",
      "stale": false,
-     "source": "Projected",
-     "updated_dfo": "2026-12-19T23:24:54.685Z",
+     "source": "@mnwildPR",
+     "updated_dfo": "2026-12-20T00:02:31.380Z",
      "forwards": [
       [
        {
@@ -64081,39 +64122,39 @@
       ],
       [
        {
-        "name": "Blake Coleman",
-        "jersey": 20,
+        "name": "Maxim Shabanov",
+        "jersey": 49,
         "pos": "LW",
         "slot": null,
-        "player_id": 8476399,
-        "dfo_id": 2728,
+        "player_id": 8485702,
+        "dfo_id": 38466,
         "gtd": false,
         "injury": null,
-        "pp": 2,
-        "pk": 1,
-        "bias": null,
+        "pp": 1,
+        "pk": null,
+        "bias": "A",
         "season": {
-         "a": 10,
-         "g": 14,
-         "gp": 37,
-         "p": 24,
-         "ppp": 4,
-         "sog": 75,
-         "toi_s": 36337
+         "a": 11,
+         "g": 12,
+         "gp": 36,
+         "p": 23,
+         "ppp": 12,
+         "sog": 55,
+         "toi_s": 32545
         },
         "last5": {
-         "a": 2,
-         "g": 2,
+         "a": 4,
+         "g": 1,
          "gp": 5,
-         "p": 4,
-         "ppp": 1,
-         "sog": 8,
-         "toi_s": 5384
+         "p": 5,
+         "ppp": 3,
+         "sog": 9,
+         "toi_s": 4717
         },
-        "l5_point_games": 4,
-        "gp": 37,
+        "l5_point_games": 3,
+        "gp": 36,
         "move": {
-         "ev": -1,
+         "ev": 0,
          "pp": 0,
          "new": false
         }
@@ -64197,37 +64238,37 @@
       ],
       [
        {
-        "name": "Maxim Shabanov",
-        "jersey": 49,
+        "name": "Blake Coleman",
+        "jersey": 20,
         "pos": "LW",
         "slot": null,
-        "player_id": 8485702,
-        "dfo_id": 38466,
+        "player_id": 8476399,
+        "dfo_id": 2728,
         "gtd": false,
         "injury": null,
-        "pp": 1,
-        "pk": null,
-        "bias": "A",
+        "pp": 2,
+        "pk": 1,
+        "bias": null,
         "season": {
-         "a": 11,
-         "g": 12,
-         "gp": 36,
-         "p": 23,
-         "ppp": 12,
-         "sog": 55,
-         "toi_s": 32545
+         "a": 10,
+         "g": 14,
+         "gp": 37,
+         "p": 24,
+         "ppp": 4,
+         "sog": 75,
+         "toi_s": 36337
         },
         "last5": {
-         "a": 4,
-         "g": 1,
+         "a": 2,
+         "g": 2,
          "gp": 5,
-         "p": 5,
-         "ppp": 3,
-         "sog": 9,
-         "toi_s": 4717
+         "p": 4,
+         "ppp": 1,
+         "sog": 8,
+         "toi_s": 5384
         },
-        "l5_point_games": 3,
-        "gp": 36,
+        "l5_point_games": 4,
+        "gp": 37,
         "move": {
          "ev": -1,
          "pp": 0,
@@ -64863,7 +64904,7 @@
         "l5_point_games": 3,
         "gp": 36,
         "move": {
-         "ev": -1,
+         "ev": 0,
          "pp": 0,
          "new": false
         }
@@ -65461,11 +65502,11 @@
        "rating": 75.21036526730352
       },
       "d2": {
-       "rank": 8,
+       "rank": 7,
        "rating": 74.8906446403745
       },
       "d3": {
-       "rank": 19,
+       "rank": 17,
        "rating": 71.45543835511616
       },
       "d4": {
@@ -65477,12 +65518,12 @@
        "rating": 71.5629880288299
       },
       "f2": {
-       "rank": 25,
-       "rating": 72.19322908399022
+       "rank": 27,
+       "rating": 71.15303045293722
       },
       "f3": {
-       "rank": 27,
-       "rating": 67.7130507041415
+       "rank": 26,
+       "rating": 70.47323920959235
       },
       "f4": {
        "rank": 9,
@@ -69499,13 +69540,34 @@
     "goalie_source": "Sheng Peng",
     "sv": "0.887",
     "gaa": "3.36",
-    "lineup_as_of": "2026-12-17T15:12:22.623Z",
-    "lineup_checked": "2026-12-19T09:39:33.528728+00:00",
+    "lineup_as_of": "2026-12-19T12:58:50.398Z",
+    "lineup_checked": "2026-12-20T00:02:56.068366+00:00",
     "lineup_stale": false,
     "ga_rk": 3,
     "gf_rk": 25,
     "ppga_rk": 2,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-20T00:02:56.071591+00:00",
+      "kind": "in",
+      "text": "IN: Cameron Lund \u2192 L4"
+     },
+     {
+      "at": "2026-12-20T00:02:56.071591+00:00",
+      "kind": "out",
+      "text": "OUT: Ty Dellandrea (was L4)"
+     },
+     {
+      "at": "2026-12-20T00:02:56.071591+00:00",
+      "kind": "move",
+      "text": "Will Smith: PP2\u2192PP1"
+     },
+     {
+      "at": "2026-12-20T00:02:56.071591+00:00",
+      "kind": "move",
+      "text": "Tyler Toffoli: PP1\u2192PP2"
+     }
+    ],
     "rates": {
      "gp": 38,
      "pp_gp": 38,
@@ -69557,13 +69619,39 @@
     "goalie_source": "Jeff Paterson",
     "sv": "0.876",
     "gaa": "3.76",
-    "lineup_as_of": "2026-12-17T15:10:33.709Z",
-    "lineup_checked": "2026-12-19T09:39:33.900803+00:00",
+    "lineup_as_of": "2026-12-19T12:58:24.958Z",
+    "lineup_checked": "2026-12-20T00:02:56.116609+00:00",
     "lineup_stale": false,
     "ga_rk": 1,
     "gf_rk": 28,
     "ppga_rk": 1,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-20T00:02:56.119833+00:00",
+      "kind": "in",
+      "text": "IN: Cole Reinhardt \u2192 L4"
+     },
+     {
+      "at": "2026-12-20T00:02:56.119833+00:00",
+      "kind": "in",
+      "text": "IN: Tom Willander \u2192 L3"
+     },
+     {
+      "at": "2026-12-20T00:02:56.119833+00:00",
+      "kind": "out",
+      "text": "OUT: Elias Pettersson (was L1) \u2192 OUT"
+     },
+     {
+      "at": "2026-12-20T00:02:56.119833+00:00",
+      "kind": "out",
+      "text": "OUT: Cameron Crotty (was L2)"
+     },
+     {
+      "at": "2026-12-20T00:02:56.119833+00:00",
+      "kind": "move",
+      "text": "Liam Ohgren: L2\u2192L1, PP2\u2192PP1"
+     }
+    ],
     "rates": {
      "gp": 37,
      "pp_gp": 37,
@@ -69606,7 +69694,7 @@
      "away": "+142",
      "home": "-170",
      "provider": "Daily Faceoff",
-     "as_of": "2026-12-17T15:10:33.709Z"
+     "as_of": "2026-12-19T12:58:24.958Z"
     },
     "total": {
      "line": 6.5,
@@ -69697,6 +69785,21 @@
       ]
      },
      {
+      "selection": "Will Smith \u00b7 1+ point",
+      "prob": 0.639,
+      "fair": "-177",
+      "need": "-152",
+      "rationale": "Point in 21 of 38 this season \u00b7 5 of L5 \u00b7 3 of L5 away",
+      "player": "Will Smith",
+      "team": "SJS",
+      "pp": 1,
+      "line": 1,
+      "bias": "G",
+      "players": [
+       8484227
+      ]
+     },
+     {
       "selection": "Filip Hronek \u00b7 1+ point",
       "prob": 0.618,
       "fair": "-162",
@@ -69709,21 +69812,6 @@
       "bias": "A",
       "players": [
        8479425
-      ]
-     },
-     {
-      "selection": "Will Smith \u00b7 1+ point",
-      "prob": 0.598,
-      "fair": "-149",
-      "need": "-129",
-      "rationale": "Point in 21 of 38 this season \u00b7 5 of L5 \u00b7 3 of L5 away",
-      "player": "Will Smith",
-      "team": "SJS",
-      "pp": 2,
-      "line": 1,
-      "bias": "G",
-      "players": [
-       8484227
       ]
      },
      {
@@ -69801,13 +69889,13 @@
      },
      {
       "selection": "Will Smith \u00b7 1+ assist",
-      "prob": 0.401,
-      "fair": "+149",
-      "need": "+164",
+      "prob": 0.432,
+      "fair": "+132",
+      "need": "+146",
       "rationale": "Assist in 14 of 38 this season \u00b7 3 of L5",
       "player": "Will Smith",
       "team": "SJS",
-      "pp": 2,
+      "pp": 1,
       "line": 1,
       "players": [
        8484227
@@ -69859,44 +69947,44 @@
      },
      {
       "selection": "Will Smith \u00b7 1+ goal",
-      "prob": 0.341,
-      "fair": "+193",
-      "need": "+211",
+      "prob": 0.359,
+      "fair": "+178",
+      "need": "+195",
       "rationale": "Goal in 12 of 38 this season \u00b7 4 of L5",
       "player": "Will Smith",
       "team": "SJS",
-      "pp": 2,
+      "pp": 1,
       "line": 1,
       "players": [
        8484227
       ]
      },
      {
-      "selection": "Tyler Toffoli \u00b7 1+ goal",
-      "prob": 0.29,
-      "fair": "+245",
-      "need": "+266",
-      "rationale": "Goal in 9 of 37 this season \u00b7 2 of L5",
-      "player": "Tyler Toffoli",
-      "team": "SJS",
-      "pp": 1,
-      "line": 2,
-      "players": [
-       8475726
-      ]
-     },
-     {
       "selection": "Liam Ohgren \u00b7 1+ goal",
-      "prob": 0.272,
-      "fair": "+267",
-      "need": "+289",
+      "prob": 0.291,
+      "fair": "+244",
+      "need": "+264",
       "rationale": "Goal in 9 of 36 this season \u00b7 0 of L5",
       "player": "Liam Ohgren",
       "team": "VAN",
+      "pp": 1,
+      "line": 1,
+      "players": [
+       8483499
+      ]
+     },
+     {
+      "selection": "Tyler Toffoli \u00b7 1+ goal",
+      "prob": 0.271,
+      "fair": "+269",
+      "need": "+291",
+      "rationale": "Goal in 9 of 37 this season \u00b7 2 of L5",
+      "player": "Tyler Toffoli",
+      "team": "SJS",
       "pp": 2,
       "line": 2,
       "players": [
-       8483499
+       8475726
       ]
      },
      {
@@ -69916,36 +70004,6 @@
     ],
     "sneaky_point": [
      {
-      "selection": "Drew O'Connor \u00b7 1+ point",
-      "prob": 0.495,
-      "fair": "+102",
-      "need": "+114",
-      "rationale": "L3 \u00b7 PP2 \u00b7 4 of L5 \u00b7 4 of L10 \u00b7 10 of 37 season",
-      "player": "Drew O'Connor",
-      "team": "VAN",
-      "pp": 2,
-      "line": 3,
-      "players": [
-       8482055
-      ],
-      "sneaky": true
-     },
-     {
-      "selection": "Ty Mueller \u00b7 1+ point",
-      "prob": 0.446,
-      "fair": "+124",
-      "need": "+138",
-      "rationale": "L3 \u00b7 3 of L5 \u00b7 4 of L10 \u00b7 4 of 13 season",
-      "player": "Ty Mueller",
-      "team": "VAN",
-      "pp": null,
-      "line": 3,
-      "players": [
-       8484406
-      ],
-      "sneaky": true
-     },
-     {
       "selection": "Kiefer Sherwood \u00b7 1+ point",
       "prob": 0.403,
       "fair": "+148",
@@ -69962,21 +70020,6 @@
      }
     ],
     "sneaky_assist": [
-     {
-      "selection": "Ty Mueller \u00b7 1+ assist",
-      "prob": 0.406,
-      "fair": "+146",
-      "need": "+161",
-      "rationale": "L3 \u00b7 3 of L5 \u00b7 4 of L10 \u00b7 4 of 13 season",
-      "player": "Ty Mueller",
-      "team": "VAN",
-      "pp": null,
-      "line": 3,
-      "players": [
-       8484406
-      ],
-      "sneaky": true
-     },
      {
       "selection": "Michael Kesselring \u00b7 1+ assist",
       "prob": 0.375,
@@ -70055,30 +70098,15 @@
       "sneaky": true
      },
      {
-      "selection": "Drew O'Connor \u00b7 1+ goal",
-      "prob": 0.246,
-      "fair": "+307",
-      "need": "+331",
-      "rationale": "L3 \u00b7 PP2 \u00b7 2 of L5 \u00b7 2 of L10 \u00b7 5 of 37 season",
-      "player": "Drew O'Connor",
-      "team": "VAN",
-      "pp": 2,
-      "line": 3,
-      "players": [
-       8482055
-      ],
-      "sneaky": true
-     },
-     {
       "selection": "Luke Schenn \u00b7 1+ goal",
       "prob": 0.222,
       "fair": "+351",
       "need": "+378",
-      "rationale": "D3 \u00b7 2 of L5 \u00b7 2 of L10 \u00b7 2 of 25 season",
+      "rationale": "D2 \u00b7 2 of L5 \u00b7 2 of L10 \u00b7 2 of 25 season",
       "player": "Luke Schenn",
       "team": "VAN",
       "pp": null,
-      "line": 3,
+      "line": 2,
       "players": [
        8474568
       ],
@@ -70104,10 +70132,10 @@
      },
      {
       "selection": "Celebrini + Smith \u00b7 both 1+ point",
-      "prob": 0.525,
-      "fair": "-111",
-      "need": "+102",
-      "rationale": "Both scored 17 of 32 games together \u00b7 independent 49% \u00b7 independent",
+      "prob": 0.531,
+      "fair": "-113",
+      "need": "-100",
+      "rationale": "Both scored 17 of 32 games together \u00b7 independent 53% \u00b7 independent",
       "team": "SJS",
       "line": 1,
       "read": "independent",
@@ -70120,13 +70148,13 @@
      },
      {
       "selection": "Stenberg + Smith \u00b7 both 1+ point",
-      "prob": 0.476,
-      "fair": "+110",
-      "need": "+123",
-      "rationale": "Both scored 8 of 16 games together \u00b7 independent 41% \u00b7 correlated",
+      "prob": 0.484,
+      "fair": "+107",
+      "need": "+119",
+      "rationale": "Both scored 8 of 16 games together \u00b7 independent 44% \u00b7 independent",
       "team": "SJS",
       "line": 1,
-      "read": "correlated",
+      "read": "independent",
       "both": 8,
       "n": 16,
       "players": [
@@ -70135,35 +70163,35 @@
       ]
      },
      {
-      "selection": "Toffoli + Wennberg \u00b7 both 1+ point",
-      "prob": 0.279,
-      "fair": "+258",
-      "need": "+279",
-      "rationale": "Both scored 5 of 17 games together \u00b7 independent 24% \u00b7 correlated",
-      "team": "SJS",
-      "line": 2,
-      "read": "correlated",
-      "both": 5,
-      "n": 17,
+      "selection": "Boeser + Ohgren \u00b7 both 1+ point",
+      "prob": 0.34,
+      "fair": "+194",
+      "need": "+212",
+      "rationale": "Both scored 2 of 6 games together \u00b7 independent 35% \u00b7 independent",
+      "team": "VAN",
+      "line": 1,
+      "read": "independent",
+      "both": 2,
+      "n": 6,
       "players": [
-       8475726,
-       8477505
+       8478444,
+       8483499
       ]
      },
      {
-      "selection": "Misa + Sherwood \u00b7 both 1+ point",
-      "prob": 0.264,
-      "fair": "+278",
-      "need": "+301",
-      "rationale": "Both scored 5 of 17 games together \u00b7 independent 18% \u00b7 correlated",
-      "team": "SJS",
-      "line": 3,
+      "selection": "Boeser + Rossi \u00b7 both 1+ point",
+      "prob": 0.34,
+      "fair": "+194",
+      "need": "+212",
+      "rationale": "Both scored 5 of 14 games together \u00b7 independent 30% \u00b7 correlated",
+      "team": "VAN",
+      "line": 1,
       "read": "correlated",
       "both": 5,
-      "n": 17,
+      "n": 14,
       "players": [
-       8485402,
-       8480748
+       8478444,
+       8482079
       ]
      }
     ],
@@ -70198,13 +70226,13 @@
      },
      {
       "selection": "Will Smith \u00b7 2+ points",
-      "prob": 0.193,
-      "fair": "+418",
-      "need": "+449",
+      "prob": 0.217,
+      "fair": "+361",
+      "need": "+388",
       "rationale": "2+ in 7 of 38 this season \u00b7 0 of L5 away",
       "player": "Will Smith",
       "team": "SJS",
-      "pp": 2,
+      "pp": 1,
       "line": 1,
       "players": [
        8484227
@@ -70219,23 +70247,23 @@
       "player": "Marco Rossi",
       "team": "VAN",
       "pp": 1,
-      "line": 2,
+      "line": 1,
       "players": [
        8482079
       ]
      },
      {
-      "selection": "Tyler Toffoli \u00b7 2+ points",
-      "prob": 0.17,
-      "fair": "+488",
-      "need": "+524",
-      "rationale": "2+ in 5 of 37 this season \u00b7 0 of L5 away",
-      "player": "Tyler Toffoli",
-      "team": "SJS",
+      "selection": "Brock Boeser \u00b7 2+ points",
+      "prob": 0.167,
+      "fair": "+499",
+      "need": "+535",
+      "rationale": "2+ in 5 of 37 this season \u00b7 0 of L5 home",
+      "player": "Brock Boeser",
+      "team": "VAN",
       "pp": 1,
-      "line": 2,
+      "line": 1,
       "players": [
-       8475726
+       8478444
       ]
      }
     ],
@@ -70257,51 +70285,51 @@
       ]
      },
      {
-      "selection": "Toffoli + Wennberg \u00b7 PP1 mates \u00b7 both 1+ point",
-      "prob": 0.279,
-      "fair": "+258",
-      "need": "+279",
-      "rationale": "Both scored 5 of 17 games together \u00b7 independent 24% \u00b7 correlated",
+      "selection": "Celebrini + Smith \u00b7 PP1 mates \u00b7 both 1+ point",
+      "prob": 0.531,
+      "fair": "-113",
+      "need": "-100",
+      "rationale": "Both scored 17 of 32 games together \u00b7 independent 53% \u00b7 independent",
       "team": "SJS",
-      "line": 2,
-      "read": "correlated",
-      "both": 5,
-      "n": 17,
-      "players": [
-       8475726,
-       8477505
-      ]
-     },
-     {
-      "selection": "Lekkerimaki + Rossi \u00b7 PP1 mates \u00b7 both 1+ point",
-      "prob": 0.243,
-      "fair": "+312",
-      "need": "+337",
-      "rationale": "Both scored 2 of 8 games together \u00b7 independent 23% \u00b7 independent",
-      "team": "VAN",
-      "line": 2,
+      "line": 1,
       "read": "independent",
-      "both": 2,
-      "n": 8,
+      "both": 17,
+      "n": 32,
       "players": [
-       8483476,
-       8482079
+       8484801,
+       8484227
       ]
      },
      {
-      "selection": "Boeser + Pettersson \u00b7 PP1 mates \u00b7 both 1+ point",
-      "prob": 0.17,
-      "fair": "+489",
-      "need": "+525",
-      "rationale": "Both scored 1 of 11 games together \u00b7 independent 31% \u00b7 negative",
+      "selection": "Stenberg + Smith \u00b7 PP1 mates \u00b7 both 1+ point",
+      "prob": 0.484,
+      "fair": "+107",
+      "need": "+119",
+      "rationale": "Both scored 8 of 16 games together \u00b7 independent 44% \u00b7 independent",
+      "team": "SJS",
+      "line": 1,
+      "read": "independent",
+      "both": 8,
+      "n": 16,
+      "players": [
+       8486103,
+       8484227
+      ]
+     },
+     {
+      "selection": "Boeser + Ohgren \u00b7 PP1 mates \u00b7 both 1+ point",
+      "prob": 0.34,
+      "fair": "+194",
+      "need": "+212",
+      "rationale": "Both scored 2 of 6 games together \u00b7 independent 35% \u00b7 independent",
       "team": "VAN",
       "line": 1,
-      "read": "negative",
-      "both": 1,
-      "n": 11,
+      "read": "independent",
+      "both": 2,
+      "n": 6,
       "players": [
        8478444,
-       8483678
+       8483499
       ]
      }
     ],
@@ -70319,11 +70347,11 @@
    "lineup": {
     "away": {
      "team": "SJS",
-     "as_of": "2026-12-17T15:12:22.623Z",
-     "checked": "2026-12-19T09:39:33.528728+00:00",
+     "as_of": "2026-12-19T12:58:50.398Z",
+     "checked": "2026-12-20T00:02:56.068366+00:00",
      "stale": false,
-     "source": "Last Game (2026-12-16)",
-     "updated_dfo": "2026-12-17T15:12:22.623Z",
+     "source": "Sheng Peng",
+     "updated_dfo": "2026-12-19T12:58:50.398Z",
      "forwards": [
       [
        {
@@ -70411,7 +70439,7 @@
         "dfo_id": 38126,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": 1,
         "pk": null,
         "bias": "G",
         "season": {
@@ -70436,7 +70464,7 @@
         "gp": 38,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        }
@@ -70451,7 +70479,7 @@
         "dfo_id": 1656,
         "gtd": false,
         "injury": null,
-        "pp": 1,
+        "pp": 2,
         "pk": null,
         "bias": null,
         "season": {
@@ -70476,7 +70504,7 @@
         "gp": 37,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": -1,
          "new": false
         }
        },
@@ -70751,41 +70779,41 @@
         }
        },
        {
-        "name": "Ty Dellandrea",
-        "jersey": 10,
+        "name": "Cameron Lund",
+        "jersey": 46,
         "pos": "RW",
         "slot": null,
-        "player_id": 8480848,
-        "dfo_id": 4813,
+        "player_id": null,
+        "dfo_id": 33773,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 3,
+         "a": 1,
          "g": 0,
-         "gp": 26,
-         "p": 3,
+         "gp": 7,
+         "p": 1,
          "ppp": 0,
-         "sog": 23,
-         "toi_s": 19811
+         "sog": 7,
+         "toi_s": 4752
         },
         "last5": {
-         "a": 0,
+         "a": 1,
          "g": 0,
          "gp": 5,
-         "p": 0,
+         "p": 1,
          "ppp": 0,
-         "sog": 5,
-         "toi_s": 3444
+         "sog": 6,
+         "toi_s": 3795
         },
         "l5_point_games": 0,
-        "gp": 26,
+        "gp": 0,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        }
       ]
@@ -71193,40 +71221,40 @@
         }
        },
        {
-        "name": "Tyler Toffoli",
-        "jersey": 73,
+        "name": "Will Smith",
+        "jersey": 2,
         "pos": null,
         "slot": 3,
-        "player_id": 8475726,
-        "dfo_id": 1656,
+        "player_id": 8484227,
+        "dfo_id": 38126,
         "gtd": false,
         "injury": null,
         "pp": 1,
         "pk": null,
-        "bias": null,
+        "bias": "G",
         "season": {
-         "a": 11,
-         "g": 10,
-         "gp": 37,
-         "p": 21,
-         "ppp": 10,
-         "sog": 67,
-         "toi_s": 28943
+         "a": 15,
+         "g": 15,
+         "gp": 38,
+         "p": 30,
+         "ppp": 9,
+         "sog": 88,
+         "toi_s": 42182
         },
         "last5": {
-         "a": 1,
-         "g": 3,
+         "a": 3,
+         "g": 5,
          "gp": 5,
-         "p": 4,
-         "ppp": 2,
-         "sog": 6,
-         "toi_s": 4005
+         "p": 8,
+         "ppp": 1,
+         "sog": 15,
+         "toi_s": 5162
         },
-        "l5_point_games": 3,
-        "gp": 37,
+        "l5_point_games": 5,
+        "gp": 38,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        },
@@ -71461,40 +71489,40 @@
         }
        },
        {
-        "name": "Will Smith",
-        "jersey": 2,
+        "name": "Tyler Toffoli",
+        "jersey": 73,
         "pos": null,
         "slot": 5,
-        "player_id": 8484227,
-        "dfo_id": 38126,
+        "player_id": 8475726,
+        "dfo_id": 1656,
         "gtd": false,
         "injury": null,
         "pp": 2,
         "pk": null,
-        "bias": "G",
+        "bias": null,
         "season": {
-         "a": 15,
-         "g": 15,
-         "gp": 38,
-         "p": 30,
-         "ppp": 9,
-         "sog": 88,
-         "toi_s": 42182
+         "a": 11,
+         "g": 10,
+         "gp": 37,
+         "p": 21,
+         "ppp": 10,
+         "sog": 67,
+         "toi_s": 28943
         },
         "last5": {
-         "a": 3,
-         "g": 5,
+         "a": 1,
+         "g": 3,
          "gp": 5,
-         "p": 8,
-         "ppp": 1,
-         "sog": 15,
-         "toi_s": 5162
+         "p": 4,
+         "ppp": 2,
+         "sog": 6,
+         "toi_s": 4005
         },
-        "l5_point_games": 5,
-        "gp": 38,
+        "l5_point_games": 3,
+        "gp": 37,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": -1,
          "new": false
         }
        }
@@ -71828,11 +71856,11 @@
        "rating": 74.06476112866682
       },
       "d2": {
-       "rank": 22,
+       "rank": 21,
        "rating": 72.691166135604
       },
       "d3": {
-       "rank": 9,
+       "rank": 10,
        "rating": 73.09793157004562
       },
       "d4": {
@@ -71848,11 +71876,11 @@
        "rating": 72.80624706470401
       },
       "f3": {
-       "rank": 21,
+       "rank": 23,
        "rating": 71.3912942974932
       },
       "f4": {
-       "rank": 19,
+       "rank": 18,
        "rating": 70.6967731079804
       },
       "g": {
@@ -71879,85 +71907,85 @@
     },
     "home": {
      "team": "VAN",
-     "as_of": "2026-12-17T15:10:33.709Z",
-     "checked": "2026-12-19T09:39:33.900803+00:00",
+     "as_of": "2026-12-19T12:58:24.958Z",
+     "checked": "2026-12-20T00:02:56.116609+00:00",
      "stale": false,
-     "source": "Last Game (2026-12-16)",
-     "updated_dfo": "2026-12-17T15:10:33.709Z",
+     "source": "Jeff Paterson",
+     "updated_dfo": "2026-12-19T12:58:24.958Z",
      "forwards": [
       [
        {
-        "name": "Paul Cotter",
-        "jersey": 47,
+        "name": "Liam Ohgren",
+        "jersey": 92,
         "pos": "LW",
         "slot": null,
-        "player_id": 8481032,
-        "dfo_id": 27620,
+        "player_id": 8483499,
+        "dfo_id": 36367,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": 1,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 5,
-         "g": 5,
+         "a": 8,
+         "g": 9,
          "gp": 36,
-         "p": 10,
-         "ppp": 2,
-         "sog": 29,
-         "toi_s": 29727
+         "p": 17,
+         "ppp": 3,
+         "sog": 63,
+         "toi_s": 32497
         },
         "last5": {
-         "a": 0,
+         "a": 2,
          "g": 0,
          "gp": 5,
-         "p": 0,
+         "p": 2,
          "ppp": 0,
-         "sog": 5,
-         "toi_s": 3610
+         "sog": 7,
+         "toi_s": 5393
         },
-        "l5_point_games": 0,
+        "l5_point_games": 2,
         "gp": 36,
         "move": {
-         "ev": 0,
-         "pp": 0,
+         "ev": 1,
+         "pp": 1,
          "new": false
         }
        },
        {
-        "name": "Elias Pettersson",
-        "jersey": 25,
+        "name": "Marco Rossi",
+        "jersey": 23,
         "pos": "C",
         "slot": null,
-        "player_id": 8483678,
-        "dfo_id": 2801,
-        "gtd": true,
+        "player_id": 8482079,
+        "dfo_id": 29821,
+        "gtd": false,
         "injury": null,
         "pp": 1,
         "pk": null,
-        "bias": "G",
+        "bias": "A",
         "season": {
-         "a": 18,
-         "g": 7,
-         "gp": 27,
-         "p": 25,
-         "ppp": 10,
-         "sog": 34,
-         "toi_s": 32367
+         "a": 10,
+         "g": 8,
+         "gp": 35,
+         "p": 18,
+         "ppp": 6,
+         "sog": 60,
+         "toi_s": 35254
         },
         "last5": {
-         "a": 1,
+         "a": 3,
          "g": 1,
          "gp": 5,
-         "p": 2,
+         "p": 4,
          "ppp": 1,
-         "sog": 7,
-         "toi_s": 5228
+         "sog": 8,
+         "toi_s": 5968
         },
-        "l5_point_games": 2,
-        "gp": 63,
+        "l5_point_games": 3,
+        "gp": 35,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -72003,77 +72031,77 @@
       ],
       [
        {
-        "name": "Liam Ohgren",
-        "jersey": 92,
+        "name": "Drew O'Connor",
+        "jersey": 18,
         "pos": "LW",
         "slot": null,
-        "player_id": 8483499,
-        "dfo_id": 36367,
+        "player_id": 8482055,
+        "dfo_id": 32925,
         "gtd": false,
         "injury": null,
         "pp": 2,
-        "pk": null,
+        "pk": 1,
         "bias": null,
         "season": {
-         "a": 8,
-         "g": 9,
-         "gp": 36,
-         "p": 17,
-         "ppp": 3,
-         "sog": 63,
-         "toi_s": 32497
+         "a": 5,
+         "g": 5,
+         "gp": 37,
+         "p": 10,
+         "ppp": 0,
+         "sog": 58,
+         "toi_s": 34657
         },
         "last5": {
          "a": 2,
-         "g": 0,
+         "g": 2,
          "gp": 5,
-         "p": 2,
+         "p": 4,
          "ppp": 0,
-         "sog": 7,
-         "toi_s": 5393
+         "sog": 16,
+         "toi_s": 5108
         },
-        "l5_point_games": 2,
-        "gp": 36,
+        "l5_point_games": 4,
+        "gp": 37,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
        },
        {
-        "name": "Marco Rossi",
-        "jersey": 23,
+        "name": "Ty Mueller",
+        "jersey": 39,
         "pos": "C",
         "slot": null,
-        "player_id": 8482079,
-        "dfo_id": 29821,
+        "player_id": 8484406,
+        "dfo_id": 31913,
         "gtd": false,
         "injury": null,
-        "pp": 1,
-        "pk": null,
+        "pp": null,
+        "pk": 1,
         "bias": "A",
         "season": {
-         "a": 10,
-         "g": 8,
-         "gp": 35,
-         "p": 18,
-         "ppp": 6,
-         "sog": 60,
-         "toi_s": 35254
+         "a": 5,
+         "g": 0,
+         "gp": 13,
+         "p": 5,
+         "ppp": 0,
+         "sog": 10,
+         "toi_s": 11987
         },
         "last5": {
-         "a": 3,
-         "g": 1,
+         "a": 4,
+         "g": 0,
          "gp": 5,
          "p": 4,
-         "ppp": 1,
-         "sog": 8,
-         "toi_s": 5968
+         "ppp": 0,
+         "sog": 7,
+         "toi_s": 4832
         },
         "l5_point_games": 3,
-        "gp": 35,
+        "gp": 13,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -72119,85 +72147,9 @@
       ],
       [
        {
-        "name": "Drew O'Connor",
-        "jersey": 18,
-        "pos": "LW",
-        "slot": null,
-        "player_id": 8482055,
-        "dfo_id": 32925,
-        "gtd": false,
-        "injury": null,
-        "pp": 2,
-        "pk": 1,
-        "bias": null,
-        "season": {
-         "a": 5,
-         "g": 5,
-         "gp": 37,
-         "p": 10,
-         "ppp": 0,
-         "sog": 58,
-         "toi_s": 34657
-        },
-        "last5": {
-         "a": 2,
-         "g": 2,
-         "gp": 5,
-         "p": 4,
-         "ppp": 0,
-         "sog": 16,
-         "toi_s": 5108
-        },
-        "l5_point_games": 4,
-        "gp": 37,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
-        "name": "Ty Mueller",
-        "jersey": 39,
-        "pos": "C",
-        "slot": null,
-        "player_id": 8484406,
-        "dfo_id": 31913,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": 1,
-        "bias": "A",
-        "season": {
-         "a": 5,
-         "g": 0,
-         "gp": 13,
-         "p": 5,
-         "ppp": 0,
-         "sog": 10,
-         "toi_s": 11987
-        },
-        "last5": {
-         "a": 4,
-         "g": 0,
-         "gp": 5,
-         "p": 4,
-         "ppp": 0,
-         "sog": 7,
-         "toi_s": 4832
-        },
-        "l5_point_games": 3,
-        "gp": 13,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
         "name": "Linus Karlsson",
         "jersey": 94,
-        "pos": "RW",
+        "pos": "LW",
         "slot": null,
         "player_id": 8481024,
         "dfo_id": 29135,
@@ -72231,13 +72183,11 @@
          "pp": 0,
          "new": false
         }
-       }
-      ],
-      [
+       },
        {
         "name": "Jacob Quillan",
         "jersey": 62,
-        "pos": "LW",
+        "pos": "C",
         "slot": null,
         "player_id": 8484901,
         "dfo_id": 32458,
@@ -72267,7 +72217,85 @@
         "l5_point_games": 0,
         "gp": 16,
         "move": {
-         "ev": 0,
+         "ev": 1,
+         "pp": 0,
+         "new": false
+        }
+       },
+       {
+        "name": "Brendan Gallagher",
+        "jersey": 7,
+        "pos": "RW",
+        "slot": null,
+        "player_id": 8475848,
+        "dfo_id": 1791,
+        "gtd": false,
+        "injury": null,
+        "pp": 2,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": 3,
+         "g": 1,
+         "gp": 23,
+         "p": 4,
+         "ppp": 0,
+         "sog": 29,
+         "toi_s": 14083
+        },
+        "last5": {
+         "a": 1,
+         "g": 1,
+         "gp": 5,
+         "p": 2,
+         "ppp": 0,
+         "sog": 7,
+         "toi_s": 2726
+        },
+        "l5_point_games": 2,
+        "gp": 23,
+        "move": {
+         "ev": 1,
+         "pp": 1,
+         "new": false
+        }
+       }
+      ],
+      [
+       {
+        "name": "Paul Cotter",
+        "jersey": 47,
+        "pos": "LW",
+        "slot": null,
+        "player_id": 8481032,
+        "dfo_id": 27620,
+        "gtd": false,
+        "injury": null,
+        "pp": 2,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": 5,
+         "g": 5,
+         "gp": 36,
+         "p": 10,
+         "ppp": 2,
+         "sog": 29,
+         "toi_s": 29727
+        },
+        "last5": {
+         "a": 0,
+         "g": 0,
+         "gp": 5,
+         "p": 0,
+         "ppp": 0,
+         "sog": 5,
+         "toi_s": 3610
+        },
+        "l5_point_games": 0,
+        "gp": 36,
+        "move": {
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -72311,41 +72339,41 @@
         }
        },
        {
-        "name": "Brendan Gallagher",
-        "jersey": 7,
+        "name": "Cole Reinhardt",
+        "jersey": 29,
         "pos": "RW",
         "slot": null,
-        "player_id": 8475848,
-        "dfo_id": 1791,
+        "player_id": 8481133,
+        "dfo_id": 28385,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 3,
-         "g": 1,
-         "gp": 23,
-         "p": 4,
-         "ppp": 0,
-         "sog": 29,
-         "toi_s": 14083
-        },
-        "last5": {
          "a": 1,
-         "g": 1,
-         "gp": 5,
-         "p": 2,
+         "g": 0,
+         "gp": 9,
+         "p": 1,
          "ppp": 0,
          "sog": 7,
-         "toi_s": 2726
+         "toi_s": 6044
         },
-        "l5_point_games": 2,
-        "gp": 23,
+        "last5": {
+         "a": 0,
+         "g": 0,
+         "gp": 5,
+         "p": 0,
+         "ppp": 0,
+         "sog": 3,
+         "toi_s": 3302
+        },
+        "l5_point_games": 0,
+        "gp": 6,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        }
       ]
@@ -72431,84 +72459,6 @@
       ],
       [
        {
-        "name": "Jamie Oleksiak",
-        "jersey": 4,
-        "pos": "LD",
-        "slot": null,
-        "player_id": 8476467,
-        "dfo_id": 1790,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": 2,
-        "bias": null,
-        "season": {
-         "a": 8,
-         "g": 2,
-         "gp": 35,
-         "p": 10,
-         "ppp": 0,
-         "sog": 27,
-         "toi_s": 36677
-        },
-        "last5": {
-         "a": 1,
-         "g": 0,
-         "gp": 5,
-         "p": 1,
-         "ppp": 0,
-         "sog": 8,
-         "toi_s": 5274
-        },
-        "l5_point_games": 1,
-        "gp": 34,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
-        "name": "Cameron Crotty",
-        "jersey": 51,
-        "pos": "RD",
-        "slot": null,
-        "player_id": 8480075,
-        "dfo_id": 28075,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": null,
-        "bias": null,
-        "season": {
-         "a": 0,
-         "g": 0,
-         "gp": 9,
-         "p": 0,
-         "ppp": 0,
-         "sog": 3,
-         "toi_s": 5259
-        },
-        "last5": {
-         "a": 0,
-         "g": 0,
-         "gp": 5,
-         "p": 0,
-         "ppp": 0,
-         "sog": 3,
-         "toi_s": 2514
-        },
-        "l5_point_games": 0,
-        "gp": 6,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       }
-      ],
-      [
-       {
         "name": "Kirill Kudryavtsev",
         "jersey": 59,
         "pos": "LD",
@@ -72541,7 +72491,7 @@
         "l5_point_games": 1,
         "gp": 8,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -72579,9 +72529,87 @@
         "l5_point_games": 2,
         "gp": 25,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
+        }
+       }
+      ],
+      [
+       {
+        "name": "Jamie Oleksiak",
+        "jersey": 4,
+        "pos": "LD",
+        "slot": null,
+        "player_id": 8476467,
+        "dfo_id": 1790,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": 2,
+        "bias": null,
+        "season": {
+         "a": 8,
+         "g": 2,
+         "gp": 35,
+         "p": 10,
+         "ppp": 0,
+         "sog": 27,
+         "toi_s": 36677
+        },
+        "last5": {
+         "a": 1,
+         "g": 0,
+         "gp": 5,
+         "p": 1,
+         "ppp": 0,
+         "sog": 8,
+         "toi_s": 5274
+        },
+        "l5_point_games": 1,
+        "gp": 34,
+        "move": {
+         "ev": -1,
+         "pp": 0,
+         "new": false
+        }
+       },
+       {
+        "name": "Tom Willander",
+        "jersey": 5,
+        "pos": "RD",
+        "slot": null,
+        "player_id": 8484240,
+        "dfo_id": 38455,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": 4,
+         "g": 0,
+         "gp": 32,
+         "p": 4,
+         "ppp": 0,
+         "sog": 27,
+         "toi_s": 38097
+        },
+        "last5": {
+         "a": 0,
+         "g": 0,
+         "gp": 5,
+         "p": 0,
+         "ppp": 0,
+         "sog": 3,
+         "toi_s": 5747
+        },
+        "l5_point_games": 0,
+        "gp": 32,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": true
         }
        }
       ]
@@ -72747,7 +72775,7 @@
         "l5_point_games": 3,
         "gp": 35,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -72829,80 +72857,80 @@
         }
        },
        {
-        "name": "Elias Pettersson",
-        "jersey": 25,
+        "name": "Liam Ohgren",
+        "jersey": 92,
         "pos": null,
         "slot": 5,
-        "player_id": 8483678,
-        "dfo_id": 2801,
-        "gtd": true,
+        "player_id": 8483499,
+        "dfo_id": 36367,
+        "gtd": false,
         "injury": null,
         "pp": 1,
         "pk": null,
-        "bias": "G",
+        "bias": null,
         "season": {
-         "a": 18,
-         "g": 7,
-         "gp": 27,
-         "p": 25,
-         "ppp": 10,
-         "sog": 34,
-         "toi_s": 32367
+         "a": 8,
+         "g": 9,
+         "gp": 36,
+         "p": 17,
+         "ppp": 3,
+         "sog": 63,
+         "toi_s": 32497
         },
         "last5": {
-         "a": 1,
-         "g": 1,
+         "a": 2,
+         "g": 0,
          "gp": 5,
          "p": 2,
-         "ppp": 1,
+         "ppp": 0,
          "sog": 7,
-         "toi_s": 5228
+         "toi_s": 5393
         },
         "l5_point_games": 2,
-        "gp": 63,
+        "gp": 36,
         "move": {
-         "ev": 0,
-         "pp": 0,
+         "ev": 1,
+         "pp": 1,
          "new": false
         }
        }
       ],
       [
        {
-        "name": "Paul Cotter",
-        "jersey": 47,
+        "name": "Brendan Gallagher",
+        "jersey": 7,
         "pos": null,
         "slot": 1,
-        "player_id": 8481032,
-        "dfo_id": 27620,
+        "player_id": 8475848,
+        "dfo_id": 1791,
         "gtd": false,
         "injury": null,
         "pp": 2,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 5,
-         "g": 5,
-         "gp": 36,
-         "p": 10,
-         "ppp": 2,
+         "a": 3,
+         "g": 1,
+         "gp": 23,
+         "p": 4,
+         "ppp": 0,
          "sog": 29,
-         "toi_s": 29727
+         "toi_s": 14083
         },
         "last5": {
-         "a": 0,
-         "g": 0,
+         "a": 1,
+         "g": 1,
          "gp": 5,
-         "p": 0,
+         "p": 2,
          "ppp": 0,
-         "sog": 5,
-         "toi_s": 3610
+         "sog": 7,
+         "toi_s": 2726
         },
-        "l5_point_games": 0,
-        "gp": 36,
+        "l5_point_games": 2,
+        "gp": 23,
         "move": {
-         "ev": 0,
-         "pp": 0,
+         "ev": 1,
+         "pp": 1,
          "new": false
         }
        },
@@ -72977,7 +73005,45 @@
         "l5_point_games": 4,
         "gp": 37,
         "move": {
-         "ev": 0,
+         "ev": 1,
+         "pp": 0,
+         "new": false
+        }
+       },
+       {
+        "name": "Paul Cotter",
+        "jersey": 47,
+        "pos": null,
+        "slot": 4,
+        "player_id": 8481032,
+        "dfo_id": 27620,
+        "gtd": false,
+        "injury": null,
+        "pp": 2,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": 5,
+         "g": 5,
+         "gp": 36,
+         "p": 10,
+         "ppp": 2,
+         "sog": 29,
+         "toi_s": 29727
+        },
+        "last5": {
+         "a": 0,
+         "g": 0,
+         "gp": 5,
+         "p": 0,
+         "ppp": 0,
+         "sog": 5,
+         "toi_s": 3610
+        },
+        "l5_point_games": 0,
+        "gp": 36,
+        "move": {
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -72986,7 +73052,7 @@
         "name": "Kirill Kudryavtsev",
         "jersey": 59,
         "pos": null,
-        "slot": 4,
+        "slot": 5,
         "player_id": 8483467,
         "dfo_id": 35671,
         "gtd": false,
@@ -73015,45 +73081,7 @@
         "l5_point_games": 1,
         "gp": 8,
         "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
-        "name": "Liam Ohgren",
-        "jersey": 92,
-        "pos": null,
-        "slot": 5,
-        "player_id": 8483499,
-        "dfo_id": 36367,
-        "gtd": false,
-        "injury": null,
-        "pp": 2,
-        "pk": null,
-        "bias": null,
-        "season": {
-         "a": 8,
-         "g": 9,
-         "gp": 36,
-         "p": 17,
-         "ppp": 3,
-         "sog": 63,
-         "toi_s": 32497
-        },
-        "last5": {
-         "a": 2,
-         "g": 0,
-         "gp": 5,
-         "p": 2,
-         "ppp": 0,
-         "sog": 7,
-         "toi_s": 5393
-        },
-        "l5_point_games": 2,
-        "gp": 36,
-        "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -73095,7 +73123,7 @@
         "l5_point_games": 3,
         "gp": 13,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -73133,7 +73161,7 @@
         "l5_point_games": 4,
         "gp": 37,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -73325,7 +73353,7 @@
         "l5_point_games": 1,
         "gp": 34,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -73363,7 +73391,7 @@
         "l5_point_games": 2,
         "gp": 25,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -73393,7 +73421,7 @@
       },
       {
        "player": "Elias Pettersson",
-       "status": "DTD",
+       "status": "OUT",
        "news": "Pettersson (F) left Wednesday's game after a collision with Paul Cotter and will not return."
       }
      ],
@@ -73403,32 +73431,32 @@
        "rating": 71.1851359118453
       },
       "d2": {
-       "rank": 28,
-       "rating": 71.40584302949271
+       "rank": 27,
+       "rating": 69.36025608855621
       },
       "d3": {
-       "rank": 22,
-       "rating": 69.36025608855621
+       "rank": 19,
+       "rating": 71.40584302949271
       },
       "d4": {
        "rank": 1,
        "rating": 0
       },
       "f1": {
-       "rank": 12,
-       "rating": 75.92035397674816
+       "rank": 19,
+       "rating": 74.0919728764977
       },
       "f2": {
-       "rank": 30,
+       "rank": 29,
        "rating": 0
       },
       "f3": {
-       "rank": 26,
-       "rating": 0
+       "rank": 3,
+       "rating": 78.3372376719065
       },
       "f4": {
-       "rank": 1,
-       "rating": 78.3372376719065
+       "rank": 24,
+       "rating": 0
       },
       "g": {
        "rank": 19,
