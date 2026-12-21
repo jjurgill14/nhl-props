@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "generated_utc": "2026-12-21T20:54:39.919982+00:00",
+ "generated_utc": "2026-12-21T21:10:01.721757+00:00",
  "games": [
   {
    "game_id": 2026020585,
@@ -3938,19 +3938,14 @@
      "ppga_rk": 17,
      "l5_gf": 3.4,
      "l5_ga": 4.2,
-     "lineup_as_of": "2026-12-19T22:50:07.252Z",
-     "lineup_checked": "2026-12-21T09:39:43.629501+00:00",
+     "lineup_as_of": "2026-12-21T18:09:37.548Z",
+     "lineup_checked": "2026-12-21T21:09:44.789116+00:00",
      "lineup_stale": false,
      "out": [
       {
        "player": "Dillon Dube",
        "status": "IR",
        "news": "Dube will be re-evaluated in eight weeks after suffering a neck injury vs. San Jose."
-      },
-      {
-       "player": "Pavel Buchnevich",
-       "status": "DTD",
-       "news": "Buchnevich (lower body) will not play on Saturday."
       }
      ],
      "lines": {
@@ -3967,12 +3962,12 @@
       "3": [
        "Aleksanteri Kaskimaki",
        "Dylan Holloway",
-       "Otto Stenberg"
+       "Pavel Buchnevich"
       ],
       "4": [
-       "Alexey Toropchenko",
+       "Otto Stenberg",
        "Pius Suter",
-       "Ross Johnston"
+       "Alexey Toropchenko"
       ]
      },
      "pp1": [
@@ -3984,8 +3979,8 @@
      ],
      "pp2": [
       "Dylan Holloway",
+      "Pavel Buchnevich",
       "Connor McMichael",
-      "Pius Suter",
       "Jonatan Berggren",
       "Logan Mailloux"
      ],
@@ -4503,12 +4498,12 @@
          "either": 1
         },
         {
-         "name": "Otto Stenberg",
-         "jersey": 28,
-         "pp": null,
-         "n": 5,
-         "both": 2,
-         "either": 4
+         "name": "Pavel Buchnevich",
+         "jersey": 89,
+         "pp": 2,
+         "n": 2,
+         "both": 0,
+         "either": 1
         }
        ]
       },
@@ -4625,7 +4620,7 @@
        "opp": "FLA",
        "section": "D",
        "home": false,
-       "line": 3,
+       "line": 2,
        "pp": null,
        "sneaky": true,
        "form": {
@@ -4701,7 +4696,7 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": 1,
         "pp": 0,
         "new": false
        },
@@ -4713,6 +4708,112 @@
          "n": 6,
          "both": 0,
          "either": 3
+        }
+       ]
+      },
+      {
+       "name": "Pavel Buchnevich",
+       "jersey": 89,
+       "team": "STL",
+       "opp": "FLA",
+       "section": "F",
+       "home": false,
+       "line": 3,
+       "pp": 2,
+       "sneaky": true,
+       "form": {
+        "points": {
+         "k": 14,
+         "k5": 2,
+         "n5": 5,
+         "k10": 6,
+         "n10": 10,
+         "p": 0.36903225806451617,
+         "p_hot": 0.4011220196353436,
+         "heater": false
+        },
+        "goals": {
+         "k": 7,
+         "k5": 0,
+         "n5": 5,
+         "k10": 2,
+         "n10": 10,
+         "p": 0.1835935483870968,
+         "p_hot": 0.11873211781206172,
+         "heater": false
+        },
+        "assists": {
+         "k": 7,
+         "k5": 2,
+         "n5": 5,
+         "k10": 4,
+         "n10": 10,
+         "p": 0.18912903225806452,
+         "p_hot": 0.2888078541374474,
+         "heater": true
+        }
+       },
+       "pos": "RW",
+       "gtd": false,
+       "role": "other",
+       "bias": "A",
+       "gp": 32,
+       "pt_games": 14,
+       "l5": [
+        2,
+        5
+       ],
+       "ast_games": 7,
+       "goal_games": 7,
+       "two_games": 2,
+       "home_split": [
+        8,
+        18
+       ],
+       "away_split": [
+        6,
+        14
+       ],
+       "l5_venue": [
+        3,
+        5
+       ],
+       "l5_venue_two": 0,
+       "pp_toi": 2.0,
+       "toi": 14.1,
+       "p": 0.369,
+       "fair": "+171",
+       "min": "+187",
+       "p2": 0.054,
+       "fair2": "+1769",
+       "min2": "+1881",
+       "adj": [
+        [
+         "opp",
+         0.9225806451612903
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 0,
+        "new": true
+       },
+       "partners": [
+        {
+         "name": "Aleksanteri Kaskimaki",
+         "jersey": null,
+         "pp": null,
+         "n": 12,
+         "both": 4,
+         "either": 8
+        },
+        {
+         "name": "Dylan Holloway",
+         "jersey": 81,
+         "pp": 2,
+         "n": 2,
+         "both": 0,
+         "either": 1
         }
        ]
       },
@@ -4935,7 +5036,7 @@
        "opp": "FLA",
        "section": "F",
        "home": false,
-       "line": 3,
+       "line": 4,
        "pp": null,
        "sneaky": true,
        "form": {
@@ -4970,7 +5071,7 @@
          "heater": false
         }
        },
-       "pos": "RW",
+       "pos": "LW",
        "gtd": false,
        "role": "other",
        "bias": "A",
@@ -5011,26 +5112,26 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": -1,
         "pp": 0,
         "new": false
        },
        "partners": [
         {
-         "name": "Aleksanteri Kaskimaki",
-         "jersey": null,
+         "name": "Pius Suter",
+         "jersey": 24,
          "pp": null,
-         "n": 5,
-         "both": 2,
-         "either": 2
+         "n": 4,
+         "both": 0,
+         "either": 1
         },
         {
-         "name": "Dylan Holloway",
-         "jersey": 81,
-         "pp": 2,
-         "n": 5,
-         "both": 2,
-         "either": 4
+         "name": "Alexey Toropchenko",
+         "jersey": 13,
+         "pp": null,
+         "n": 0,
+         "both": 0,
+         "either": 0
         }
        ]
       },
@@ -5042,7 +5143,7 @@
        "section": "F",
        "home": false,
        "line": 4,
-       "pp": 2,
+       "pp": null,
        "sneaky": true,
        "form": {
         "points": {
@@ -5118,10 +5219,18 @@
        ],
        "move": {
         "ev": 0,
-        "pp": 0,
+        "pp": -1,
         "new": false
        },
        "partners": [
+        {
+         "name": "Otto Stenberg",
+         "jersey": 28,
+         "pp": null,
+         "n": 4,
+         "both": 0,
+         "either": 1
+        },
         {
          "name": "Alexey Toropchenko",
          "jersey": 13,
@@ -5129,14 +5238,6 @@
          "n": 26,
          "both": 5,
          "either": 10
-        },
-        {
-         "name": "Ross Johnston",
-         "jersey": 49,
-         "pp": null,
-         "n": 20,
-         "both": 2,
-         "either": 8
         }
        ]
       },
@@ -5147,7 +5248,7 @@
        "opp": "FLA",
        "section": "D",
        "home": false,
-       "line": 3,
+       "line": 2,
        "pp": 2,
        "sneaky": true,
        "form": {
@@ -5227,7 +5328,7 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": 1,
         "pp": 0,
         "new": false
        },
@@ -5437,12 +5538,12 @@
          "either": 1
         },
         {
-         "name": "Otto Stenberg",
-         "jersey": 28,
-         "pp": null,
-         "n": 5,
-         "both": 2,
-         "either": 2
+         "name": "Pavel Buchnevich",
+         "jersey": 89,
+         "pp": 2,
+         "n": 12,
+         "both": 4,
+         "either": 8
         }
        ]
       },
@@ -5488,7 +5589,7 @@
          "heater": false
         }
        },
-       "pos": "LW",
+       "pos": "RW",
        "gtd": false,
        "role": "other",
        "bias": "G",
@@ -5535,20 +5636,20 @@
        },
        "partners": [
         {
+         "name": "Otto Stenberg",
+         "jersey": 28,
+         "pp": null,
+         "n": 0,
+         "both": 0,
+         "either": 0
+        },
+        {
          "name": "Pius Suter",
          "jersey": 24,
-         "pp": 2,
+         "pp": null,
          "n": 26,
          "both": 5,
          "either": 10
-        },
-        {
-         "name": "Ross Johnston",
-         "jersey": 49,
-         "pp": null,
-         "n": 16,
-         "both": 1,
-         "either": 4
         }
        ]
       },
@@ -5559,7 +5660,7 @@
        "opp": "FLA",
        "section": "D",
        "home": false,
-       "line": 2,
+       "line": 3,
        "pp": null,
        "sneaky": true,
        "form": {
@@ -5635,7 +5736,7 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": -1,
         "pp": 0,
         "new": false
        },
@@ -5657,7 +5758,7 @@
        "opp": "FLA",
        "section": "D",
        "home": false,
-       "line": 2,
+       "line": 3,
        "pp": null,
        "sneaky": true,
        "form": {
@@ -5733,7 +5834,7 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": -1,
         "pp": 0,
         "new": false
        },
@@ -5745,112 +5846,6 @@
          "n": 27,
          "both": 2,
          "either": 9
-        }
-       ]
-      },
-      {
-       "name": "Ross Johnston",
-       "jersey": 49,
-       "team": "STL",
-       "opp": "FLA",
-       "section": "F",
-       "home": false,
-       "line": 4,
-       "pp": null,
-       "sneaky": true,
-       "form": {
-        "points": {
-         "k": 2,
-         "k5": 1,
-         "n5": 5,
-         "k10": 1,
-         "n10": 10,
-         "p": 0.1153225806451613,
-         "p_hot": 0.16044880785413745,
-         "heater": false
-        },
-        "goals": {
-         "k": 1,
-         "k5": 1,
-         "n5": 5,
-         "k10": 1,
-         "n10": 10,
-         "p": 0.05650806451612903,
-         "p_hot": 0.11873211781206172,
-         "heater": false
-        },
-        "assists": {
-         "k": 1,
-         "k5": 0,
-         "n5": 5,
-         "k10": 0,
-         "n10": 10,
-         "p": 0.06342741935483871,
-         "p_hot": 0.048134642356241236,
-         "heater": false
-        }
-       },
-       "pos": "RW",
-       "gtd": false,
-       "role": "other",
-       "bias": null,
-       "gp": 24,
-       "pt_games": 2,
-       "l5": [
-        1,
-        5
-       ],
-       "ast_games": 1,
-       "goal_games": 1,
-       "two_games": 0,
-       "home_split": [
-        0,
-        11
-       ],
-       "away_split": [
-        2,
-        13
-       ],
-       "l5_venue": [
-        1,
-        5
-       ],
-       "l5_venue_two": 0,
-       "pp_toi": 0.1,
-       "toi": 6.0,
-       "p": 0.115,
-       "fair": "+767",
-       "min": "+819",
-       "p2": 0.009,
-       "fair2": "+4900",
-       "min2": "+4900",
-       "adj": [
-        [
-         "opp",
-         0.9225806451612903
-        ]
-       ],
-       "move": {
-        "ev": 0,
-        "pp": 0,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Alexey Toropchenko",
-         "jersey": 13,
-         "pp": null,
-         "n": 16,
-         "both": 1,
-         "either": 4
-        },
-        {
-         "name": "Pius Suter",
-         "jersey": 24,
-         "pp": 2,
-         "n": 20,
-         "both": 2,
-         "either": 8
         }
        ]
       }
@@ -7826,8 +7821,8 @@
      "ppga_rk": 18,
      "l5_gf": 2.8,
      "l5_ga": 4.6,
-     "lineup_as_of": "2026-12-19T23:37:19.198Z",
-     "lineup_checked": "2026-12-21T13:52:38.800357+00:00",
+     "lineup_as_of": "2026-12-21T19:33:47.389Z",
+     "lineup_checked": "2026-12-21T21:09:44.914355+00:00",
      "lineup_stale": false,
      "out": [
       {
@@ -7848,9 +7843,9 @@
        "Kent Johnson"
       ],
       "3": [
-       "Dmitri Voronkov",
+       "Valeri Nichushkin",
        "Sean Monahan",
-       "Valeri Nichushkin"
+       "Conor Garland"
       ],
       "4": [
        "Mikael Pyyhtia",
@@ -7868,7 +7863,7 @@
      "pp2": [
       "Valeri Nichushkin",
       "Adam Fantilli",
-      "Dmitri Voronkov",
+      "Conor Garland",
       "Ivan Provorov",
       "Sean Monahan"
      ],
@@ -8441,7 +8436,7 @@
          "heater": true
         }
        },
-       "pos": "RW",
+       "pos": "LW",
        "gtd": false,
        "role": "other",
        "bias": "A",
@@ -8488,20 +8483,20 @@
        },
        "partners": [
         {
-         "name": "Dmitri Voronkov",
-         "jersey": 10,
-         "pp": 2,
-         "n": 14,
-         "both": 6,
-         "either": 9
-        },
-        {
          "name": "Sean Monahan",
          "jersey": 23,
          "pp": 2,
          "n": 16,
          "both": 5,
          "either": 9
+        },
+        {
+         "name": "Conor Garland",
+         "jersey": 8,
+         "pp": 2,
+         "n": 7,
+         "both": 1,
+         "either": 2
         }
        ]
       },
@@ -8904,20 +8899,20 @@
        },
        "partners": [
         {
-         "name": "Dmitri Voronkov",
-         "jersey": 10,
-         "pp": 2,
-         "n": 7,
-         "both": 1,
-         "either": 5
-        },
-        {
          "name": "Valeri Nichushkin",
          "jersey": 43,
          "pp": 2,
          "n": 16,
          "both": 5,
          "either": 9
+        },
+        {
+         "name": "Conor Garland",
+         "jersey": 8,
+         "pp": 2,
+         "n": 10,
+         "both": 1,
+         "either": 3
         }
        ]
       },
@@ -9114,112 +9109,6 @@
          "n": 8,
          "both": 1,
          "either": 2
-        }
-       ]
-      },
-      {
-       "name": "Dmitri Voronkov",
-       "jersey": 10,
-       "team": "CBJ",
-       "opp": "PHI",
-       "section": "F",
-       "home": false,
-       "line": 3,
-       "pp": 2,
-       "sneaky": true,
-       "form": {
-        "points": {
-         "k": 6,
-         "k5": 2,
-         "n5": 5,
-         "k10": 3,
-         "n10": 10,
-         "p": 0.2625376344086021,
-         "p_hot": 0.29963534361851335,
-         "heater": false
-        },
-        "goals": {
-         "k": 1,
-         "k5": 0,
-         "n5": 5,
-         "k10": 1,
-         "n10": 10,
-         "p": 0.06432172043010752,
-         "p_hot": 0.08389789621318373,
-         "heater": false
-        },
-        "assists": {
-         "k": 5,
-         "k5": 2,
-         "n5": 5,
-         "k10": 2,
-         "n10": 10,
-         "p": 0.20346666666666666,
-         "p_hot": 0.22258625525946704,
-         "heater": true
-        }
-       },
-       "pos": "LW",
-       "gtd": false,
-       "role": "other",
-       "bias": "A",
-       "gp": 22,
-       "pt_games": 6,
-       "l5": [
-        2,
-        5
-       ],
-       "ast_games": 5,
-       "goal_games": 1,
-       "two_games": 0,
-       "home_split": [
-        5,
-        13
-       ],
-       "away_split": [
-        1,
-        9
-       ],
-       "l5_venue": [
-        1,
-        5
-       ],
-       "l5_venue_two": 0,
-       "pp_toi": 0.0,
-       "toi": 6.7,
-       "p": 0.263,
-       "fair": "+281",
-       "min": "+304",
-       "p2": 0.011,
-       "fair2": "+4900",
-       "min2": "+4900",
-       "adj": [
-        [
-         "opp",
-         0.984516129032258
-        ]
-       ],
-       "move": {
-        "ev": 0,
-        "pp": 0,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Sean Monahan",
-         "jersey": 23,
-         "pp": 2,
-         "n": 7,
-         "both": 1,
-         "either": 5
-        },
-        {
-         "name": "Valeri Nichushkin",
-         "jersey": 43,
-         "pp": 2,
-         "n": 14,
-         "both": 6,
-         "either": 9
         }
        ]
       },
@@ -9640,6 +9529,112 @@
          "n": 0,
          "both": 0,
          "either": 0
+        }
+       ]
+      },
+      {
+       "name": "Conor Garland",
+       "jersey": 8,
+       "team": "CBJ",
+       "opp": "PHI",
+       "section": "F",
+       "home": false,
+       "line": 3,
+       "pp": 2,
+       "sneaky": true,
+       "form": {
+        "points": {
+         "k": 2,
+         "k5": 1,
+         "n5": 5,
+         "k10": 2,
+         "n10": 10,
+         "p": 0.14064516129032256,
+         "p_hot": 0.21402524544179521,
+         "heater": false
+        },
+        "goals": {
+         "k": 1,
+         "k5": 1,
+         "n5": 5,
+         "k10": 1,
+         "n10": 10,
+         "p": 0.06891612903225805,
+         "p_hot": 0.12670294530154277,
+         "heater": false
+        },
+        "assists": {
+         "k": 2,
+         "k5": 1,
+         "n5": 5,
+         "k10": 2,
+         "n10": 10,
+         "p": 0.11251612903225808,
+         "p_hot": 0.179781206171108,
+         "heater": false
+        }
+       },
+       "pos": "RW",
+       "gtd": false,
+       "role": "other",
+       "bias": "A",
+       "gp": 20,
+       "pt_games": 2,
+       "l5": [
+        1,
+        5
+       ],
+       "ast_games": 2,
+       "goal_games": 1,
+       "two_games": 1,
+       "home_split": [
+        2,
+        12
+       ],
+       "away_split": [
+        0,
+        8
+       ],
+       "l5_venue": [
+        0,
+        5
+       ],
+       "l5_venue_two": 0,
+       "pp_toi": 1.4,
+       "toi": 11.3,
+       "p": 0.141,
+       "fair": "+611",
+       "min": "+654",
+       "p2": 0.046,
+       "fair2": "+2055",
+       "min2": "+2184",
+       "adj": [
+        [
+         "opp",
+         0.984516129032258
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 0,
+        "new": true
+       },
+       "partners": [
+        {
+         "name": "Valeri Nichushkin",
+         "jersey": 43,
+         "pp": 2,
+         "n": 7,
+         "both": 1,
+         "either": 2
+        },
+        {
+         "name": "Sean Monahan",
+         "jersey": 23,
+         "pp": 2,
+         "n": 10,
+         "both": 1,
+         "either": 3
         }
        ]
       },

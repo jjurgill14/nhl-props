@@ -24780,7 +24780,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-21T20:54:41.483602+00:00",
+ "generated_utc": "2026-12-21T21:10:03.361740+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -28695,13 +28695,24 @@
     "goalie_source": "Lou Korac",
     "sv": "0.844",
     "gaa": "4.85",
-    "lineup_as_of": "2026-12-19T22:50:07.252Z",
-    "lineup_checked": "2026-12-21T09:39:43.629501+00:00",
+    "lineup_as_of": "2026-12-21T18:09:37.548Z",
+    "lineup_checked": "2026-12-21T21:09:44.789116+00:00",
     "lineup_stale": false,
     "ga_rk": 14,
     "gf_rk": 12,
     "ppga_rk": 17,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-21T21:09:44.791791+00:00",
+      "kind": "in",
+      "text": "IN: Pavel Buchnevich (was DTD) \u2192 L3, PP2"
+     },
+     {
+      "at": "2026-12-21T21:09:44.791791+00:00",
+      "kind": "out",
+      "text": "OUT: Ross Johnston (was L4)"
+     }
+    ],
     "rates": {
      "gp": 37,
      "pp_gp": 37,
@@ -29116,11 +29127,11 @@
       "prob": 0.395,
       "fair": "+153",
       "need": "+169",
-      "rationale": "D3 \u00b7 3 of L5 \u00b7 5 of L10 \u00b7 15 of 34 season",
+      "rationale": "D2 \u00b7 3 of L5 \u00b7 5 of L10 \u00b7 15 of 34 season",
       "player": "Justin Barron",
       "team": "STL",
       "pp": null,
-      "line": 3,
+      "line": 2,
       "players": [
        8482111
       ],
@@ -29148,13 +29159,28 @@
       "prob": 0.298,
       "fair": "+235",
       "need": "+255",
-      "rationale": "D3 \u00b7 3 of L5 \u00b7 3 of L10 \u00b7 11 of 34 season",
+      "rationale": "D2 \u00b7 3 of L5 \u00b7 3 of L10 \u00b7 11 of 34 season",
       "player": "Justin Barron",
       "team": "STL",
       "pp": null,
-      "line": 3,
+      "line": 2,
       "players": [
        8482111
+      ],
+      "sneaky": true
+     },
+     {
+      "selection": "Pavel Buchnevich \u00b7 1+ assist",
+      "prob": 0.289,
+      "fair": "+246",
+      "need": "+267",
+      "rationale": "L3 \u00b7 PP2 \u00b7 2 of L5 \u00b7 4 of L10 \u00b7 7 of 32 season",
+      "player": "Pavel Buchnevich",
+      "team": "STL",
+      "pp": 2,
+      "line": 3,
+      "players": [
+       8477402
       ],
       "sneaky": true
      },
@@ -29163,10 +29189,10 @@
       "prob": 0.249,
       "fair": "+302",
       "need": "+326",
-      "rationale": "L4 \u00b7 PP2 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 8 of 37 season",
+      "rationale": "L4 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 8 of 37 season",
       "player": "Pius Suter",
       "team": "STL",
-      "pp": 2,
+      "pp": null,
       "line": 4,
       "players": [
        8480459
@@ -29193,11 +29219,11 @@
       "prob": 0.218,
       "fair": "+358",
       "need": "+386",
-      "rationale": "D2 \u00b7 2 of L5 \u00b7 2 of L10 \u00b7 6 of 37 season",
+      "rationale": "D3 \u00b7 2 of L5 \u00b7 2 of L10 \u00b7 6 of 37 season",
       "player": "Cam Fowler",
       "team": "STL",
       "pp": null,
-      "line": 2,
+      "line": 3,
       "players": [
        8475764
       ],
@@ -29470,11 +29496,11 @@
    "lineup": {
     "away": {
      "team": "STL",
-     "as_of": "2026-12-19T22:50:07.252Z",
-     "checked": "2026-12-21T09:39:43.629501+00:00",
+     "as_of": "2026-12-21T18:09:37.548Z",
+     "checked": "2026-12-21T21:09:44.789116+00:00",
      "stale": false,
      "source": "Chris Pinkert",
-     "updated_dfo": "2026-12-19T22:50:07.252Z",
+     "updated_dfo": "2026-12-21T18:09:37.548Z",
      "forwards": [
       [
        {
@@ -29786,9 +29812,49 @@
         }
        },
        {
+        "name": "Pavel Buchnevich",
+        "jersey": 89,
+        "pos": "RW",
+        "slot": null,
+        "player_id": 8477402,
+        "dfo_id": 2673,
+        "gtd": false,
+        "injury": null,
+        "pp": 2,
+        "pk": 2,
+        "bias": "A",
+        "season": {
+         "a": 10,
+         "g": 7,
+         "gp": 32,
+         "p": 17,
+         "ppp": 5,
+         "sog": 43,
+         "toi_s": 32917
+        },
+        "last5": {
+         "a": 2,
+         "g": 0,
+         "gp": 5,
+         "p": 2,
+         "ppp": 2,
+         "sog": 3,
+         "toi_s": 5036
+        },
+        "l5_point_games": 2,
+        "gp": 32,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": true
+        }
+       }
+      ],
+      [
+       {
         "name": "Otto Stenberg",
         "jersey": 28,
-        "pos": "RW",
+        "pos": "LW",
         "slot": null,
         "player_id": 8484230,
         "dfo_id": 38119,
@@ -29818,17 +29884,53 @@
         "l5_point_games": 2,
         "gp": 13,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
-       }
-      ],
-      [
+       },
+       {
+        "name": "Pius Suter",
+        "jersey": 22,
+        "pos": "C",
+        "slot": null,
+        "player_id": 8480459,
+        "dfo_id": 32940,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": 1,
+        "bias": "A",
+        "season": {
+         "a": 9,
+         "g": 7,
+         "gp": 37,
+         "p": 16,
+         "ppp": 1,
+         "sog": 46,
+         "toi_s": 31151
+        },
+        "last5": {
+         "a": 3,
+         "g": 0,
+         "gp": 5,
+         "p": 3,
+         "ppp": 0,
+         "sog": 3,
+         "toi_s": 4146
+        },
+        "l5_point_games": 2,
+        "gp": 37,
+        "move": {
+         "ev": 0,
+         "pp": -1,
+         "new": false
+        }
+       },
        {
         "name": "Alexey Toropchenko",
         "jersey": 13,
-        "pos": "LW",
+        "pos": "RW",
         "slot": null,
         "player_id": 8480281,
         "dfo_id": 28113,
@@ -29857,82 +29959,6 @@
         },
         "l5_point_games": 2,
         "gp": 27,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
-        "name": "Pius Suter",
-        "jersey": 22,
-        "pos": "C",
-        "slot": null,
-        "player_id": 8480459,
-        "dfo_id": 32940,
-        "gtd": false,
-        "injury": null,
-        "pp": 2,
-        "pk": 1,
-        "bias": "A",
-        "season": {
-         "a": 9,
-         "g": 7,
-         "gp": 37,
-         "p": 16,
-         "ppp": 1,
-         "sog": 46,
-         "toi_s": 31151
-        },
-        "last5": {
-         "a": 3,
-         "g": 0,
-         "gp": 5,
-         "p": 3,
-         "ppp": 0,
-         "sog": 3,
-         "toi_s": 4146
-        },
-        "l5_point_games": 2,
-        "gp": 37,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
-        "name": "Ross Johnston",
-        "jersey": 49,
-        "pos": "RW",
-        "slot": null,
-        "player_id": 8477527,
-        "dfo_id": 3759,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": 2,
-        "bias": null,
-        "season": {
-         "a": 1,
-         "g": 1,
-         "gp": 24,
-         "p": 2,
-         "ppp": 0,
-         "sog": 13,
-         "toi_s": 12766
-        },
-        "last5": {
-         "a": 0,
-         "g": 1,
-         "gp": 5,
-         "p": 1,
-         "ppp": 0,
-         "sog": 1,
-         "toi_s": 2637
-        },
-        "l5_point_games": 1,
-        "gp": 24,
         "move": {
          "ev": 0,
          "pp": 0,
@@ -30022,84 +30048,6 @@
       ],
       [
        {
-        "name": "Cam Fowler",
-        "jersey": 17,
-        "pos": "LD",
-        "slot": null,
-        "player_id": 8475764,
-        "dfo_id": 16,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": 2,
-        "bias": "A",
-        "season": {
-         "a": 10,
-         "g": 0,
-         "gp": 37,
-         "p": 10,
-         "ppp": 1,
-         "sog": 38,
-         "toi_s": 45123
-        },
-        "last5": {
-         "a": 4,
-         "g": 0,
-         "gp": 5,
-         "p": 4,
-         "ppp": 0,
-         "sog": 7,
-         "toi_s": 5693
-        },
-        "l5_point_games": 2,
-        "gp": 37,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
-        "name": "Brandon Carlo",
-        "jersey": 25,
-        "pos": "RD",
-        "slot": null,
-        "player_id": 8478443,
-        "dfo_id": 2692,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": 2,
-        "bias": "A",
-        "season": {
-         "a": 5,
-         "g": 2,
-         "gp": 34,
-         "p": 7,
-         "ppp": 0,
-         "sog": 27,
-         "toi_s": 36369
-        },
-        "last5": {
-         "a": 1,
-         "g": 0,
-         "gp": 5,
-         "p": 1,
-         "ppp": 0,
-         "sog": 3,
-         "toi_s": 5505
-        },
-        "l5_point_games": 1,
-        "gp": 34,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       }
-      ],
-      [
-       {
         "name": "Justin Barron",
         "jersey": 72,
         "pos": "LD",
@@ -30132,7 +30080,7 @@
         "l5_point_games": 3,
         "gp": 34,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -30170,7 +30118,85 @@
         "l5_point_games": 0,
         "gp": 20,
         "move": {
-         "ev": 0,
+         "ev": 1,
+         "pp": 0,
+         "new": false
+        }
+       }
+      ],
+      [
+       {
+        "name": "Cam Fowler",
+        "jersey": 17,
+        "pos": "LD",
+        "slot": null,
+        "player_id": 8475764,
+        "dfo_id": 16,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": 2,
+        "bias": "A",
+        "season": {
+         "a": 10,
+         "g": 0,
+         "gp": 37,
+         "p": 10,
+         "ppp": 1,
+         "sog": 38,
+         "toi_s": 45123
+        },
+        "last5": {
+         "a": 4,
+         "g": 0,
+         "gp": 5,
+         "p": 4,
+         "ppp": 0,
+         "sog": 7,
+         "toi_s": 5693
+        },
+        "l5_point_games": 2,
+        "gp": 37,
+        "move": {
+         "ev": -1,
+         "pp": 0,
+         "new": false
+        }
+       },
+       {
+        "name": "Brandon Carlo",
+        "jersey": 25,
+        "pos": "RD",
+        "slot": null,
+        "player_id": 8478443,
+        "dfo_id": 2692,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": 2,
+        "bias": "A",
+        "season": {
+         "a": 5,
+         "g": 2,
+         "gp": 34,
+         "p": 7,
+         "ppp": 0,
+         "sog": 27,
+         "toi_s": 36369
+        },
+        "last5": {
+         "a": 1,
+         "g": 0,
+         "gp": 5,
+         "p": 1,
+         "ppp": 0,
+         "sog": 3,
+         "toi_s": 5505
+        },
+        "l5_point_games": 1,
+        "gp": 34,
+        "move": {
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -30180,53 +30206,10 @@
      "goalies": [
       [
        {
-        "name": "Joel Hofer",
-        "jersey": 30,
-        "pos": "G",
-        "slot": 1,
-        "player_id": 8480981,
-        "dfo_id": 28910,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": null,
-        "bias": null,
-        "season": {
-         "a": null,
-         "g": null,
-         "gp": 27,
-         "p": null,
-         "ppp": null,
-         "sog": null,
-         "toi_s": 0
-        },
-        "last5": {
-         "a": null,
-         "g": null,
-         "gp": 5,
-         "p": null,
-         "ppp": null,
-         "sog": null,
-         "toi_s": 0
-        },
-        "l5_point_games": 0,
-        "gp": 0,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        },
-        "record": "15-9-3",
-        "sv_pct": "0.918",
-        "starts": 27
-       }
-      ],
-      [
-       {
         "name": "Jordan Binnington",
         "jersey": 50,
         "pos": "G",
-        "slot": 2,
+        "slot": 1,
         "player_id": 8476412,
         "dfo_id": 1984,
         "gtd": false,
@@ -30262,6 +30245,49 @@
         "record": "4-5-1",
         "sv_pct": "0.847",
         "starts": 10
+       }
+      ],
+      [
+       {
+        "name": "Joel Hofer",
+        "jersey": 30,
+        "pos": "G",
+        "slot": 2,
+        "player_id": 8480981,
+        "dfo_id": 28910,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": null,
+         "g": null,
+         "gp": 27,
+         "p": null,
+         "ppp": null,
+         "sog": null,
+         "toi_s": 0
+        },
+        "last5": {
+         "a": null,
+         "g": null,
+         "gp": 5,
+         "p": null,
+         "ppp": null,
+         "sog": null,
+         "toi_s": 0
+        },
+        "l5_point_games": 0,
+        "gp": 0,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": false
+        },
+        "record": "15-9-3",
+        "sv_pct": "0.918",
+        "starts": 27
        }
       ]
      ],
@@ -30498,10 +30524,48 @@
         }
        },
        {
+        "name": "Pavel Buchnevich",
+        "jersey": 89,
+        "pos": null,
+        "slot": 2,
+        "player_id": 8477402,
+        "dfo_id": 2673,
+        "gtd": false,
+        "injury": null,
+        "pp": 2,
+        "pk": 2,
+        "bias": "A",
+        "season": {
+         "a": 10,
+         "g": 7,
+         "gp": 32,
+         "p": 17,
+         "ppp": 5,
+         "sog": 43,
+         "toi_s": 32917
+        },
+        "last5": {
+         "a": 2,
+         "g": 0,
+         "gp": 5,
+         "p": 2,
+         "ppp": 2,
+         "sog": 3,
+         "toi_s": 5036
+        },
+        "l5_point_games": 2,
+        "gp": 32,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": true
+        }
+       },
+       {
         "name": "Connor McMichael",
         "jersey": 77,
         "pos": null,
-        "slot": 2,
+        "slot": 3,
         "player_id": 8481580,
         "dfo_id": 29203,
         "gtd": false,
@@ -30529,44 +30593,6 @@
         },
         "l5_point_games": 3,
         "gp": 32,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
-        "name": "Pius Suter",
-        "jersey": 22,
-        "pos": null,
-        "slot": 3,
-        "player_id": 8480459,
-        "dfo_id": 32940,
-        "gtd": false,
-        "injury": null,
-        "pp": 2,
-        "pk": 1,
-        "bias": "A",
-        "season": {
-         "a": 9,
-         "g": 7,
-         "gp": 37,
-         "p": 16,
-         "ppp": 1,
-         "sog": 46,
-         "toi_s": 31151
-        },
-        "last5": {
-         "a": 3,
-         "g": 0,
-         "gp": 5,
-         "p": 3,
-         "ppp": 0,
-         "sog": 3,
-         "toi_s": 4146
-        },
-        "l5_point_games": 2,
-        "gp": 37,
         "move": {
          "ev": 0,
          "pp": 0,
@@ -30644,7 +30670,7 @@
         "l5_point_games": 0,
         "gp": 20,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -30662,7 +30688,7 @@
         "dfo_id": 32940,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": null,
         "pk": 1,
         "bias": "A",
         "season": {
@@ -30687,7 +30713,7 @@
         "gp": 37,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": -1,
          "new": false
         }
        },
@@ -30808,41 +30834,41 @@
       ],
       [
        {
-        "name": "Ross Johnston",
-        "jersey": 49,
+        "name": "Pavel Buchnevich",
+        "jersey": 89,
         "pos": null,
         "slot": 1,
-        "player_id": 8477527,
-        "dfo_id": 3759,
+        "player_id": 8477402,
+        "dfo_id": 2673,
         "gtd": false,
         "injury": null,
-        "pp": null,
+        "pp": 2,
         "pk": 2,
-        "bias": null,
+        "bias": "A",
         "season": {
-         "a": 1,
-         "g": 1,
-         "gp": 24,
-         "p": 2,
-         "ppp": 0,
-         "sog": 13,
-         "toi_s": 12766
+         "a": 10,
+         "g": 7,
+         "gp": 32,
+         "p": 17,
+         "ppp": 5,
+         "sog": 43,
+         "toi_s": 32917
         },
         "last5": {
-         "a": 0,
-         "g": 1,
+         "a": 2,
+         "g": 0,
          "gp": 5,
-         "p": 1,
-         "ppp": 0,
-         "sog": 1,
-         "toi_s": 2637
+         "p": 2,
+         "ppp": 2,
+         "sog": 3,
+         "toi_s": 5036
         },
-        "l5_point_games": 1,
-        "gp": 24,
+        "l5_point_games": 2,
+        "gp": 32,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -30916,7 +30942,7 @@
         "l5_point_games": 2,
         "gp": 37,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -30954,7 +30980,7 @@
         "l5_point_games": 1,
         "gp": 34,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -30966,11 +30992,6 @@
        "player": "Dillon Dube",
        "status": "IR",
        "news": "Dube will be re-evaluated in eight weeks after suffering a neck injury vs. San Jose."
-      },
-      {
-       "player": "Pavel Buchnevich",
-       "status": "DTD",
-       "news": "Buchnevich (lower body) will not play on Saturday."
       }
      ],
      "unit_ratings": {
@@ -30979,12 +31000,12 @@
        "rating": 76.91731080984862
       },
       "d2": {
-       "rank": 6,
-       "rating": 74.8968031654723
+       "rank": 27,
+       "rating": 0
       },
       "d3": {
-       "rank": 22,
-       "rating": 0
+       "rank": 4,
+       "rating": 74.8968031654723
       },
       "d4": {
        "rank": 2,
@@ -30999,12 +31020,12 @@
        "rating": 0
       },
       "f3": {
-       "rank": 27,
-       "rating": 0
+       "rank": 12,
+       "rating": 73.98693235638241
       },
       "f4": {
-       "rank": 23,
-       "rating": 67.31580141901081
+       "rank": 22,
+       "rating": 0
       },
       "g": {
        "rank": 4,
@@ -32605,13 +32626,24 @@
     "goalie_source": "Dave Maetzold",
     "sv": "0.897",
     "gaa": "2.76",
-    "lineup_as_of": "2026-12-19T23:37:19.198Z",
-    "lineup_checked": "2026-12-21T13:52:38.800357+00:00",
+    "lineup_as_of": "2026-12-21T19:33:47.389Z",
+    "lineup_checked": "2026-12-21T21:09:44.914355+00:00",
     "lineup_stale": false,
     "ga_rk": 12,
     "gf_rk": 28,
     "ppga_rk": 18,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-21T21:09:44.916965+00:00",
+      "kind": "in",
+      "text": "IN: Conor Garland \u2192 L3, PP2"
+     },
+     {
+      "at": "2026-12-21T21:09:44.916965+00:00",
+      "kind": "out",
+      "text": "OUT: Dmitri Voronkov (was L3)"
+     }
+    ],
     "rates": {
      "gp": 34,
      "pp_gp": 34,
@@ -33114,17 +33146,17 @@
       "sneaky": true
      },
      {
-      "selection": "Dmitri Voronkov \u00b7 1+ assist",
+      "selection": "Mikael Pyyhtia \u00b7 1+ assist",
       "prob": 0.223,
       "fair": "+349",
       "need": "+376",
-      "rationale": "L3 \u00b7 PP2 \u00b7 2 of L5 \u00b7 2 of L10 \u00b7 5 of 22 season",
-      "player": "Dmitri Voronkov",
+      "rationale": "L4 \u00b7 2 of L5 \u00b7 2 of L10 \u00b7 2 of 12 season",
+      "player": "Mikael Pyyhtia",
       "team": "CBJ",
-      "pp": 2,
-      "line": 3,
+      "pp": null,
+      "line": 4,
       "players": [
-       8481716
+       8482451
       ],
       "sneaky": true
      }
@@ -33194,22 +33226,6 @@
       ]
      },
      {
-      "selection": "Nichushkin + Voronkov \u00b7 both 1+ point",
-      "prob": 0.331,
-      "fair": "+202",
-      "need": "+220",
-      "rationale": "Both scored 6 of 14 games together \u00b7 independent 10% \u00b7 correlated",
-      "team": "CBJ",
-      "line": 3,
-      "read": "correlated",
-      "both": 6,
-      "n": 14,
-      "players": [
-       8477501,
-       8481716
-      ]
-     },
-     {
       "selection": "Werenski + Severson \u00b7 both 1+ point",
       "prob": 0.302,
       "fair": "+231",
@@ -33255,6 +33271,22 @@
       "players": [
        8482142,
        8481122
+      ]
+     },
+     {
+      "selection": "Dvorak + Konecny \u00b7 both 1+ point",
+      "prob": 0.292,
+      "fair": "+243",
+      "need": "+263",
+      "rationale": "Both scored 5 of 14 games together \u00b7 independent 14% \u00b7 correlated",
+      "team": "PHI",
+      "line": 1,
+      "read": "correlated",
+      "both": 5,
+      "n": 14,
+      "players": [
+       8477989,
+       8478439
       ]
      }
     ],
@@ -33394,11 +33426,11 @@
    "lineup": {
     "away": {
      "team": "CBJ",
-     "as_of": "2026-12-19T23:37:19.198Z",
-     "checked": "2026-12-21T13:52:38.800357+00:00",
+     "as_of": "2026-12-21T19:33:47.389Z",
+     "checked": "2026-12-21T21:09:44.914355+00:00",
      "stale": false,
-     "source": "Mark Scheig",
-     "updated_dfo": "2026-12-19T23:37:19.198Z",
+     "source": "Projected",
+     "updated_dfo": "2026-12-21T19:33:47.389Z",
      "forwards": [
       [
        {
@@ -33634,37 +33666,37 @@
       ],
       [
        {
-        "name": "Dmitri Voronkov",
-        "jersey": 10,
+        "name": "Valeri Nichushkin",
+        "jersey": 43,
         "pos": "LW",
         "slot": null,
-        "player_id": 8481716,
-        "dfo_id": 31266,
+        "player_id": 8477501,
+        "dfo_id": 2142,
         "gtd": false,
         "injury": null,
         "pp": 2,
-        "pk": null,
+        "pk": 2,
         "bias": "A",
         "season": {
-         "a": 5,
-         "g": 1,
-         "gp": 22,
-         "p": 6,
-         "ppp": 1,
-         "sog": 17,
-         "toi_s": 13761
+         "a": 16,
+         "g": 4,
+         "gp": 34,
+         "p": 20,
+         "ppp": 2,
+         "sog": 55,
+         "toi_s": 36655
         },
         "last5": {
-         "a": 2,
+         "a": 5,
          "g": 0,
          "gp": 5,
-         "p": 2,
+         "p": 5,
          "ppp": 0,
-         "sog": 3,
-         "toi_s": 3340
+         "sog": 9,
+         "toi_s": 5704
         },
         "l5_point_games": 2,
-        "gp": 22,
+        "gp": 34,
         "move": {
          "ev": 0,
          "pp": 0,
@@ -33710,41 +33742,41 @@
         }
        },
        {
-        "name": "Valeri Nichushkin",
-        "jersey": 43,
+        "name": "Conor Garland",
+        "jersey": 83,
         "pos": "RW",
         "slot": null,
-        "player_id": 8477501,
-        "dfo_id": 2142,
+        "player_id": 8478856,
+        "dfo_id": 3791,
         "gtd": false,
         "injury": null,
         "pp": 2,
-        "pk": 2,
+        "pk": null,
         "bias": "A",
         "season": {
-         "a": 16,
-         "g": 4,
-         "gp": 34,
-         "p": 20,
-         "ppp": 2,
-         "sog": 55,
-         "toi_s": 36655
+         "a": 2,
+         "g": 1,
+         "gp": 20,
+         "p": 3,
+         "ppp": 1,
+         "sog": 22,
+         "toi_s": 15598
         },
         "last5": {
-         "a": 5,
-         "g": 0,
+         "a": 1,
+         "g": 1,
          "gp": 5,
-         "p": 5,
+         "p": 2,
          "ppp": 0,
-         "sog": 9,
-         "toi_s": 5704
+         "sog": 4,
+         "toi_s": 3403
         },
-        "l5_point_games": 2,
-        "gp": 34,
+        "l5_point_games": 1,
+        "gp": 20,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        }
       ],
@@ -34460,41 +34492,41 @@
         }
        },
        {
-        "name": "Dmitri Voronkov",
-        "jersey": 10,
+        "name": "Conor Garland",
+        "jersey": 83,
         "pos": null,
         "slot": 3,
-        "player_id": 8481716,
-        "dfo_id": 31266,
+        "player_id": 8478856,
+        "dfo_id": 3791,
         "gtd": false,
         "injury": null,
         "pp": 2,
         "pk": null,
         "bias": "A",
         "season": {
-         "a": 5,
+         "a": 2,
          "g": 1,
-         "gp": 22,
-         "p": 6,
+         "gp": 20,
+         "p": 3,
          "ppp": 1,
-         "sog": 17,
-         "toi_s": 13761
+         "sog": 22,
+         "toi_s": 15598
         },
         "last5": {
-         "a": 2,
-         "g": 0,
+         "a": 1,
+         "g": 1,
          "gp": 5,
          "p": 2,
          "ppp": 0,
-         "sog": 3,
-         "toi_s": 3340
+         "sog": 4,
+         "toi_s": 3403
         },
-        "l5_point_games": 2,
-        "gp": 22,
+        "l5_point_games": 1,
+        "gp": 20,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -34902,7 +34934,7 @@
        "rating": 76.25482574893691
       },
       "d3": {
-       "rank": 18,
+       "rank": 22,
        "rating": 70.7149411236662
       },
       "d4": {
@@ -34910,7 +34942,7 @@
        "rating": 0
       },
       "f1": {
-       "rank": 18,
+       "rank": 19,
        "rating": 74.32613635939401
       },
       "f2": {
@@ -34918,11 +34950,11 @@
        "rating": 0
       },
       "f3": {
-       "rank": 12,
-       "rating": 73.67742208561882
+       "rank": 11,
+       "rating": 73.9915497316079
       },
       "f4": {
-       "rank": 16,
+       "rank": 17,
        "rating": 71.17828872821381
       },
       "g": {
