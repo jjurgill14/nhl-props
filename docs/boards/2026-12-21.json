@@ -24780,7 +24780,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-21T22:56:00.479280+00:00",
+ "generated_utc": "2026-12-21T23:11:13.463771+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -36535,13 +36535,24 @@
     "goalie_source": "",
     "sv": "0.887",
     "gaa": "2.82",
-    "lineup_as_of": "2026-12-20T22:14:03.382Z",
-    "lineup_checked": "2026-12-21T09:39:43.764706+00:00",
+    "lineup_as_of": "2026-12-21T22:56:04.437Z",
+    "lineup_checked": "2026-12-21T23:11:03.995421+00:00",
     "lineup_stale": false,
     "ga_rk": 11,
     "gf_rk": 15,
     "ppga_rk": 6,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-21T23:11:03.998265+00:00",
+      "kind": "in",
+      "text": "IN: Yegor Borikov \u2192 L4"
+     },
+     {
+      "at": "2026-12-21T23:11:03.998265+00:00",
+      "kind": "out",
+      "text": "OUT: Liam O'Brien (was L4)"
+     }
+    ],
     "rates": {
      "gp": 38,
      "pp_gp": 38,
@@ -36696,7 +36707,7 @@
       "player": "Logan Cooley",
       "team": "UTA",
       "pp": 1,
-      "line": 1,
+      "line": 2,
       "bias": null,
       "players": [
        8483431
@@ -36816,7 +36827,7 @@
       "player": "Logan Cooley",
       "team": "UTA",
       "pp": 1,
-      "line": 1,
+      "line": 2,
       "players": [
        8483431
       ]
@@ -36888,7 +36899,7 @@
       "player": "Logan Cooley",
       "team": "UTA",
       "pp": 1,
-      "line": 1,
+      "line": 2,
       "players": [
        8483431
       ]
@@ -36916,7 +36927,7 @@
       "player": "Vincent Trocheck",
       "team": "UTA",
       "pp": 2,
-      "line": 2,
+      "line": 1,
       "players": [
        8476389
       ]
@@ -37078,22 +37089,6 @@
     ],
     "pair": [
      {
-      "selection": "Cooley + Keller \u00b7 both 1+ point",
-      "prob": 0.72,
-      "fair": "-257",
-      "need": "-212",
-      "rationale": "Both scored 2 of 2 games together \u00b7 independent 63% \u00b7 new pair",
-      "team": "UTA",
-      "line": 1,
-      "read": "new pair",
-      "both": 2,
-      "n": 2,
-      "players": [
-       8483431,
-       8479343
-      ]
-     },
-     {
       "selection": "Keller + Schmaltz \u00b7 both 1+ point",
       "prob": 0.562,
       "fair": "-129",
@@ -37107,6 +37102,38 @@
       "players": [
        8479343,
        8477951
+      ]
+     },
+     {
+      "selection": "Cooley + Guenther \u00b7 both 1+ point",
+      "prob": 0.516,
+      "fair": "-107",
+      "need": "+105",
+      "rationale": "Both scored 12 of 23 games together \u00b7 independent 50% \u00b7 independent",
+      "team": "UTA",
+      "line": 2,
+      "read": "independent",
+      "both": 12,
+      "n": 23,
+      "players": [
+       8483431,
+       8482699
+      ]
+     },
+     {
+      "selection": "Cooley + Lee \u00b7 both 1+ point",
+      "prob": 0.472,
+      "fair": "+112",
+      "need": "+124",
+      "rationale": "Both scored 8 of 16 games together \u00b7 independent 40% \u00b7 correlated",
+      "team": "UTA",
+      "line": 2,
+      "read": "correlated",
+      "both": 8,
+      "n": 16,
+      "players": [
+       8483431,
+       8475314
       ]
      },
      {
@@ -37126,34 +37153,18 @@
       ]
      },
      {
-      "selection": "Cooley + Schmaltz \u00b7 both 1+ point",
-      "prob": 0.466,
-      "fair": "+115",
-      "need": "+127",
-      "rationale": "Both scored 0 of 1 games together \u00b7 independent 54% \u00b7 new pair",
+      "selection": "Keller + Trocheck \u00b7 both 1+ point",
+      "prob": 0.338,
+      "fair": "+196",
+      "need": "+214",
+      "rationale": "Both scored 7 of 22 games together \u00b7 independent 41% \u00b7 negative",
       "team": "UTA",
       "line": 1,
-      "read": "new pair",
-      "both": 0,
-      "n": 1,
+      "read": "negative",
+      "both": 7,
+      "n": 22,
       "players": [
-       8483431,
-       8477951
-      ]
-     },
-     {
-      "selection": "Guenther + Trocheck \u00b7 both 1+ point",
-      "prob": 0.353,
-      "fair": "+183",
-      "need": "+200",
-      "rationale": "Both scored 3 of 8 games together \u00b7 independent 32% \u00b7 correlated",
-      "team": "UTA",
-      "line": 2,
-      "read": "correlated",
-      "both": 3,
-      "n": 8,
-      "players": [
-       8482699,
+       8479343,
        8476389
       ]
      }
@@ -37182,7 +37193,7 @@
       "player": "Logan Cooley",
       "team": "UTA",
       "pp": 1,
-      "line": 1,
+      "line": 2,
       "players": [
        8483431
       ]
@@ -37232,22 +37243,6 @@
     ],
     "pp1": [
      {
-      "selection": "Cooley + Keller \u00b7 PP1 mates \u00b7 both 1+ point",
-      "prob": 0.72,
-      "fair": "-257",
-      "need": "-212",
-      "rationale": "Both scored 2 of 2 games together \u00b7 independent 63% \u00b7 new pair",
-      "team": "UTA",
-      "line": 1,
-      "read": "new pair",
-      "both": 2,
-      "n": 2,
-      "players": [
-       8483431,
-       8479343
-      ]
-     },
-     {
       "selection": "Keller + Schmaltz \u00b7 PP1 mates \u00b7 both 1+ point",
       "prob": 0.562,
       "fair": "-129",
@@ -37264,19 +37259,19 @@
       ]
      },
      {
-      "selection": "Cooley + Schmaltz \u00b7 PP1 mates \u00b7 both 1+ point",
-      "prob": 0.466,
-      "fair": "+115",
-      "need": "+127",
-      "rationale": "Both scored 0 of 1 games together \u00b7 independent 54% \u00b7 new pair",
+      "selection": "Cooley + Guenther \u00b7 PP1 mates \u00b7 both 1+ point",
+      "prob": 0.516,
+      "fair": "-107",
+      "need": "+105",
+      "rationale": "Both scored 12 of 23 games together \u00b7 independent 50% \u00b7 independent",
       "team": "UTA",
-      "line": 1,
-      "read": "new pair",
-      "both": 0,
-      "n": 1,
+      "line": 2,
+      "read": "independent",
+      "both": 12,
+      "n": 23,
       "players": [
        8483431,
-       8477951
+       8482699
       ]
      },
      {
@@ -37294,6 +37289,22 @@
        8478444,
        8482079
       ]
+     },
+     {
+      "selection": "Boeser + Ohgren \u00b7 PP1 mates \u00b7 both 1+ point",
+      "prob": 0.285,
+      "fair": "+250",
+      "need": "+271",
+      "rationale": "Both scored 2 of 7 games together \u00b7 independent 29% \u00b7 independent",
+      "team": "VAN",
+      "line": 1,
+      "read": "independent",
+      "both": 2,
+      "n": 7,
+      "players": [
+       8478444,
+       8483499
+      ]
      }
     ],
     "btts2": [
@@ -37310,11 +37321,11 @@
    "lineup": {
     "away": {
      "team": "UTA",
-     "as_of": "2026-12-20T22:14:03.382Z",
-     "checked": "2026-12-21T09:39:43.764706+00:00",
+     "as_of": "2026-12-21T22:56:04.437Z",
+     "checked": "2026-12-21T23:11:03.995421+00:00",
      "stale": false,
-     "source": "DFO Projections",
-     "updated_dfo": "2026-12-20T22:14:03.382Z",
+     "source": "Projected",
+     "updated_dfo": "2026-12-21T22:56:04.437Z",
      "forwards": [
       [
        {
@@ -37356,41 +37367,41 @@
         }
        },
        {
-        "name": "Logan Cooley",
-        "jersey": 92,
+        "name": "Vincent Trocheck",
+        "jersey": 16,
         "pos": "C",
         "slot": null,
-        "player_id": 8483431,
-        "dfo_id": 33387,
-        "gtd": true,
+        "player_id": 8476389,
+        "dfo_id": 2006,
+        "gtd": false,
         "injury": null,
-        "pp": 1,
+        "pp": 2,
         "pk": null,
-        "bias": null,
+        "bias": "G",
         "season": {
-         "a": 20,
-         "g": 18,
-         "gp": 33,
-         "p": 38,
-         "ppp": 17,
-         "sog": 65,
-         "toi_s": 37300
+         "a": 12,
+         "g": 10,
+         "gp": 38,
+         "p": 22,
+         "ppp": 3,
+         "sog": 75,
+         "toi_s": 43039
         },
         "last5": {
-         "a": 4,
-         "g": 2,
+         "a": 0,
+         "g": 1,
          "gp": 5,
-         "p": 6,
-         "ppp": 2,
-         "sog": 13,
-         "toi_s": 5509
+         "p": 1,
+         "ppp": 0,
+         "sog": 12,
+         "toi_s": 5247
         },
-        "l5_point_games": 4,
-        "gp": 33,
+        "l5_point_games": 1,
+        "gp": 38,
         "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": true
+         "ev": 1,
+         "pp": -1,
+         "new": false
         }
        },
        {
@@ -37472,41 +37483,41 @@
         }
        },
        {
-        "name": "Vincent Trocheck",
-        "jersey": 16,
+        "name": "Logan Cooley",
+        "jersey": 92,
         "pos": "C",
         "slot": null,
-        "player_id": 8476389,
-        "dfo_id": 2006,
-        "gtd": false,
+        "player_id": 8483431,
+        "dfo_id": 33387,
+        "gtd": true,
         "injury": null,
-        "pp": 2,
+        "pp": 1,
         "pk": null,
-        "bias": "G",
+        "bias": null,
         "season": {
-         "a": 12,
-         "g": 10,
-         "gp": 38,
-         "p": 22,
-         "ppp": 3,
-         "sog": 75,
-         "toi_s": 43039
+         "a": 20,
+         "g": 18,
+         "gp": 33,
+         "p": 38,
+         "ppp": 17,
+         "sog": 65,
+         "toi_s": 37300
         },
         "last5": {
-         "a": 0,
-         "g": 1,
+         "a": 4,
+         "g": 2,
          "gp": 5,
-         "p": 1,
-         "ppp": 0,
-         "sog": 12,
-         "toi_s": 5247
+         "p": 6,
+         "ppp": 2,
+         "sog": 13,
+         "toi_s": 5509
         },
-        "l5_point_games": 1,
-        "gp": 38,
+        "l5_point_games": 4,
+        "gp": 33,
         "move": {
          "ev": 0,
-         "pp": -1,
-         "new": false
+         "pp": 0,
+         "new": true
         }
        },
        {
@@ -37666,12 +37677,12 @@
       ],
       [
        {
-        "name": "Liam O'Brien",
-        "jersey": 38,
+        "name": "Yegor Borikov",
+        "jersey": 65,
         "pos": "LW",
         "slot": null,
-        "player_id": 8477070,
-        "dfo_id": 2377,
+        "player_id": 8485594,
+        "dfo_id": 38905,
         "gtd": false,
         "injury": null,
         "pp": null,
@@ -37680,11 +37691,11 @@
         "season": {
          "a": 0,
          "g": 1,
-         "gp": 18,
+         "gp": 11,
          "p": 1,
          "ppp": 0,
-         "sog": 12,
-         "toi_s": 9578
+         "sog": 17,
+         "toi_s": 8042
         },
         "last5": {
          "a": 0,
@@ -37692,13 +37703,13 @@
          "gp": 5,
          "p": 0,
          "ppp": 0,
-         "sog": 4,
-         "toi_s": 3167
+         "sog": 9,
+         "toi_s": 3606
         },
         "l5_point_games": 0,
-        "gp": 18,
+        "gp": 11,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -38370,7 +38381,7 @@
         "l5_point_games": 1,
         "gp": 38,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": -1,
          "new": false
         }
@@ -38819,11 +38830,11 @@
        "rating": 73.7466537666546
       },
       "d2": {
-       "rank": 16,
+       "rank": 15,
        "rating": 73.3491047234105
       },
       "d3": {
-       "rank": 4,
+       "rank": 5,
        "rating": 74.8193030272382
       },
       "d4": {
@@ -38831,20 +38842,20 @@
        "rating": 0
       },
       "f1": {
-       "rank": 23,
-       "rating": 73.32520791139969
+       "rank": 24,
+       "rating": 73.18656019898425
       },
       "f2": {
-       "rank": 14,
-       "rating": 74.17642644235667
+       "rank": 9,
+       "rating": 75.44358811055992
       },
       "f3": {
        "rank": 21,
        "rating": 71.99546152849341
       },
       "f4": {
-       "rank": 10,
-       "rating": 72.44150293449177
+       "rank": 7,
+       "rating": 72.90561463752266
       },
       "g": {
        "rank": 18,
