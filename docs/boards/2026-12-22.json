@@ -44889,7 +44889,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-22T22:41:17.672269+00:00",
+ "generated_utc": "2026-12-22T22:56:28.944295+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -44997,8 +44997,8 @@
     "goalie_source": "Diandra Loux",
     "sv": "0.897",
     "gaa": "2.46",
-    "lineup_as_of": "2026-12-21T15:25:34.748Z",
-    "lineup_checked": "2026-12-22T21:09:51.962645+00:00",
+    "lineup_as_of": "2026-12-22T22:54:26.435Z",
+    "lineup_checked": "2026-12-22T22:56:21.053551+00:00",
     "lineup_stale": false,
     "ga_rk": 22,
     "gf_rk": 15,
@@ -45013,6 +45013,16 @@
       "at": "2026-12-22T21:09:51.965690+00:00",
       "kind": "move",
       "text": "Charle-Edouard D'Astous: PP2\u2192PP1"
+     },
+     {
+      "at": "2026-12-22T22:56:21.057117+00:00",
+      "kind": "in",
+      "text": "IN: Lucas Mercuri \u2192 L4"
+     },
+     {
+      "at": "2026-12-22T22:56:21.057117+00:00",
+      "kind": "out",
+      "text": "OUT: Jakob Pelletier (was L2)"
      }
     ],
     "rates": {
@@ -45057,7 +45067,7 @@
      "away": "-135",
      "home": "+114",
      "provider": "Daily Faceoff",
-     "as_of": "2026-12-21T15:25:34.748Z"
+     "as_of": "2026-12-22T22:54:26.435Z"
     },
     "total": {
      "line": 5.5,
@@ -45323,6 +45333,20 @@
       ]
      },
      {
+      "selection": "Sam O'Reilly \u00b7 1+ goal",
+      "prob": 0.263,
+      "fair": "+281",
+      "need": "+304",
+      "rationale": "Goal in 4 of 14 this season \u00b7 2 of L5",
+      "player": "Sam O'Reilly",
+      "team": "TBL",
+      "pp": 2,
+      "line": 2,
+      "players": [
+       8484770
+      ]
+     },
+     {
       "selection": "Anthony Cirelli \u00b7 1+ goal",
       "prob": 0.248,
       "fair": "+304",
@@ -45334,20 +45358,6 @@
       "line": 2,
       "players": [
        8478519
-      ]
-     },
-     {
-      "selection": "Sam O'Reilly \u00b7 1+ goal",
-      "prob": 0.236,
-      "fair": "+324",
-      "need": "+349",
-      "rationale": "Goal in 4 of 14 this season \u00b7 2 of L5",
-      "player": "Sam O'Reilly",
-      "team": "TBL",
-      "pp": 2,
-      "line": 4,
-      "players": [
-       8484770
       ]
      },
      {
@@ -45521,21 +45531,6 @@
     ],
     "sneaky_goal": [
      {
-      "selection": "Sam O'Reilly \u00b7 1+ goal",
-      "prob": 0.271,
-      "fair": "+269",
-      "need": "+291",
-      "rationale": "L4 \u00b7 PP2 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 4 of 14 season",
-      "player": "Sam O'Reilly",
-      "team": "TBL",
-      "pp": 2,
-      "line": 4,
-      "players": [
-       8484770
-      ],
-      "sneaky": true
-     },
-     {
       "selection": "Connor McMichael \u00b7 1+ goal",
       "prob": 0.175,
       "fair": "+472",
@@ -45584,6 +45579,22 @@
       ]
      },
      {
+      "selection": "Guentzel + O'Reilly \u00b7 both 1+ point",
+      "prob": 0.498,
+      "fair": "+101",
+      "need": "+113",
+      "rationale": "Both scored 3 of 3 games together \u00b7 independent 25% \u00b7 new pair",
+      "team": "TBL",
+      "line": 2,
+      "read": "new pair",
+      "both": 3,
+      "n": 3,
+      "players": [
+       8477404,
+       8484770
+      ]
+     },
+     {
       "selection": "Thomas + Neighbours \u00b7 both 1+ point",
       "prob": 0.487,
       "fair": "+106",
@@ -45629,22 +45640,6 @@
       "players": [
        8483516,
        8482089
-      ]
-     },
-     {
-      "selection": "McTavish + Berggren \u00b7 both 1+ point",
-      "prob": 0.304,
-      "fair": "+229",
-      "need": "+248",
-      "rationale": "Both scored 7 of 19 games together \u00b7 independent 10% \u00b7 correlated",
-      "team": "STL",
-      "line": 3,
-      "read": "correlated",
-      "both": 7,
-      "n": 19,
-      "players": [
-       8482745,
-       8481013
       ]
      }
     ],
@@ -47355,11 +47350,11 @@
     },
     "home": {
      "team": "TBL",
-     "as_of": "2026-12-21T15:25:34.748Z",
-     "checked": "2026-12-22T21:09:51.962645+00:00",
+     "as_of": "2026-12-22T22:54:26.435Z",
+     "checked": "2026-12-22T22:56:21.053551+00:00",
      "stale": false,
-     "source": "Last Game (2026-12-20)",
-     "updated_dfo": "2026-12-21T15:25:34.748Z",
+     "source": "Projected",
+     "updated_dfo": "2026-12-22T22:54:26.435Z",
      "forwards": [
       [
        {
@@ -47555,40 +47550,40 @@
         }
        },
        {
-        "name": "Jakob Pelletier",
-        "jersey": 22,
+        "name": "Sam O'Reilly",
+        "jersey": 23,
         "pos": "RW",
         "slot": null,
-        "player_id": 8481592,
-        "dfo_id": 28670,
+        "player_id": 8484770,
+        "dfo_id": 36872,
         "gtd": false,
         "injury": null,
-        "pp": null,
+        "pp": 2,
         "pk": null,
-        "bias": null,
+        "bias": "G",
         "season": {
-         "a": 0,
-         "g": 1,
-         "gp": 6,
-         "p": 1,
+         "a": 1,
+         "g": 4,
+         "gp": 14,
+         "p": 5,
          "ppp": 0,
-         "sog": 5,
-         "toi_s": 4490
+         "sog": 15,
+         "toi_s": 11672
         },
         "last5": {
          "a": 0,
-         "g": 1,
+         "g": 2,
          "gp": 5,
-         "p": 1,
+         "p": 2,
          "ppp": 0,
-         "sog": 3,
-         "toi_s": 3740
+         "sog": 8,
+         "toi_s": 4456
         },
-        "l5_point_games": 1,
-        "gp": 6,
+        "l5_point_games": 2,
+        "gp": 14,
         "move": {
-         "ev": 0,
-         "pp": 0,
+         "ev": 1,
+         "pp": -1,
          "new": false
         }
        }
@@ -47749,41 +47744,41 @@
         }
        },
        {
-        "name": "Sam O'Reilly",
-        "jersey": 23,
+        "name": "Lucas Mercuri",
+        "jersey": 11,
         "pos": "C",
         "slot": null,
-        "player_id": 8484770,
-        "dfo_id": 36872,
+        "player_id": 8482518,
+        "dfo_id": 32315,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": null,
         "pk": null,
-        "bias": "G",
+        "bias": null,
         "season": {
-         "a": 1,
-         "g": 4,
-         "gp": 14,
-         "p": 5,
+         "a": 0,
+         "g": 1,
+         "gp": 9,
+         "p": 1,
          "ppp": 0,
-         "sog": 15,
-         "toi_s": 11672
+         "sog": 14,
+         "toi_s": 5438
         },
         "last5": {
          "a": 0,
-         "g": 2,
+         "g": 0,
          "gp": 5,
-         "p": 2,
+         "p": 0,
          "ppp": 0,
-         "sog": 8,
-         "toi_s": 4456
+         "sog": 7,
+         "toi_s": 3481
         },
-        "l5_point_games": 2,
-        "gp": 14,
+        "l5_point_games": 0,
+        "gp": 9,
         "move": {
          "ev": 0,
-         "pp": -1,
-         "new": false
+         "pp": 0,
+         "new": true
         }
        },
        {
@@ -48453,7 +48448,7 @@
         "l5_point_games": 2,
         "gp": 14,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": -1,
          "new": false
         }
@@ -48944,12 +48939,12 @@
     "color2": "#000000",
     "record": "19-16-1",
     "b2b": false,
-    "goalie": "Michael DiPietro",
-    "goalie_status": "",
-    "goalie_news": "",
-    "goalie_source": "",
-    "sv": "0.92",
-    "gaa": "2.37",
+    "goalie": "Jeremy Swayman",
+    "goalie_status": "Confirmed",
+    "goalie_news": "Swayman will start on Long Island on Tuesday.",
+    "goalie_source": "Russ Macias",
+    "sv": "0.886",
+    "gaa": "3.19",
     "lineup_as_of": "2026-12-22T19:30:24.034Z",
     "lineup_checked": "2026-12-22T21:09:52.034453+00:00",
     "lineup_stale": false,
@@ -48966,6 +48961,11 @@
       "at": "2026-12-22T21:09:52.037238+00:00",
       "kind": "out",
       "text": "OUT: Ivan Ivan (was L4)"
+     },
+     {
+      "at": "2026-12-22T22:56:21.199905+00:00",
+      "kind": "goalie",
+      "text": "G: Jeremy Swayman (Confirmed) replaces Michael DiPietro"
      }
     ],
     "rates": {
