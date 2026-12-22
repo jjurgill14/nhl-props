@@ -13,7 +13,7 @@ from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 
-from . import alerts, analysis, lineup_view, market, model, results, schedule, splits
+from . import alerts, analysis, line_changes, lineup_view, market, model, results, schedule, splits
 from .common import read_json
 
 DOCS = results.DATA.parent / "docs"
@@ -273,6 +273,7 @@ def build(date: str | None = None) -> Path:
     board = {"mode": "live", "date": date, "team_rates": team_rates, "splits": splits.build(boxes, slate_teams),
              "generated_utc": datetime.now(timezone.utc).isoformat(),
              "lenses": LENSES, "default_slots": ["point", "pair", "two"], "games": out_games,
+             "line_changes": line_changes.build(out_games, date),
              "sources": {"schedule": "NHL API", "lineups": "Daily Faceoff", "goalies": "Daily Faceoff",
                          "moneyline": "Daily Faceoff", "stats": "NHL API boxscores", "model": "nhl_props.model v1"}}
     DOCS.mkdir(exist_ok=True)

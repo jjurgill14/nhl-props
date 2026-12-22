@@ -98,6 +98,8 @@ export interface Board {
   team_rates?: Record<string, TeamRates & { city: string; name: string; color: string; color2: string }>
   /** Team rates and player leaders for every window x venue cut (see nhl_props/splits.py). Absent on older snapshots. */
   splits?: Splits
+  /** Role changes vs each team's previous game day (see nhl_props/line_changes.py). Absent on older snapshots. */
+  line_changes?: { teams: Record<string, TeamChanges> }
   /** Set by the app when a board is loaded as a labeled historical snapshot. */
   snapshot_label?: string
 }
@@ -229,3 +231,48 @@ export interface Splits {
 }
 
 export interface TeamResult { date: string; game_id: number; opp: string; home: boolean; tf: number; ta: number; ot: string }
+
+// ---- Line changes ----
+export interface LineMove {
+  name: string
+  player_id: number | null
+  pos: string | null
+  sec: 'F' | 'D'
+  kind: 'up' | 'down' | 'new'
+  /** line/pair last game (as listed), null when new */
+  from: number | null
+  to: number
+  pp_from: number | null
+  pp_to: number | null
+  /** false when only the power-play role changed (or his whole line was just listed in a new spot) */
+  line_changed: boolean
+  mates: string[]
+  ppg: number | null
+  impact: number
+}
+export interface LineOut {
+  name: string
+  pos: string | null
+  sec: 'F' | 'D'
+  from: number
+  pp_from: number | null
+  ppg: number | null
+  status: string
+  news: string | null
+  impact: number
+}
+export interface TeamChanges {
+  team: string
+  opp: string
+  home: boolean
+  game_id: string
+  source: string
+  /** tonight's lines come from a beat reporter or the team, not a projection or last game's lines */
+  confirmed: boolean
+  as_of: string | null
+  prev: { date: string | null; source: string; forwards: string[][]; defense: string[][]; pp: string[][] }
+  moves: LineMove[]
+  out: LineOut[]
+  /** lines that only traded places in the listing — not counted as changes */
+  relabeled: { sec: 'F' | 'D'; a: number; b: number }[]
+}
