@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "generated_utc": "2026-12-22T21:25:22.769972+00:00",
+ "generated_utc": "2026-12-22T21:40:32.850131+00:00",
  "games": [
   {
    "game_id": 2026020590,
@@ -17682,9 +17682,9 @@
      "home": true,
      "b2b": true,
      "goalie": "Jet Greaves",
-     "goalie_status": "",
-     "goalie_news": "",
-     "goalie_source": "",
+     "goalie_status": "Confirmed",
+     "goalie_news": "Greaves will start vs. Montreal on Tuesday.",
+     "goalie_source": "Mark Scheig",
      "sv": "0.888",
      "gaa": "3.36",
      "ml": "-185",
@@ -17699,14 +17699,19 @@
      "ppga_rk": 16,
      "l5_gf": 3.2,
      "l5_ga": 4.2,
-     "lineup_as_of": "2026-12-22T15:15:21.030Z",
-     "lineup_checked": "2026-12-22T21:09:52.703172+00:00",
+     "lineup_as_of": "2026-12-22T21:30:17.847Z",
+     "lineup_checked": "2026-12-22T21:40:28.879245+00:00",
      "lineup_stale": false,
      "out": [
       {
        "player": "Mathieu Olivier",
        "status": "IR",
        "news": "Olivier is considered week-to-week with an upper-body injury."
+      },
+      {
+       "player": "Adam Fantilli",
+       "status": "DTD",
+       "news": "Fantilli (illness) is out vs. Montreal on Tuesday."
       }
      ],
      "lines": {
@@ -17717,18 +17722,18 @@
       ],
       "2": [
        "Matthew Knies",
-       "Adam Fantilli",
-       "Conor Garland"
-      ],
-      "3": [
-       "Cole Sillinger",
        "Luca Del Bel Belluz",
        "Kent Johnson"
       ],
+      "3": [
+       "Cole Sillinger",
+       "Isac Lundestrom",
+       "Conor Garland"
+      ],
       "4": [
        "Mikael Pyyhtia",
-       "Isac Lundestrom",
-       "Jack Williams"
+       "Jack Williams",
+       "Dmitri Voronkov"
       ]
      },
      "pp1": [
@@ -17743,7 +17748,7 @@
       "Sean Monahan",
       "Conor Garland",
       "Ivan Provorov",
-      "Adam Fantilli"
+      "Damon Severson"
      ],
      "players": [
       {
@@ -17841,7 +17846,7 @@
         {
          "name": "Damon Severson",
          "jersey": 78,
-         "pp": null,
+         "pp": 2,
          "n": 33,
          "both": 11,
          "either": 25
@@ -17855,7 +17860,7 @@
        "opp": "MTL",
        "section": "F",
        "home": true,
-       "line": 3,
+       "line": 2,
        "pp": 1,
        "sneaky": false,
        "form": {
@@ -17935,18 +17940,18 @@
         ]
        ],
        "move": {
-        "ev": -1,
+        "ev": 0,
         "pp": 0,
         "new": false
        },
        "partners": [
         {
-         "name": "Cole Sillinger",
-         "jersey": 4,
-         "pp": null,
-         "n": 2,
-         "both": 1,
-         "either": 2
+         "name": "Matthew Knies",
+         "jersey": 89,
+         "pp": 1,
+         "n": 28,
+         "both": 11,
+         "either": 19
         },
         {
          "name": "Luca Del Bel Belluz",
@@ -18161,20 +18166,20 @@
        },
        "partners": [
         {
-         "name": "Adam Fantilli",
-         "jersey": 19,
-         "pp": 2,
-         "n": 15,
-         "both": 2,
+         "name": "Luca Del Bel Belluz",
+         "jersey": 93,
+         "pp": 1,
+         "n": 14,
+         "both": 6,
          "either": 10
         },
         {
-         "name": "Conor Garland",
-         "jersey": 8,
-         "pp": 2,
-         "n": 1,
-         "both": 1,
-         "either": 1
+         "name": "Kent Johnson",
+         "jersey": 91,
+         "pp": 1,
+         "n": 28,
+         "both": 11,
+         "either": 19
         }
        ]
       },
@@ -18185,7 +18190,7 @@
        "opp": "MTL",
        "section": "F",
        "home": true,
-       "line": 3,
+       "line": 2,
        "pp": 1,
        "sneaky": false,
        "form": {
@@ -18265,18 +18270,18 @@
         ]
        ],
        "move": {
-        "ev": -1,
+        "ev": 0,
         "pp": 0,
         "new": false
        },
        "partners": [
         {
-         "name": "Cole Sillinger",
-         "jersey": 4,
-         "pp": null,
-         "n": 3,
-         "both": 1,
-         "either": 3
+         "name": "Matthew Knies",
+         "jersey": 89,
+         "pp": 1,
+         "n": 14,
+         "both": 6,
+         "either": 10
         },
         {
          "name": "Kent Johnson",
@@ -18406,7 +18411,7 @@
        "section": "D",
        "home": true,
        "line": 1,
-       "pp": null,
+       "pp": 2,
        "sneaky": true,
        "form": {
         "points": {
@@ -18486,7 +18491,7 @@
        ],
        "move": {
         "ev": 0,
-        "pp": 0,
+        "pp": 1,
         "new": false
        },
        "partners": [
@@ -18497,116 +18502,6 @@
          "n": 33,
          "both": 11,
          "either": 25
-        }
-       ]
-      },
-      {
-       "name": "Adam Fantilli",
-       "jersey": 19,
-       "team": "CBJ",
-       "opp": "MTL",
-       "section": "F",
-       "home": true,
-       "line": 2,
-       "pp": 2,
-       "sneaky": false,
-       "form": {
-        "points": {
-         "k": 13,
-         "k5": 2,
-         "n5": 5,
-         "k10": 4,
-         "n10": 10,
-         "p": 0.3030410322580645,
-         "p_hot": 0.31427222440392705,
-         "heater": false
-        },
-        "goals": {
-         "k": 10,
-         "k5": 2,
-         "n5": 5,
-         "k10": 3,
-         "n10": 10,
-         "p": 0.2220758709677419,
-         "p_hot": 0.2349833604488078,
-         "heater": true
-        },
-        "assists": {
-         "k": 6,
-         "k5": 0,
-         "n5": 5,
-         "k10": 1,
-         "n10": 10,
-         "p": 0.15267716129032258,
-         "p_hot": 0.10523794670406732,
-         "heater": false
-        }
-       },
-       "pos": "C",
-       "gtd": false,
-       "role": "top6",
-       "bias": "G",
-       "gp": 35,
-       "pt_games": 13,
-       "l5": [
-        2,
-        5
-       ],
-       "ast_games": 6,
-       "goal_games": 10,
-       "two_games": 5,
-       "home_split": [
-        5,
-        19
-       ],
-       "away_split": [
-        8,
-        16
-       ],
-       "l5_venue": [
-        2,
-        5
-       ],
-       "l5_venue_two": 1,
-       "pp_toi": 0.7,
-       "toi": 7.3,
-       "p": 0.303,
-       "fair": "+230",
-       "min": "+250",
-       "p2": 0.099,
-       "fair2": "+914",
-       "min2": "+975",
-       "adj": [
-        [
-         "opp",
-         0.9638709677419355
-        ],
-        [
-         "b2b",
-         0.86
-        ]
-       ],
-       "move": {
-        "ev": -1,
-        "pp": 0,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Matthew Knies",
-         "jersey": 89,
-         "pp": 1,
-         "n": 15,
-         "both": 2,
-         "either": 10
-        },
-        {
-         "name": "Conor Garland",
-         "jersey": 8,
-         "pp": 2,
-         "n": 5,
-         "both": 2,
-         "either": 2
         }
        ]
       },
@@ -18915,20 +18810,20 @@
        },
        "partners": [
         {
-         "name": "Luca Del Bel Belluz",
-         "jersey": 93,
-         "pp": 1,
-         "n": 3,
-         "both": 1,
-         "either": 3
+         "name": "Isac Lundestrom",
+         "jersey": 21,
+         "pp": null,
+         "n": 0,
+         "both": 0,
+         "either": 0
         },
         {
-         "name": "Kent Johnson",
-         "jersey": 91,
-         "pp": 1,
-         "n": 2,
-         "both": 1,
-         "either": 2
+         "name": "Conor Garland",
+         "jersey": 8,
+         "pp": 2,
+         "n": 6,
+         "both": 0,
+         "either": 1
         }
        ]
       },
@@ -18939,7 +18834,7 @@
        "opp": "MTL",
        "section": "F",
        "home": true,
-       "line": 4,
+       "line": 3,
        "pp": null,
        "sneaky": true,
        "form": {
@@ -19023,9 +18918,119 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": 1,
         "pp": 0,
         "new": false
+       },
+       "partners": [
+        {
+         "name": "Cole Sillinger",
+         "jersey": 4,
+         "pp": null,
+         "n": 0,
+         "both": 0,
+         "either": 0
+        },
+        {
+         "name": "Conor Garland",
+         "jersey": 8,
+         "pp": 2,
+         "n": 0,
+         "both": 0,
+         "either": 0
+        }
+       ]
+      },
+      {
+       "name": "Dmitri Voronkov",
+       "jersey": 10,
+       "team": "CBJ",
+       "opp": "MTL",
+       "section": "F",
+       "home": true,
+       "line": 4,
+       "pp": null,
+       "sneaky": true,
+       "form": {
+        "points": {
+         "k": 6,
+         "k5": 2,
+         "n5": 5,
+         "k10": 3,
+         "n10": 10,
+         "p": 0.22104774193548385,
+         "p_hot": 0.2522827489481066,
+         "heater": false
+        },
+        "goals": {
+         "k": 1,
+         "k5": 0,
+         "n5": 5,
+         "k10": 1,
+         "n10": 10,
+         "p": 0.05415669677419354,
+         "p_hot": 0.07063916970546984,
+         "heater": false
+        },
+        "assists": {
+         "k": 5,
+         "k5": 2,
+         "n5": 5,
+         "k10": 2,
+         "n10": 10,
+         "p": 0.171312,
+         "p_hot": 0.1874100420757363,
+         "heater": true
+        }
+       },
+       "pos": "RW",
+       "gtd": false,
+       "role": "other",
+       "bias": "A",
+       "gp": 22,
+       "pt_games": 6,
+       "l5": [
+        2,
+        5
+       ],
+       "ast_games": 5,
+       "goal_games": 1,
+       "two_games": 0,
+       "home_split": [
+        5,
+        13
+       ],
+       "away_split": [
+        1,
+        9
+       ],
+       "l5_venue": [
+        2,
+        5
+       ],
+       "l5_venue_two": 0,
+       "pp_toi": 0.0,
+       "toi": 6.7,
+       "p": 0.221,
+       "fair": "+352",
+       "min": "+380",
+       "p2": 0.008,
+       "fair2": "+4900",
+       "min2": "+4900",
+       "adj": [
+        [
+         "opp",
+         0.9638709677419355
+        ],
+        [
+         "b2b",
+         0.86
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 0,
+        "new": true
        },
        "partners": [
         {
@@ -19040,7 +19045,7 @@
          "name": "Jack Williams",
          "jersey": null,
          "pp": null,
-         "n": 0,
+         "n": 1,
          "both": 0,
          "either": 0
         }
@@ -19241,20 +19246,20 @@
        },
        "partners": [
         {
-         "name": "Isac Lundestrom",
-         "jersey": 21,
-         "pp": null,
-         "n": 0,
-         "both": 0,
-         "either": 0
-        },
-        {
          "name": "Jack Williams",
          "jersey": null,
          "pp": null,
          "n": 10,
          "both": 1,
          "either": 3
+        },
+        {
+         "name": "Dmitri Voronkov",
+         "jersey": 10,
+         "pp": null,
+         "n": 0,
+         "both": 0,
+         "either": 0
         }
        ]
       },
@@ -19367,9 +19372,9 @@
        "opp": "MTL",
        "section": "F",
        "home": true,
-       "line": 2,
+       "line": 3,
        "pp": 2,
-       "sneaky": false,
+       "sneaky": true,
        "form": {
         "points": {
          "k": 3,
@@ -19377,8 +19382,8 @@
          "n5": 5,
          "k10": 3,
          "n10": 10,
-         "p": 0.16349910567297,
-         "p_hot": 0.27823183169705473,
+         "p": 0.14291879866518353,
+         "p_hot": 0.2522827489481066,
          "heater": false
         },
         "goals": {
@@ -19387,8 +19392,8 @@
          "n5": 5,
          "k10": 1,
          "n10": 10,
-         "p": 0.0720310745272525,
-         "p_hot": 0.12686218232819074,
+         "p": 0.05602416907675194,
+         "p_hot": 0.10667956241234221,
          "heater": false
         },
         "assists": {
@@ -19397,14 +19402,14 @@
          "n5": 5,
          "k10": 3,
          "n10": 10,
-         "p": 0.1406320978865406,
-         "p_hot": 0.24939951753155676,
+         "p": 0.12005179087875417,
+         "p_hot": 0.22345043478260868,
          "heater": true
         }
        },
        "pos": "RW",
        "gtd": false,
-       "role": "top6",
+       "role": "other",
        "bias": "A",
        "gp": 21,
        "pt_games": 3,
@@ -19430,12 +19435,12 @@
        "l5_venue_two": 1,
        "pp_toi": 1.1,
        "toi": 9.7,
-       "p": 0.163,
-       "fair": "+512",
-       "min": "+548",
-       "p2": 0.043,
-       "fair2": "+2252",
-       "min2": "+2393",
+       "p": 0.143,
+       "fair": "+600",
+       "min": "+642",
+       "p2": 0.034,
+       "fair2": "+2822",
+       "min2": "+2998",
        "adj": [
         [
          "opp",
@@ -19447,26 +19452,26 @@
         ]
        ],
        "move": {
-        "ev": 1,
+        "ev": 0,
         "pp": 0,
         "new": false
        },
        "partners": [
         {
-         "name": "Matthew Knies",
-         "jersey": 89,
-         "pp": 1,
-         "n": 1,
-         "both": 1,
+         "name": "Cole Sillinger",
+         "jersey": 4,
+         "pp": null,
+         "n": 6,
+         "both": 0,
          "either": 1
         },
         {
-         "name": "Adam Fantilli",
-         "jersey": 19,
-         "pp": 2,
-         "n": 5,
-         "both": 2,
-         "either": 2
+         "name": "Isac Lundestrom",
+         "jersey": 21,
+         "pp": null,
+         "n": 0,
+         "both": 0,
+         "either": 0
         }
        ]
       },
@@ -19512,7 +19517,7 @@
          "heater": false
         }
        },
-       "pos": "RW",
+       "pos": "C",
        "gtd": false,
        "role": "other",
        "bias": null,
@@ -19571,10 +19576,10 @@
          "either": 3
         },
         {
-         "name": "Isac Lundestrom",
-         "jersey": 21,
+         "name": "Dmitri Voronkov",
+         "jersey": 10,
          "pp": null,
-         "n": 0,
+         "n": 1,
          "both": 0,
          "either": 0
         }
