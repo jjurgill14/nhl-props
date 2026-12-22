@@ -47,15 +47,6 @@ const NAV: { key: Route; label: string; icon: ReactNode }[] = [
     ),
   },
   {
-    key: 'props',
-    label: 'Player props',
-    icon: (
-      <svg viewBox="0 0 24 24">
-        <path d="M4 20V10M10 20V4M16 20v-7M22 20H2" />
-      </svg>
-    ),
-  },
-  {
     key: 'rates',
     label: 'Team rates',
     icon: (
@@ -85,6 +76,8 @@ interface Props {
 }
 
 export function Shell({ route, onRoute, mode, statusLabel, children }: Props) {
+  // the player page has no icon of its own: it lights the search icon that leads to it
+  const isOn = (k: Route) => route === k || (k === 'search' && route === 'props')
   return (
     <div className="app">
       <aside className="rail" aria-label="Primary navigation">
@@ -95,10 +88,10 @@ export function Shell({ route, onRoute, mode, statusLabel, children }: Props) {
         {NAV.map((n) => (
           <button
             key={n.key}
-            className={`rail-btn${route === n.key ? ' active' : ''}`}
+            className={`rail-btn${isOn(n.key) ? ' active' : ''}`}
             aria-label={n.label}
             title={n.label}
-            aria-current={route === n.key ? 'page' : undefined}
+            aria-current={isOn(n.key) ? 'page' : undefined}
             onClick={() => onRoute(n.key)}
           >
             {n.icon}
