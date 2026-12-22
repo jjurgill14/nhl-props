@@ -44889,7 +44889,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-22T23:27:13.710102+00:00",
+ "generated_utc": "2026-12-22T23:32:26.658090+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -44912,7 +44912,7 @@
    "id": "01",
    "game_id": 2026020590,
    "start_utc": "2026-12-23T00:00:00Z",
-   "status": "FUT",
+   "status": "PRE",
    "venue": "Benchmark International Arena",
    "away": {
     "abbr": "STL",
@@ -48929,7 +48929,7 @@
    "id": "02",
    "game_id": 2026020591,
    "start_utc": "2026-12-23T00:00:00Z",
-   "status": "FUT",
+   "status": "PRE",
    "venue": "UBS Arena",
    "away": {
     "abbr": "BOS",
@@ -52848,7 +52848,7 @@
    "id": "03",
    "game_id": 2026020592,
    "start_utc": "2026-12-23T00:00:00Z",
-   "status": "FUT",
+   "status": "PRE",
    "venue": "Madison Square Garden",
    "away": {
     "abbr": "NJD",
@@ -56669,7 +56669,7 @@
    "id": "04",
    "game_id": 2026020593,
    "start_utc": "2026-12-23T00:00:00Z",
-   "status": "FUT",
+   "status": "PRE",
    "venue": "PPG Paints Arena",
    "away": {
     "abbr": "BUF",
@@ -60631,7 +60631,7 @@
    "id": "05",
    "game_id": 2026020594,
    "start_utc": "2026-12-23T00:00:00Z",
-   "status": "FUT",
+   "status": "PRE",
    "venue": "Nationwide Arena",
    "away": {
     "abbr": "MTL",
@@ -64618,7 +64618,7 @@
    "id": "06",
    "game_id": 2026020595,
    "start_utc": "2026-12-23T00:00:00Z",
-   "status": "FUT",
+   "status": "PRE",
    "venue": "Little Caesars Arena",
    "away": {
     "abbr": "TOR",
@@ -76431,8 +76431,8 @@
    },
    "markets": {
     "moneyline": {
-     "away": "-148",
-     "home": "+124",
+     "away": "-155",
+     "home": "+130",
      "provider": "Daily Faceoff",
      "as_of": "2026-12-21T18:10:28.978Z"
     },
@@ -80295,13 +80295,24 @@
     "goalie_source": "Derek Lee",
     "sv": "0.868",
     "gaa": "3.24",
-    "lineup_as_of": "2026-12-21T15:42:21.614Z",
-    "lineup_checked": "2026-12-22T09:39:41.068720+00:00",
+    "lineup_as_of": "2026-12-22T17:45:24.083Z",
+    "lineup_checked": "2026-12-22T23:32:19.269831+00:00",
     "lineup_stale": false,
     "ga_rk": 4,
     "gf_rk": 4,
     "ppga_rk": 4,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-22T23:32:19.273912+00:00",
+      "kind": "in",
+      "text": "IN: Sam Colangelo \u2192 L4"
+     },
+     {
+      "at": "2026-12-22T23:32:19.273912+00:00",
+      "kind": "out",
+      "text": "OUT: Frank Vatrano (was L4)"
+     }
+    ],
     "rates": {
      "gp": 38,
      "pp_gp": 38,
@@ -80344,7 +80355,7 @@
      "away": "+200",
      "home": "-245",
      "provider": "Daily Faceoff",
-     "as_of": "2026-12-21T15:42:21.614Z"
+     "as_of": "2026-12-22T17:45:24.083Z"
     },
     "total": {
      "line": 6.5,
@@ -80654,21 +80665,6 @@
     ],
     "sneaky_point": [
      {
-      "selection": "Frank Vatrano \u00b7 1+ point",
-      "prob": 0.401,
-      "fair": "+149",
-      "need": "+164",
-      "rationale": "L4 \u00b7 3 of L5 \u00b7 5 of L10 \u00b7 8 of 18 season",
-      "player": "Frank Vatrano",
-      "team": "ANA",
-      "pp": null,
-      "line": 4,
-      "players": [
-       8478366
-      ],
-      "sneaky": true
-     },
-     {
       "selection": "Judd Caulfield \u00b7 1+ point",
       "prob": 0.401,
       "fair": "+149",
@@ -80685,21 +80681,6 @@
      }
     ],
     "sneaky_assist": [
-     {
-      "selection": "Frank Vatrano \u00b7 1+ assist",
-      "prob": 0.329,
-      "fair": "+204",
-      "need": "+222",
-      "rationale": "L4 \u00b7 3 of L5 \u00b7 4 of L10 \u00b7 5 of 18 season",
-      "player": "Frank Vatrano",
-      "team": "ANA",
-      "pp": null,
-      "line": 4,
-      "players": [
-       8478366
-      ],
-      "sneaky": true
-     },
      {
       "selection": "Raphael Lavoie \u00b7 1+ assist",
       "prob": 0.22,
@@ -82527,47 +82508,47 @@
     },
     "home": {
      "team": "ANA",
-     "as_of": "2026-12-21T15:42:21.614Z",
-     "checked": "2026-12-22T09:39:41.068720+00:00",
+     "as_of": "2026-12-22T17:45:24.083Z",
+     "checked": "2026-12-22T23:32:19.269831+00:00",
      "stale": false,
-     "source": "Last Game (2026-12-20)",
-     "updated_dfo": "2026-12-21T15:42:21.614Z",
+     "source": "Zach Cavanagh",
+     "updated_dfo": "2026-12-22T17:45:24.083Z",
      "forwards": [
       [
        {
-        "name": "Anton Wahlberg",
-        "jersey": 24,
+        "name": "Nikita Nesterenko",
+        "jersey": 13,
         "pos": "LW",
         "slot": null,
-        "player_id": 8484238,
-        "dfo_id": 38824,
+        "player_id": 8481754,
+        "dfo_id": 30726,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": null,
-        "bias": null,
+        "bias": "G",
         "season": {
-         "a": 0,
-         "g": 0,
-         "gp": 6,
-         "p": 0,
-         "ppp": 0,
-         "sog": 6,
-         "toi_s": 4566
+         "a": 3,
+         "g": 7,
+         "gp": 36,
+         "p": 10,
+         "ppp": 1,
+         "sog": 35,
+         "toi_s": 23475
         },
         "last5": {
          "a": 0,
-         "g": 0,
+         "g": 1,
          "gp": 5,
-         "p": 0,
+         "p": 1,
          "ppp": 0,
-         "sog": 5,
-         "toi_s": 3770
+         "sog": 2,
+         "toi_s": 3328
         },
-        "l5_point_games": 0,
-        "gp": 6,
+        "l5_point_games": 1,
+        "gp": 36,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -82921,79 +82902,79 @@
         }
        },
        {
-        "name": "Nikita Nesterenko",
-        "jersey": 13,
+        "name": "Anton Wahlberg",
+        "jersey": 24,
         "pos": "C",
         "slot": null,
-        "player_id": 8481754,
-        "dfo_id": 30726,
+        "player_id": 8484238,
+        "dfo_id": 38824,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": null,
-        "bias": "G",
+        "bias": null,
         "season": {
-         "a": 3,
-         "g": 7,
-         "gp": 36,
-         "p": 10,
-         "ppp": 1,
-         "sog": 35,
-         "toi_s": 23475
+         "a": 0,
+         "g": 0,
+         "gp": 6,
+         "p": 0,
+         "ppp": 0,
+         "sog": 6,
+         "toi_s": 4566
         },
         "last5": {
          "a": 0,
-         "g": 1,
+         "g": 0,
          "gp": 5,
-         "p": 1,
+         "p": 0,
          "ppp": 0,
-         "sog": 2,
-         "toi_s": 3328
+         "sog": 5,
+         "toi_s": 3770
         },
-        "l5_point_games": 1,
-        "gp": 36,
+        "l5_point_games": 0,
+        "gp": 6,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
        },
        {
-        "name": "Frank Vatrano",
-        "jersey": 77,
+        "name": "Sam Colangelo",
+        "jersey": 12,
         "pos": "RW",
         "slot": null,
-        "player_id": 8478366,
-        "dfo_id": 2545,
+        "player_id": 8482118,
+        "dfo_id": 32857,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": null,
         "bias": "A",
         "season": {
-         "a": 5,
-         "g": 3,
-         "gp": 18,
+         "a": 6,
+         "g": 2,
+         "gp": 24,
          "p": 8,
          "ppp": 0,
-         "sog": 18,
-         "toi_s": 11797
+         "sog": 31,
+         "toi_s": 15205
         },
         "last5": {
-         "a": 3,
+         "a": 1,
          "g": 0,
          "gp": 5,
-         "p": 3,
+         "p": 1,
          "ppp": 0,
-         "sog": 3,
-         "toi_s": 2919
+         "sog": 7,
+         "toi_s": 3236
         },
-        "l5_point_games": 3,
-        "gp": 18,
+        "l5_point_games": 1,
+        "gp": 24,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        }
       ]
@@ -84041,11 +84022,11 @@
        "rating": 0
       },
       "d2": {
-       "rank": 27,
+       "rank": 26,
        "rating": 0
       },
       "d3": {
-       "rank": 25,
+       "rank": 24,
        "rating": 0
       },
       "d4": {
@@ -84057,7 +84038,7 @@
        "rating": 0
       },
       "f2": {
-       "rank": 16,
+       "rank": 15,
        "rating": 73.62896874124655
       },
       "f3": {
@@ -84065,11 +84046,11 @@
        "rating": 72.81359360009601
       },
       "f4": {
-       "rank": 11,
-       "rating": 72.17729128048526
+       "rank": 12,
+       "rating": 71.93440139502842
       },
       "g": {
-       "rank": 19,
+       "rank": 20,
        "rating": 0
       },
       "pk1": {
