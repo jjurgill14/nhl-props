@@ -99,7 +99,7 @@ export interface Board {
   /** Team rates and player leaders for every window x venue cut (see nhl_props/splits.py). Absent on older snapshots. */
   splits?: Splits
   /** Role changes vs each team's previous game day (see nhl_props/line_changes.py). Absent on older snapshots. */
-  line_changes?: { teams: Record<string, TeamChanges> }
+  line_changes?: { teams: Record<string, TeamChanges>; /** which points the line numbers count */ points?: string }
   /** Set by the app when a board is loaded as a labeled historical snapshot. */
   snapshot_label?: string
 }
@@ -249,6 +249,40 @@ export interface LineMove {
   mates: string[]
   ppg: number | null
   impact: number
+  /** the seat next to his new linemates / the one he left (forwards whose line changed) */
+  seat_to?: Seat | null
+  seat_from?: Seat | null
+}
+/** What the third forward has produced next to a pair this season. */
+export interface Seat {
+  /** games the pair has skated together */
+  pair_gp: number
+  /** of those, games with a third forward on the line */
+  gp: number
+  /** the third forward's points per game with them; null under 5 games */
+  pg: number | null
+  /** his share of the line's points */
+  share: number | null
+  who: { name: string; gp: number; pg: number }[]
+}
+export interface LineCtx {
+  line: number
+  players: string[]
+  /** games all three have skated as a line */
+  trio_gp: number
+  /** the two who have played together most, and how often */
+  core: string[] | null
+  core_gp: number
+  core_pg: number | null
+  tag: 'established' | 'familiar' | 'new'
+  /** points per game: as a line when they have 10+ games together, else their separate rates added up */
+  pg: number
+  pg_kind: 'together' | 'separately'
+  /** what this team's line slot has produced whoever was on it, and its rank among the same slot league-wide */
+  slot_pg: number | null
+  slot_rk: number | null
+  slot_of: number | null
+  slot_l10: number | null
 }
 export interface LineOut {
   name: string
@@ -260,6 +294,7 @@ export interface LineOut {
   status: string
   news: string | null
   impact: number
+  seat_from?: Seat | null
 }
 export interface TeamChanges {
   team: string
@@ -273,6 +308,8 @@ export interface TeamChanges {
   prev: { date: string | null; source: string; forwards: string[][]; defense: string[][]; pp: string[][] }
   moves: LineMove[]
   out: LineOut[]
+  /** context for tonight's forward lines; absent on boards built before it was tracked */
+  lines?: LineCtx[]
   /** lines that only traded places in the listing — not counted as changes */
   relabeled: { sec: 'F' | 'D'; a: number; b: number }[]
 }

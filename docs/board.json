@@ -44889,7 +44889,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-23T00:08:42.631674+00:00",
+ "generated_utc": "2026-12-23T00:11:31.937615+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -88136,7 +88136,21 @@
       "from": 3,
       "pp_from": 2,
       "line_changed": false,
-      "impact": 1.14
+      "impact": 0.247,
+      "seat_to": {
+       "pair_gp": 3,
+       "gp": 3,
+       "pg": null,
+       "share": null,
+       "who": []
+      },
+      "seat_from": {
+       "pair_gp": 3,
+       "gp": 3,
+       "pg": null,
+       "share": null,
+       "who": []
+      }
      },
      {
       "name": "Mason McTavish",
@@ -88154,7 +88168,43 @@
       "from": 2,
       "pp_from": 1,
       "line_changed": false,
-      "impact": 1.05
+      "impact": 0.22,
+      "seat_to": {
+       "pair_gp": 16,
+       "gp": 15,
+       "pg": 0.87,
+       "share": 0.42,
+       "who": [
+        {
+         "name": "Mason McTavish",
+         "gp": 14,
+         "pg": 0.93
+        },
+        {
+         "name": "Aleksanteri Kaskimaki",
+         "gp": 1,
+         "pg": 0.0
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 16,
+       "gp": 15,
+       "pg": 0.87,
+       "share": 0.42,
+       "who": [
+        {
+         "name": "Mason McTavish",
+         "gp": 14,
+         "pg": 0.93
+        },
+        {
+         "name": "Aleksanteri Kaskimaki",
+         "gp": 1,
+         "pg": 0.0
+        }
+       ]
+      }
      },
      {
       "name": "Justin Barron",
@@ -88171,7 +88221,7 @@
       "from": 2,
       "pp_from": null,
       "line_changed": false,
-      "impact": 0.36
+      "impact": 0.036
      },
      {
       "name": "Jonatan Berggren",
@@ -88189,7 +88239,53 @@
       "from": 2,
       "pp_from": 2,
       "line_changed": false,
-      "impact": 0.305
+      "impact": -0.066,
+      "seat_to": {
+       "pair_gp": 24,
+       "gp": 23,
+       "pg": 0.52,
+       "share": 0.29,
+       "who": [
+        {
+         "name": "Jonatan Berggren",
+         "gp": 14,
+         "pg": 0.57
+        },
+        {
+         "name": "Dylan Holloway",
+         "gp": 4,
+         "pg": 1.0
+        },
+        {
+         "name": "Otto Stenberg",
+         "gp": 2,
+         "pg": 0.0
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 24,
+       "gp": 23,
+       "pg": 0.52,
+       "share": 0.29,
+       "who": [
+        {
+         "name": "Jonatan Berggren",
+         "gp": 14,
+         "pg": 0.57
+        },
+        {
+         "name": "Dylan Holloway",
+         "gp": 4,
+         "pg": 1.0
+        },
+        {
+         "name": "Otto Stenberg",
+         "gp": 2,
+         "pg": 0.0
+        }
+       ]
+      }
      }
     ],
     "out": [],
@@ -88200,7 +88296,97 @@
       "b": 3
      }
     ],
-    "game_id": "01"
+    "game_id": "01",
+    "lines": [
+     {
+      "line": 1,
+      "players": [
+       "Jake Neighbours",
+       "Robert Thomas",
+       "Jimmy Snuggerud"
+      ],
+      "trio_gp": 14,
+      "core": [
+       "Robert Thomas",
+       "Jimmy Snuggerud"
+      ],
+      "core_gp": 32,
+      "core_pg": 2.09,
+      "tag": "established",
+      "pg": 4.43,
+      "pg_kind": "together",
+      "slot_pg": 2.13,
+      "slot_rk": 18,
+      "slot_of": 32,
+      "slot_l10": 1.9
+     },
+     {
+      "line": 2,
+      "players": [
+       "Aleksanteri Kaskimaki",
+       "Dylan Holloway",
+       "Pavel Buchnevich"
+      ],
+      "trio_gp": 2,
+      "core": [
+       "Aleksanteri Kaskimaki",
+       "Pavel Buchnevich"
+      ],
+      "core_gp": 13,
+      "core_pg": 1.38,
+      "tag": "familiar",
+      "pg": 1.68,
+      "pg_kind": "separately",
+      "slot_pg": 2.0,
+      "slot_rk": 10,
+      "slot_of": 32,
+      "slot_l10": 2.3
+     },
+     {
+      "line": 3,
+      "players": [
+       "Connor McMichael",
+       "Mason McTavish",
+       "Jonatan Berggren"
+      ],
+      "trio_gp": 14,
+      "core": [
+       "Connor McMichael",
+       "Mason McTavish"
+      ],
+      "core_gp": 24,
+      "core_pg": 1.29,
+      "tag": "established",
+      "pg": 2.21,
+      "pg_kind": "together",
+      "slot_pg": 1.55,
+      "slot_rk": 5,
+      "slot_of": 32,
+      "slot_l10": 1.9
+     },
+     {
+      "line": 4,
+      "players": [
+       "Otto Stenberg",
+       "Pius Suter",
+       "Alexey Toropchenko"
+      ],
+      "trio_gp": 2,
+      "core": [
+       "Pius Suter",
+       "Alexey Toropchenko"
+      ],
+      "core_gp": 27,
+      "core_pg": 0.67,
+      "tag": "established",
+      "pg": 0.99,
+      "pg_kind": "separately",
+      "slot_pg": 0.82,
+      "slot_rk": 15,
+      "slot_of": 32,
+      "slot_l10": 1.0
+     }
+    ]
    },
    "TBL": {
     "team": "TBL",
@@ -88282,7 +88468,37 @@
       "from": 4,
       "pp_from": 1,
       "line_changed": true,
-      "impact": 1.785
+      "impact": 0.666,
+      "seat_to": {
+       "pair_gp": 12,
+       "gp": 11,
+       "pg": 1.0,
+       "share": 0.41,
+       "who": [
+        {
+         "name": "Brandon Hagel",
+         "gp": 7,
+         "pg": 1.29
+        },
+        {
+         "name": "Gage Goncalves",
+         "gp": 1,
+         "pg": 1.0
+        },
+        {
+         "name": "Brayden Point",
+         "gp": 1,
+         "pg": 0.0
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 0,
+       "gp": 0,
+       "pg": null,
+       "share": null,
+       "who": []
+      }
      },
      {
       "name": "Charle-Edouard D'Astous",
@@ -88299,7 +88515,7 @@
       "from": 3,
       "pp_from": 2,
       "line_changed": false,
-      "impact": 0.99
+      "impact": 0.099
      },
      {
       "name": "Lucas Mercuri",
@@ -88317,7 +88533,15 @@
       "from": null,
       "pp_from": null,
       "line_changed": true,
-      "impact": 0.26
+      "impact": 0.096,
+      "seat_to": {
+       "pair_gp": 0,
+       "gp": 0,
+       "pg": null,
+       "share": null,
+       "who": []
+      },
+      "seat_from": null
      }
     ],
     "out": [
@@ -88330,11 +88554,124 @@
       "ppg": 0.2,
       "status": "Not in lineup",
       "news": null,
-      "impact": 0.2
+      "impact": 0.542,
+      "seat_from": {
+       "pair_gp": 12,
+       "gp": 11,
+       "pg": 1.0,
+       "share": 0.41,
+       "who": [
+        {
+         "name": "Brandon Hagel",
+         "gp": 7,
+         "pg": 1.29
+        },
+        {
+         "name": "Gage Goncalves",
+         "gp": 1,
+         "pg": 1.0
+        },
+        {
+         "name": "Brayden Point",
+         "gp": 1,
+         "pg": 0.0
+        }
+       ]
+      }
      }
     ],
     "relabeled": [],
-    "game_id": "01"
+    "game_id": "01",
+    "lines": [
+     {
+      "line": 1,
+      "players": [
+       "Gage Goncalves",
+       "Brayden Point",
+       "Nikita Kucherov"
+      ],
+      "trio_gp": 7,
+      "core": [
+       "Brayden Point",
+       "Nikita Kucherov"
+      ],
+      "core_gp": 20,
+      "core_pg": 2.2,
+      "tag": "established",
+      "pg": 2.37,
+      "pg_kind": "separately",
+      "slot_pg": 2.47,
+      "slot_rk": 12,
+      "slot_of": 32,
+      "slot_l10": 1.3
+     },
+     {
+      "line": 2,
+      "players": [
+       "Anthony Cirelli",
+       "Sam O'Reilly",
+       "Jake Guentzel"
+      ],
+      "trio_gp": 1,
+      "core": [
+       "Anthony Cirelli",
+       "Jake Guentzel"
+      ],
+      "core_gp": 12,
+      "core_pg": 1.42,
+      "tag": "familiar",
+      "pg": 2.09,
+      "pg_kind": "separately",
+      "slot_pg": 1.83,
+      "slot_rk": 14,
+      "slot_of": 32,
+      "slot_l10": 2.0
+     },
+     {
+      "line": 3,
+      "players": [
+       "Ilya Mikheyev",
+       "Zemgus Girgensons",
+       "Victor Hedman"
+      ],
+      "trio_gp": 0,
+      "core": [
+       "Ilya Mikheyev",
+       "Zemgus Girgensons"
+      ],
+      "core_gp": 29,
+      "core_pg": 0.72,
+      "tag": "established",
+      "pg": 0.67,
+      "pg_kind": "separately",
+      "slot_pg": 1.11,
+      "slot_rk": 23,
+      "slot_of": 32,
+      "slot_l10": 0.7
+     },
+     {
+      "line": 4,
+      "players": [
+       "Jeffrey Viel",
+       "Lucas Mercuri",
+       "Scott Sabourin"
+      ],
+      "trio_gp": 0,
+      "core": [
+       "Lucas Mercuri",
+       "Scott Sabourin"
+      ],
+      "core_gp": 9,
+      "core_pg": 0.22,
+      "tag": "familiar",
+      "pg": 0.26,
+      "pg_kind": "separately",
+      "slot_pg": 0.47,
+      "slot_rk": 26,
+      "slot_of": 32,
+      "slot_l10": 0.4
+     }
+    ]
    },
    "BOS": {
     "team": "BOS",
@@ -88401,24 +88738,6 @@
     },
     "moves": [
      {
-      "name": "Casey Mittelstadt",
-      "player_id": 8479999,
-      "pos": "LW",
-      "sec": "F",
-      "to": 1,
-      "pp_to": 2,
-      "mates": [
-       "Zacha",
-       "Pastrnak"
-      ],
-      "ppg": 0.61,
-      "kind": "up",
-      "from": 3,
-      "pp_from": 2,
-      "line_changed": true,
-      "impact": 2.28
-     },
-     {
       "name": "Pavel Zacha",
       "player_id": 8478401,
       "pos": "C",
@@ -88434,7 +88753,69 @@
       "from": 2,
       "pp_from": 1,
       "line_changed": true,
-      "impact": 1.72
+      "impact": 0.996,
+      "seat_to": {
+       "pair_gp": 4,
+       "gp": 4,
+       "pg": null,
+       "share": null,
+       "who": []
+      },
+      "seat_from": {
+       "pair_gp": 2,
+       "gp": 2,
+       "pg": null,
+       "share": null,
+       "who": []
+      }
+     },
+     {
+      "name": "Casey Mittelstadt",
+      "player_id": 8479999,
+      "pos": "LW",
+      "sec": "F",
+      "to": 1,
+      "pp_to": 2,
+      "mates": [
+       "Zacha",
+       "Pastrnak"
+      ],
+      "ppg": 0.61,
+      "kind": "up",
+      "from": 3,
+      "pp_from": 2,
+      "line_changed": true,
+      "impact": 0.905,
+      "seat_to": {
+       "pair_gp": 21,
+       "gp": 21,
+       "pg": 0.81,
+       "share": 0.29,
+       "who": [
+        {
+         "name": "JJ Peterka",
+         "gp": 12,
+         "pg": 0.67
+        },
+        {
+         "name": "Morgan Geekie",
+         "gp": 5,
+         "pg": 1.2
+        },
+        {
+         "name": "Casey Mittelstadt",
+         "gp": 4,
+         "pg": 0.75
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 1,
+       "gp": 1,
+       "pg": null,
+       "share": null,
+       "who": []
+      }
      },
      {
       "name": "Fraser Minten",
@@ -88452,7 +88833,21 @@
       "from": 1,
       "pp_from": 2,
       "line_changed": true,
-      "impact": 1.42
+      "impact": 0.873,
+      "seat_to": {
+       "pair_gp": 2,
+       "gp": 2,
+       "pg": null,
+       "share": null,
+       "who": []
+      },
+      "seat_from": {
+       "pair_gp": 1,
+       "gp": 1,
+       "pg": null,
+       "share": null,
+       "who": []
+      }
      },
      {
       "name": "Marat Khusnutdinov",
@@ -88470,7 +88865,37 @@
       "from": 1,
       "pp_from": null,
       "line_changed": true,
-      "impact": 1.38
+      "impact": 0.667,
+      "seat_to": {
+       "pair_gp": 6,
+       "gp": 5,
+       "pg": 0.4,
+       "share": 0.25,
+       "who": [
+        {
+         "name": "Fraser Minten",
+         "gp": 3,
+         "pg": 0.67
+        },
+        {
+         "name": "Morgan Geekie",
+         "gp": 1,
+         "pg": 0.0
+        },
+        {
+         "name": "Marat Khusnutdinov",
+         "gp": 1,
+         "pg": 0.0
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 2,
+       "gp": 2,
+       "pg": null,
+       "share": null,
+       "who": []
+      }
      },
      {
       "name": "Matthew Poitras",
@@ -88488,7 +88913,48 @@
       "from": 4,
       "pp_from": 2,
       "line_changed": true,
-      "impact": 0.52
+      "impact": 0.505,
+      "seat_to": {
+       "pair_gp": 6,
+       "gp": 6,
+       "pg": 0.83,
+       "share": 0.42,
+       "who": [
+        {
+         "name": "Fraser Minten",
+         "gp": 5,
+         "pg": 1.0
+        },
+        {
+         "name": "Matthew Poitras",
+         "gp": 1,
+         "pg": 0.0
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 32,
+       "gp": 32,
+       "pg": 0.34,
+       "share": 0.38,
+       "who": [
+        {
+         "name": "Sean Kuraly",
+         "gp": 17,
+         "pg": 0.24
+        },
+        {
+         "name": "Matthew Poitras",
+         "gp": 14,
+         "pg": 0.43
+        },
+        {
+         "name": "Ivan Ivan",
+         "gp": 1,
+         "pg": 1.0
+        }
+       ]
+      }
      },
      {
       "name": "Sean Kuraly",
@@ -88506,7 +88972,31 @@
       "from": null,
       "pp_from": null,
       "line_changed": true,
-      "impact": 0.4
+      "impact": 0.236,
+      "seat_to": {
+       "pair_gp": 32,
+       "gp": 32,
+       "pg": 0.34,
+       "share": 0.38,
+       "who": [
+        {
+         "name": "Sean Kuraly",
+         "gp": 17,
+         "pg": 0.24
+        },
+        {
+         "name": "Matthew Poitras",
+         "gp": 14,
+         "pg": 0.43
+        },
+        {
+         "name": "Ivan Ivan",
+         "gp": 1,
+         "pg": 1.0
+        }
+       ]
+      },
+      "seat_from": null
      }
     ],
     "out": [
@@ -88519,7 +89009,30 @@
       "ppg": 0.0,
       "status": "Not in lineup",
       "news": null,
-      "impact": 0
+      "impact": 0.255,
+      "seat_from": {
+       "pair_gp": 5,
+       "gp": 5,
+       "pg": 0.6,
+       "share": 0.38,
+       "who": [
+        {
+         "name": "Pavel Zacha",
+         "gp": 3,
+         "pg": 1.0
+        },
+        {
+         "name": "Elias Lindholm",
+         "gp": 1,
+         "pg": 0.0
+        },
+        {
+         "name": "Ivan Ivan",
+         "gp": 1,
+         "pg": 0.0
+        }
+       ]
+      }
      }
     ],
     "relabeled": [
@@ -88529,7 +89042,97 @@
       "b": 3
      }
     ],
-    "game_id": "02"
+    "game_id": "02",
+    "lines": [
+     {
+      "line": 1,
+      "players": [
+       "Casey Mittelstadt",
+       "Pavel Zacha",
+       "David Pastrnak"
+      ],
+      "trio_gp": 4,
+      "core": [
+       "Pavel Zacha",
+       "David Pastrnak"
+      ],
+      "core_gp": 21,
+      "core_pg": 1.95,
+      "tag": "established",
+      "pg": 2.49,
+      "pg_kind": "separately",
+      "slot_pg": 2.47,
+      "slot_rk": 11,
+      "slot_of": 32,
+      "slot_l10": 1.7
+     },
+     {
+      "line": 2,
+      "players": [
+       "James Hagens",
+       "Fraser Minten",
+       "Morgan Geekie"
+      ],
+      "trio_gp": 0,
+      "core": [
+       "Fraser Minten",
+       "Morgan Geekie"
+      ],
+      "core_gp": 14,
+      "core_pg": 1.29,
+      "tag": "familiar",
+      "pg": 2.12,
+      "pg_kind": "separately",
+      "slot_pg": 2.14,
+      "slot_rk": 5,
+      "slot_of": 32,
+      "slot_l10": 2.4
+     },
+     {
+      "line": 3,
+      "players": [
+       "Marat Khusnutdinov",
+       "Matthew Poitras",
+       "JJ Peterka"
+      ],
+      "trio_gp": 1,
+      "core": [
+       "Marat Khusnutdinov",
+       "Matthew Poitras"
+      ],
+      "core_gp": 6,
+      "core_pg": 0.5,
+      "tag": "familiar",
+      "pg": 1.44,
+      "pg_kind": "separately",
+      "slot_pg": 1.44,
+      "slot_rk": 7,
+      "slot_of": 32,
+      "slot_l10": 1.2
+     },
+     {
+      "line": 4,
+      "players": [
+       "Tanner Jeannot",
+       "Sean Kuraly",
+       "Mark Kastelic"
+      ],
+      "trio_gp": 17,
+      "core": [
+       "Tanner Jeannot",
+       "Mark Kastelic"
+      ],
+      "core_gp": 32,
+      "core_pg": 0.56,
+      "tag": "established",
+      "pg": 1.0,
+      "pg_kind": "together",
+      "slot_pg": 0.78,
+      "slot_rk": 18,
+      "slot_of": 32,
+      "slot_l10": 0.8
+     }
+    ]
    },
    "NYI": {
     "team": "NYI",
@@ -88595,24 +89198,6 @@
     },
     "moves": [
      {
-      "name": "Brayden Schenn",
-      "player_id": 8475170,
-      "pos": "C",
-      "sec": "F",
-      "to": 2,
-      "pp_to": 2,
-      "mates": [
-       "Heineman",
-       "Eklund"
-      ],
-      "ppg": 0.58,
-      "kind": "down",
-      "from": 2,
-      "pp_from": 1,
-      "line_changed": false,
-      "impact": 1.095
-     },
-     {
       "name": "Ondrej Palat",
       "player_id": 8476292,
       "pos": "RW",
@@ -88628,7 +89213,114 @@
       "from": 1,
       "pp_from": null,
       "line_changed": false,
-      "impact": 0.69
+      "impact": 0.268,
+      "seat_to": {
+       "pair_gp": 12,
+       "gp": 12,
+       "pg": 0.67,
+       "share": 0.38,
+       "who": [
+        {
+         "name": "Bo Horvat",
+         "gp": 6,
+         "pg": 0.67
+        },
+        {
+         "name": "Emil Heineman",
+         "gp": 5,
+         "pg": 0.6
+        },
+        {
+         "name": "Ondrej Palat",
+         "gp": 1,
+         "pg": 1.0
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 12,
+       "gp": 12,
+       "pg": 0.67,
+       "share": 0.38,
+       "who": [
+        {
+         "name": "Bo Horvat",
+         "gp": 6,
+         "pg": 0.67
+        },
+        {
+         "name": "Emil Heineman",
+         "gp": 5,
+         "pg": 0.6
+        },
+        {
+         "name": "Ondrej Palat",
+         "gp": 1,
+         "pg": 1.0
+        }
+       ]
+      }
+     },
+     {
+      "name": "Brayden Schenn",
+      "player_id": 8475170,
+      "pos": "C",
+      "sec": "F",
+      "to": 2,
+      "pp_to": 2,
+      "mates": [
+       "Heineman",
+       "Eklund"
+      ],
+      "ppg": 0.58,
+      "kind": "down",
+      "from": 2,
+      "pp_from": 1,
+      "line_changed": false,
+      "impact": 0.234,
+      "seat_to": {
+       "pair_gp": 18,
+       "gp": 18,
+       "pg": 0.67,
+       "share": 0.35,
+       "who": [
+        {
+         "name": "Brayden Schenn",
+         "gp": 18,
+         "pg": 0.67
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 18,
+       "gp": 18,
+       "pg": 0.67,
+       "share": 0.35,
+       "who": [
+        {
+         "name": "Brayden Schenn",
+         "gp": 18,
+         "pg": 0.67
+        }
+       ]
+      }
+     },
+     {
+      "name": "Matthew Kessel",
+      "player_id": 8482516,
+      "pos": "RD",
+      "sec": "D",
+      "to": 2,
+      "pp_to": 2,
+      "mates": [
+       "Pelech"
+      ],
+      "ppg": 0.28,
+      "kind": "up",
+      "from": 2,
+      "pp_from": null,
+      "line_changed": false,
+      "impact": 0.022
      },
      {
       "name": "Jean-Gabriel Pageau",
@@ -88646,29 +89338,116 @@
       "from": 3,
       "pp_from": 2,
       "line_changed": false,
-      "impact": 0.27
-     },
-     {
-      "name": "Matthew Kessel",
-      "player_id": 8482516,
-      "pos": "RD",
-      "sec": "D",
-      "to": 2,
-      "pp_to": 2,
-      "mates": [
-       "Pelech"
-      ],
-      "ppg": 0.28,
-      "kind": "up",
-      "from": 2,
-      "pp_from": null,
-      "line_changed": false,
-      "impact": 0.215
+      "impact": -0.079,
+      "seat_to": {
+       "pair_gp": 1,
+       "gp": 1,
+       "pg": null,
+       "share": null,
+       "who": []
+      },
+      "seat_from": {
+       "pair_gp": 1,
+       "gp": 1,
+       "pg": null,
+       "share": null,
+       "who": []
+      }
      }
     ],
     "out": [],
     "relabeled": [],
-    "game_id": "02"
+    "game_id": "02",
+    "lines": [
+     {
+      "line": 1,
+      "players": [
+       "Simon Holmstrom",
+       "Mathew Barzal",
+       "Ondrej Palat"
+      ],
+      "trio_gp": 1,
+      "core": [
+       "Simon Holmstrom",
+       "Mathew Barzal"
+      ],
+      "core_gp": 12,
+      "core_pg": 1.08,
+      "tag": "familiar",
+      "pg": 1.67,
+      "pg_kind": "separately",
+      "slot_pg": 1.47,
+      "slot_rk": 31,
+      "slot_of": 32,
+      "slot_l10": 1.3
+     },
+     {
+      "line": 2,
+      "players": [
+       "Emil Heineman",
+       "Brayden Schenn",
+       "Victor Eklund"
+      ],
+      "trio_gp": 18,
+      "core": [
+       "Brayden Schenn",
+       "Victor Eklund"
+      ],
+      "core_gp": 33,
+      "core_pg": 1.12,
+      "tag": "established",
+      "pg": 1.89,
+      "pg_kind": "together",
+      "slot_pg": 1.97,
+      "slot_rk": 11,
+      "slot_of": 32,
+      "slot_l10": 1.2
+     },
+     {
+      "line": 3,
+      "players": [
+       "Quinn Finley",
+       "Jean-Gabriel Pageau",
+       "Matias Maccelli"
+      ],
+      "trio_gp": 1,
+      "core": [
+       "Jean-Gabriel Pageau",
+       "Matias Maccelli"
+      ],
+      "core_gp": 7,
+      "core_pg": 0.71,
+      "tag": "familiar",
+      "pg": 1.55,
+      "pg_kind": "separately",
+      "slot_pg": 1.03,
+      "slot_rk": 29,
+      "slot_of": 32,
+      "slot_l10": 1.6
+     },
+     {
+      "line": 4,
+      "players": [
+       "Kyle MacLean",
+       "Casey Cizikas",
+       "Pierre Engvall"
+      ],
+      "trio_gp": 1,
+      "core": [
+       "Kyle MacLean",
+       "Casey Cizikas"
+      ],
+      "core_gp": 8,
+      "core_pg": 0.25,
+      "tag": "familiar",
+      "pg": 0.19,
+      "pg_kind": "separately",
+      "slot_pg": 0.86,
+      "slot_rk": 11,
+      "slot_of": 32,
+      "slot_l10": 0.8
+     }
+    ]
    },
    "NJD": {
     "team": "NJD",
@@ -88750,7 +89529,33 @@
       "from": 1,
       "pp_from": 1,
       "line_changed": false,
-      "impact": 1.395
+      "impact": 0.323,
+      "seat_to": {
+       "pair_gp": 13,
+       "gp": 13,
+       "pg": 1.15,
+       "share": 0.31,
+       "who": [
+        {
+         "name": "Timo Meier",
+         "gp": 13,
+         "pg": 1.15
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 13,
+       "gp": 13,
+       "pg": 1.15,
+       "share": 0.31,
+       "who": [
+        {
+         "name": "Timo Meier",
+         "gp": 13,
+         "pg": 1.15
+        }
+       ]
+      }
      },
      {
       "name": "Jesper Bratt",
@@ -88768,12 +89573,148 @@
       "from": 3,
       "pp_from": 2,
       "line_changed": false,
-      "impact": 1.35
+      "impact": 0.31,
+      "seat_to": {
+       "pair_gp": 16,
+       "gp": 16,
+       "pg": 0.38,
+       "share": 0.24,
+       "who": [
+        {
+         "name": "Jesper Boqvist",
+         "gp": 7,
+         "pg": 0.43
+        },
+        {
+         "name": "Jesper Bratt",
+         "gp": 4,
+         "pg": 0.0
+        },
+        {
+         "name": "Stefan Noesen",
+         "gp": 3,
+         "pg": 1.0
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 16,
+       "gp": 16,
+       "pg": 0.38,
+       "share": 0.24,
+       "who": [
+        {
+         "name": "Jesper Boqvist",
+         "gp": 7,
+         "pg": 0.43
+        },
+        {
+         "name": "Jesper Bratt",
+         "gp": 4,
+         "pg": 0.0
+        },
+        {
+         "name": "Stefan Noesen",
+         "gp": 3,
+         "pg": 1.0
+        }
+       ]
+      }
      }
     ],
     "out": [],
     "relabeled": [],
-    "game_id": "03"
+    "game_id": "03",
+    "lines": [
+     {
+      "line": 1,
+      "players": [
+       "Timo Meier",
+       "Jack Hughes",
+       "Connor Brown"
+      ],
+      "trio_gp": 13,
+      "core": [
+       "Timo Meier",
+       "Jack Hughes"
+      ],
+      "core_gp": 14,
+      "core_pg": 2.71,
+      "tag": "familiar",
+      "pg": 3.77,
+      "pg_kind": "together",
+      "slot_pg": 3.11,
+      "slot_rk": 4,
+      "slot_of": 32,
+      "slot_l10": 4.2
+     },
+     {
+      "line": 2,
+      "players": [
+       "Arseny Gritsyuk",
+       "Nico Hischier",
+       "Luke Evangelista"
+      ],
+      "trio_gp": 9,
+      "core": [
+       "Nico Hischier",
+       "Luke Evangelista"
+      ],
+      "core_gp": 28,
+      "core_pg": 1.79,
+      "tag": "established",
+      "pg": 2.66,
+      "pg_kind": "separately",
+      "slot_pg": 1.92,
+      "slot_rk": 13,
+      "slot_of": 32,
+      "slot_l10": 2.6
+     },
+     {
+      "line": 3,
+      "players": [
+       "Anthony Mantha",
+       "Evan Rodrigues",
+       "Jesper Bratt"
+      ],
+      "trio_gp": 4,
+      "core": [
+       "Anthony Mantha",
+       "Evan Rodrigues"
+      ],
+      "core_gp": 16,
+      "core_pg": 1.19,
+      "tag": "established",
+      "pg": 1.68,
+      "pg_kind": "separately",
+      "slot_pg": 1.81,
+      "slot_rk": 3,
+      "slot_of": 32,
+      "slot_l10": 1.8
+     },
+     {
+      "line": 4,
+      "players": [
+       "Amadeus Lombardi",
+       "Cody Glass",
+       "Jesper Boqvist"
+      ],
+      "trio_gp": 9,
+      "core": [
+       "Cody Glass",
+       "Jesper Boqvist"
+      ],
+      "core_gp": 20,
+      "core_pg": 0.8,
+      "tag": "established",
+      "pg": 0.95,
+      "pg_kind": "separately",
+      "slot_pg": 1.19,
+      "slot_rk": 5,
+      "slot_of": 32,
+      "slot_l10": 1.1
+     }
+    ]
    },
    "NYR": {
     "team": "NYR",
@@ -88855,7 +89796,53 @@
       "from": 2,
       "pp_from": 2,
       "line_changed": false,
-      "impact": 0.32
+      "impact": -0.06,
+      "seat_to": {
+       "pair_gp": 14,
+       "gp": 14,
+       "pg": 0.5,
+       "share": 0.29,
+       "who": [
+        {
+         "name": "Tye Kartye",
+         "gp": 10,
+         "pg": 0.4
+        },
+        {
+         "name": "Oliver Bjorkstrand",
+         "gp": 3,
+         "pg": 0.33
+        },
+        {
+         "name": "Will Cuylle",
+         "gp": 1,
+         "pg": 2.0
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 14,
+       "gp": 14,
+       "pg": 0.5,
+       "share": 0.29,
+       "who": [
+        {
+         "name": "Tye Kartye",
+         "gp": 10,
+         "pg": 0.4
+        },
+        {
+         "name": "Oliver Bjorkstrand",
+         "gp": 3,
+         "pg": 0.33
+        },
+        {
+         "name": "Will Cuylle",
+         "gp": 1,
+         "pg": 2.0
+        }
+       ]
+      }
      },
      {
       "name": "Ryan McLeod",
@@ -88873,12 +89860,145 @@
       "from": 3,
       "pp_from": null,
       "line_changed": false,
-      "impact": 0.195
+      "impact": -0.108,
+      "seat_to": {
+       "pair_gp": 5,
+       "gp": 5,
+       "pg": 1.0,
+       "share": 0.38,
+       "who": [
+        {
+         "name": "J.T. Miller",
+         "gp": 2,
+         "pg": 2.0
+        },
+        {
+         "name": "Mika Zibanejad",
+         "gp": 1,
+         "pg": 1.0
+        },
+        {
+         "name": "Noah Laba",
+         "gp": 1,
+         "pg": 0.0
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 5,
+       "gp": 5,
+       "pg": 1.0,
+       "share": 0.38,
+       "who": [
+        {
+         "name": "J.T. Miller",
+         "gp": 2,
+         "pg": 2.0
+        },
+        {
+         "name": "Mika Zibanejad",
+         "gp": 1,
+         "pg": 1.0
+        },
+        {
+         "name": "Noah Laba",
+         "gp": 1,
+         "pg": 0.0
+        }
+       ]
+      }
      }
     ],
     "out": [],
     "relabeled": [],
-    "game_id": "03"
+    "game_id": "03",
+    "lines": [
+     {
+      "line": 1,
+      "players": [
+       "Gabriel Perreault",
+       "Mika Zibanejad",
+       "Alexis Lafreni\u00e8re"
+      ],
+      "trio_gp": 0,
+      "core": null,
+      "core_gp": 0,
+      "core_pg": null,
+      "tag": "new",
+      "pg": 1.86,
+      "pg_kind": "separately",
+      "slot_pg": 1.76,
+      "slot_rk": 25,
+      "slot_of": 32,
+      "slot_l10": 1.9
+     },
+     {
+      "line": 2,
+      "players": [
+       "Tye Kartye",
+       "J.T. Miller",
+       "Pavel Dorofeyev"
+      ],
+      "trio_gp": 10,
+      "core": [
+       "Tye Kartye",
+       "J.T. Miller"
+      ],
+      "core_gp": 30,
+      "core_pg": 1.43,
+      "tag": "established",
+      "pg": 1.6,
+      "pg_kind": "together",
+      "slot_pg": 1.54,
+      "slot_rk": 23,
+      "slot_of": 32,
+      "slot_l10": 2.4
+     },
+     {
+      "line": 3,
+      "players": [
+       "Will Cuylle",
+       "Ryan McLeod",
+       "Vladimir Tarasenko"
+      ],
+      "trio_gp": 1,
+      "core": [
+       "Will Cuylle",
+       "Vladimir Tarasenko"
+      ],
+      "core_gp": 5,
+      "core_pg": 1.6,
+      "tag": "familiar",
+      "pg": 1.09,
+      "pg_kind": "separately",
+      "slot_pg": 0.65,
+      "slot_rk": 32,
+      "slot_of": 32,
+      "slot_l10": 0.4
+     },
+     {
+      "line": 4,
+      "players": [
+       "Max Sasson",
+       "Noah Laba",
+       "Jaroslav Chmelar"
+      ],
+      "trio_gp": 1,
+      "core": [
+       "Noah Laba",
+       "Jaroslav Chmelar"
+      ],
+      "core_gp": 9,
+      "core_pg": 0.33,
+      "tag": "familiar",
+      "pg": 0.51,
+      "pg_kind": "separately",
+      "slot_pg": 0.78,
+      "slot_rk": 17,
+      "slot_of": 32,
+      "slot_l10": 0.9
+     }
+    ]
    },
    "BUF": {
     "team": "BUF",
@@ -88960,7 +90080,37 @@
       "from": 3,
       "pp_from": 2,
       "line_changed": true,
-      "impact": 0.63
+      "impact": 0.738,
+      "seat_to": {
+       "pair_gp": 7,
+       "gp": 7,
+       "pg": 0.86,
+       "share": 0.33,
+       "who": [
+        {
+         "name": "Noah Ostlund",
+         "gp": 4,
+         "pg": 1.0
+        },
+        {
+         "name": "Josh Norris",
+         "gp": 2,
+         "pg": 0.5
+        },
+        {
+         "name": "Ryan McLeod",
+         "gp": 1,
+         "pg": 1.0
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 1,
+       "gp": 1,
+       "pg": null,
+       "share": null,
+       "who": []
+      }
      },
      {
       "name": "Justin Danforth",
@@ -88978,7 +90128,37 @@
       "from": 4,
       "pp_from": null,
       "line_changed": true,
-      "impact": 0.26
+      "impact": 0.22,
+      "seat_to": {
+       "pair_gp": 1,
+       "gp": 1,
+       "pg": null,
+       "share": null,
+       "who": []
+      },
+      "seat_from": {
+       "pair_gp": 24,
+       "gp": 22,
+       "pg": 0.18,
+       "share": 0.5,
+       "who": [
+        {
+         "name": "Tyson Kozak",
+         "gp": 14,
+         "pg": 0.21
+        },
+        {
+         "name": "Ryan McLeod",
+         "gp": 4,
+         "pg": 0.25
+        },
+        {
+         "name": "Justin Danforth",
+         "gp": 3,
+         "pg": 0.0
+        }
+       ]
+      }
      },
      {
       "name": "Jason Polin",
@@ -88996,7 +90176,31 @@
       "from": null,
       "pp_from": null,
       "line_changed": true,
-      "impact": 0.225
+      "impact": 0.112,
+      "seat_to": {
+       "pair_gp": 24,
+       "gp": 22,
+       "pg": 0.18,
+       "share": 0.5,
+       "who": [
+        {
+         "name": "Tyson Kozak",
+         "gp": 14,
+         "pg": 0.21
+        },
+        {
+         "name": "Ryan McLeod",
+         "gp": 4,
+         "pg": 0.25
+        },
+        {
+         "name": "Justin Danforth",
+         "gp": 3,
+         "pg": 0.0
+        }
+       ]
+      },
+      "seat_from": null
      }
     ],
     "out": [
@@ -89009,11 +90213,124 @@
       "ppg": 0.48,
       "status": "DTD",
       "news": "Kulich is out vs. Pittsburgh on Tuesday and is considered day-to-day.",
-      "impact": 0.48
+      "impact": 0.797,
+      "seat_from": {
+       "pair_gp": 7,
+       "gp": 7,
+       "pg": 0.86,
+       "share": 0.33,
+       "who": [
+        {
+         "name": "Noah Ostlund",
+         "gp": 4,
+         "pg": 1.0
+        },
+        {
+         "name": "Josh Norris",
+         "gp": 2,
+         "pg": 0.5
+        },
+        {
+         "name": "Ryan McLeod",
+         "gp": 1,
+         "pg": 1.0
+        }
+       ]
+      }
      }
     ],
     "relabeled": [],
-    "game_id": "04"
+    "game_id": "04",
+    "lines": [
+     {
+      "line": 1,
+      "players": [
+       "Zach Benson",
+       "Tage Thompson",
+       "Josh Doan"
+      ],
+      "trio_gp": 5,
+      "core": [
+       "Zach Benson",
+       "Tage Thompson"
+      ],
+      "core_gp": 23,
+      "core_pg": 2.65,
+      "tag": "established",
+      "pg": 2.62,
+      "pg_kind": "separately",
+      "slot_pg": 2.53,
+      "slot_rk": 9,
+      "slot_of": 32,
+      "slot_l10": 2.7
+     },
+     {
+      "line": 2,
+      "players": [
+       "Peyton Krebs",
+       "Konsta Helenius",
+       "Jack Quinn"
+      ],
+      "trio_gp": 0,
+      "core": [
+       "Peyton Krebs",
+       "Konsta Helenius"
+      ],
+      "core_gp": 8,
+      "core_pg": 0.75,
+      "tag": "familiar",
+      "pg": 1.81,
+      "pg_kind": "separately",
+      "slot_pg": 2.11,
+      "slot_rk": 6,
+      "slot_of": 32,
+      "slot_l10": 1.8
+     },
+     {
+      "line": 3,
+      "players": [
+       "Tyson Kozak",
+       "Josh Norris",
+       "Justin Danforth"
+      ],
+      "trio_gp": 0,
+      "core": [
+       "Josh Norris",
+       "Justin Danforth"
+      ],
+      "core_gp": 2,
+      "core_pg": 1.5,
+      "tag": "new",
+      "pg": 0.76,
+      "pg_kind": "separately",
+      "slot_pg": 1.08,
+      "slot_rk": 27,
+      "slot_of": 32,
+      "slot_l10": 1.7
+     },
+     {
+      "line": 4,
+      "players": [
+       "Beck Malenstyn",
+       "Sam Carrick",
+       "Jason Polin"
+      ],
+      "trio_gp": 0,
+      "core": [
+       "Beck Malenstyn",
+       "Sam Carrick"
+      ],
+      "core_gp": 24,
+      "core_pg": 0.17,
+      "tag": "established",
+      "pg": 0.19,
+      "pg_kind": "separately",
+      "slot_pg": 0.42,
+      "slot_rk": 29,
+      "slot_of": 32,
+      "slot_l10": 0.3
+     }
+    ]
    },
    "PIT": {
     "team": "PIT",
@@ -89094,7 +90411,7 @@
       "from": 3,
       "pp_from": 2,
       "line_changed": true,
-      "impact": 0.295
+      "impact": 0.029
      },
      {
       "name": "Kaedan Korczak",
@@ -89111,7 +90428,7 @@
       "from": 2,
       "pp_from": null,
       "line_changed": true,
-      "impact": 0.285
+      "impact": 0.028
      },
      {
       "name": "Nick Blankenburg",
@@ -89128,7 +90445,24 @@
       "from": null,
       "pp_from": null,
       "line_changed": true,
-      "impact": 0.27
+      "impact": 0.027
+     },
+     {
+      "name": "Declan Carlile",
+      "player_id": 8483398,
+      "pos": "LD",
+      "sec": "D",
+      "to": 2,
+      "pp_to": null,
+      "mates": [
+       "Letang"
+      ],
+      "ppg": 0.29,
+      "kind": "up",
+      "from": 3,
+      "pp_from": null,
+      "line_changed": true,
+      "impact": 0.022
      },
      {
       "name": "Elmer Soderblom",
@@ -89146,24 +90480,21 @@
       "from": 3,
       "pp_from": 2,
       "line_changed": false,
-      "impact": 0.22
-     },
-     {
-      "name": "Declan Carlile",
-      "player_id": 8483398,
-      "pos": "LD",
-      "sec": "D",
-      "to": 2,
-      "pp_to": null,
-      "mates": [
-       "Letang"
-      ],
-      "ppg": 0.29,
-      "kind": "up",
-      "from": 3,
-      "pp_from": null,
-      "line_changed": true,
-      "impact": 0.22
+      "impact": -0.098,
+      "seat_to": {
+       "pair_gp": 0,
+       "gp": 0,
+       "pg": null,
+       "share": null,
+       "who": []
+      },
+      "seat_from": {
+       "pair_gp": 0,
+       "gp": 0,
+       "pg": null,
+       "share": null,
+       "who": []
+      }
      },
      {
       "name": "Bill Zonnon",
@@ -89181,7 +90512,53 @@
       "from": 4,
       "pp_from": null,
       "line_changed": false,
-      "impact": 0.075
+      "impact": -0.154,
+      "seat_to": {
+       "pair_gp": 10,
+       "gp": 10,
+       "pg": 0.5,
+       "share": 0.36,
+       "who": [
+        {
+         "name": "Blake Lizotte",
+         "gp": 8,
+         "pg": 0.5
+        },
+        {
+         "name": "Nick Robertson",
+         "gp": 1,
+         "pg": 1.0
+        },
+        {
+         "name": "Bill Zonnon",
+         "gp": 1,
+         "pg": 0.0
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 10,
+       "gp": 10,
+       "pg": 0.5,
+       "share": 0.36,
+       "who": [
+        {
+         "name": "Blake Lizotte",
+         "gp": 8,
+         "pg": 0.5
+        },
+        {
+         "name": "Nick Robertson",
+         "gp": 1,
+         "pg": 1.0
+        },
+        {
+         "name": "Bill Zonnon",
+         "gp": 1,
+         "pg": 0.0
+        }
+       ]
+      }
      }
     ],
     "out": [
@@ -89194,11 +90571,101 @@
       "ppg": 0.34,
       "status": "DTD",
       "news": "Girard (lower body) is out vs. Buffalo on Tuesday and is considered day-to-day.",
-      "impact": 0.34
+      "impact": 0.034
      }
     ],
     "relabeled": [],
-    "game_id": "04"
+    "game_id": "04",
+    "lines": [
+     {
+      "line": 1,
+      "players": [
+       "Tommy Novak",
+       "Sidney Crosby",
+       "Bryan Rust"
+      ],
+      "trio_gp": 1,
+      "core": [
+       "Sidney Crosby",
+       "Bryan Rust"
+      ],
+      "core_gp": 16,
+      "core_pg": 1.25,
+      "tag": "established",
+      "pg": 1.89,
+      "pg_kind": "separately",
+      "slot_pg": 2.03,
+      "slot_rk": 21,
+      "slot_of": 32,
+      "slot_l10": 2.2
+     },
+     {
+      "line": 2,
+      "players": [
+       "Rutger McGroarty",
+       "Ben Kindel",
+       "Ville Koivunen"
+      ],
+      "trio_gp": 1,
+      "core": [
+       "Rutger McGroarty",
+       "Ville Koivunen"
+      ],
+      "core_gp": 14,
+      "core_pg": 1.0,
+      "tag": "familiar",
+      "pg": 1.52,
+      "pg_kind": "separately",
+      "slot_pg": 1.58,
+      "slot_rk": 21,
+      "slot_of": 32,
+      "slot_l10": 2.0
+     },
+     {
+      "line": 3,
+      "players": [
+       "Elmer Soderblom",
+       "Hendrix Lapierre",
+       "Nicholas Robertson"
+      ],
+      "trio_gp": 0,
+      "core": [
+       "Elmer Soderblom",
+       "Hendrix Lapierre"
+      ],
+      "core_gp": 1,
+      "core_pg": 2.0,
+      "tag": "new",
+      "pg": 0.7,
+      "pg_kind": "separately",
+      "slot_pg": 1.17,
+      "slot_rk": 20,
+      "slot_of": 32,
+      "slot_l10": 1.5
+     },
+     {
+      "line": 4,
+      "players": [
+       "Connor Dewar",
+       "Bill Zonnon",
+       "Atley Calvert"
+      ],
+      "trio_gp": 1,
+      "core": [
+       "Connor Dewar",
+       "Atley Calvert"
+      ],
+      "core_gp": 10,
+      "core_pg": 0.9,
+      "tag": "familiar",
+      "pg": 0.73,
+      "pg_kind": "separately",
+      "slot_pg": 1.08,
+      "slot_rk": 7,
+      "slot_of": 32,
+      "slot_l10": 1.0
+     }
+    ]
    },
    "MTL": {
     "team": "MTL",
@@ -89280,24 +90747,31 @@
       "from": null,
       "pp_from": null,
       "line_changed": true,
-      "impact": 0.93
-     },
-     {
-      "name": "David Reinbacher",
-      "player_id": 8484220,
-      "pos": "RD",
-      "sec": "D",
-      "to": 2,
-      "pp_to": null,
-      "mates": [
-       "Hutson"
-      ],
-      "ppg": 0.3,
-      "kind": "new",
-      "from": null,
-      "pp_from": null,
-      "line_changed": true,
-      "impact": 0.45
+      "impact": 0.329,
+      "seat_to": {
+       "pair_gp": 19,
+       "gp": 18,
+       "pg": 0.22,
+       "share": 0.25,
+       "who": [
+        {
+         "name": "Chris Kreider",
+         "gp": 5,
+         "pg": 0.6
+        },
+        {
+         "name": "Phillip Danault",
+         "gp": 5,
+         "pg": 0.0
+        },
+        {
+         "name": "Owen Beck",
+         "gp": 4,
+         "pg": 0.0
+        }
+       ]
+      },
+      "seat_from": null
      },
      {
       "name": "Owen Beck",
@@ -89315,7 +90789,54 @@
       "from": 3,
       "pp_from": null,
       "line_changed": true,
-      "impact": 0.42
+      "impact": 0.215,
+      "seat_to": {
+       "pair_gp": 0,
+       "gp": 0,
+       "pg": null,
+       "share": null,
+       "who": []
+      },
+      "seat_from": {
+       "pair_gp": 19,
+       "gp": 18,
+       "pg": 0.22,
+       "share": 0.25,
+       "who": [
+        {
+         "name": "Chris Kreider",
+         "gp": 5,
+         "pg": 0.6
+        },
+        {
+         "name": "Phillip Danault",
+         "gp": 5,
+         "pg": 0.0
+        },
+        {
+         "name": "Owen Beck",
+         "gp": 4,
+         "pg": 0.0
+        }
+       ]
+      }
+     },
+     {
+      "name": "David Reinbacher",
+      "player_id": 8484220,
+      "pos": "RD",
+      "sec": "D",
+      "to": 2,
+      "pp_to": null,
+      "mates": [
+       "Hutson"
+      ],
+      "ppg": 0.3,
+      "kind": "new",
+      "from": null,
+      "pp_from": null,
+      "line_changed": true,
+      "impact": 0.045
      },
      {
       "name": "Alexandre Carrier",
@@ -89332,7 +90853,7 @@
       "from": 1,
       "pp_from": null,
       "line_changed": true,
-      "impact": 0.39
+      "impact": 0.039
      },
      {
       "name": "Noah Dobson",
@@ -89349,7 +90870,7 @@
       "from": 2,
       "pp_from": 2,
       "line_changed": true,
-      "impact": 0.225
+      "impact": 0.023
      }
     ],
     "out": [
@@ -89362,7 +90883,14 @@
       "ppg": 0.19,
       "status": "Not in lineup",
       "news": null,
-      "impact": 0.19
+      "impact": 0.26,
+      "seat_from": {
+       "pair_gp": 0,
+       "gp": 0,
+       "pg": null,
+       "share": null,
+       "who": []
+      }
      },
      {
       "name": "Adam Engstrom",
@@ -89373,11 +90901,101 @@
       "ppg": 0.08,
       "status": "Not in lineup",
       "news": null,
-      "impact": 0.08
+      "impact": 0.008
      }
     ],
     "relabeled": [],
-    "game_id": "05"
+    "game_id": "05",
+    "lines": [
+     {
+      "line": 1,
+      "players": [
+       "Cole Caufield",
+       "Nick Suzuki",
+       "Juraj Slafkovsky"
+      ],
+      "trio_gp": 0,
+      "core": [
+       "Cole Caufield",
+       "Nick Suzuki"
+      ],
+      "core_gp": 28,
+      "core_pg": 1.93,
+      "tag": "established",
+      "pg": 2.54,
+      "pg_kind": "separately",
+      "slot_pg": 1.81,
+      "slot_rk": 24,
+      "slot_of": 32,
+      "slot_l10": 1.9
+     },
+     {
+      "line": 2,
+      "players": [
+       "Alex Newhook",
+       "Dylan Larkin",
+       "Oliver Kapanen"
+      ],
+      "trio_gp": 4,
+      "core": [
+       "Alex Newhook",
+       "Oliver Kapanen"
+      ],
+      "core_gp": 10,
+      "core_pg": 1.4,
+      "tag": "familiar",
+      "pg": 1.63,
+      "pg_kind": "separately",
+      "slot_pg": 1.11,
+      "slot_rk": 32,
+      "slot_of": 32,
+      "slot_l10": 1.1
+     },
+     {
+      "line": 3,
+      "players": [
+       "Chris Kreider",
+       "Jake Evans",
+       "Josh Anderson"
+      ],
+      "trio_gp": 5,
+      "core": [
+       "Jake Evans",
+       "Josh Anderson"
+      ],
+      "core_gp": 19,
+      "core_pg": 0.68,
+      "tag": "established",
+      "pg": 1.2,
+      "pg_kind": "separately",
+      "slot_pg": 1.05,
+      "slot_rk": 28,
+      "slot_of": 32,
+      "slot_l10": 0.9
+     },
+     {
+      "line": 4,
+      "players": [
+       "Zack Bolduc",
+       "Phillip Danault",
+       "Owen Beck"
+      ],
+      "trio_gp": 0,
+      "core": [
+       "Phillip Danault",
+       "Owen Beck"
+      ],
+      "core_gp": 1,
+      "core_pg": 1.0,
+      "tag": "new",
+      "pg": 0.54,
+      "pg_kind": "separately",
+      "slot_pg": 0.95,
+      "slot_rk": 9,
+      "slot_of": 32,
+      "slot_l10": 0.9
+     }
+    ]
    },
    "CBJ": {
     "team": "CBJ",
@@ -89459,7 +91077,27 @@
       "from": 2,
       "pp_from": 1,
       "line_changed": true,
-      "impact": 2.02
+      "impact": 0.948,
+      "seat_to": {
+       "pair_gp": 13,
+       "gp": 13,
+       "pg": 0.69,
+       "share": 0.31,
+       "who": [
+        {
+         "name": "Kent Johnson",
+         "gp": 13,
+         "pg": 0.69
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 3,
+       "gp": 3,
+       "pg": null,
+       "share": null,
+       "who": []
+      }
      },
      {
       "name": "Charlie Coyle",
@@ -89477,7 +91115,37 @@
       "from": 1,
       "pp_from": 1,
       "line_changed": true,
-      "impact": 1.62
+      "impact": 0.797,
+      "seat_to": {
+       "pair_gp": 0,
+       "gp": 0,
+       "pg": null,
+       "share": null,
+       "who": []
+      },
+      "seat_from": {
+       "pair_gp": 15,
+       "gp": 15,
+       "pg": 0.67,
+       "share": 0.4,
+       "who": [
+        {
+         "name": "Kent Johnson",
+         "gp": 11,
+         "pg": 0.73
+        },
+        {
+         "name": "Conor Garland",
+         "gp": 2,
+         "pg": 0.5
+        },
+        {
+         "name": "Charlie Coyle",
+         "gp": 2,
+         "pg": 0.5
+        }
+       ]
+      }
      },
      {
       "name": "Luca Del Bel Belluz",
@@ -89495,7 +91163,37 @@
       "from": 2,
       "pp_from": 1,
       "line_changed": true,
-      "impact": 1.22
+      "impact": 0.517,
+      "seat_to": {
+       "pair_gp": 27,
+       "gp": 25,
+       "pg": 0.44,
+       "share": 0.24,
+       "who": [
+        {
+         "name": "Luca Del Bel Belluz",
+         "gp": 13,
+         "pg": 0.62
+        },
+        {
+         "name": "Adam Fantilli",
+         "gp": 11,
+         "pg": 0.27
+        },
+        {
+         "name": "Sean Monahan",
+         "gp": 1,
+         "pg": 0.0
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 3,
+       "gp": 3,
+       "pg": null,
+       "share": null,
+       "who": []
+      }
      },
      {
       "name": "Valeri Nichushkin",
@@ -89513,7 +91211,48 @@
       "from": 3,
       "pp_from": 2,
       "line_changed": true,
-      "impact": 0.75
+      "impact": 0.363,
+      "seat_to": {
+       "pair_gp": 20,
+       "gp": 20,
+       "pg": 0.25,
+       "share": 0.17,
+       "who": [
+        {
+         "name": "Mathieu Olivier",
+         "gp": 15,
+         "pg": 0.33
+        },
+        {
+         "name": "Sean Monahan",
+         "gp": 4,
+         "pg": 0.0
+        },
+        {
+         "name": "Jack Williams",
+         "gp": 1,
+         "pg": 0.0
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 9,
+       "gp": 9,
+       "pg": 0.33,
+       "share": 0.43,
+       "who": [
+        {
+         "name": "Valeri Nichushkin",
+         "gp": 6,
+         "pg": 0.5
+        },
+        {
+         "name": "Cole Sillinger",
+         "gp": 3,
+         "pg": 0.0
+        }
+       ]
+      }
      },
      {
       "name": "Dmitri Voronkov",
@@ -89531,7 +91270,26 @@
       "from": null,
       "pp_from": null,
       "line_changed": true,
-      "impact": 0.42
+      "impact": 0.293,
+      "seat_to": {
+       "pair_gp": 9,
+       "gp": 9,
+       "pg": 0.33,
+       "share": 0.43,
+       "who": [
+        {
+         "name": "Valeri Nichushkin",
+         "gp": 6,
+         "pg": 0.5
+        },
+        {
+         "name": "Cole Sillinger",
+         "gp": 3,
+         "pg": 0.0
+        }
+       ]
+      },
+      "seat_from": null
      },
      {
       "name": "Damon Severson",
@@ -89548,7 +91306,7 @@
       "from": 1,
       "pp_from": null,
       "line_changed": false,
-      "impact": 0.315
+      "impact": 0.032
      }
     ],
     "out": [
@@ -89561,11 +91319,119 @@
       "ppg": 0.47,
       "status": "DTD",
       "news": "Fantilli (illness) is out vs. Montreal on Tuesday.",
-      "impact": 0.47
+      "impact": 0.667,
+      "seat_from": {
+       "pair_gp": 6,
+       "gp": 5,
+       "pg": 0.4,
+       "share": 0.29,
+       "who": [
+        {
+         "name": "Mathieu Olivier",
+         "gp": 3,
+         "pg": 0.33
+        },
+        {
+         "name": "Adam Fantilli",
+         "gp": 2,
+         "pg": 0.5
+        }
+       ]
+      }
      }
     ],
     "relabeled": [],
-    "game_id": "05"
+    "game_id": "05",
+    "lines": [
+     {
+      "line": 1,
+      "players": [
+       "Matthew Knies",
+       "Luca Del Bel Belluz",
+       "Kent Johnson"
+      ],
+      "trio_gp": 13,
+      "core": [
+       "Matthew Knies",
+       "Kent Johnson"
+      ],
+      "core_gp": 27,
+      "core_pg": 1.33,
+      "tag": "established",
+      "pg": 2.23,
+      "pg_kind": "together",
+      "slot_pg": 2.11,
+      "slot_rk": 20,
+      "slot_of": 32,
+      "slot_l10": 2.0
+     },
+     {
+      "line": 2,
+      "players": [
+       "Cole Sillinger",
+       "Charlie Coyle",
+       "Valeri Nichushkin"
+      ],
+      "trio_gp": 0,
+      "core": [
+       "Cole Sillinger",
+       "Charlie Coyle"
+      ],
+      "core_gp": 20,
+      "core_pg": 1.2,
+      "tag": "established",
+      "pg": 1.63,
+      "pg_kind": "separately",
+      "slot_pg": 1.31,
+      "slot_rk": 30,
+      "slot_of": 32,
+      "slot_l10": 1.7
+     },
+     {
+      "line": 3,
+      "players": [
+       "Dmitri Voronkov",
+       "Sean Monahan",
+       "Conor Garland"
+      ],
+      "trio_gp": 0,
+      "core": [
+       "Sean Monahan",
+       "Conor Garland"
+      ],
+      "core_gp": 9,
+      "core_pg": 0.44,
+      "tag": "familiar",
+      "pg": 0.83,
+      "pg_kind": "separately",
+      "slot_pg": 1.23,
+      "slot_rk": 15,
+      "slot_of": 32,
+      "slot_l10": 1.3
+     },
+     {
+      "line": 4,
+      "players": [
+       "Mikael Pyyhtia",
+       "Isac Lundestrom",
+       "Jack Williams"
+      ],
+      "trio_gp": 0,
+      "core": [
+       "Mikael Pyyhtia",
+       "Jack Williams"
+      ],
+      "core_gp": 10,
+      "core_pg": 0.4,
+      "tag": "familiar",
+      "pg": 0.62,
+      "pg_kind": "separately",
+      "slot_pg": 0.23,
+      "slot_rk": 32,
+      "slot_of": 32,
+      "slot_l10": 0.4
+     }
+    ]
    },
    "TOR": {
     "team": "TOR",
@@ -89646,7 +91512,7 @@
       "from": null,
       "pp_from": null,
       "line_changed": true,
-      "impact": 0.28
+      "impact": 0.028
      }
     ],
     "out": [
@@ -89659,11 +91525,101 @@
       "ppg": 0.09,
       "status": "Not in lineup",
       "news": null,
-      "impact": 0.09
+      "impact": 0.009
      }
     ],
     "relabeled": [],
-    "game_id": "06"
+    "game_id": "06",
+    "lines": [
+     {
+      "line": 1,
+      "players": [
+       "Kirill Marchenko",
+       "Auston Matthews",
+       "Jack Roslovic"
+      ],
+      "trio_gp": 6,
+      "core": [
+       "Auston Matthews",
+       "Jack Roslovic"
+      ],
+      "core_gp": 29,
+      "core_pg": 1.79,
+      "tag": "established",
+      "pg": 2.46,
+      "pg_kind": "separately",
+      "slot_pg": 2.24,
+      "slot_rk": 17,
+      "slot_of": 32,
+      "slot_l10": 1.1
+     },
+     {
+      "line": 2,
+      "players": [
+       "Nick Paul",
+       "John Tavares",
+       "Easton Cowan"
+      ],
+      "trio_gp": 1,
+      "core": [
+       "Nick Paul",
+       "Easton Cowan"
+      ],
+      "core_gp": 9,
+      "core_pg": 1.33,
+      "tag": "familiar",
+      "pg": 1.55,
+      "pg_kind": "separately",
+      "slot_pg": 1.66,
+      "slot_rk": 17,
+      "slot_of": 32,
+      "slot_l10": 0.9
+     },
+     {
+      "line": 3,
+      "players": [
+       "Gavin McKenna",
+       "Colton Sissons",
+       "William Nylander"
+      ],
+      "trio_gp": 1,
+      "core": [
+       "Gavin McKenna",
+       "Colton Sissons"
+      ],
+      "core_gp": 17,
+      "core_pg": 0.94,
+      "tag": "established",
+      "pg": 1.64,
+      "pg_kind": "separately",
+      "slot_pg": 1.21,
+      "slot_rk": 17,
+      "slot_of": 32,
+      "slot_l10": 0.8
+     },
+     {
+      "line": 4,
+      "players": [
+       "Brandon Duhaime",
+       "Teddy Blueger",
+       "Dakota Joshua"
+      ],
+      "trio_gp": 7,
+      "core": [
+       "Brandon Duhaime",
+       "Teddy Blueger"
+      ],
+      "core_gp": 37,
+      "core_pg": 0.35,
+      "tag": "established",
+      "pg": 0.5,
+      "pg_kind": "separately",
+      "slot_pg": 0.45,
+      "slot_rk": 27,
+      "slot_of": 32,
+      "slot_l10": 0.3
+     }
+    ]
    },
    "DET": {
     "team": "DET",
@@ -89730,24 +91686,6 @@
     },
     "moves": [
      {
-      "name": "Michael Brandsegg-Nyg\u00e5rd",
-      "player_id": 8484794,
-      "pos": "RW",
-      "sec": "F",
-      "to": 1,
-      "pp_to": 2,
-      "mates": [
-       "DeBrincat",
-       "Finnie"
-      ],
-      "ppg": 0.42,
-      "kind": "up",
-      "from": 1,
-      "pp_from": null,
-      "line_changed": false,
-      "impact": 0.285
-     },
-     {
       "name": "Nate Danielson",
       "player_id": 8484160,
       "pos": "C",
@@ -89763,7 +91701,95 @@
       "from": null,
       "pp_from": null,
       "line_changed": true,
-      "impact": 0.25
+      "impact": 0.116,
+      "seat_to": {
+       "pair_gp": 6,
+       "gp": 6,
+       "pg": 0.17,
+       "share": 0.2,
+       "who": [
+        {
+         "name": "Nate Danielson",
+         "gp": 4,
+         "pg": 0.0
+        },
+        {
+         "name": "Keegan Kolesar",
+         "gp": 1,
+         "pg": 1.0
+        },
+        {
+         "name": "Michael Rasmussen",
+         "gp": 1,
+         "pg": 0.0
+        }
+       ]
+      },
+      "seat_from": null
+     },
+     {
+      "name": "Michael Brandsegg-Nyg\u00e5rd",
+      "player_id": 8484794,
+      "pos": "RW",
+      "sec": "F",
+      "to": 1,
+      "pp_to": 2,
+      "mates": [
+       "DeBrincat",
+       "Finnie"
+      ],
+      "ppg": 0.42,
+      "kind": "up",
+      "from": 1,
+      "pp_from": null,
+      "line_changed": false,
+      "impact": -0.073,
+      "seat_to": {
+       "pair_gp": 26,
+       "gp": 25,
+       "pg": 0.68,
+       "share": 0.34,
+       "who": [
+        {
+         "name": "Michael Brandsegg-Nyg\u00c3\u00a5rd",
+         "gp": 12,
+         "pg": 0.58
+        },
+        {
+         "name": "Viktor Arvidsson",
+         "gp": 10,
+         "pg": 0.9
+        },
+        {
+         "name": "Marco Kasper",
+         "gp": 3,
+         "pg": 0.33
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 26,
+       "gp": 25,
+       "pg": 0.68,
+       "share": 0.34,
+       "who": [
+        {
+         "name": "Michael Brandsegg-Nyg\u00c3\u00a5rd",
+         "gp": 12,
+         "pg": 0.58
+        },
+        {
+         "name": "Viktor Arvidsson",
+         "gp": 10,
+         "pg": 0.9
+        },
+        {
+         "name": "Marco Kasper",
+         "gp": 3,
+         "pg": 0.33
+        }
+       ]
+      }
      },
      {
       "name": "Kirby Dach",
@@ -89781,7 +91807,43 @@
       "from": 3,
       "pp_from": 2,
       "line_changed": false,
-      "impact": 0.245
+      "impact": -0.089,
+      "seat_to": {
+       "pair_gp": 6,
+       "gp": 6,
+       "pg": 0.67,
+       "share": 0.44,
+       "who": [
+        {
+         "name": "Kirby Dach",
+         "gp": 5,
+         "pg": 0.8
+        },
+        {
+         "name": "Michael Rasmussen",
+         "gp": 1,
+         "pg": 0.0
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 6,
+       "gp": 6,
+       "pg": 0.67,
+       "share": 0.44,
+       "who": [
+        {
+         "name": "Kirby Dach",
+         "gp": 5,
+         "pg": 0.8
+        },
+        {
+         "name": "Michael Rasmussen",
+         "gp": 1,
+         "pg": 0.0
+        }
+       ]
+      }
      }
     ],
     "out": [
@@ -89794,11 +91856,124 @@
       "ppg": 0.14,
       "status": "Not in lineup",
       "news": null,
-      "impact": 0.14
+      "impact": 0.124,
+      "seat_from": {
+       "pair_gp": 6,
+       "gp": 6,
+       "pg": 0.17,
+       "share": 0.2,
+       "who": [
+        {
+         "name": "Nate Danielson",
+         "gp": 4,
+         "pg": 0.0
+        },
+        {
+         "name": "Keegan Kolesar",
+         "gp": 1,
+         "pg": 1.0
+        },
+        {
+         "name": "Michael Rasmussen",
+         "gp": 1,
+         "pg": 0.0
+        }
+       ]
+      }
      }
     ],
     "relabeled": [],
-    "game_id": "06"
+    "game_id": "06",
+    "lines": [
+     {
+      "line": 1,
+      "players": [
+       "Alex DeBrincat",
+       "Emmitt Finnie",
+       "Michael Brandsegg-Nyg\u00e5rd"
+      ],
+      "trio_gp": 12,
+      "core": [
+       "Alex DeBrincat",
+       "Emmitt Finnie"
+      ],
+      "core_gp": 26,
+      "core_pg": 1.38,
+      "tag": "established",
+      "pg": 2.5,
+      "pg_kind": "together",
+      "slot_pg": 1.72,
+      "slot_rk": 26,
+      "slot_of": 32,
+      "slot_l10": 2.1
+     },
+     {
+      "line": 2,
+      "players": [
+       "Viktor Arvidsson",
+       "Andrew Copp",
+       "Lucas Raymond"
+      ],
+      "trio_gp": 6,
+      "core": [
+       "Andrew Copp",
+       "Lucas Raymond"
+      ],
+      "core_gp": 26,
+      "core_pg": 1.58,
+      "tag": "established",
+      "pg": 2.19,
+      "pg_kind": "separately",
+      "slot_pg": 2.08,
+      "slot_rk": 8,
+      "slot_of": 32,
+      "slot_l10": 2.2
+     },
+     {
+      "line": 3,
+      "players": [
+       "J.T. Compher",
+       "Kirby Dach",
+       "Keegan Kolesar"
+      ],
+      "trio_gp": 5,
+      "core": [
+       "J.T. Compher",
+       "Kirby Dach"
+      ],
+      "core_gp": 10,
+      "core_pg": 0.9,
+      "tag": "familiar",
+      "pg": 0.93,
+      "pg_kind": "separately",
+      "slot_pg": 0.83,
+      "slot_rk": 31,
+      "slot_of": 32,
+      "slot_l10": 0.6
+     },
+     {
+      "line": 4,
+      "players": [
+       "Marco Kasper",
+       "Nate Danielson",
+       "Carter Mazur"
+      ],
+      "trio_gp": 4,
+      "core": [
+       "Nate Danielson",
+       "Carter Mazur"
+      ],
+      "core_gp": 8,
+      "core_pg": 0.38,
+      "tag": "familiar",
+      "pg": 0.72,
+      "pg_kind": "separately",
+      "slot_pg": 0.61,
+      "slot_rk": 23,
+      "slot_of": 32,
+      "slot_l10": 0.7
+     }
+    ]
    },
    "WPG": {
     "team": "WPG",
@@ -89879,7 +92054,7 @@
       "from": 3,
       "pp_from": null,
       "line_changed": true,
-      "impact": 0.33
+      "impact": 0.033
      },
      {
       "name": "Haydn Fleury",
@@ -89896,7 +92071,7 @@
       "from": null,
       "pp_from": null,
       "line_changed": true,
-      "impact": 0.33
+      "impact": 0.033
      },
      {
       "name": "Vladislav Namestnikov",
@@ -89914,7 +92089,21 @@
       "from": 4,
       "pp_from": null,
       "line_changed": false,
-      "impact": 0.16
+      "impact": -0.121,
+      "seat_to": {
+       "pair_gp": 0,
+       "gp": 0,
+       "pg": null,
+       "share": null,
+       "who": []
+      },
+      "seat_from": {
+       "pair_gp": 0,
+       "gp": 0,
+       "pg": null,
+       "share": null,
+       "who": []
+      }
      }
     ],
     "out": [
@@ -89927,11 +92116,101 @@
       "ppg": 0.25,
       "status": "DTD",
       "news": "Salomonsson (personal) will be a game-time decision on Saturday.",
-      "impact": 0.25
+      "impact": 0.025
      }
     ],
     "relabeled": [],
-    "game_id": "07"
+    "game_id": "07",
+    "lines": [
+     {
+      "line": 1,
+      "players": [
+       "Kyle Connor",
+       "Mark Scheifele",
+       "Viggo Bj\u00f6rck"
+      ],
+      "trio_gp": 0,
+      "core": [
+       "Kyle Connor",
+       "Mark Scheifele"
+      ],
+      "core_gp": 36,
+      "core_pg": 2.25,
+      "tag": "established",
+      "pg": 2.59,
+      "pg_kind": "separately",
+      "slot_pg": 2.5,
+      "slot_rk": 10,
+      "slot_of": 32,
+      "slot_l10": 1.5
+     },
+     {
+      "line": 2,
+      "players": [
+       "Cole Perfetti",
+       "Morgan Barron",
+       "Gabriel Vilardi"
+      ],
+      "trio_gp": 2,
+      "core": [
+       "Cole Perfetti",
+       "Morgan Barron"
+      ],
+      "core_gp": 10,
+      "core_pg": 1.4,
+      "tag": "familiar",
+      "pg": 1.92,
+      "pg_kind": "separately",
+      "slot_pg": 1.32,
+      "slot_rk": 29,
+      "slot_of": 32,
+      "slot_l10": 1.7
+     },
+     {
+      "line": 3,
+      "players": [
+       "Alex Iafallo",
+       "Adam Lowry",
+       "Dawson Mercer"
+      ],
+      "trio_gp": 3,
+      "core": [
+       "Alex Iafallo",
+       "Adam Lowry"
+      ],
+      "core_gp": 23,
+      "core_pg": 0.7,
+      "tag": "established",
+      "pg": 1.27,
+      "pg_kind": "separately",
+      "slot_pg": 1.16,
+      "slot_rk": 21,
+      "slot_of": 32,
+      "slot_l10": 1.4
+     },
+     {
+      "line": 4,
+      "players": [
+       "Cole Koepke",
+       "Vladislav Namestnikov",
+       "Isak Rosen"
+      ],
+      "trio_gp": 0,
+      "core": [
+       "Cole Koepke",
+       "Vladislav Namestnikov"
+      ],
+      "core_gp": 9,
+      "core_pg": 0.56,
+      "tag": "familiar",
+      "pg": 0.51,
+      "pg_kind": "separately",
+      "slot_pg": 0.74,
+      "slot_rk": 20,
+      "slot_of": 32,
+      "slot_l10": 0.9
+     }
+    ]
    },
    "NSH": {
     "team": "NSH",
@@ -90013,7 +92292,33 @@
       "from": 2,
       "pp_from": 2,
       "line_changed": false,
-      "impact": 0.255
+      "impact": -0.085,
+      "seat_to": {
+       "pair_gp": 21,
+       "gp": 19,
+       "pg": 0.37,
+       "share": 0.2,
+       "who": [
+        {
+         "name": "Nils Hoglander",
+         "gp": 19,
+         "pg": 0.37
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 21,
+       "gp": 19,
+       "pg": 0.37,
+       "share": 0.2,
+       "who": [
+        {
+         "name": "Nils Hoglander",
+         "gp": 19,
+         "pg": 0.37
+        }
+       ]
+      }
      },
      {
       "name": "Ross Colton",
@@ -90031,12 +92336,138 @@
       "from": 4,
       "pp_from": null,
       "line_changed": false,
-      "impact": 0.255
+      "impact": -0.085,
+      "seat_to": {
+       "pair_gp": 36,
+       "gp": 34,
+       "pg": 0.35,
+       "share": 0.4,
+       "who": [
+        {
+         "name": "Ross Colton",
+         "gp": 28,
+         "pg": 0.39
+        },
+        {
+         "name": "Reid Schaefer",
+         "gp": 6,
+         "pg": 0.17
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 36,
+       "gp": 34,
+       "pg": 0.35,
+       "share": 0.4,
+       "who": [
+        {
+         "name": "Ross Colton",
+         "gp": 28,
+         "pg": 0.39
+        },
+        {
+         "name": "Reid Schaefer",
+         "gp": 6,
+         "pg": 0.17
+        }
+       ]
+      }
      }
     ],
     "out": [],
     "relabeled": [],
-    "game_id": "07"
+    "game_id": "07",
+    "lines": [
+     {
+      "line": 1,
+      "players": [
+       "Steven Stamkos",
+       "Ryan O'Reilly",
+       "Mavrik Bourque"
+      ],
+      "trio_gp": 22,
+      "core": [
+       "Steven Stamkos",
+       "Ryan O'Reilly"
+      ],
+      "core_gp": 31,
+      "core_pg": 2.23,
+      "tag": "established",
+      "pg": 3.14,
+      "pg_kind": "together",
+      "slot_pg": 1.92,
+      "slot_rk": 23,
+      "slot_of": 32,
+      "slot_l10": 2.1
+     },
+     {
+      "line": 2,
+      "players": [
+       "Filip Forsberg",
+       "Shane Wright",
+       "Nils Hoglander"
+      ],
+      "trio_gp": 19,
+      "core": [
+       "Filip Forsberg",
+       "Nils Hoglander"
+      ],
+      "core_gp": 26,
+      "core_pg": 1.54,
+      "tag": "established",
+      "pg": 1.84,
+      "pg_kind": "together",
+      "slot_pg": 1.61,
+      "slot_rk": 20,
+      "slot_of": 32,
+      "slot_l10": 1.5
+     },
+     {
+      "line": 3,
+      "players": [
+       "Nino Niederreiter",
+       "Alex Kerfoot",
+       "Jonathan Marchessault"
+      ],
+      "trio_gp": 0,
+      "core": [
+       "Nino Niederreiter",
+       "Jonathan Marchessault"
+      ],
+      "core_gp": 3,
+      "core_pg": 0.33,
+      "tag": "new",
+      "pg": 0.48,
+      "pg_kind": "separately",
+      "slot_pg": 1.33,
+      "slot_rk": 11,
+      "slot_of": 32,
+      "slot_l10": 1.1
+     },
+     {
+      "line": 4,
+      "players": [
+       "Ross Colton",
+       "Jack Drury",
+       "Adam Edstrom"
+      ],
+      "trio_gp": 28,
+      "core": [
+       "Jack Drury",
+       "Adam Edstrom"
+      ],
+      "core_gp": 36,
+      "core_pg": 0.5,
+      "tag": "established",
+      "pg": 0.93,
+      "pg_kind": "together",
+      "slot_pg": 1.22,
+      "slot_rk": 4,
+      "slot_of": 32,
+      "slot_l10": 2.4
+     }
+    ]
    },
    "CGY": {
     "team": "CGY",
@@ -90103,41 +92534,6 @@
     },
     "moves": [
      {
-      "name": "Aydar Suniev",
-      "player_id": 8484234,
-      "pos": "RW",
-      "sec": "F",
-      "to": 2,
-      "pp_to": 2,
-      "mates": [
-       "Farabee",
-       "Frost"
-      ],
-      "ppg": 0.34,
-      "kind": "up",
-      "from": 4,
-      "pp_from": 2,
-      "line_changed": true,
-      "impact": 0.98
-     },
-     {
-      "name": "Simon Nemec",
-      "player_id": 8483495,
-      "pos": "RD",
-      "sec": "D",
-      "to": 2,
-      "pp_to": 1,
-      "mates": [
-       "Hanley"
-      ],
-      "ppg": 0.43,
-      "kind": "up",
-      "from": 2,
-      "pp_from": 2,
-      "line_changed": false,
-      "impact": 0.87
-     },
-     {
       "name": "Matt Coronato",
       "player_id": 8482679,
       "pos": "RW",
@@ -90153,7 +92549,97 @@
       "from": 1,
       "pp_from": 1,
       "line_changed": true,
-      "impact": 0.74
+      "impact": 0.568,
+      "seat_to": {
+       "pair_gp": 14,
+       "gp": 14,
+       "pg": 0.43,
+       "share": 0.29,
+       "who": [
+        {
+         "name": "Matt Coronato",
+         "gp": 5,
+         "pg": 0.6
+        },
+        {
+         "name": "Joel Farabee",
+         "gp": 3,
+         "pg": 0.67
+        },
+        {
+         "name": "Rory Kerins",
+         "gp": 3,
+         "pg": 0.33
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 7,
+       "gp": 6,
+       "pg": 0.5,
+       "share": 0.33,
+       "who": [
+        {
+         "name": "Matt Coronato",
+         "gp": 6,
+         "pg": 0.5
+        }
+       ]
+      }
+     },
+     {
+      "name": "Aydar Suniev",
+      "player_id": 8484234,
+      "pos": "RW",
+      "sec": "F",
+      "to": 2,
+      "pp_to": 2,
+      "mates": [
+       "Farabee",
+       "Frost"
+      ],
+      "ppg": 0.34,
+      "kind": "up",
+      "from": 4,
+      "pp_from": 2,
+      "line_changed": true,
+      "impact": 0.406,
+      "seat_to": {
+       "pair_gp": 7,
+       "gp": 6,
+       "pg": 0.5,
+       "share": 0.33,
+       "who": [
+        {
+         "name": "Matt Coronato",
+         "gp": 6,
+         "pg": 0.5
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 23,
+       "gp": 22,
+       "pg": 0.27,
+       "share": 0.32,
+       "who": [
+        {
+         "name": "Maksim Tsyplakov",
+         "gp": 8,
+         "pg": 0.25
+        },
+        {
+         "name": "Brennan Othmann",
+         "gp": 5,
+         "pg": 0.0
+        },
+        {
+         "name": "Aydar Suniev",
+         "gp": 4,
+         "pg": 0.5
+        }
+       ]
+      }
      },
      {
       "name": "Ryan Strome",
@@ -90171,7 +92657,70 @@
       "from": 3,
       "pp_from": 2,
       "line_changed": true,
-      "impact": 0.58
+      "impact": 0.405,
+      "seat_to": {
+       "pair_gp": 23,
+       "gp": 22,
+       "pg": 0.27,
+       "share": 0.32,
+       "who": [
+        {
+         "name": "Maksim Tsyplakov",
+         "gp": 8,
+         "pg": 0.25
+        },
+        {
+         "name": "Brennan Othmann",
+         "gp": 5,
+         "pg": 0.0
+        },
+        {
+         "name": "Aydar Suniev",
+         "gp": 4,
+         "pg": 0.5
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 14,
+       "gp": 14,
+       "pg": 0.43,
+       "share": 0.29,
+       "who": [
+        {
+         "name": "Matt Coronato",
+         "gp": 5,
+         "pg": 0.6
+        },
+        {
+         "name": "Joel Farabee",
+         "gp": 3,
+         "pg": 0.67
+        },
+        {
+         "name": "Rory Kerins",
+         "gp": 3,
+         "pg": 0.33
+        }
+       ]
+      }
+     },
+     {
+      "name": "Simon Nemec",
+      "player_id": 8483495,
+      "pos": "RD",
+      "sec": "D",
+      "to": 2,
+      "pp_to": 1,
+      "mates": [
+       "Hanley"
+      ],
+      "ppg": 0.43,
+      "kind": "up",
+      "from": 2,
+      "pp_from": 2,
+      "line_changed": false,
+      "impact": 0.087
      },
      {
       "name": "Joel Hanley",
@@ -90188,7 +92737,24 @@
       "from": null,
       "pp_from": null,
       "line_changed": true,
-      "impact": 0.31
+      "impact": 0.031
+     },
+     {
+      "name": "Brayden Pachal",
+      "player_id": 8481167,
+      "pos": "RD",
+      "sec": "D",
+      "to": 3,
+      "pp_to": null,
+      "mates": [
+       "Kuznetsov"
+      ],
+      "ppg": 0.0,
+      "kind": "new",
+      "from": null,
+      "pp_from": null,
+      "line_changed": true,
+      "impact": 0.015
      },
      {
       "name": "Adam Klapka",
@@ -90206,24 +92772,37 @@
       "from": 4,
       "pp_from": null,
       "line_changed": false,
-      "impact": 0.235
-     },
-     {
-      "name": "Brayden Pachal",
-      "player_id": 8481167,
-      "pos": "RD",
-      "sec": "D",
-      "to": 3,
-      "pp_to": null,
-      "mates": [
-       "Kuznetsov"
-      ],
-      "ppg": 0.0,
-      "kind": "new",
-      "from": null,
-      "pp_from": null,
-      "line_changed": true,
-      "impact": 0.15
+      "impact": -0.093,
+      "seat_to": {
+       "pair_gp": 0,
+       "gp": 0,
+       "pg": null,
+       "share": null,
+       "who": []
+      },
+      "seat_from": {
+       "pair_gp": 13,
+       "gp": 13,
+       "pg": 0.38,
+       "share": 0.36,
+       "who": [
+        {
+         "name": "Maksim Tsyplakov",
+         "gp": 5,
+         "pg": 0.4
+        },
+        {
+         "name": "Adam Klapka",
+         "gp": 4,
+         "pg": 0.75
+        },
+        {
+         "name": "William Stromgren",
+         "gp": 2,
+         "pg": 0.0
+        }
+       ]
+      }
      }
     ],
     "out": [
@@ -90236,7 +92815,7 @@
       "ppg": 0.36,
       "status": "DTD",
       "news": "Parekh is out vs. Florida on Saturday with an upper-body injury.",
-      "impact": 0.66
+      "impact": 0.066
      },
      {
       "name": "Andreas Englund",
@@ -90247,7 +92826,7 @@
       "ppg": 0.08,
       "status": "Not in lineup",
       "news": null,
-      "impact": 0.08
+      "impact": 0.008
      }
     ],
     "relabeled": [
@@ -90257,7 +92836,97 @@
       "b": 2
      }
     ],
-    "game_id": "08"
+    "game_id": "08",
+    "lines": [
+     {
+      "line": 1,
+      "players": [
+       "Jonathan Huberdeau",
+       "Martin Pospisil",
+       "Matvei Gridin"
+      ],
+      "trio_gp": 3,
+      "core": [
+       "Martin Pospisil",
+       "Matvei Gridin"
+      ],
+      "core_gp": 28,
+      "core_pg": 1.18,
+      "tag": "established",
+      "pg": 1.65,
+      "pg_kind": "separately",
+      "slot_pg": 1.59,
+      "slot_rk": 30,
+      "slot_of": 32,
+      "slot_l10": 1.2
+     },
+     {
+      "line": 2,
+      "players": [
+       "Joel Farabee",
+       "Morgan Frost",
+       "Aydar Suniev"
+      ],
+      "trio_gp": 0,
+      "core": [
+       "Morgan Frost",
+       "Aydar Suniev"
+      ],
+      "core_gp": 14,
+      "core_pg": 1.21,
+      "tag": "familiar",
+      "pg": 1.6,
+      "pg_kind": "separately",
+      "slot_pg": 1.43,
+      "slot_rk": 25,
+      "slot_of": 32,
+      "slot_l10": 1.5
+     },
+     {
+      "line": 3,
+      "players": [
+       "Yegor Sharangovich",
+       "Mikael Backlund",
+       "Matt Coronato"
+      ],
+      "trio_gp": 5,
+      "core": [
+       "Mikael Backlund",
+       "Matt Coronato"
+      ],
+      "core_gp": 22,
+      "core_pg": 0.86,
+      "tag": "established",
+      "pg": 1.43,
+      "pg_kind": "separately",
+      "slot_pg": 1.32,
+      "slot_rk": 12,
+      "slot_of": 32,
+      "slot_l10": 1.0
+     },
+     {
+      "line": 4,
+      "players": [
+       "Ryan Strome",
+       "Jonathan Castagna",
+       "Adam Klapka"
+      ],
+      "trio_gp": 0,
+      "core": [
+       "Jonathan Castagna",
+       "Adam Klapka"
+      ],
+      "core_gp": 23,
+      "core_pg": 0.57,
+      "tag": "established",
+      "pg": 0.99,
+      "pg_kind": "separately",
+      "slot_pg": 0.86,
+      "slot_rk": 12,
+      "slot_of": 32,
+      "slot_l10": 0.5
+     }
+    ]
    },
    "DAL": {
     "team": "DAL",
@@ -90323,24 +92992,6 @@
     },
     "moves": [
      {
-      "name": "Arttu Hyry",
-      "player_id": 8484938,
-      "pos": "RW",
-      "sec": "F",
-      "to": 1,
-      "pp_to": null,
-      "mates": [
-       "Robertson",
-       "Hintz"
-      ],
-      "ppg": 0.37,
-      "kind": "down",
-      "from": 2,
-      "pp_from": 2,
-      "line_changed": false,
-      "impact": 0.26
-     },
-     {
       "name": "Tyler Myers",
       "player_id": 8474574,
       "pos": "RD",
@@ -90355,7 +93006,7 @@
       "from": null,
       "pp_from": null,
       "line_changed": true,
-      "impact": 0.26
+      "impact": 0.026
      },
      {
       "name": "Lian Bichsel",
@@ -90372,7 +93023,7 @@
       "from": null,
       "pp_from": null,
       "line_changed": true,
-      "impact": 0.2
+      "impact": 0.02
      },
      {
       "name": "Esa Lindell",
@@ -90389,7 +93040,71 @@
       "from": 1,
       "pp_from": 2,
       "line_changed": false,
-      "impact": 0.16
+      "impact": 0.016
+     },
+     {
+      "name": "Arttu Hyry",
+      "player_id": 8484938,
+      "pos": "RW",
+      "sec": "F",
+      "to": 1,
+      "pp_to": null,
+      "mates": [
+       "Robertson",
+       "Hintz"
+      ],
+      "ppg": 0.37,
+      "kind": "down",
+      "from": 2,
+      "pp_from": 2,
+      "line_changed": false,
+      "impact": -0.083,
+      "seat_to": {
+       "pair_gp": 24,
+       "gp": 20,
+       "pg": 0.75,
+       "share": 0.25,
+       "who": [
+        {
+         "name": "Arttu Hyry",
+         "gp": 9,
+         "pg": 0.78
+        },
+        {
+         "name": "Mikko Rantanen",
+         "gp": 4,
+         "pg": 1.25
+        },
+        {
+         "name": "Tyler Seguin",
+         "gp": 4,
+         "pg": 0.25
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 24,
+       "gp": 20,
+       "pg": 0.75,
+       "share": 0.25,
+       "who": [
+        {
+         "name": "Arttu Hyry",
+         "gp": 9,
+         "pg": 0.78
+        },
+        {
+         "name": "Mikko Rantanen",
+         "gp": 4,
+         "pg": 1.25
+        },
+        {
+         "name": "Tyler Seguin",
+         "gp": 4,
+         "pg": 0.25
+        }
+       ]
+      }
      }
     ],
     "out": [
@@ -90402,7 +93117,7 @@
       "ppg": 0.0,
       "status": "Not in lineup",
       "news": null,
-      "impact": 0
+      "impact": 0.0
      },
      {
       "name": "Kyle Burroughs",
@@ -90413,7 +93128,7 @@
       "ppg": 0.0,
       "status": "Not in lineup",
       "news": null,
-      "impact": 0
+      "impact": 0.0
      }
     ],
     "relabeled": [
@@ -90423,7 +93138,96 @@
       "b": 2
      }
     ],
-    "game_id": "08"
+    "game_id": "08",
+    "lines": [
+     {
+      "line": 1,
+      "players": [
+       "Jason Robertson",
+       "Roope Hintz",
+       "Arttu Hyry"
+      ],
+      "trio_gp": 9,
+      "core": [
+       "Jason Robertson",
+       "Roope Hintz"
+      ],
+      "core_gp": 24,
+      "core_pg": 2.08,
+      "tag": "established",
+      "pg": 2.46,
+      "pg_kind": "separately",
+      "slot_pg": 2.34,
+      "slot_rk": 14,
+      "slot_of": 32,
+      "slot_l10": 3.0
+     },
+     {
+      "line": 2,
+      "players": [
+       "Justin Hryckowian",
+       "Wyatt Johnston",
+       "Jamie Benn"
+      ],
+      "trio_gp": 0,
+      "core": [
+       "Justin Hryckowian",
+       "Wyatt Johnston"
+      ],
+      "core_gp": 7,
+      "core_pg": 2.29,
+      "tag": "familiar",
+      "pg": 1.95,
+      "pg_kind": "separately",
+      "slot_pg": 2.09,
+      "slot_rk": 7,
+      "slot_of": 32,
+      "slot_l10": 3.0
+     },
+     {
+      "line": 3,
+      "players": [
+       "Joel Kiviranta",
+       "Sam Steel",
+       "David Perron"
+      ],
+      "trio_gp": 1,
+      "core": [
+       "Joel Kiviranta",
+       "David Perron"
+      ],
+      "core_gp": 13,
+      "core_pg": 0.31,
+      "tag": "familiar",
+      "pg": 0.38,
+      "pg_kind": "separately",
+      "slot_pg": 1.34,
+      "slot_rk": 10,
+      "slot_of": 32,
+      "slot_l10": 1.9
+     },
+     {
+      "line": 4,
+      "players": [
+       "Oskar Back",
+       "Colin Blackwell"
+      ],
+      "trio_gp": 0,
+      "core": [
+       "Oskar Back",
+       "Colin Blackwell"
+      ],
+      "core_gp": 8,
+      "core_pg": 0.38,
+      "tag": "familiar",
+      "pg": 0.33,
+      "pg_kind": "separately",
+      "slot_pg": 0.43,
+      "slot_rk": 28,
+      "slot_of": 32,
+      "slot_l10": 0.3
+     }
+    ]
    },
    "LAK": {
     "team": "LAK",
@@ -90505,7 +93309,21 @@
       "from": null,
       "pp_from": null,
       "line_changed": true,
-      "impact": 0.405
+      "impact": 0.341,
+      "seat_to": {
+       "pair_gp": 15,
+       "gp": 15,
+       "pg": 0.53,
+       "share": 0.35,
+       "who": [
+        {
+         "name": "Kevin Fiala",
+         "gp": 15,
+         "pg": 0.53
+        }
+       ]
+      },
+      "seat_from": null
      }
     ],
     "out": [
@@ -90518,11 +93336,114 @@
       "ppg": 0.47,
       "status": "DTD",
       "news": "Fiala (personal) will be out vs. Minnesota on Tuesday.",
-      "impact": 0.47
+      "impact": 0.533,
+      "seat_from": {
+       "pair_gp": 15,
+       "gp": 15,
+       "pg": 0.53,
+       "share": 0.35,
+       "who": [
+        {
+         "name": "Kevin Fiala",
+         "gp": 15,
+         "pg": 0.53
+        }
+       ]
+      }
      }
     ],
     "relabeled": [],
-    "game_id": "09"
+    "game_id": "09",
+    "lines": [
+     {
+      "line": 1,
+      "players": [
+       "Artemi Panarin",
+       "Alex Laferriere",
+       "Adrian Kempe"
+      ],
+      "trio_gp": 24,
+      "core": [
+       "Artemi Panarin",
+       "Adrian Kempe"
+      ],
+      "core_gp": 29,
+      "core_pg": 2.17,
+      "tag": "established",
+      "pg": 3.38,
+      "pg_kind": "together",
+      "slot_pg": 2.53,
+      "slot_rk": 8,
+      "slot_of": 32,
+      "slot_l10": 3.5
+     },
+     {
+      "line": 2,
+      "players": [
+       "Mats Zuccarello",
+       "Quinton Byfield",
+       "Corey Perry"
+      ],
+      "trio_gp": 0,
+      "core": [
+       "Mats Zuccarello",
+       "Quinton Byfield"
+      ],
+      "core_gp": 15,
+      "core_pg": 1.0,
+      "tag": "established",
+      "pg": 0.98,
+      "pg_kind": "separately",
+      "slot_pg": 1.35,
+      "slot_rk": 28,
+      "slot_of": 32,
+      "slot_l10": 1.2
+     },
+     {
+      "line": 3,
+      "players": [
+       "Trevor Moore",
+       "Erik Haula",
+       "Joel Armia"
+      ],
+      "trio_gp": 16,
+      "core": [
+       "Erik Haula",
+       "Joel Armia"
+      ],
+      "core_gp": 24,
+      "core_pg": 0.71,
+      "tag": "established",
+      "pg": 1.06,
+      "pg_kind": "together",
+      "slot_pg": 1.26,
+      "slot_rk": 14,
+      "slot_of": 32,
+      "slot_l10": 0.8
+     },
+     {
+      "line": 4,
+      "players": [
+       "Andre Lee",
+       "Scott Laughton",
+       "Alex Turcotte"
+      ],
+      "trio_gp": 6,
+      "core": [
+       "Andre Lee",
+       "Scott Laughton"
+      ],
+      "core_gp": 17,
+      "core_pg": 0.53,
+      "tag": "established",
+      "pg": 0.83,
+      "pg_kind": "separately",
+      "slot_pg": 0.5,
+      "slot_rk": 25,
+      "slot_of": 32,
+      "slot_l10": 0.7
+     }
+    ]
    },
    "MIN": {
     "team": "MIN",
@@ -90590,7 +93511,97 @@
     "moves": [],
     "out": [],
     "relabeled": [],
-    "game_id": "09"
+    "game_id": "09",
+    "lines": [
+     {
+      "line": 1,
+      "players": [
+       "Kirill Kaprizov",
+       "Joel Eriksson Ek",
+       "Matt Boldy"
+      ],
+      "trio_gp": 30,
+      "core": [
+       "Joel Eriksson Ek",
+       "Matt Boldy"
+      ],
+      "core_gp": 34,
+      "core_pg": 2.09,
+      "tag": "established",
+      "pg": 3.77,
+      "pg_kind": "together",
+      "slot_pg": 3.21,
+      "slot_rk": 2,
+      "slot_of": 32,
+      "slot_l10": 2.1
+     },
+     {
+      "line": 2,
+      "players": [
+       "Maxim Shabanov",
+       "Ryan Hartman",
+       "Bobby Brink"
+      ],
+      "trio_gp": 4,
+      "core": [
+       "Ryan Hartman",
+       "Bobby Brink"
+      ],
+      "core_gp": 14,
+      "core_pg": 0.93,
+      "tag": "familiar",
+      "pg": 1.65,
+      "pg_kind": "separately",
+      "slot_pg": 1.66,
+      "slot_rk": 18,
+      "slot_of": 32,
+      "slot_l10": 2.8
+     },
+     {
+      "line": 3,
+      "players": [
+       "Blake Coleman",
+       "Danila Yurov",
+       "Michael McCarron"
+      ],
+      "trio_gp": 1,
+      "core": [
+       "Blake Coleman",
+       "Michael McCarron"
+      ],
+      "core_gp": 18,
+      "core_pg": 1.17,
+      "tag": "established",
+      "pg": 1.42,
+      "pg_kind": "separately",
+      "slot_pg": 1.11,
+      "slot_rk": 24,
+      "slot_of": 32,
+      "slot_l10": 0.7
+     },
+     {
+      "line": 4,
+      "players": [
+       "Marcus Foligno",
+       "Nico Sturm",
+       "Nick Foligno"
+      ],
+      "trio_gp": 3,
+      "core": [
+       "Marcus Foligno",
+       "Nick Foligno"
+      ],
+      "core_gp": 14,
+      "core_pg": 0.5,
+      "tag": "familiar",
+      "pg": 0.52,
+      "pg_kind": "separately",
+      "slot_pg": 0.71,
+      "slot_rk": 21,
+      "slot_of": 32,
+      "slot_l10": 0.4
+     }
+    ]
    },
    "VGK": {
     "team": "VGK",
@@ -90658,7 +93669,97 @@
     "moves": [],
     "out": [],
     "relabeled": [],
-    "game_id": "10"
+    "game_id": "10",
+    "lines": [
+     {
+      "line": 1,
+      "players": [
+       "Ivan Barbashev",
+       "Jack Eichel",
+       "Mark Stone"
+      ],
+      "trio_gp": 21,
+      "core": [
+       "Jack Eichel",
+       "Mark Stone"
+      ],
+      "core_gp": 32,
+      "core_pg": 2.12,
+      "tag": "established",
+      "pg": 3.1,
+      "pg_kind": "together",
+      "slot_pg": 2.11,
+      "slot_rk": 19,
+      "slot_of": 32,
+      "slot_l10": 2.8
+     },
+     {
+      "line": 2,
+      "players": [
+       "Trevor Connelly",
+       "William Karlsson",
+       "Mitch Marner"
+      ],
+      "trio_gp": 14,
+      "core": [
+       "William Karlsson",
+       "Mitch Marner"
+      ],
+      "core_gp": 33,
+      "core_pg": 1.79,
+      "tag": "established",
+      "pg": 2.71,
+      "pg_kind": "together",
+      "slot_pg": 2.38,
+      "slot_rk": 2,
+      "slot_of": 32,
+      "slot_l10": 1.8
+     },
+     {
+      "line": 3,
+      "players": [
+       "Raphael Lavoie",
+       "Tomas Hertl",
+       "Braeden Bowman"
+      ],
+      "trio_gp": 3,
+      "core": [
+       "Raphael Lavoie",
+       "Tomas Hertl"
+      ],
+      "core_gp": 7,
+      "core_pg": 0.71,
+      "tag": "familiar",
+      "pg": 1.38,
+      "pg_kind": "separately",
+      "slot_pg": 1.73,
+      "slot_rk": 4,
+      "slot_of": 32,
+      "slot_l10": 2.2
+     },
+     {
+      "line": 4,
+      "players": [
+       "Jonas Rondbjerg",
+       "Nic Dowd",
+       "Marc Gatcomb"
+      ],
+      "trio_gp": 5,
+      "core": [
+       "Nic Dowd",
+       "Marc Gatcomb"
+      ],
+      "core_gp": 32,
+      "core_pg": 0.34,
+      "tag": "established",
+      "pg": 0.54,
+      "pg_kind": "separately",
+      "slot_pg": 1.14,
+      "slot_rk": 6,
+      "slot_of": 32,
+      "slot_l10": 1.0
+     }
+    ]
    },
    "ANA": {
     "team": "ANA",
@@ -90740,7 +93841,37 @@
       "from": 4,
       "pp_from": null,
       "line_changed": true,
-      "impact": 1.72
+      "impact": 0.48,
+      "seat_to": {
+       "pair_gp": 18,
+       "gp": 18,
+       "pg": 0.39,
+       "share": 0.14,
+       "who": [
+        {
+         "name": "Anton Wahlberg",
+         "gp": 6,
+         "pg": 0.0
+        },
+        {
+         "name": "Judd Caulfield",
+         "gp": 5,
+         "pg": 0.6
+        },
+        {
+         "name": "Anthony-John (AJ) Greer",
+         "gp": 2,
+         "pg": 0.5
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 0,
+       "gp": 0,
+       "pg": null,
+       "share": null,
+       "who": []
+      }
      },
      {
       "name": "Anton Wahlberg",
@@ -90758,7 +93889,48 @@
       "from": 1,
       "pp_from": null,
       "line_changed": true,
-      "impact": 0.6
+      "impact": 0.308,
+      "seat_to": {
+       "pair_gp": 9,
+       "gp": 9,
+       "pg": 0.33,
+       "share": 0.27,
+       "who": [
+        {
+         "name": "Nikita Nesterenko",
+         "gp": 5,
+         "pg": 0.2
+        },
+        {
+         "name": "Tim Washe",
+         "gp": 4,
+         "pg": 0.5
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 18,
+       "gp": 18,
+       "pg": 0.39,
+       "share": 0.14,
+       "who": [
+        {
+         "name": "Anton Wahlberg",
+         "gp": 6,
+         "pg": 0.0
+        },
+        {
+         "name": "Judd Caulfield",
+         "gp": 5,
+         "pg": 0.6
+        },
+        {
+         "name": "Anthony-John (AJ) Greer",
+         "gp": 2,
+         "pg": 0.5
+        }
+       ]
+      }
      },
      {
       "name": "Sam Colangelo",
@@ -90776,7 +93948,15 @@
       "from": null,
       "pp_from": null,
       "line_changed": true,
-      "impact": 0.48
+      "impact": 0.219,
+      "seat_to": {
+       "pair_gp": 0,
+       "gp": 0,
+       "pg": null,
+       "share": null,
+       "who": []
+      },
+      "seat_from": null
      }
     ],
     "out": [
@@ -90789,11 +93969,119 @@
       "ppg": 0.47,
       "status": "Not in lineup",
       "news": null,
-      "impact": 0.47
+      "impact": 0.274,
+      "seat_from": {
+       "pair_gp": 6,
+       "gp": 6,
+       "pg": 0.33,
+       "share": 0.33,
+       "who": [
+        {
+         "name": "Sam Colangelo",
+         "gp": 5,
+         "pg": 0.2
+        },
+        {
+         "name": "Ryan Poehling",
+         "gp": 1,
+         "pg": 1.0
+        }
+       ]
+      }
      }
     ],
     "relabeled": [],
-    "game_id": "10"
+    "game_id": "10",
+    "lines": [
+     {
+      "line": 1,
+      "players": [
+       "Nikita Nesterenko",
+       "Leo Carlsson",
+       "Cutter Gauthier"
+      ],
+      "trio_gp": 0,
+      "core": [
+       "Leo Carlsson",
+       "Cutter Gauthier"
+      ],
+      "core_gp": 18,
+      "core_pg": 2.44,
+      "tag": "established",
+      "pg": 2.53,
+      "pg_kind": "separately",
+      "slot_pg": 2.66,
+      "slot_rk": 6,
+      "slot_of": 32,
+      "slot_l10": 2.0
+     },
+     {
+      "line": 2,
+      "players": [
+       "Alex Killorn",
+       "Mikael Granlund",
+       "Beckett Sennecke"
+      ],
+      "trio_gp": 13,
+      "core": [
+       "Mikael Granlund",
+       "Beckett Sennecke"
+      ],
+      "core_gp": 25,
+      "core_pg": 2.32,
+      "tag": "established",
+      "pg": 2.23,
+      "pg_kind": "together",
+      "slot_pg": 2.03,
+      "slot_rk": 9,
+      "slot_of": 32,
+      "slot_l10": 2.3
+     },
+     {
+      "line": 3,
+      "players": [
+       "Nico Myatovic",
+       "Ryan Poehling",
+       "Judd Caulfield"
+      ],
+      "trio_gp": 1,
+      "core": [
+       "Ryan Poehling",
+       "Judd Caulfield"
+      ],
+      "core_gp": 6,
+      "core_pg": 0.83,
+      "tag": "familiar",
+      "pg": 1.17,
+      "pg_kind": "separately",
+      "slot_pg": 1.29,
+      "slot_rk": 13,
+      "slot_of": 32,
+      "slot_l10": 1.2
+     },
+     {
+      "line": 4,
+      "players": [
+       "A.J. Greer",
+       "Anton Wahlberg",
+       "Sam Colangelo"
+      ],
+      "trio_gp": 0,
+      "core": [
+       "A.J. Greer",
+       "Sam Colangelo"
+      ],
+      "core_gp": 9,
+      "core_pg": 0.89,
+      "tag": "familiar",
+      "pg": 0.64,
+      "pg_kind": "separately",
+      "slot_pg": 0.79,
+      "slot_rk": 16,
+      "slot_of": 32,
+      "slot_l10": 0.5
+     }
+    ]
    },
    "SJS": {
     "team": "SJS",
@@ -90861,7 +94149,97 @@
     "moves": [],
     "out": [],
     "relabeled": [],
-    "game_id": "11"
+    "game_id": "11",
+    "lines": [
+     {
+      "line": 1,
+      "players": [
+       "Ivar Stenberg",
+       "Macklin Celebrini",
+       "Will Smith"
+      ],
+      "trio_gp": 17,
+      "core": [
+       "Macklin Celebrini",
+       "Will Smith"
+      ],
+      "core_gp": 33,
+      "core_pg": 2.27,
+      "tag": "established",
+      "pg": 3.65,
+      "pg_kind": "together",
+      "slot_pg": 2.69,
+      "slot_rk": 5,
+      "slot_of": 32,
+      "slot_l10": 3.6
+     },
+     {
+      "line": 2,
+      "players": [
+       "Tyler Toffoli",
+       "Alexander Wennberg",
+       "Collin Graf"
+      ],
+      "trio_gp": 8,
+      "core": [
+       "Tyler Toffoli",
+       "Alexander Wennberg"
+      ],
+      "core_gp": 17,
+      "core_pg": 1.12,
+      "tag": "established",
+      "pg": 1.27,
+      "pg_kind": "separately",
+      "slot_pg": 1.18,
+      "slot_rk": 31,
+      "slot_of": 32,
+      "slot_l10": 1.6
+     },
+     {
+      "line": 3,
+      "players": [
+       "Mason Marchment",
+       "Michael Misa",
+       "Kiefer Sherwood"
+      ],
+      "trio_gp": 7,
+      "core": [
+       "Michael Misa",
+       "Kiefer Sherwood"
+      ],
+      "core_gp": 18,
+      "core_pg": 0.94,
+      "tag": "established",
+      "pg": 1.31,
+      "pg_kind": "separately",
+      "slot_pg": 1.46,
+      "slot_rk": 6,
+      "slot_of": 32,
+      "slot_l10": 1.5
+     },
+     {
+      "line": 4,
+      "players": [
+       "Barclay Goodrow",
+       "Zack Ostapchuk",
+       "Cameron Lund"
+      ],
+      "trio_gp": 0,
+      "core": [
+       "Barclay Goodrow",
+       "Zack Ostapchuk"
+      ],
+      "core_gp": 33,
+      "core_pg": 0.18,
+      "tag": "established",
+      "pg": 0.16,
+      "pg_kind": "separately",
+      "slot_pg": 0.36,
+      "slot_rk": 30,
+      "slot_of": 32,
+      "slot_l10": 0.1
+     }
+    ]
    },
    "SEA": {
     "team": "SEA",
@@ -90943,7 +94321,48 @@
       "from": 3,
       "pp_from": null,
       "line_changed": true,
-      "impact": 0.58
+      "impact": 0.68,
+      "seat_to": {
+       "pair_gp": 15,
+       "gp": 10,
+       "pg": 0.4,
+       "share": 0.33,
+       "who": [
+        {
+         "name": "Oscar Fisker Molgaard",
+         "gp": 4,
+         "pg": 0.25
+        },
+        {
+         "name": "Matthew Wood",
+         "gp": 3,
+         "pg": 1.0
+        },
+        {
+         "name": "Jani Nyman",
+         "gp": 1,
+         "pg": 0.0
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 9,
+       "gp": 9,
+       "pg": 0.89,
+       "share": 0.38,
+       "who": [
+        {
+         "name": "Ryan Winterton",
+         "gp": 8,
+         "pg": 1.0
+        },
+        {
+         "name": "Bobby McMann",
+         "gp": 1,
+         "pg": 0.0
+        }
+       ]
+      }
      },
      {
       "name": "Bobby McMann",
@@ -90961,14 +94380,147 @@
       "from": 4,
       "pp_from": 2,
       "line_changed": true,
-      "impact": 0.54
+      "impact": 0.651,
+      "seat_to": {
+       "pair_gp": 9,
+       "gp": 9,
+       "pg": 0.89,
+       "share": 0.38,
+       "who": [
+        {
+         "name": "Ryan Winterton",
+         "gp": 8,
+         "pg": 1.0
+        },
+        {
+         "name": "Bobby McMann",
+         "gp": 1,
+         "pg": 0.0
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 15,
+       "gp": 10,
+       "pg": 0.4,
+       "share": 0.33,
+       "who": [
+        {
+         "name": "Oscar Fisker Molgaard",
+         "gp": 4,
+         "pg": 0.25
+        },
+        {
+         "name": "Matthew Wood",
+         "gp": 3,
+         "pg": 1.0
+        },
+        {
+         "name": "Jani Nyman",
+         "gp": 1,
+         "pg": 0.0
+        }
+       ]
+      }
      }
     ],
     "out": [],
     "relabeled": [],
-    "game_id": "11"
+    "game_id": "11",
+    "lines": [
+     {
+      "line": 1,
+      "players": [
+       "Kaapo Kakko",
+       "Matty Beniers",
+       "Jordan Eberle"
+      ],
+      "trio_gp": 6,
+      "core": [
+       "Kaapo Kakko",
+       "Matty Beniers"
+      ],
+      "core_gp": 20,
+      "core_pg": 1.85,
+      "tag": "established",
+      "pg": 2.4,
+      "pg_kind": "separately",
+      "slot_pg": 2.26,
+      "slot_rk": 15,
+      "slot_of": 32,
+      "slot_l10": 3.0
+     },
+     {
+      "line": 2,
+      "players": [
+       "Jared McCann",
+       "Chandler Stephenson",
+       "Frederick Gaudreau"
+      ],
+      "trio_gp": 0,
+      "core": [
+       "Jared McCann",
+       "Chandler Stephenson"
+      ],
+      "core_gp": 2,
+      "core_pg": 1.0,
+      "tag": "new",
+      "pg": 1.21,
+      "pg_kind": "separately",
+      "slot_pg": 1.66,
+      "slot_rk": 19,
+      "slot_of": 32,
+      "slot_l10": 1.9
+     },
+     {
+      "line": 3,
+      "players": [
+       "Bobby McMann",
+       "Matthew Wood",
+       "Jagger Firkus"
+      ],
+      "trio_gp": 1,
+      "core": [
+       "Matthew Wood",
+       "Jagger Firkus"
+      ],
+      "core_gp": 9,
+      "core_pg": 1.44,
+      "tag": "familiar",
+      "pg": 1.55,
+      "pg_kind": "separately",
+      "slot_pg": 1.91,
+      "slot_rk": 1,
+      "slot_of": 32,
+      "slot_l10": 2.0
+     },
+     {
+      "line": 4,
+      "players": [
+       "Ryan Winterton",
+       "Ben Meyers",
+       "Jacob Melanson"
+      ],
+      "trio_gp": 1,
+      "core": [
+       "Ryan Winterton",
+       "Ben Meyers"
+      ],
+      "core_gp": 15,
+      "core_pg": 0.67,
+      "tag": "established",
+      "pg": 1.1,
+      "pg_kind": "separately",
+      "slot_pg": 0.83,
+      "slot_rk": 14,
+      "slot_of": 32,
+      "slot_l10": 1.0
+     }
+    ]
    }
-  }
+  },
+  "points": "all points",
+  "ev_share": 0.0
  },
  "sources": {
   "schedule": "NHL API",
