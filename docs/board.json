@@ -44889,7 +44889,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-23T02:36:08.060490+00:00",
+ "generated_utc": "2026-12-23T02:41:17.148830+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -56669,7 +56669,7 @@
    "id": "04",
    "game_id": 2026020593,
    "start_utc": "2026-12-23T00:00:00Z",
-   "status": "CRIT",
+   "status": "FINAL",
    "venue": "PPG Paints Arena",
    "away": {
     "abbr": "BUF",
@@ -60631,7 +60631,7 @@
    "id": "05",
    "game_id": 2026020594,
    "start_utc": "2026-12-23T00:00:00Z",
-   "status": "CRIT",
+   "status": "FINAL",
    "venue": "Nationwide Arena",
    "away": {
     "abbr": "MTL",
@@ -84120,13 +84120,29 @@
     "goalie_source": "Sheng Peng",
     "sv": "0.883",
     "gaa": "3.5",
-    "lineup_as_of": "2026-12-20T02:43:30.355Z",
-    "lineup_checked": "2026-12-22T09:39:42.190503+00:00",
+    "lineup_as_of": "2026-12-23T02:25:55.881Z",
+    "lineup_checked": "2026-12-23T02:41:11.465464+00:00",
     "lineup_stale": false,
     "ga_rk": 3,
     "gf_rk": 24,
     "ppga_rk": 2,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-23T02:41:11.472289+00:00",
+      "kind": "in",
+      "text": "IN: Adam Gaudette \u2192 L2, PP2"
+     },
+     {
+      "at": "2026-12-23T02:41:11.472289+00:00",
+      "kind": "out",
+      "text": "OUT: Ivar Stenberg (was L1) \u2192 DTD"
+     },
+     {
+      "at": "2026-12-23T02:41:11.472289+00:00",
+      "kind": "move",
+      "text": "Michael Misa: PP2\u2192PP1"
+     }
+    ],
     "rates": {
      "gp": 39,
      "pp_gp": 39,
@@ -84303,21 +84319,6 @@
       ]
      },
      {
-      "selection": "Ivar Stenberg \u00b7 1+ point",
-      "prob": 0.674,
-      "fair": "-207",
-      "need": "-175",
-      "rationale": "Point in 24 of 39 this season \u00b7 5 of L5 \u00b7 5 of L5 away",
-      "player": "Ivar Stenberg",
-      "team": "SJS",
-      "pp": 1,
-      "line": 1,
-      "bias": null,
-      "players": [
-       8486103
-      ]
-     },
-     {
       "selection": "Matty Beniers \u00b7 1+ point",
       "prob": 0.644,
       "fair": "-181",
@@ -84360,6 +84361,21 @@
       "bias": "G",
       "players": [
        8477955
+      ]
+     },
+     {
+      "selection": "Brandon Montour \u00b7 1+ point",
+      "prob": 0.592,
+      "fair": "-145",
+      "need": "-126",
+      "rationale": "Point in 20 of 34 this season \u00b7 3 of L5 \u00b7 3 of L5 home",
+      "player": "Brandon Montour",
+      "team": "SEA",
+      "pp": 2,
+      "line": 2,
+      "bias": null,
+      "players": [
+       8477986
       ]
      }
     ],
@@ -84407,20 +84423,6 @@
       ]
      },
      {
-      "selection": "Ivar Stenberg \u00b7 1+ assist",
-      "prob": 0.431,
-      "fair": "+132",
-      "need": "+146",
-      "rationale": "Assist in 15 of 39 this season \u00b7 3 of L5",
-      "player": "Ivar Stenberg",
-      "team": "SJS",
-      "pp": 1,
-      "line": 1,
-      "players": [
-       8486103
-      ]
-     },
-     {
       "selection": "Will Smith \u00b7 1+ assist",
       "prob": 0.431,
       "fair": "+132",
@@ -84447,23 +84449,23 @@
       "players": [
        8481554
       ]
+     },
+     {
+      "selection": "Chandler Stephenson \u00b7 1+ assist",
+      "prob": 0.408,
+      "fair": "+145",
+      "need": "+160",
+      "rationale": "Assist in 14 of 35 this season \u00b7 2 of L5",
+      "player": "Chandler Stephenson",
+      "team": "SEA",
+      "pp": 1,
+      "line": 2,
+      "players": [
+       8476905
+      ]
      }
     ],
     "goal": [
-     {
-      "selection": "Ivar Stenberg \u00b7 1+ goal",
-      "prob": 0.41,
-      "fair": "+144",
-      "need": "+158",
-      "rationale": "Goal in 15 of 39 this season \u00b7 4 of L5",
-      "player": "Ivar Stenberg",
-      "team": "SJS",
-      "pp": 1,
-      "line": 1,
-      "players": [
-       8486103
-      ]
-     },
      {
       "selection": "Macklin Celebrini \u00b7 1+ goal",
       "prob": 0.404,
@@ -84532,6 +84534,20 @@
       "line": 2,
       "players": [
        8477955
+      ]
+     },
+     {
+      "selection": "Matthew Wood \u00b7 1+ goal",
+      "prob": 0.273,
+      "fair": "+266",
+      "need": "+288",
+      "rationale": "Goal in 6 of 21 this season \u00b7 3 of L5",
+      "player": "Matthew Wood",
+      "team": "SEA",
+      "pp": 2,
+      "line": 3,
+      "players": [
+       8484241
       ]
      }
     ],
@@ -84738,22 +84754,6 @@
     ],
     "pair": [
      {
-      "selection": "Celebrini + Stenberg \u00b7 both 1+ point",
-      "prob": 0.639,
-      "fair": "-177",
-      "need": "-152",
-      "rationale": "Both scored 14 of 21 games together \u00b7 independent 54% \u00b7 correlated",
-      "team": "SJS",
-      "line": 1,
-      "read": "correlated",
-      "both": 14,
-      "n": 21,
-      "players": [
-       8484801,
-       8486103
-      ]
-     },
-     {
       "selection": "Celebrini + Smith \u00b7 both 1+ point",
       "prob": 0.539,
       "fair": "-117",
@@ -84766,22 +84766,6 @@
       "n": 33,
       "players": [
        8484801,
-       8484227
-      ]
-     },
-     {
-      "selection": "Stenberg + Smith \u00b7 both 1+ point",
-      "prob": 0.501,
-      "fair": "-101",
-      "need": "+111",
-      "rationale": "Both scored 9 of 17 games together \u00b7 independent 42% \u00b7 correlated",
-      "team": "SJS",
-      "line": 1,
-      "read": "correlated",
-      "both": 9,
-      "n": 17,
-      "players": [
-       8486103,
        8484227
       ]
      },
@@ -84816,6 +84800,38 @@
        8474586,
        8481554
       ]
+     },
+     {
+      "selection": "Beniers + Kakko \u00b7 both 1+ point",
+      "prob": 0.393,
+      "fair": "+154",
+      "need": "+170",
+      "rationale": "Both scored 8 of 20 games together \u00b7 independent 37% \u00b7 independent",
+      "team": "SEA",
+      "line": 1,
+      "read": "independent",
+      "both": 8,
+      "n": 20,
+      "players": [
+       8482665,
+       8481554
+      ]
+     },
+     {
+      "selection": "McCann + Stephenson \u00b7 both 1+ point",
+      "prob": 0.337,
+      "fair": "+196",
+      "need": "+214",
+      "rationale": "Both scored 1 of 2 games together \u00b7 independent 28% \u00b7 new pair",
+      "team": "SEA",
+      "line": 2,
+      "read": "new pair",
+      "both": 1,
+      "n": 2,
+      "players": [
+       8477955,
+       8476905
+      ]
      }
     ],
     "two": [
@@ -84831,20 +84847,6 @@
       "line": 1,
       "players": [
        8484801
-      ]
-     },
-     {
-      "selection": "Ivar Stenberg \u00b7 2+ points",
-      "prob": 0.229,
-      "fair": "+337",
-      "need": "+363",
-      "rationale": "2+ in 8 of 39 this season \u00b7 1 of L5 away",
-      "player": "Ivar Stenberg",
-      "team": "SJS",
-      "pp": 1,
-      "line": 1,
-      "players": [
-       8486103
       ]
      },
      {
@@ -84888,25 +84890,23 @@
       "players": [
        8482665
       ]
+     },
+     {
+      "selection": "Brandon Montour \u00b7 2+ points",
+      "prob": 0.196,
+      "fair": "+410",
+      "need": "+441",
+      "rationale": "2+ in 7 of 34 this season \u00b7 2 of L5 home",
+      "player": "Brandon Montour",
+      "team": "SEA",
+      "pp": 2,
+      "line": 2,
+      "players": [
+       8477986
+      ]
      }
     ],
     "pp1": [
-     {
-      "selection": "Celebrini + Stenberg \u00b7 PP1 mates \u00b7 both 1+ point",
-      "prob": 0.639,
-      "fair": "-177",
-      "need": "-152",
-      "rationale": "Both scored 14 of 21 games together \u00b7 independent 54% \u00b7 correlated",
-      "team": "SJS",
-      "line": 1,
-      "read": "correlated",
-      "both": 14,
-      "n": 21,
-      "players": [
-       8484801,
-       8486103
-      ]
-     },
      {
       "selection": "Celebrini + Smith \u00b7 PP1 mates \u00b7 both 1+ point",
       "prob": 0.539,
@@ -84920,22 +84920,6 @@
       "n": 33,
       "players": [
        8484801,
-       8484227
-      ]
-     },
-     {
-      "selection": "Stenberg + Smith \u00b7 PP1 mates \u00b7 both 1+ point",
-      "prob": 0.501,
-      "fair": "-101",
-      "need": "+111",
-      "rationale": "Both scored 9 of 17 games together \u00b7 independent 42% \u00b7 correlated",
-      "team": "SJS",
-      "line": 1,
-      "read": "correlated",
-      "both": 9,
-      "n": 17,
-      "players": [
-       8486103,
        8484227
       ]
      },
@@ -84954,6 +84938,22 @@
        8474586,
        8482665
       ]
+     },
+     {
+      "selection": "McCann + Stephenson \u00b7 PP1 mates \u00b7 both 1+ point",
+      "prob": 0.337,
+      "fair": "+196",
+      "need": "+214",
+      "rationale": "Both scored 1 of 2 games together \u00b7 independent 28% \u00b7 new pair",
+      "team": "SEA",
+      "line": 2,
+      "read": "new pair",
+      "both": 1,
+      "n": 2,
+      "players": [
+       8477955,
+       8476905
+      ]
      }
     ],
     "btts2": [
@@ -84970,47 +84970,47 @@
    "lineup": {
     "away": {
      "team": "SJS",
-     "as_of": "2026-12-20T02:43:30.355Z",
-     "checked": "2026-12-22T09:39:42.190503+00:00",
+     "as_of": "2026-12-23T02:25:55.881Z",
+     "checked": "2026-12-23T02:41:11.465464+00:00",
      "stale": false,
      "source": "Sheng Peng",
-     "updated_dfo": "2026-12-20T02:43:30.355Z",
+     "updated_dfo": "2026-12-23T02:25:55.881Z",
      "forwards": [
       [
        {
-        "name": "Ivar Stenberg",
-        "jersey": 41,
+        "name": "Collin Graf",
+        "jersey": 51,
         "pos": "LW",
         "slot": null,
-        "player_id": 8486103,
-        "dfo_id": 38939,
+        "player_id": 8484911,
+        "dfo_id": 38105,
         "gtd": false,
         "injury": null,
-        "pp": 1,
-        "pk": null,
-        "bias": null,
+        "pp": null,
+        "pk": 1,
+        "bias": "A",
         "season": {
-         "a": 17,
-         "g": 15,
-         "gp": 39,
-         "p": 32,
-         "ppp": 14,
-         "sog": 68,
-         "toi_s": 40138
+         "a": 7,
+         "g": 3,
+         "gp": 37,
+         "p": 10,
+         "ppp": 0,
+         "sog": 42,
+         "toi_s": 35309
         },
         "last5": {
-         "a": 4,
-         "g": 4,
+         "a": 0,
+         "g": 0,
          "gp": 5,
-         "p": 8,
-         "ppp": 2,
-         "sog": 12,
-         "toi_s": 5454
+         "p": 0,
+         "ppp": 0,
+         "sog": 4,
+         "toi_s": 4705
         },
-        "l5_point_games": 5,
-        "gp": 39,
+        "l5_point_games": 0,
+        "gp": 37,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -85170,25 +85170,25 @@
         }
        },
        {
-        "name": "Collin Graf",
-        "jersey": 51,
+        "name": "Adam Gaudette",
+        "jersey": 81,
         "pos": "RW",
         "slot": null,
-        "player_id": 8484911,
-        "dfo_id": 38105,
+        "player_id": 8478874,
+        "dfo_id": 4646,
         "gtd": false,
         "injury": null,
-        "pp": null,
-        "pk": 1,
+        "pp": 2,
+        "pk": null,
         "bias": "A",
         "season": {
-         "a": 7,
+         "a": 2,
          "g": 3,
-         "gp": 37,
-         "p": 10,
-         "ppp": 0,
-         "sog": 42,
-         "toi_s": 35309
+         "gp": 19,
+         "p": 5,
+         "ppp": 1,
+         "sog": 17,
+         "toi_s": 12703
         },
         "last5": {
          "a": 0,
@@ -85196,15 +85196,15 @@
          "gp": 5,
          "p": 0,
          "ppp": 0,
-         "sog": 4,
-         "toi_s": 4705
+         "sog": 3,
+         "toi_s": 3166
         },
         "l5_point_games": 0,
-        "gp": 37,
+        "gp": 19,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        }
       ],
@@ -85256,7 +85256,7 @@
         "dfo_id": 37508,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": 1,
         "pk": null,
         "bias": null,
         "season": {
@@ -85281,7 +85281,7 @@
         "gp": 39,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        },
@@ -85768,40 +85768,40 @@
      "pp": [
       [
        {
-        "name": "Ivar Stenberg",
-        "jersey": 41,
+        "name": "Michael Misa",
+        "jersey": 77,
         "pos": null,
         "slot": 1,
-        "player_id": 8486103,
-        "dfo_id": 38939,
+        "player_id": 8485402,
+        "dfo_id": 37508,
         "gtd": false,
         "injury": null,
         "pp": 1,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 17,
-         "g": 15,
+         "a": 11,
+         "g": 7,
          "gp": 39,
-         "p": 32,
-         "ppp": 14,
-         "sog": 68,
-         "toi_s": 40138
+         "p": 18,
+         "ppp": 4,
+         "sog": 64,
+         "toi_s": 35598
         },
         "last5": {
-         "a": 4,
-         "g": 4,
+         "a": 1,
+         "g": 1,
          "gp": 5,
-         "p": 8,
-         "ppp": 2,
+         "p": 2,
+         "ppp": 1,
          "sog": 12,
-         "toi_s": 5454
+         "toi_s": 4565
         },
-        "l5_point_games": 5,
+        "l5_point_games": 2,
         "gp": 39,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        },
@@ -85998,41 +85998,41 @@
         }
        },
        {
-        "name": "Michael Misa",
-        "jersey": 77,
+        "name": "Adam Gaudette",
+        "jersey": 81,
         "pos": null,
         "slot": 2,
-        "player_id": 8485402,
-        "dfo_id": 37508,
+        "player_id": 8478874,
+        "dfo_id": 4646,
         "gtd": false,
         "injury": null,
         "pp": 2,
         "pk": null,
-        "bias": null,
+        "bias": "A",
         "season": {
-         "a": 11,
-         "g": 7,
-         "gp": 39,
-         "p": 18,
-         "ppp": 4,
-         "sog": 64,
-         "toi_s": 35598
+         "a": 2,
+         "g": 3,
+         "gp": 19,
+         "p": 5,
+         "ppp": 1,
+         "sog": 17,
+         "toi_s": 12703
         },
         "last5": {
-         "a": 1,
-         "g": 1,
+         "a": 0,
+         "g": 0,
          "gp": 5,
-         "p": 2,
-         "ppp": 1,
-         "sog": 12,
-         "toi_s": 4565
+         "p": 0,
+         "ppp": 0,
+         "sog": 3,
+         "toi_s": 3166
         },
-        "l5_point_games": 2,
-        "gp": 39,
+        "l5_point_games": 0,
+        "gp": 19,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -86224,7 +86224,7 @@
         "l5_point_games": 0,
         "gp": 37,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -86476,19 +86476,24 @@
        "player": "Yaroslav Askarov",
        "status": "IR",
        "news": "Askarov (hand) is out week-to-week."
+      },
+      {
+       "player": "Ivar Stenberg",
+       "status": "DTD",
+       "news": "Stenberg will not play Tuesday due to a lower-body injury."
       }
      ],
      "unit_ratings": {
       "d1": {
-       "rank": 14,
+       "rank": 13,
        "rating": 74.06476112866682
       },
       "d2": {
-       "rank": 18,
+       "rank": 17,
        "rating": 72.691166135604
       },
       "d3": {
-       "rank": 11,
+       "rank": 10,
        "rating": 73.09793157004562
       },
       "d4": {
@@ -86496,19 +86501,19 @@
        "rating": 0
       },
       "f1": {
-       "rank": 30,
+       "rank": 29,
        "rating": 0
       },
       "f2": {
-       "rank": 21,
-       "rating": 72.80624706470401
+       "rank": 25,
+       "rating": 71.92634390365188
       },
       "f3": {
-       "rank": 25,
+       "rank": 24,
        "rating": 71.3912942974932
       },
       "f4": {
-       "rank": 20,
+       "rank": 21,
        "rating": 70.6967731079804
       },
       "g": {
@@ -94196,7 +94201,7 @@
     "home": false,
     "source": "Sheng Peng",
     "confirmed": true,
-    "as_of": "2026-12-20T02:43:30.355Z",
+    "as_of": "2026-12-23T02:25:55.881Z",
     "prev": {
      "date": "2026-12-19",
      "source": "Sheng Peng",
@@ -94253,19 +94258,225 @@
       ]
      ]
     },
-    "moves": [],
-    "out": [],
+    "moves": [
+     {
+      "name": "Collin Graf",
+      "player_id": 8484911,
+      "pos": "LW",
+      "sec": "F",
+      "to": 1,
+      "pp_to": null,
+      "mates": [
+       "Celebrini",
+       "Smith"
+      ],
+      "ppg": 0.27,
+      "kind": "up",
+      "from": 2,
+      "pp_from": null,
+      "line_changed": true,
+      "impact": 0.586,
+      "seat_to": {
+       "pair_gp": 33,
+       "gp": 33,
+       "pg": 0.7,
+       "share": 0.23,
+       "who": [
+        {
+         "name": "Ivar Stenberg",
+         "gp": 17,
+         "pg": 1.06
+        },
+        {
+         "name": "Igor Chernyshov",
+         "gp": 5,
+         "pg": 0.2
+        },
+        {
+         "name": "Mason Marchment",
+         "gp": 3,
+         "pg": 0.33
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 17,
+       "gp": 17,
+       "pg": 0.47,
+       "share": 0.3,
+       "who": [
+        {
+         "name": "Collin Graf",
+         "gp": 8,
+         "pg": 0.38
+        },
+        {
+         "name": "Michael Misa",
+         "gp": 6,
+         "pg": 0.5
+        },
+        {
+         "name": "Mason Marchment",
+         "gp": 3,
+         "pg": 0.67
+        }
+       ]
+      }
+     },
+     {
+      "name": "Adam Gaudette",
+      "player_id": 8478874,
+      "pos": "RW",
+      "sec": "F",
+      "to": 2,
+      "pp_to": 2,
+      "mates": [
+       "Toffoli",
+       "Wennberg"
+      ],
+      "ppg": 0.26,
+      "kind": "new",
+      "from": null,
+      "pp_from": null,
+      "line_changed": true,
+      "impact": 0.375,
+      "seat_to": {
+       "pair_gp": 17,
+       "gp": 17,
+       "pg": 0.47,
+       "share": 0.3,
+       "who": [
+        {
+         "name": "Collin Graf",
+         "gp": 8,
+         "pg": 0.38
+        },
+        {
+         "name": "Michael Misa",
+         "gp": 6,
+         "pg": 0.5
+        },
+        {
+         "name": "Mason Marchment",
+         "gp": 3,
+         "pg": 0.67
+        }
+       ]
+      },
+      "seat_from": null
+     },
+     {
+      "name": "Michael Misa",
+      "player_id": 8485402,
+      "pos": "C",
+      "sec": "F",
+      "to": 3,
+      "pp_to": 1,
+      "mates": [
+       "Marchment",
+       "Sherwood"
+      ],
+      "ppg": 0.46,
+      "kind": "up",
+      "from": 3,
+      "pp_from": 2,
+      "line_changed": false,
+      "impact": 0.18,
+      "seat_to": {
+       "pair_gp": 12,
+       "gp": 12,
+       "pg": 0.25,
+       "share": 0.25,
+       "who": [
+        {
+         "name": "Michael Misa",
+         "gp": 7,
+         "pg": 0.43
+        },
+        {
+         "name": "Collin Graf",
+         "gp": 3,
+         "pg": 0.0
+        },
+        {
+         "name": "Alexander Wennberg",
+         "gp": 2,
+         "pg": 0.0
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 12,
+       "gp": 12,
+       "pg": 0.25,
+       "share": 0.25,
+       "who": [
+        {
+         "name": "Michael Misa",
+         "gp": 7,
+         "pg": 0.43
+        },
+        {
+         "name": "Collin Graf",
+         "gp": 3,
+         "pg": 0.0
+        },
+        {
+         "name": "Alexander Wennberg",
+         "gp": 2,
+         "pg": 0.0
+        }
+       ]
+      }
+     }
+    ],
+    "out": [
+     {
+      "name": "Ivar Stenberg",
+      "pos": "LW",
+      "sec": "F",
+      "from": 1,
+      "pp_from": 1,
+      "ppg": 0.82,
+      "status": "DTD",
+      "news": "Stenberg will not play Tuesday due to a lower-body injury.",
+      "impact": 1.269,
+      "seat_from": {
+       "pair_gp": 33,
+       "gp": 33,
+       "pg": 0.7,
+       "share": 0.23,
+       "who": [
+        {
+         "name": "Ivar Stenberg",
+         "gp": 17,
+         "pg": 1.06
+        },
+        {
+         "name": "Igor Chernyshov",
+         "gp": 5,
+         "pg": 0.2
+        },
+        {
+         "name": "Mason Marchment",
+         "gp": 3,
+         "pg": 0.33
+        }
+       ]
+      }
+     }
+    ],
     "relabeled": [],
     "game_id": "11",
     "lines": [
      {
       "line": 1,
       "players": [
-       "Ivar Stenberg",
+       "Collin Graf",
        "Macklin Celebrini",
        "Will Smith"
       ],
-      "trio_gp": 17,
+      "trio_gp": 3,
       "core": [
        "Macklin Celebrini",
        "Will Smith"
@@ -94273,8 +94484,8 @@
       "core_gp": 33,
       "core_pg": 2.27,
       "tag": "established",
-      "pg": 3.65,
-      "pg_kind": "together",
+      "pg": 2.47,
+      "pg_kind": "separately",
       "slot_pg": 2.69,
       "slot_rk": 5,
       "slot_of": 32,
@@ -94285,9 +94496,9 @@
       "players": [
        "Tyler Toffoli",
        "Alexander Wennberg",
-       "Collin Graf"
+       "Adam Gaudette"
       ],
-      "trio_gp": 8,
+      "trio_gp": 0,
       "core": [
        "Tyler Toffoli",
        "Alexander Wennberg"
@@ -94295,7 +94506,7 @@
       "core_gp": 17,
       "core_pg": 1.12,
       "tag": "established",
-      "pg": 1.27,
+      "pg": 1.26,
       "pg_kind": "separately",
       "slot_pg": 1.18,
       "slot_rk": 31,
