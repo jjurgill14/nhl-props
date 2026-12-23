@@ -41,7 +41,7 @@ function MoveRow({ m, onOpen }: { m: Row<LineMove>; onOpen: (team: string) => vo
         <span>{t.main}{ppChanged ? <> · {pp(m.pp_from)} → <b>{pp(m.pp_to)}</b></> : m.pp_to ? <em> · PP{m.pp_to}</em> : null}</span>
         <i>{t.sub}</i>
       </span>
-      <span className="lc-ppg" title="Points per game this season">{m.ppg != null ? m.ppg.toFixed(2) : '—'}</span>
+      <span className="lc-ppg" title="Points per game this season">{m.ppg != null ? m.ppg.toFixed(2) : '—'}<i>PTS/GP</i></span>
       <Source tc={m.tc} />
     </button>
   )
@@ -59,7 +59,7 @@ function OutRow({ o, onOpen }: { o: Row<LineOut>; onOpen: (team: string) => void
         <span>Was {unit(o.sec, o.from)}{o.pp_from ? <em> · PP{o.pp_from}</em> : null}</span>
         <i>{o.status}</i>
       </span>
-      <span className="lc-ppg" title="Points per game this season">{o.ppg != null ? o.ppg.toFixed(2) : '—'}</span>
+      <span className="lc-ppg" title="Points per game this season">{o.ppg != null ? o.ppg.toFixed(2) : '—'}<i>PTS/GP</i></span>
       <Source tc={o.tc} />
     </button>
   )
