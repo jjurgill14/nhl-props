@@ -44739,7 +44739,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-26T23:53:59.692203+00:00",
+ "generated_utc": "2026-12-26T23:59:08.644122+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -64154,13 +64154,29 @@
     "goalie_source": "Detroit Red Wings",
     "sv": "0.936",
     "gaa": "1.57",
-    "lineup_as_of": "2026-12-23T18:39:15.019Z",
-    "lineup_checked": "2026-12-26T09:39:24.839126+00:00",
+    "lineup_as_of": "2026-12-26T23:55:04.087Z",
+    "lineup_checked": "2026-12-26T23:59:03.349466+00:00",
     "lineup_stale": false,
     "ga_rk": 19,
     "gf_rk": 29,
     "ppga_rk": 14,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-26T23:59:03.354888+00:00",
+      "kind": "in",
+      "text": "IN: Michael Rasmussen \u2192 L4"
+     },
+     {
+      "at": "2026-12-26T23:59:03.354888+00:00",
+      "kind": "out",
+      "text": "OUT: Viktor Arvidsson (was L2) \u2192 DTD"
+     },
+     {
+      "at": "2026-12-26T23:59:03.354888+00:00",
+      "kind": "move",
+      "text": "Andrew Copp: PP2\u2192PP1"
+     }
+    ],
     "rates": {
      "gp": 37,
      "pp_gp": 37,
@@ -64732,21 +64748,6 @@
       "sneaky": true
      },
      {
-      "selection": "Marco Kasper \u00b7 1+ goal",
-      "prob": 0.199,
-      "fair": "+403",
-      "need": "+433",
-      "rationale": "L4 \u00b7 PP2 \u00b7 2 of L5 \u00b7 2 of L10 \u00b7 3 of 20 season",
-      "player": "Marco Kasper",
-      "team": "DET",
-      "pp": 2,
-      "line": 4,
-      "players": [
-       8483464
-      ],
-      "sneaky": true
-     },
-     {
       "selection": "Adam Wilsby \u00b7 1+ goal",
       "prob": 0.19,
       "fair": "+427",
@@ -64780,6 +64781,22 @@
       ]
      },
      {
+      "selection": "Raymond + Copp \u00b7 both 1+ point",
+      "prob": 0.372,
+      "fair": "+169",
+      "need": "+185",
+      "rationale": "Both scored 11 of 27 games together \u00b7 independent 21% \u00b7 correlated",
+      "team": "DET",
+      "line": 2,
+      "read": "correlated",
+      "both": 11,
+      "n": 27,
+      "players": [
+       8482078,
+       8477429
+      ]
+     },
+     {
       "selection": "DeBrincat + Finnie \u00b7 both 1+ point",
       "prob": 0.37,
       "fair": "+171",
@@ -64793,22 +64810,6 @@
       "players": [
        8479337,
        8484471
-      ]
-     },
-     {
-      "selection": "Raymond + Copp \u00b7 both 1+ point",
-      "prob": 0.369,
-      "fair": "+171",
-      "need": "+187",
-      "rationale": "Both scored 11 of 27 games together \u00b7 independent 20% \u00b7 correlated",
-      "team": "DET",
-      "line": 2,
-      "read": "correlated",
-      "both": 11,
-      "n": 27,
-      "players": [
-       8482078,
-       8477429
       ]
      },
      {
@@ -64934,6 +64935,22 @@
       ]
      },
      {
+      "selection": "Raymond + Copp \u00b7 PP1 mates \u00b7 both 1+ point",
+      "prob": 0.372,
+      "fair": "+169",
+      "need": "+185",
+      "rationale": "Both scored 11 of 27 games together \u00b7 independent 21% \u00b7 correlated",
+      "team": "DET",
+      "line": 2,
+      "read": "correlated",
+      "both": 11,
+      "n": 27,
+      "players": [
+       8482078,
+       8477429
+      ]
+     },
+     {
       "selection": "DeBrincat + Finnie \u00b7 PP1 mates \u00b7 both 1+ point",
       "prob": 0.37,
       "fair": "+171",
@@ -64947,22 +64964,6 @@
       "players": [
        8479337,
        8484471
-      ]
-     },
-     {
-      "selection": "Raymond + Arvidsson \u00b7 PP1 mates \u00b7 both 1+ point",
-      "prob": 0.35,
-      "fair": "+186",
-      "need": "+203",
-      "rationale": "Both scored 6 of 15 games together \u00b7 independent 23% \u00b7 correlated",
-      "team": "DET",
-      "line": 2,
-      "read": "correlated",
-      "both": 6,
-      "n": 15,
-      "players": [
-       8482078,
-       8478042
       ]
      }
     ],
@@ -64980,11 +64981,11 @@
    "lineup": {
     "away": {
      "team": "DET",
-     "as_of": "2026-12-23T18:39:15.019Z",
-     "checked": "2026-12-26T09:39:24.839126+00:00",
+     "as_of": "2026-12-26T23:55:04.087Z",
+     "checked": "2026-12-26T23:59:03.349466+00:00",
      "stale": false,
-     "source": "Last Game (2026-12-22)",
-     "updated_dfo": "2026-12-23T18:39:15.019Z",
+     "source": "@DetroitRedWings",
+     "updated_dfo": "2026-12-26T23:55:04.087Z",
      "forwards": [
       [
        {
@@ -65104,39 +65105,39 @@
       ],
       [
        {
-        "name": "Viktor Arvidsson",
-        "jersey": 33,
+        "name": "Marco Kasper",
+        "jersey": 92,
         "pos": "LW",
         "slot": null,
-        "player_id": 8478042,
-        "dfo_id": 2453,
+        "player_id": 8483464,
+        "dfo_id": 36364,
         "gtd": false,
         "injury": null,
-        "pp": 1,
-        "pk": null,
-        "bias": "A",
+        "pp": 2,
+        "pk": 1,
+        "bias": null,
         "season": {
-         "a": 15,
-         "g": 10,
-         "gp": 37,
-         "p": 25,
-         "ppp": 10,
-         "sog": 94,
-         "toi_s": 39493
+         "a": 5,
+         "g": 3,
+         "gp": 20,
+         "p": 8,
+         "ppp": 1,
+         "sog": 36,
+         "toi_s": 16743
         },
         "last5": {
-         "a": 2,
-         "g": 1,
+         "a": 0,
+         "g": 2,
          "gp": 5,
-         "p": 3,
+         "p": 2,
          "ppp": 1,
-         "sog": 8,
-         "toi_s": 5080
+         "sog": 6,
+         "toi_s": 3912
         },
         "l5_point_games": 2,
-        "gp": 37,
+        "gp": 20,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -65150,7 +65151,7 @@
         "dfo_id": 2457,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": 1,
         "pk": 2,
         "bias": null,
         "season": {
@@ -65175,7 +65176,7 @@
         "gp": 37,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        },
@@ -65336,41 +65337,41 @@
       ],
       [
        {
-        "name": "Marco Kasper",
-        "jersey": 92,
+        "name": "Michael Rasmussen",
+        "jersey": 27,
         "pos": "LW",
         "slot": null,
-        "player_id": 8483464,
-        "dfo_id": 36364,
+        "player_id": 8479992,
+        "dfo_id": 2784,
         "gtd": false,
         "injury": null,
-        "pp": 2,
-        "pk": 1,
+        "pp": null,
+        "pk": null,
         "bias": null,
         "season": {
-         "a": 5,
-         "g": 3,
-         "gp": 20,
-         "p": 8,
+         "a": 3,
+         "g": 1,
+         "gp": 28,
+         "p": 4,
          "ppp": 1,
-         "sog": 36,
-         "toi_s": 16743
+         "sog": 41,
+         "toi_s": 23572
         },
         "last5": {
          "a": 0,
-         "g": 2,
+         "g": 0,
          "gp": 5,
-         "p": 2,
-         "ppp": 1,
-         "sog": 6,
-         "toi_s": 3912
+         "p": 0,
+         "ppp": 0,
+         "sog": 9,
+         "toi_s": 3001
         },
-        "l5_point_games": 2,
-        "gp": 20,
+        "l5_point_games": 0,
+        "gp": 28,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -65382,7 +65383,7 @@
         "dfo_id": 31508,
         "gtd": false,
         "injury": null,
-        "pp": null,
+        "pp": 2,
         "pk": null,
         "bias": null,
         "season": {
@@ -65407,7 +65408,7 @@
         "gp": 21,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        },
@@ -65778,40 +65779,40 @@
      "pp": [
       [
        {
-        "name": "Viktor Arvidsson",
-        "jersey": 33,
+        "name": "Andrew Copp",
+        "jersey": 18,
         "pos": null,
         "slot": 1,
-        "player_id": 8478042,
-        "dfo_id": 2453,
+        "player_id": 8477429,
+        "dfo_id": 2457,
         "gtd": false,
         "injury": null,
         "pp": 1,
-        "pk": null,
-        "bias": "A",
+        "pk": 2,
+        "bias": null,
         "season": {
-         "a": 15,
-         "g": 10,
+         "a": 12,
+         "g": 8,
          "gp": 37,
-         "p": 25,
-         "ppp": 10,
-         "sog": 94,
-         "toi_s": 39493
+         "p": 20,
+         "ppp": 5,
+         "sog": 57,
+         "toi_s": 42123
         },
         "last5": {
-         "a": 2,
+         "a": 4,
          "g": 1,
          "gp": 5,
-         "p": 3,
+         "p": 5,
          "ppp": 1,
-         "sog": 8,
-         "toi_s": 5080
+         "sog": 5,
+         "toi_s": 5616
         },
-        "l5_point_games": 2,
+        "l5_point_games": 3,
         "gp": 37,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        },
@@ -65970,40 +65971,40 @@
       ],
       [
        {
-        "name": "Andrew Copp",
-        "jersey": 18,
+        "name": "Kirby Dach",
+        "jersey": 17,
         "pos": null,
         "slot": 1,
-        "player_id": 8477429,
-        "dfo_id": 2457,
+        "player_id": 8481523,
+        "dfo_id": 29585,
         "gtd": false,
         "injury": null,
         "pp": 2,
-        "pk": 2,
-        "bias": null,
+        "pk": null,
+        "bias": "A",
         "season": {
-         "a": 12,
-         "g": 8,
-         "gp": 37,
-         "p": 20,
+         "a": 11,
+         "g": 3,
+         "gp": 36,
+         "p": 14,
          "ppp": 5,
-         "sog": 57,
-         "toi_s": 42123
+         "sog": 27,
+         "toi_s": 26515
         },
         "last5": {
-         "a": 4,
+         "a": 5,
          "g": 1,
          "gp": 5,
-         "p": 5,
-         "ppp": 1,
+         "p": 6,
+         "ppp": 3,
          "sog": 5,
-         "toi_s": 5616
+         "toi_s": 3843
         },
         "l5_point_games": 3,
-        "gp": 37,
+        "gp": 14,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        },
@@ -66046,75 +66047,37 @@
         }
        },
        {
-        "name": "Marco Kasper",
-        "jersey": 92,
+        "name": "Nate Danielson",
+        "jersey": 29,
         "pos": null,
         "slot": 3,
-        "player_id": 8483464,
-        "dfo_id": 36364,
-        "gtd": false,
-        "injury": null,
-        "pp": 2,
-        "pk": 1,
-        "bias": null,
-        "season": {
-         "a": 5,
-         "g": 3,
-         "gp": 20,
-         "p": 8,
-         "ppp": 1,
-         "sog": 36,
-         "toi_s": 16743
-        },
-        "last5": {
-         "a": 0,
-         "g": 2,
-         "gp": 5,
-         "p": 2,
-         "ppp": 1,
-         "sog": 6,
-         "toi_s": 3912
-        },
-        "l5_point_games": 2,
-        "gp": 20,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
-        "name": "Kirby Dach",
-        "jersey": 17,
-        "pos": null,
-        "slot": 4,
-        "player_id": 8481523,
-        "dfo_id": 29585,
+        "player_id": 8484160,
+        "dfo_id": 31508,
         "gtd": false,
         "injury": null,
         "pp": 2,
         "pk": null,
-        "bias": "A",
+        "bias": null,
         "season": {
-         "a": 11,
-         "g": 3,
-         "gp": 36,
-         "p": 14,
-         "ppp": 5,
-         "sog": 27,
-         "toi_s": 26515
+         "a": 2,
+         "g": 0,
+         "gp": 21,
+         "p": 2,
+         "ppp": 0,
+         "sog": 10,
+         "toi_s": 14078
         },
         "last5": {
-         "a": 5,
-         "g": 1,
+         "a": 0,
+         "g": 0,
          "gp": 5,
-         "p": 6,
-         "ppp": 3,
-         "sog": 5,
-         "toi_s": 3843
+         "p": 0,
+         "ppp": 0,
+         "sog": 3,
+         "toi_s": 3209
         },
-        "l5_point_games": 3,
-        "gp": 14,
+        "l5_point_games": 0,
+        "gp": 21,
         "move": {
          "ev": 0,
          "pp": 1,
@@ -66125,7 +66088,7 @@
         "name": "Justin Faulk",
         "jersey": 72,
         "pos": null,
-        "slot": 5,
+        "slot": 4,
         "player_id": 8475753,
         "dfo_id": 1651,
         "gtd": false,
@@ -66155,6 +66118,44 @@
         "gp": 37,
         "move": {
          "ev": 0,
+         "pp": 0,
+         "new": false
+        }
+       },
+       {
+        "name": "Marco Kasper",
+        "jersey": 92,
+        "pos": null,
+        "slot": 5,
+        "player_id": 8483464,
+        "dfo_id": 36364,
+        "gtd": false,
+        "injury": null,
+        "pp": 2,
+        "pk": 1,
+        "bias": null,
+        "season": {
+         "a": 5,
+         "g": 3,
+         "gp": 20,
+         "p": 8,
+         "ppp": 1,
+         "sog": 36,
+         "toi_s": 16743
+        },
+        "last5": {
+         "a": 0,
+         "g": 2,
+         "gp": 5,
+         "p": 2,
+         "ppp": 1,
+         "sog": 6,
+         "toi_s": 3912
+        },
+        "l5_point_games": 2,
+        "gp": 20,
+        "move": {
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -66196,7 +66197,7 @@
         "l5_point_games": 2,
         "gp": 20,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -66326,7 +66327,7 @@
         "dfo_id": 2457,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": 1,
         "pk": 2,
         "bias": null,
         "season": {
@@ -66351,7 +66352,7 @@
         "gp": 37,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        },
@@ -66481,6 +66482,11 @@
        "player": "Mason Appleton",
        "status": "OUT",
        "news": "Appleton (undisclosed) will be out vs. Calgary on Tuesday."
+      },
+      {
+       "player": "Viktor Arvidsson",
+       "status": "DTD",
+       "news": "Arvidsson (undisclosed) is listed as a scratch on Saturday."
       }
      ],
      "unit_ratings": {
@@ -66489,11 +66495,11 @@
        "rating": 0
       },
       "d2": {
-       "rank": 8,
+       "rank": 6,
        "rating": 74.1070848100615
       },
       "d3": {
-       "rank": 23,
+       "rank": 24,
        "rating": 0
       },
       "d4": {
@@ -66505,16 +66511,16 @@
        "rating": 75.17537818463471
       },
       "f2": {
-       "rank": 21,
-       "rating": 73.02115110413062
+       "rank": 20,
+       "rating": 72.52289308069972
       },
       "f3": {
-       "rank": 22,
+       "rank": 20,
        "rating": 72.17059182377074
       },
       "f4": {
-       "rank": 24,
-       "rating": 0
+       "rank": 20,
+       "rating": 70.31800851390781
       },
       "g": {
        "rank": 20,
@@ -90482,9 +90488,9 @@
     "team": "DET",
     "opp": "NSH",
     "home": false,
-    "source": "Last Game (2026-12-22)",
-    "confirmed": false,
-    "as_of": "2026-12-23T18:39:15.019Z",
+    "source": "@DetroitRedWings",
+    "confirmed": true,
+    "as_of": "2026-12-26T23:55:04.087Z",
     "prev": {
      "date": "2026-12-22",
      "source": "Ansar Khan",
@@ -90542,6 +90548,155 @@
      ]
     },
     "moves": [
+     {
+      "name": "Marco Kasper",
+      "player_id": 8483464,
+      "pos": "LW",
+      "sec": "F",
+      "to": 2,
+      "pp_to": 2,
+      "mates": [
+       "Copp",
+       "Raymond"
+      ],
+      "ppg": 0.4,
+      "kind": "up",
+      "from": 4,
+      "pp_from": 2,
+      "line_changed": true,
+      "impact": 0.494,
+      "seat_to": {
+       "pair_gp": 27,
+       "gp": 26,
+       "pg": 0.46,
+       "share": 0.22,
+       "who": [
+        {
+         "name": "Michael Brandsegg-Nyg\u00e5rd",
+         "gp": 9,
+         "pg": 0.33
+        },
+        {
+         "name": "Alex DeBrincat",
+         "gp": 8,
+         "pg": 0.5
+        },
+        {
+         "name": "Viktor Arvidsson",
+         "gp": 7,
+         "pg": 0.71
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 9,
+       "gp": 8,
+       "pg": 0.38,
+       "share": 0.75,
+       "who": [
+        {
+         "name": "Marco Kasper",
+         "gp": 5,
+         "pg": 0.6
+        },
+        {
+         "name": "Keegan Kolesar",
+         "gp": 2,
+         "pg": 0.0
+        },
+        {
+         "name": "Sheldon Dries",
+         "gp": 1,
+         "pg": 0.0
+        }
+       ]
+      }
+     },
+     {
+      "name": "Andrew Copp",
+      "player_id": 8477429,
+      "pos": "C",
+      "sec": "F",
+      "to": 2,
+      "pp_to": 1,
+      "mates": [
+       "Kasper",
+       "Raymond"
+      ],
+      "ppg": 0.54,
+      "kind": "up",
+      "from": 2,
+      "pp_from": 2,
+      "line_changed": false,
+      "impact": 0.216,
+      "seat_to": {
+       "pair_gp": 0,
+       "gp": 0,
+       "pg": null,
+       "share": null,
+       "who": []
+      },
+      "seat_from": {
+       "pair_gp": 14,
+       "gp": 14,
+       "pg": 0.79,
+       "share": 0.3,
+       "who": [
+        {
+         "name": "Dylan Larkin",
+         "gp": 7,
+         "pg": 0.71
+        },
+        {
+         "name": "Andrew Copp",
+         "gp": 7,
+         "pg": 0.86
+        }
+       ]
+      }
+     },
+     {
+      "name": "Michael Rasmussen",
+      "player_id": 8479992,
+      "pos": "LW",
+      "sec": "F",
+      "to": 4,
+      "pp_to": null,
+      "mates": [
+       "Danielson",
+       "Mazur"
+      ],
+      "ppg": 0.14,
+      "kind": "new",
+      "from": null,
+      "pp_from": null,
+      "line_changed": true,
+      "impact": 0.171,
+      "seat_to": {
+       "pair_gp": 9,
+       "gp": 8,
+       "pg": 0.38,
+       "share": 0.75,
+       "who": [
+        {
+         "name": "Marco Kasper",
+         "gp": 5,
+         "pg": 0.6
+        },
+        {
+         "name": "Keegan Kolesar",
+         "gp": 2,
+         "pg": 0.0
+        },
+        {
+         "name": "Sheldon Dries",
+         "gp": 1,
+         "pg": 0.0
+        }
+       ]
+      },
+      "seat_from": null
+     },
      {
       "name": "Michael Brandsegg-Nyg\u00e5rd",
       "player_id": 8484794,
@@ -90659,9 +90814,92 @@
         }
        ]
       }
+     },
+     {
+      "name": "Nate Danielson",
+      "player_id": 8484160,
+      "pos": "C",
+      "sec": "F",
+      "to": 4,
+      "pp_to": 2,
+      "mates": [
+       "Rasmussen",
+       "Mazur"
+      ],
+      "ppg": 0.1,
+      "kind": "up",
+      "from": 4,
+      "pp_from": null,
+      "line_changed": false,
+      "impact": -0.135,
+      "seat_to": {
+       "pair_gp": 4,
+       "gp": 4,
+       "pg": null,
+       "share": null,
+       "who": []
+      },
+      "seat_from": {
+       "pair_gp": 7,
+       "gp": 7,
+       "pg": 0.14,
+       "share": 0.17,
+       "who": [
+        {
+         "name": "Nate Danielson",
+         "gp": 5,
+         "pg": 0.0
+        },
+        {
+         "name": "Keegan Kolesar",
+         "gp": 1,
+         "pg": 1.0
+        },
+        {
+         "name": "Michael Rasmussen",
+         "gp": 1,
+         "pg": 0.0
+        }
+       ]
+      }
      }
     ],
-    "out": [],
+    "out": [
+     {
+      "name": "Viktor Arvidsson",
+      "pos": "LW",
+      "sec": "F",
+      "from": 2,
+      "pp_from": 1,
+      "ppg": 0.69,
+      "status": "DTD",
+      "news": "Arvidsson (undisclosed) is listed as a scratch on Saturday.",
+      "impact": 0.891,
+      "seat_from": {
+       "pair_gp": 27,
+       "gp": 26,
+       "pg": 0.46,
+       "share": 0.22,
+       "who": [
+        {
+         "name": "Michael Brandsegg-Nyg\u00e5rd",
+         "gp": 9,
+         "pg": 0.33
+        },
+        {
+         "name": "Alex DeBrincat",
+         "gp": 8,
+         "pg": 0.5
+        },
+        {
+         "name": "Viktor Arvidsson",
+         "gp": 7,
+         "pg": 0.71
+        }
+       ]
+      }
+     }
+    ],
     "relabeled": [],
     "game_id": "06",
     "lines": [
@@ -90690,11 +90928,11 @@
      {
       "line": 2,
       "players": [
-       "Viktor Arvidsson",
+       "Marco Kasper",
        "Andrew Copp",
        "Lucas Raymond"
       ],
-      "trio_gp": 7,
+      "trio_gp": 0,
       "core": [
        "Andrew Copp",
        "Lucas Raymond"
@@ -90702,7 +90940,7 @@
       "core_gp": 27,
       "core_pg": 1.63,
       "tag": "established",
-      "pg": 2.22,
+      "pg": 1.94,
       "pg_kind": "separately",
       "slot_pg": 2.11,
       "slot_rk": 7,
@@ -90734,11 +90972,11 @@
      {
       "line": 4,
       "players": [
-       "Marco Kasper",
+       "Michael Rasmussen",
        "Nate Danielson",
        "Carter Mazur"
       ],
-      "trio_gp": 5,
+      "trio_gp": 0,
       "core": [
        "Nate Danielson",
        "Carter Mazur"
@@ -90746,7 +90984,7 @@
       "core_gp": 9,
       "core_pg": 0.33,
       "tag": "familiar",
-      "pg": 0.74,
+      "pg": 0.48,
       "pg_kind": "separately",
       "slot_pg": 0.62,
       "slot_rk": 22,
