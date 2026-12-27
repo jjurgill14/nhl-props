@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "generated_utc": "2026-12-27T02:35:47.026435+00:00",
+ "generated_utc": "2026-12-27T02:40:56.668167+00:00",
  "games": [
   {
    "game_id": 2026020601,
@@ -3902,7 +3902,7 @@
    "start_et": "7:00 PM",
    "away": "NYI",
    "home": "BOS",
-   "state": "CRIT",
+   "state": "FINAL",
    "venue": "TD Garden",
    "teams": {
     "away": {
@@ -15642,7 +15642,7 @@
    "start_et": "7:00 PM",
    "away": "PIT",
    "home": "CAR",
-   "state": "OVER",
+   "state": "FINAL",
    "venue": "Lenovo Center",
    "teams": {
     "away": {
@@ -19545,7 +19545,7 @@
    "start_et": "7:00 PM",
    "away": "DET",
    "home": "NSH",
-   "state": "CRIT",
+   "state": "FINAL",
    "venue": "Bridgestone Arena",
    "teams": {
     "away": {
@@ -23424,7 +23424,7 @@
    "start_et": "7:00 PM",
    "away": "WPG",
    "home": "MIN",
-   "state": "LIVE",
+   "state": "CRIT",
    "venue": "Grand Casino Arena",
    "teams": {
     "away": {
@@ -35151,8 +35151,8 @@
      "ppga_rk": 5,
      "l5_gf": 1.8,
      "l5_ga": 2.6,
-     "lineup_as_of": "2026-12-22T15:17:23.480Z",
-     "lineup_checked": "2026-12-26T09:39:25.693207+00:00",
+     "lineup_as_of": "2026-12-27T02:37:07.567Z",
+     "lineup_checked": "2026-12-27T02:40:52.706366+00:00",
      "lineup_stale": false,
      "out": [
       {
@@ -35163,9 +35163,9 @@
      ],
      "lines": {
       "1": [
+       "Clayton Keller",
        "Nick Schmaltz",
-       "Vincent Trocheck",
-       "Clayton Keller"
+       "Lawson Crouse"
       ],
       "2": [
        "Anders Lee",
@@ -35173,14 +35173,14 @@
        "Dylan Guenther"
       ],
       "3": [
-       "Jack McBain",
-       "Barrett Hayton",
-       "Lawson Crouse"
+       "Yegor Borikov",
+       "Vincent Trocheck",
+       "Kailer Yamamoto"
       ],
       "4": [
-       "Yegor Borikov",
-       "Kevin Stenlund",
-       "Kailer Yamamoto"
+       "Jack McBain",
+       "Barrett Hayton",
+       "Kevin Stenlund"
       ]
      },
      "pp1": [
@@ -35346,7 +35346,7 @@
          "heater": false
         }
        },
-       "pos": "RW",
+       "pos": "LW",
        "gtd": false,
        "role": "pp1",
        "bias": "A",
@@ -35401,12 +35401,12 @@
          "either": 18
         },
         {
-         "name": "Vincent Trocheck",
-         "jersey": 16,
+         "name": "Lawson Crouse",
+         "jersey": 67,
          "pp": 2,
-         "n": 23,
-         "both": 7,
-         "either": 17
+         "n": 13,
+         "both": 3,
+         "either": 7
         }
        ]
       },
@@ -35550,7 +35550,7 @@
          "heater": false
         }
        },
-       "pos": "LW",
+       "pos": "C",
        "gtd": false,
        "role": "pp1",
        "bias": null,
@@ -35597,20 +35597,20 @@
        },
        "partners": [
         {
-         "name": "Vincent Trocheck",
-         "jersey": 16,
-         "pp": 2,
-         "n": 11,
-         "both": 3,
-         "either": 7
-        },
-        {
          "name": "Clayton Keller",
          "jersey": 9,
          "pp": 1,
          "n": 22,
          "both": 12,
          "either": 18
+        },
+        {
+         "name": "Lawson Crouse",
+         "jersey": 67,
+         "pp": 2,
+         "n": 7,
+         "both": 2,
+         "either": 4
         }
        ]
       },
@@ -35727,9 +35727,9 @@
        "opp": "LAK",
        "section": "F",
        "home": false,
-       "line": 1,
+       "line": 3,
        "pp": 2,
-       "sneaky": false,
+       "sneaky": true,
        "form": {
         "points": {
          "k": 18,
@@ -35737,8 +35737,8 @@
          "n5": 5,
          "k10": 2,
          "n10": 10,
-         "p": 0.4704307481125601,
-         "p_hot": 0.21898681626928473,
+         "p": 0.4540837336993823,
+         "p_hot": 0.1855820476858345,
          "heater": false
         },
         "goals": {
@@ -35747,8 +35747,8 @@
          "n5": 5,
          "k10": 2,
          "n10": 10,
-         "p": 0.23884804392587508,
-         "p_hot": 0.16331220196353435,
+         "p": 0.2261336993822924,
+         "p_hot": 0.13733071528751753,
          "heater": false
         },
         "assists": {
@@ -35757,14 +35757,14 @@
          "n5": 5,
          "k10": 1,
          "n10": 10,
-         "p": 0.29333809196980093,
-         "p_hot": 0.1354748948106592,
+         "p": 0.27699107755662317,
+         "p_hot": 0.10207012622720898,
          "heater": false
         }
        },
        "pos": "C",
        "gtd": false,
-       "role": "top6",
+       "role": "other",
        "bias": "G",
        "gp": 39,
        "pt_games": 18,
@@ -35790,12 +35790,12 @@
        "l5_venue_two": 0,
        "pp_toi": 0.6,
        "toi": 7.3,
-       "p": 0.47,
-       "fair": "+113",
-       "min": "+125",
-       "p2": 0.083,
-       "fair2": "+1110",
-       "min2": "+1183",
+       "p": 0.454,
+       "fair": "+120",
+       "min": "+133",
+       "p2": 0.075,
+       "fair2": "+1227",
+       "min2": "+1306",
        "adj": [
         [
          "opp",
@@ -35803,26 +35803,26 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": -1,
         "pp": 0,
         "new": false
        },
        "partners": [
         {
-         "name": "Nick Schmaltz",
-         "jersey": 8,
-         "pp": 1,
-         "n": 11,
-         "both": 3,
-         "either": 7
+         "name": "Yegor Borikov",
+         "jersey": 65,
+         "pp": null,
+         "n": 0,
+         "both": 0,
+         "either": 0
         },
         {
-         "name": "Clayton Keller",
-         "jersey": 9,
-         "pp": 1,
-         "n": 23,
-         "both": 7,
-         "either": 17
+         "name": "Kailer Yamamoto",
+         "jersey": 56,
+         "pp": 2,
+         "n": 0,
+         "both": 0,
+         "either": 0
         }
        ]
       },
@@ -35939,7 +35939,7 @@
        "opp": "LAK",
        "section": "F",
        "home": false,
-       "line": 3,
+       "line": 4,
        "pp": null,
        "sneaky": true,
        "form": {
@@ -36015,7 +36015,7 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": -1,
         "pp": 0,
         "new": false
        },
@@ -36029,12 +36029,12 @@
          "either": 7
         },
         {
-         "name": "Lawson Crouse",
-         "jersey": 67,
-         "pp": 2,
-         "n": 11,
-         "both": 2,
-         "either": 5
+         "name": "Kevin Stenlund",
+         "jersey": 82,
+         "pp": null,
+         "n": 0,
+         "both": 0,
+         "either": 0
         }
        ]
       },
@@ -36045,7 +36045,7 @@
        "opp": "LAK",
        "section": "F",
        "home": false,
-       "line": 4,
+       "line": 3,
        "pp": 2,
        "sneaky": true,
        "form": {
@@ -36121,7 +36121,7 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": 1,
         "pp": 0,
         "new": false
        },
@@ -36135,12 +36135,12 @@
          "either": 1
         },
         {
-         "name": "Kevin Stenlund",
-         "jersey": 82,
-         "pp": null,
-         "n": 6,
+         "name": "Vincent Trocheck",
+         "jersey": 16,
+         "pp": 2,
+         "n": 0,
          "both": 0,
-         "either": 2
+         "either": 0
         }
        ]
       },
@@ -36439,13 +36439,119 @@
        ]
       },
       {
+       "name": "Lawson Crouse",
+       "jersey": 67,
+       "team": "UTA",
+       "opp": "LAK",
+       "section": "F",
+       "home": false,
+       "line": 1,
+       "pp": 2,
+       "sneaky": false,
+       "form": {
+        "points": {
+         "k": 10,
+         "k5": 0,
+         "n5": 5,
+         "k10": 1,
+         "n10": 10,
+         "p": 0.2887972546328072,
+         "p_hot": 0.1725913043478261,
+         "heater": false
+        },
+        "goals": {
+         "k": 6,
+         "k5": 0,
+         "n5": 5,
+         "k10": 1,
+         "n10": 10,
+         "p": 0.17073548387096776,
+         "p_hot": 0.11691669004207574,
+         "heater": false
+        },
+        "assists": {
+         "k": 5,
+         "k5": 0,
+         "n5": 5,
+         "k10": 0,
+         "n10": 10,
+         "p": 0.15711297185998627,
+         "p_hot": 0.08907938288920056,
+         "heater": false
+        }
+       },
+       "pos": "RW",
+       "gtd": false,
+       "role": "top6",
+       "bias": null,
+       "gp": 39,
+       "pt_games": 10,
+       "l5": [
+        0,
+        5
+       ],
+       "ast_games": 5,
+       "goal_games": 6,
+       "two_games": 2,
+       "home_split": [
+        2,
+        16
+       ],
+       "away_split": [
+        8,
+        23
+       ],
+       "l5_venue": [
+        1,
+        5
+       ],
+       "l5_venue_two": 1,
+       "pp_toi": 0.0,
+       "toi": 6.1,
+       "p": 0.289,
+       "fair": "+246",
+       "min": "+267",
+       "p2": 0.06,
+       "fair2": "+1568",
+       "min2": "+1668",
+       "adj": [
+        [
+         "opp",
+         1.0670967741935484
+        ]
+       ],
+       "move": {
+        "ev": 1,
+        "pp": 0,
+        "new": false
+       },
+       "partners": [
+        {
+         "name": "Clayton Keller",
+         "jersey": 9,
+         "pp": 1,
+         "n": 13,
+         "both": 3,
+         "either": 7
+        },
+        {
+         "name": "Nick Schmaltz",
+         "jersey": 8,
+         "pp": 1,
+         "n": 7,
+         "both": 2,
+         "either": 4
+        }
+       ]
+      },
+      {
        "name": "Jack McBain",
        "jersey": 22,
        "team": "UTA",
        "opp": "LAK",
        "section": "F",
        "home": false,
-       "line": 3,
+       "line": 4,
        "pp": null,
        "sneaky": true,
        "form": {
@@ -36521,7 +36627,7 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": -1,
         "pp": 0,
         "new": false
        },
@@ -36535,117 +36641,11 @@
          "either": 7
         },
         {
-         "name": "Lawson Crouse",
-         "jersey": 67,
-         "pp": 2,
-         "n": 17,
-         "both": 2,
-         "either": 7
-        }
-       ]
-      },
-      {
-       "name": "Lawson Crouse",
-       "jersey": 67,
-       "team": "UTA",
-       "opp": "LAK",
-       "section": "F",
-       "home": false,
-       "line": 3,
-       "pp": 2,
-       "sneaky": true,
-       "form": {
-        "points": {
-         "k": 10,
-         "k5": 0,
-         "n5": 5,
-         "k10": 1,
-         "n10": 10,
-         "p": 0.2724502402196294,
-         "p_hot": 0.13918653576437587,
-         "heater": false
-        },
-        "goals": {
-         "k": 6,
-         "k5": 0,
-         "n5": 5,
-         "k10": 1,
-         "n10": 10,
-         "p": 0.15802113932738504,
-         "p_hot": 0.09093520336605891,
-         "heater": false
-        },
-        "assists": {
-         "k": 5,
-         "k5": 0,
-         "n5": 5,
-         "k10": 0,
-         "n10": 10,
-         "p": 0.1407659574468085,
-         "p_hot": 0.05567461430575035,
-         "heater": false
-        }
-       },
-       "pos": "RW",
-       "gtd": false,
-       "role": "other",
-       "bias": null,
-       "gp": 39,
-       "pt_games": 10,
-       "l5": [
-        0,
-        5
-       ],
-       "ast_games": 5,
-       "goal_games": 6,
-       "two_games": 2,
-       "home_split": [
-        2,
-        16
-       ],
-       "away_split": [
-        8,
-        23
-       ],
-       "l5_venue": [
-        1,
-        5
-       ],
-       "l5_venue_two": 1,
-       "pp_toi": 0.0,
-       "toi": 6.1,
-       "p": 0.272,
-       "fair": "+267",
-       "min": "+289",
-       "p2": 0.053,
-       "fair2": "+1798",
-       "min2": "+1912",
-       "adj": [
-        [
-         "opp",
-         1.0670967741935484
-        ]
-       ],
-       "move": {
-        "ev": 0,
-        "pp": 0,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Jack McBain",
-         "jersey": 22,
+         "name": "Kevin Stenlund",
+         "jersey": 82,
          "pp": null,
-         "n": 17,
-         "both": 2,
-         "either": 7
-        },
-        {
-         "name": "Barrett Hayton",
-         "jersey": 27,
-         "pp": null,
-         "n": 11,
-         "both": 2,
+         "n": 12,
+         "both": 3,
          "either": 5
         }
        ]
@@ -36790,7 +36790,7 @@
          "heater": false
         }
        },
-       "pos": "C",
+       "pos": "RW",
        "gtd": false,
        "role": "other",
        "bias": "A",
@@ -36837,20 +36837,20 @@
        },
        "partners": [
         {
-         "name": "Yegor Borikov",
-         "jersey": 65,
+         "name": "Jack McBain",
+         "jersey": 22,
          "pp": null,
-         "n": 10,
-         "both": 0,
-         "either": 3
+         "n": 12,
+         "both": 3,
+         "either": 5
         },
         {
-         "name": "Kailer Yamamoto",
-         "jersey": 56,
-         "pp": 2,
-         "n": 6,
+         "name": "Barrett Hayton",
+         "jersey": 27,
+         "pp": null,
+         "n": 0,
          "both": 0,
-         "either": 2
+         "either": 0
         }
        ]
       },
@@ -36959,7 +36959,7 @@
        "opp": "LAK",
        "section": "F",
        "home": false,
-       "line": 4,
+       "line": 3,
        "pp": null,
        "sneaky": true,
        "form": {
@@ -37035,18 +37035,18 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": 1,
         "pp": 0,
         "new": false
        },
        "partners": [
         {
-         "name": "Kevin Stenlund",
-         "jersey": 82,
-         "pp": null,
-         "n": 10,
+         "name": "Vincent Trocheck",
+         "jersey": 16,
+         "pp": 2,
+         "n": 0,
          "both": 0,
-         "either": 3
+         "either": 0
         },
         {
          "name": "Kailer Yamamoto",
@@ -37083,19 +37083,14 @@
      "ppga_rk": 6,
      "l5_gf": 3.8,
      "l5_ga": 3.6,
-     "lineup_as_of": "2026-12-23T18:49:10.999Z",
-     "lineup_checked": "2026-12-27T01:29:31.751970+00:00",
+     "lineup_as_of": "2026-12-27T02:38:38.571Z",
+     "lineup_checked": "2026-12-27T02:40:52.800389+00:00",
      "lineup_stale": false,
      "out": [
       {
        "player": "Darcy Kuemper",
        "status": "DTD",
        "news": "Kuemper (lower-body) has been placed on IR."
-      },
-      {
-       "player": "Kevin Fiala",
-       "status": "DTD",
-       "news": "Fiala (personal) will return to the lineup on Saturday."
       }
      ],
      "lines": {
@@ -37105,14 +37100,14 @@
        "Adrian Kempe"
       ],
       "2": [
-       "Mats Zuccarello",
+       "Kevin Fiala",
        "Quinton Byfield",
-       "Joel Armia"
+       "Mats Zuccarello"
       ],
       "3": [
        "Trevor Moore",
        "Erik Haula",
-       "Corey Perry"
+       "Joel Armia"
       ],
       "4": [
        "Andre Lee",
@@ -37128,7 +37123,7 @@
       "Brandt Clarke"
      ],
      "pp2": [
-      "Corey Perry",
+      "Kevin Fiala",
       "Erik Haula",
       "Joel Armia",
       "Mats Zuccarello",
@@ -37552,6 +37547,112 @@
        ]
       },
       {
+       "name": "Kevin Fiala",
+       "jersey": 22,
+       "team": "LAK",
+       "opp": "UTA",
+       "section": "F",
+       "home": true,
+       "line": 2,
+       "pp": 2,
+       "sneaky": false,
+       "form": {
+        "points": {
+         "k": 8,
+         "k5": 2,
+         "n5": 5,
+         "k10": 4,
+         "n10": 10,
+         "p": 0.4357161290322581,
+         "p_hot": 0.4006552594670407,
+         "heater": false
+        },
+        "goals": {
+         "k": 4,
+         "k5": 2,
+         "n5": 5,
+         "k10": 3,
+         "n10": 10,
+         "p": 0.22436129032258065,
+         "p_hot": 0.2995725105189341,
+         "heater": true
+        },
+        "assists": {
+         "k": 4,
+         "k5": 0,
+         "n5": 5,
+         "k10": 1,
+         "n10": 10,
+         "p": 0.2406193548387097,
+         "p_hot": 0.13416437587657787,
+         "heater": false
+        }
+       },
+       "pos": "LW",
+       "gtd": false,
+       "role": "top6",
+       "bias": "G",
+       "gp": 18,
+       "pt_games": 8,
+       "l5": [
+        2,
+        5
+       ],
+       "ast_games": 4,
+       "goal_games": 4,
+       "two_games": 1,
+       "home_split": [
+        4,
+        8
+       ],
+       "away_split": [
+        4,
+        10
+       ],
+       "l5_venue": [
+        2,
+        5
+       ],
+       "l5_venue_two": 0,
+       "pp_toi": 0.5,
+       "toi": 7.4,
+       "p": 0.436,
+       "fair": "+130",
+       "min": "+143",
+       "p2": 0.067,
+       "fair2": "+1400",
+       "min2": "+1490",
+       "adj": [
+        [
+         "opp",
+         1.0567741935483872
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 0,
+        "new": true
+       },
+       "partners": [
+        {
+         "name": "Quinton Byfield",
+         "jersey": 55,
+         "pp": 1,
+         "n": 15,
+         "both": 2,
+         "either": 10
+        },
+        {
+         "name": "Mats Zuccarello",
+         "jersey": 36,
+         "pp": 2,
+         "n": 17,
+         "both": 3,
+         "either": 10
+        }
+       ]
+      },
+      {
        "name": "Erik Gustafsson",
        "jersey": 64,
        "team": "LAK",
@@ -37750,12 +37851,12 @@
          "either": 12
         },
         {
-         "name": "Corey Perry",
-         "jersey": 90,
+         "name": "Joel Armia",
+         "jersey": 40,
          "pp": 2,
-         "n": 2,
-         "both": 1,
-         "either": 1
+         "n": 23,
+         "both": 3,
+         "either": 13
         }
        ]
       },
@@ -37848,20 +37949,20 @@
        },
        "partners": [
         {
+         "name": "Kevin Fiala",
+         "jersey": 22,
+         "pp": 2,
+         "n": 15,
+         "both": 2,
+         "either": 10
+        },
+        {
          "name": "Mats Zuccarello",
          "jersey": 36,
          "pp": 2,
          "n": 17,
          "both": 4,
          "either": 11
-        },
-        {
-         "name": "Joel Armia",
-         "jersey": 40,
-         "pp": 2,
-         "n": 1,
-         "both": 1,
-         "either": 1
         }
        ]
       },
@@ -37907,7 +38008,7 @@
          "heater": true
         }
        },
-       "pos": "LW",
+       "pos": "RW",
        "gtd": false,
        "role": "top6",
        "bias": "A",
@@ -37954,20 +38055,20 @@
        },
        "partners": [
         {
+         "name": "Kevin Fiala",
+         "jersey": 22,
+         "pp": 2,
+         "n": 17,
+         "both": 3,
+         "either": 10
+        },
+        {
          "name": "Quinton Byfield",
          "jersey": 55,
          "pp": 1,
          "n": 17,
          "both": 4,
          "either": 11
-        },
-        {
-         "name": "Joel Armia",
-         "jersey": 40,
-         "pp": 2,
-         "n": 1,
-         "both": 1,
-         "either": 1
         }
        ]
       },
@@ -37978,9 +38079,9 @@
        "opp": "UTA",
        "section": "F",
        "home": true,
-       "line": 2,
+       "line": 3,
        "pp": 2,
-       "sneaky": false,
+       "sneaky": true,
        "form": {
         "points": {
          "k": 12,
@@ -37988,8 +38089,8 @@
          "n5": 5,
          "k10": 1,
          "n10": 10,
-         "p": 0.36176084021005256,
-         "p_hot": 0.216868443197756,
+         "p": 0.3440660165041261,
+         "p_hot": 0.18378681626928473,
          "heater": false
         },
         "goals": {
@@ -37998,8 +38099,8 @@
          "n5": 5,
          "k10": 1,
          "n10": 10,
-         "p": 0.16023645911477868,
-         "p_hot": 0.16173239831697056,
+         "p": 0.14647381845461366,
+         "p_hot": 0.1360022440392707,
          "heater": false
         },
         "assists": {
@@ -38008,14 +38109,14 @@
          "n5": 5,
          "k10": 0,
          "n10": 10,
-         "p": 0.21921920480120033,
-         "p_hot": 0.08821767180925666,
+         "p": 0.20152438109527382,
+         "p_hot": 0.05513604488078542,
          "heater": false
         }
        },
        "pos": "RW",
        "gtd": false,
-       "role": "top6",
+       "role": "other",
        "bias": null,
        "gp": 35,
        "pt_games": 12,
@@ -38041,10 +38142,10 @@
        "l5_venue_two": 0,
        "pp_toi": 0.0,
        "toi": 2.7,
-       "p": 0.362,
-       "fair": "+176",
-       "min": "+193",
-       "p2": 0.016,
+       "p": 0.344,
+       "fair": "+191",
+       "min": "+208",
+       "p2": 0.008,
        "fair2": "+4900",
        "min2": "+4900",
        "adj": [
@@ -38054,26 +38155,26 @@
         ]
        ],
        "move": {
-        "ev": 1,
+        "ev": 0,
         "pp": 0,
         "new": false
        },
        "partners": [
         {
-         "name": "Mats Zuccarello",
-         "jersey": 36,
-         "pp": 2,
-         "n": 1,
-         "both": 1,
-         "either": 1
+         "name": "Trevor Moore",
+         "jersey": 12,
+         "pp": null,
+         "n": 21,
+         "both": 2,
+         "either": 9
         },
         {
-         "name": "Quinton Byfield",
-         "jersey": 55,
-         "pp": 1,
-         "n": 1,
-         "both": 1,
-         "either": 1
+         "name": "Erik Haula",
+         "jersey": 56,
+         "pp": 2,
+         "n": 23,
+         "both": 3,
+         "either": 13
         }
        ]
       },
@@ -38174,12 +38275,12 @@
          "either": 12
         },
         {
-         "name": "Corey Perry",
-         "jersey": 90,
+         "name": "Joel Armia",
+         "jersey": 40,
          "pp": 2,
-         "n": 6,
-         "both": 1,
-         "either": 4
+         "n": 21,
+         "both": 2,
+         "either": 9
         }
        ]
       },
@@ -38796,112 +38897,6 @@
        ]
       },
       {
-       "name": "Corey Perry",
-       "jersey": 90,
-       "team": "LAK",
-       "opp": "UTA",
-       "section": "F",
-       "home": true,
-       "line": 3,
-       "pp": 2,
-       "sneaky": true,
-       "form": {
-        "points": {
-         "k": 4,
-         "k5": 1,
-         "n5": 5,
-         "k10": 1,
-         "n10": 10,
-         "p": 0.18116129032258066,
-         "p_hot": 0.18378681626928473,
-         "heater": false
-        },
-        "goals": {
-         "k": 3,
-         "k5": 1,
-         "n5": 5,
-         "k10": 1,
-         "n10": 10,
-         "p": 0.11956645161290323,
-         "p_hot": 0.1360022440392707,
-         "heater": false
-        },
-        "assists": {
-         "k": 1,
-         "k5": 0,
-         "n5": 5,
-         "k10": 0,
-         "n10": 10,
-         "p": 0.06642580645161292,
-         "p_hot": 0.05513604488078542,
-         "heater": false
-        }
-       },
-       "pos": "RW",
-       "gtd": false,
-       "role": "other",
-       "bias": null,
-       "gp": 27,
-       "pt_games": 4,
-       "l5": [
-        1,
-        5
-       ],
-       "ast_games": 1,
-       "goal_games": 3,
-       "two_games": 0,
-       "home_split": [
-        2,
-        14
-       ],
-       "away_split": [
-        2,
-        13
-       ],
-       "l5_venue": [
-        0,
-        5
-       ],
-       "l5_venue_two": 0,
-       "pp_toi": 0.7,
-       "toi": 7.3,
-       "p": 0.181,
-       "fair": "+452",
-       "min": "+485",
-       "p2": 0.01,
-       "fair2": "+4900",
-       "min2": "+4900",
-       "adj": [
-        [
-         "opp",
-         1.0567741935483872
-        ]
-       ],
-       "move": {
-        "ev": -1,
-        "pp": 0,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Trevor Moore",
-         "jersey": 12,
-         "pp": null,
-         "n": 6,
-         "both": 1,
-         "either": 4
-        },
-        {
-         "name": "Erik Haula",
-         "jersey": 56,
-         "pp": 2,
-         "n": 2,
-         "both": 1,
-         "either": 1
-        }
-       ]
-      },
-      {
        "name": "Joel Edmundson",
        "jersey": 6,
        "team": "LAK",
@@ -39023,7 +39018,7 @@
      "goalie_source": "Max Miller",
      "sv": "0.904",
      "gaa": "2.5",
-     "ml": "145",
+     "ml": "150",
      "gp": 38,
      "gf": 3.3421052631578947,
      "gf_rk": 8,
@@ -40965,7 +40960,7 @@
      "goalie_source": "Max Miller",
      "sv": "0.886",
      "gaa": "3.4",
-     "ml": "-175",
+     "ml": "-180",
      "gp": 40,
      "gf": 2.825,
      "gf_rk": 24,
