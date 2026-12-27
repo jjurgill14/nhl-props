@@ -31012,7 +31012,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-27T23:40:29.878800+00:00",
+ "generated_utc": "2026-12-27T23:45:38.889655+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -42972,8 +42972,8 @@
     "goalie_source": "JF Chaumont",
     "sv": "0.907",
     "gaa": "2.63",
-    "lineup_as_of": "2026-12-27T16:30:36.933Z",
-    "lineup_checked": "2026-12-27T23:14:41.426464+00:00",
+    "lineup_as_of": "2026-12-27T23:40:39.592Z",
+    "lineup_checked": "2026-12-27T23:45:33.032857+00:00",
     "lineup_stale": false,
     "ga_rk": 20,
     "gf_rk": 23,
@@ -43008,6 +43008,16 @@
       "at": "2026-12-27T21:00:50.861842+00:00",
       "kind": "move",
       "text": "Chris Kreider: PP2\u2192PP1"
+     },
+     {
+      "at": "2026-12-27T23:45:33.037941+00:00",
+      "kind": "in",
+      "text": "IN: Brett Berard \u2192 L4"
+     },
+     {
+      "at": "2026-12-27T23:45:33.037941+00:00",
+      "kind": "out",
+      "text": "OUT: Florian Xhekaj (was L4)"
      }
     ],
     "rates": {
@@ -43052,7 +43062,7 @@
      "away": "+220",
      "home": "-270",
      "provider": "Daily Faceoff",
-     "as_of": "2026-12-27T16:30:36.933Z"
+     "as_of": "2026-12-27T23:40:39.592Z"
     },
     "total": {
      "line": null,
@@ -43331,7 +43341,7 @@
       "player": "Zack Bolduc",
       "team": "MTL",
       "pp": 1,
-      "line": 2,
+      "line": 1,
       "players": [
        null
       ]
@@ -45193,11 +45203,11 @@
     },
     "home": {
      "team": "MTL",
-     "as_of": "2026-12-27T16:30:36.933Z",
-     "checked": "2026-12-27T23:14:41.426464+00:00",
+     "as_of": "2026-12-27T23:40:39.592Z",
+     "checked": "2026-12-27T23:45:33.032857+00:00",
      "stale": false,
-     "source": "Projected",
-     "updated_dfo": "2026-12-27T16:30:36.933Z",
+     "source": "J-F Chaumont",
+     "updated_dfo": "2026-12-27T23:40:39.592Z",
      "forwards": [
       [
        {
@@ -45277,9 +45287,49 @@
         }
        },
        {
+        "name": "Zack Bolduc",
+        "jersey": 76,
+        "pos": "RW",
+        "slot": null,
+        "player_id": null,
+        "dfo_id": 31240,
+        "gtd": false,
+        "injury": null,
+        "pp": 1,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": 3,
+         "g": 10,
+         "gp": 32,
+         "p": 13,
+         "ppp": 4,
+         "sog": 48,
+         "toi_s": 26989
+        },
+        "last5": {
+         "a": 0,
+         "g": 2,
+         "gp": 5,
+         "p": 2,
+         "ppp": 0,
+         "sog": 5,
+         "toi_s": 3747
+        },
+        "l5_point_games": 0,
+        "gp": 0,
+        "move": {
+         "ev": 1,
+         "pp": 1,
+         "new": false
+        }
+       }
+      ],
+      [
+       {
         "name": "Alexandre Texier",
         "jersey": 85,
-        "pos": "RW",
+        "pos": "LW",
         "slot": null,
         "player_id": 8480074,
         "dfo_id": 4759,
@@ -45313,13 +45363,11 @@
          "pp": 1,
          "new": false
         }
-       }
-      ],
-      [
+       },
        {
         "name": "Alex Newhook",
         "jersey": 15,
-        "pos": "LW",
+        "pos": "C",
         "slot": null,
         "player_id": 8481618,
         "dfo_id": 30425,
@@ -45357,7 +45405,7 @@
        {
         "name": "Oliver Kapanen",
         "jersey": 91,
-        "pos": "C",
+        "pos": "RW",
         "slot": null,
         "player_id": 8482775,
         "dfo_id": 34678,
@@ -45389,44 +45437,6 @@
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
-        }
-       },
-       {
-        "name": "Zack Bolduc",
-        "jersey": 76,
-        "pos": "RW",
-        "slot": null,
-        "player_id": null,
-        "dfo_id": 31240,
-        "gtd": false,
-        "injury": null,
-        "pp": 1,
-        "pk": null,
-        "bias": null,
-        "season": {
-         "a": 3,
-         "g": 10,
-         "gp": 32,
-         "p": 13,
-         "ppp": 4,
-         "sog": 48,
-         "toi_s": 26989
-        },
-        "last5": {
-         "a": 0,
-         "g": 2,
-         "gp": 5,
-         "p": 2,
-         "ppp": 0,
-         "sog": 5,
-         "toi_s": 3747
-        },
-        "l5_point_games": 0,
-        "gp": 0,
-        "move": {
-         "ev": 1,
-         "pp": 1,
          "new": false
         }
        }
@@ -45549,37 +45559,37 @@
       ],
       [
        {
-        "name": "Florian Xhekaj",
-        "jersey": 63,
+        "name": "Brett Berard",
+        "jersey": 37,
         "pos": "LW",
         "slot": null,
-        "player_id": 8484403,
-        "dfo_id": 37772,
+        "player_id": 8482132,
+        "dfo_id": 30810,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 2,
-         "g": 2,
-         "gp": 18,
-         "p": 4,
-         "ppp": 0,
-         "sog": 22,
-         "toi_s": 8518
-        },
-        "last5": {
-         "a": 0,
-         "g": 1,
-         "gp": 5,
+         "a": 1,
+         "g": 0,
+         "gp": 3,
          "p": 1,
          "ppp": 0,
-         "sog": 7,
-         "toi_s": 2407
+         "sog": 2,
+         "toi_s": 1315
+        },
+        "last5": {
+         "a": 1,
+         "g": 1,
+         "gp": 5,
+         "p": 2,
+         "ppp": 0,
+         "sog": 5,
+         "toi_s": 2939
         },
         "l5_point_games": 1,
-        "gp": 18,
+        "gp": 3,
         "move": {
          "ev": 0,
          "pp": 0,
@@ -46720,11 +46730,11 @@
       },
       "f1": {
        "rank": 26,
-       "rating": 72.61254463393041
+       "rating": 0
       },
       "f2": {
        "rank": 27,
-       "rating": 0
+       "rating": 72.61254463393041
       },
       "f3": {
        "rank": 7,
@@ -60687,9 +60697,9 @@
     "team": "MTL",
     "opp": "DAL",
     "home": true,
-    "source": "Projected",
-    "confirmed": false,
-    "as_of": "2026-12-27T16:30:36.933Z",
+    "source": "J-F Chaumont",
+    "confirmed": true,
+    "as_of": "2026-12-27T23:40:39.592Z",
     "prev": {
      "date": "2026-12-26",
      "source": "Eric Engels",
@@ -60752,33 +60762,38 @@
       "player_id": null,
       "pos": "RW",
       "sec": "F",
-      "to": 2,
+      "to": 1,
       "pp_to": 1,
       "mates": [
-       "Newhook",
-       "Kapanen"
+       "Caufield",
+       "Suzuki"
       ],
       "ppg": 0.41,
       "kind": "up",
       "from": 4,
       "pp_from": 2,
       "line_changed": true,
-      "impact": 0.748,
+      "impact": 0.664,
       "seat_to": {
-       "pair_gp": 12,
-       "gp": 11,
-       "pg": 1.09,
-       "share": 0.44,
+       "pair_gp": 30,
+       "gp": 9,
+       "pg": 0.56,
+       "share": 0.2,
        "who": [
         {
-         "name": "Kirby Dach",
-         "gp": 6,
+         "name": "Alexandre Texier",
+         "gp": 3,
+         "pg": 0.0
+        },
+        {
+         "name": "Juraj Slafkovsk\u00c3\u00bd",
+         "gp": 3,
          "pg": 0.67
         },
         {
-         "name": "Dylan Larkin",
-         "gp": 5,
-         "pg": 1.6
+         "name": "Chris Kreider",
+         "gp": 2,
+         "pg": 1.0
         }
        ]
       },
@@ -60809,40 +60824,35 @@
      {
       "name": "Alexandre Texier",
       "player_id": 8480074,
-      "pos": "RW",
+      "pos": "LW",
       "sec": "F",
-      "to": 1,
+      "to": 2,
       "pp_to": 2,
       "mates": [
-       "Caufield",
-       "Suzuki"
+       "Newhook",
+       "Kapanen"
       ],
       "ppg": 0.18,
       "kind": "up",
       "from": 4,
       "pp_from": null,
       "line_changed": true,
-      "impact": 0.441,
+      "impact": 0.505,
       "seat_to": {
-       "pair_gp": 30,
-       "gp": 9,
-       "pg": 0.56,
-       "share": 0.2,
+       "pair_gp": 12,
+       "gp": 11,
+       "pg": 1.09,
+       "share": 0.44,
        "who": [
         {
-         "name": "Alexandre Texier",
-         "gp": 3,
-         "pg": 0.0
-        },
-        {
-         "name": "Juraj Slafkovsk\u00c3\u00bd",
-         "gp": 3,
+         "name": "Kirby Dach",
+         "gp": 6,
          "pg": 0.67
         },
         {
-         "name": "Chris Kreider",
-         "gp": 2,
-         "pg": 1.0
+         "name": "Dylan Larkin",
+         "gp": 5,
+         "pg": 1.6
         }
        ]
       },
@@ -60855,6 +60865,32 @@
       }
      },
      {
+      "name": "Brett Berard",
+      "player_id": 8482132,
+      "pos": "LW",
+      "sec": "F",
+      "to": 4,
+      "pp_to": null,
+      "mates": [
+       "Danault",
+       "Beck"
+      ],
+      "ppg": 0.33,
+      "kind": "new",
+      "from": null,
+      "pp_from": null,
+      "line_changed": true,
+      "impact": 0.263,
+      "seat_to": {
+       "pair_gp": 2,
+       "gp": 2,
+       "pg": null,
+       "share": null,
+       "who": []
+      },
+      "seat_from": null
+     },
+     {
       "name": "Owen Beck",
       "player_id": 8483424,
       "pos": "RW",
@@ -60862,7 +60898,7 @@
       "to": 4,
       "pp_to": null,
       "mates": [
-       "Xhekaj",
+       "Berard",
        "Danault"
       ],
       "ppg": 0.26,
@@ -60874,32 +60910,6 @@
       "seat_to": {
        "pair_gp": 0,
        "gp": 0,
-       "pg": null,
-       "share": null,
-       "who": []
-      },
-      "seat_from": null
-     },
-     {
-      "name": "Florian Xhekaj",
-      "player_id": 8484403,
-      "pos": "LW",
-      "sec": "F",
-      "to": 4,
-      "pp_to": null,
-      "mates": [
-       "Danault",
-       "Beck"
-      ],
-      "ppg": 0.22,
-      "kind": "new",
-      "from": null,
-      "pp_from": null,
-      "line_changed": true,
-      "impact": 0.228,
-      "seat_to": {
-       "pair_gp": 2,
-       "gp": 2,
        "pg": null,
        "share": null,
        "who": []
@@ -61061,9 +61071,9 @@
       "players": [
        "Cole Caufield",
        "Nick Suzuki",
-       "Alexandre Texier"
+       "Zack Bolduc"
       ],
-      "trio_gp": 3,
+      "trio_gp": 0,
       "core": [
        "Cole Caufield",
        "Nick Suzuki"
@@ -61071,7 +61081,7 @@
       "core_gp": 30,
       "core_pg": 1.9,
       "tag": "established",
-      "pg": 2.02,
+      "pg": 1.84,
       "pg_kind": "separately",
       "slot_pg": 1.82,
       "slot_rk": 24,
@@ -61081,9 +61091,9 @@
      {
       "line": 2,
       "players": [
+       "Alexandre Texier",
        "Alex Newhook",
-       "Oliver Kapanen",
-       "Zack Bolduc"
+       "Oliver Kapanen"
       ],
       "trio_gp": 0,
       "core": [
@@ -61093,7 +61103,7 @@
       "core_gp": 12,
       "core_pg": 1.33,
       "tag": "familiar",
-      "pg": 0.87,
+      "pg": 1.06,
       "pg_kind": "separately",
       "slot_pg": 1.15,
       "slot_rk": 32,
@@ -61125,19 +61135,19 @@
      {
       "line": 4,
       "players": [
-       "Florian Xhekaj",
+       "Brett Berard",
        "Phillip Danault",
        "Owen Beck"
       ],
       "trio_gp": 0,
       "core": [
-       "Florian Xhekaj",
+       "Brett Berard",
        "Owen Beck"
       ],
-      "core_gp": 10,
-      "core_pg": 0.6,
-      "tag": "familiar",
-      "pg": 0.74,
+      "core_gp": 2,
+      "core_pg": 1.0,
+      "tag": "new",
+      "pg": 0.85,
       "pg_kind": "separately",
       "slot_pg": 0.95,
       "slot_rk": 9,
