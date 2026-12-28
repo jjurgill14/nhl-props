@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated_utc": "2026-12-28T23:26:51.696340+00:00",
+ "generated_utc": "2026-12-28T23:32:02.165913+00:00",
  "games": [
   {
    "game_id": 2026020619,
@@ -3903,7 +3903,7 @@
    "start_et": "7:00 PM",
    "away": "DET",
    "home": "BUF",
-   "state": "FUT",
+   "state": "PRE",
    "venue": "KeyBank Center",
    "teams": {
     "away": {
@@ -7826,7 +7826,7 @@
    "start_et": "7:00 PM",
    "away": "NSH",
    "home": "FLA",
-   "state": "FUT",
+   "state": "PRE",
    "venue": "Amerant Bank Arena",
    "teams": {
     "away": {
@@ -11705,7 +11705,7 @@
    "start_et": "7:00 PM",
    "away": "EDM",
    "home": "WSH",
-   "state": "FUT",
+   "state": "PRE",
    "venue": "Capital One Arena",
    "teams": {
     "away": {
@@ -15682,7 +15682,7 @@
    "start_et": "7:00 PM",
    "away": "TBL",
    "home": "CAR",
-   "state": "FUT",
+   "state": "PRE",
    "venue": "Lenovo Center",
    "teams": {
     "away": {
@@ -19584,7 +19584,7 @@
    "start_et": "7:00 PM",
    "away": "SJS",
    "home": "WPG",
-   "state": "FUT",
+   "state": "PRE",
    "venue": "Canada Life Centre",
    "teams": {
     "away": {
@@ -23519,19 +23519,19 @@
      "ppga_rk": 6,
      "l5_gf": 4.6,
      "l5_ga": 3.0,
-     "lineup_as_of": "2026-12-27T15:28:13.506Z",
-     "lineup_checked": "2026-12-28T09:39:51.093415+00:00",
+     "lineup_as_of": "2026-12-28T20:20:02.341Z",
+     "lineup_checked": "2026-12-28T23:31:57.346873+00:00",
      "lineup_stale": false,
      "out": [
       {
        "player": "Darcy Kuemper",
-       "status": "DTD",
+       "status": "OUT",
        "news": "Kuemper (lower-body) returned to practice on Sunday."
       },
       {
        "player": "Mikey Anderson",
-       "status": "DTD",
-       "news": "Anderson (lower-body) missed practice on Sunday."
+       "status": "IR",
+       "news": "Anderson (lower-body) has been placed on IR and is considered week-to-week."
       }
      ],
      "lines": {
@@ -24339,7 +24339,7 @@
         }
        },
        "pos": "C",
-       "gtd": false,
+       "gtd": true,
        "role": "other",
        "bias": "A",
        "gp": 36,
@@ -24833,7 +24833,7 @@
        "opp": "VAN",
        "section": "D",
        "home": false,
-       "line": 3,
+       "line": 2,
        "pp": null,
        "sneaky": true,
        "form": {
@@ -24868,7 +24868,7 @@
          "heater": true
         }
        },
-       "pos": "RD",
+       "pos": "LD",
        "gtd": false,
        "role": "d",
        "bias": "A",
@@ -24909,18 +24909,18 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": 1,
         "pp": 0,
         "new": false
        },
        "partners": [
         {
-         "name": "Mikey Anderson",
-         "jersey": 44,
+         "name": "Drew Doughty",
+         "jersey": 8,
          "pp": null,
-         "n": 18,
-         "both": 3,
-         "either": 8
+         "n": 4,
+         "both": 1,
+         "either": 1
         }
        ]
       },
@@ -25137,104 +25137,6 @@
        ]
       },
       {
-       "name": "Mikey Anderson",
-       "jersey": 44,
-       "team": "LAK",
-       "opp": "VAN",
-       "section": "D",
-       "home": false,
-       "line": 3,
-       "pp": null,
-       "sneaky": true,
-       "form": {
-        "points": {
-         "k": 8,
-         "k5": 2,
-         "n5": 5,
-         "k10": 3,
-         "n10": 10,
-         "p": 0.25941818181818177,
-         "p_hot": 0.34497391304347824,
-         "heater": false
-        },
-        "goals": {
-         "k": 3,
-         "k5": 1,
-         "n5": 5,
-         "k10": 1,
-         "n10": 10,
-         "p": 0.09174545454545453,
-         "p_hot": 0.1250782608695652,
-         "heater": false
-        },
-        "assists": {
-         "k": 5,
-         "k5": 1,
-         "n5": 5,
-         "k10": 2,
-         "n10": 10,
-         "p": 0.16978181818181817,
-         "p_hot": 0.22393043478260866,
-         "heater": false
-        }
-       },
-       "pos": "LD",
-       "gtd": true,
-       "role": "d",
-       "bias": "A",
-       "gp": 36,
-       "pt_games": 8,
-       "l5": [
-        2,
-        5
-       ],
-       "ast_games": 5,
-       "goal_games": 3,
-       "two_games": 0,
-       "home_split": [
-        3,
-        17
-       ],
-       "away_split": [
-        5,
-        19
-       ],
-       "l5_venue": [
-        2,
-        5
-       ],
-       "l5_venue_two": 0,
-       "pp_toi": 0.0,
-       "toi": 0.0,
-       "p": 0.259,
-       "fair": "+285",
-       "min": "+309",
-       "p2": 0.006,
-       "fair2": "+4900",
-       "min2": "+4900",
-       "adj": [
-        [
-         "opp",
-         1.16
-        ]
-       ],
-       "move": {
-        "ev": 0,
-        "pp": 0,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Brian Dumoulin",
-         "jersey": 2,
-         "pp": null,
-         "n": 18,
-         "both": 3,
-         "either": 8
-        }
-       ]
-      },
-      {
        "name": "Drew Doughty",
        "jersey": 8,
        "team": "LAK",
@@ -25323,12 +25225,110 @@
        },
        "partners": [
         {
+         "name": "Brian Dumoulin",
+         "jersey": 2,
+         "pp": null,
+         "n": 4,
+         "both": 1,
+         "either": 1
+        }
+       ]
+      },
+      {
+       "name": "Cody Ceci",
+       "jersey": 44,
+       "team": "LAK",
+       "opp": "VAN",
+       "section": "D",
+       "home": false,
+       "line": 3,
+       "pp": null,
+       "sneaky": true,
+       "form": {
+        "points": {
+         "k": 3,
+         "k5": 1,
+         "n5": 5,
+         "k10": 2,
+         "n10": 10,
+         "p": 0.21593846153846152,
+         "p_hot": 0.24410434782608692,
+         "heater": false
+        },
+        "goals": {
+         "k": 0,
+         "k5": 0,
+         "n5": 5,
+         "k10": 0,
+         "n10": 10,
+         "p": 0.02141538461538461,
+         "p_hot": 0.02420869565217391,
+         "heater": false
+        },
+        "assists": {
+         "k": 3,
+         "k5": 1,
+         "n5": 5,
+         "k10": 2,
+         "n10": 10,
+         "p": 0.19809230769230765,
+         "p_hot": 0.22393043478260866,
+         "heater": false
+        }
+       },
+       "pos": "RD",
+       "gtd": false,
+       "role": "d",
+       "bias": null,
+       "gp": 18,
+       "pt_games": 3,
+       "l5": [
+        1,
+        5
+       ],
+       "ast_games": 3,
+       "goal_games": 0,
+       "two_games": 0,
+       "home_split": [
+        2,
+        11
+       ],
+       "away_split": [
+        1,
+        7
+       ],
+       "l5_venue": [
+        0,
+        5
+       ],
+       "l5_venue_two": 0,
+       "pp_toi": 0.0,
+       "toi": 15.2,
+       "p": 0.216,
+       "fair": "+363",
+       "min": "+391",
+       "p2": 0.011,
+       "fair2": "+4900",
+       "min2": "+4900",
+       "adj": [
+        [
+         "opp",
+         1.16
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 0,
+        "new": true
+       },
+       "partners": [
+        {
          "name": "Joel Edmundson",
          "jersey": 6,
          "pp": null,
-         "n": 17,
-         "both": 2,
-         "either": 5
+         "n": 11,
+         "both": 0,
+         "either": 4
         }
        ]
       },
@@ -25339,7 +25339,7 @@
        "opp": "VAN",
        "section": "D",
        "home": false,
-       "line": 2,
+       "line": 3,
        "pp": null,
        "sneaky": true,
        "form": {
@@ -25415,18 +25415,18 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": -1,
         "pp": 0,
         "new": false
        },
        "partners": [
         {
-         "name": "Drew Doughty",
-         "jersey": 8,
+         "name": "Cody Ceci",
+         "jersey": 44,
          "pp": null,
-         "n": 17,
-         "both": 2,
-         "either": 5
+         "n": 11,
+         "both": 0,
+         "either": 4
         }
        ]
       }
@@ -25456,7 +25456,7 @@
      "l5_gf": 2.2,
      "l5_ga": 2.8,
      "lineup_as_of": "2026-12-27T20:32:05.462Z",
-     "lineup_checked": "2026-12-28T09:39:51.382560+00:00",
+     "lineup_checked": "2026-12-28T23:31:57.425293+00:00",
      "lineup_stale": false,
      "out": [
       {
@@ -25507,9 +25507,9 @@
        "Linus Karlsson"
       ],
       "3": [
-       "Jonathan Lekkerimaki",
+       "Trey Fix-Wolansky",
        "Jacob Quillan",
-       "Trey Fix-Wolansky"
+       "Jonathan Lekkerimaki"
       ],
       "4": [
        "Paul Cotter",
@@ -25778,7 +25778,7 @@
          "heater": false
         }
        },
-       "pos": "LW",
+       "pos": "RW",
        "gtd": false,
        "role": "pp1",
        "bias": "G",
@@ -25825,20 +25825,20 @@
        },
        "partners": [
         {
-         "name": "Jacob Quillan",
-         "jersey": 62,
-         "pp": null,
-         "n": 5,
-         "both": 1,
-         "either": 2
-        },
-        {
          "name": "Trey Fix-Wolansky",
          "jersey": null,
          "pp": null,
          "n": 0,
          "both": 0,
          "either": 0
+        },
+        {
+         "name": "Jacob Quillan",
+         "jersey": 62,
+         "pp": null,
+         "n": 5,
+         "both": 1,
+         "either": 2
         }
        ]
       },
@@ -26461,20 +26461,20 @@
        },
        "partners": [
         {
-         "name": "Jonathan Lekkerimaki",
-         "jersey": 88,
-         "pp": 1,
-         "n": 5,
-         "both": 1,
-         "either": 2
-        },
-        {
          "name": "Trey Fix-Wolansky",
          "jersey": null,
          "pp": null,
          "n": 0,
          "both": 0,
          "either": 0
+        },
+        {
+         "name": "Jonathan Lekkerimaki",
+         "jersey": 88,
+         "pp": 1,
+         "n": 5,
+         "both": 1,
+         "either": 2
         }
        ]
       },
@@ -26520,7 +26520,7 @@
          "heater": false
         }
        },
-       "pos": "RW",
+       "pos": "LW",
        "gtd": false,
        "role": "other",
        "bias": null,
@@ -26567,17 +26567,17 @@
        },
        "partners": [
         {
-         "name": "Jonathan Lekkerimaki",
-         "jersey": 88,
-         "pp": 1,
+         "name": "Jacob Quillan",
+         "jersey": 62,
+         "pp": null,
          "n": 0,
          "both": 0,
          "either": 0
         },
         {
-         "name": "Jacob Quillan",
-         "jersey": 62,
-         "pp": null,
+         "name": "Jonathan Lekkerimaki",
+         "jersey": 88,
+         "pp": 1,
          "n": 0,
          "both": 0,
          "either": 0
