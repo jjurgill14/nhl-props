@@ -30932,7 +30932,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-28T23:37:14.923403+00:00",
+ "generated_utc": "2026-12-28T23:42:23.869224+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -34931,13 +34931,24 @@
     "goalie_source": "Paul Hamilton",
     "sv": "0.885",
     "gaa": "3.04",
-    "lineup_as_of": "2026-12-28T20:17:10.829Z",
-    "lineup_checked": "2026-12-28T21:09:51.841952+00:00",
+    "lineup_as_of": "2026-12-28T23:40:26.971Z",
+    "lineup_checked": "2026-12-28T23:42:18.134984+00:00",
     "lineup_stale": false,
     "ga_rk": 14,
     "gf_rk": 12,
     "ppga_rk": 8,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-28T23:42:18.138629+00:00",
+      "kind": "in",
+      "text": "IN: Jiri Kulich (was DTD) \u2192 L3, PP2"
+     },
+     {
+      "at": "2026-12-28T23:42:18.138629+00:00",
+      "kind": "out",
+      "text": "OUT: Josh Norris (was L3) \u2192 DTD"
+     }
+    ],
     "rates": {
      "gp": 38,
      "pp_gp": 38,
@@ -34980,7 +34991,7 @@
      "away": "-238",
      "home": "+195",
      "provider": "Daily Faceoff",
-     "as_of": "2026-12-28T20:17:10.829Z"
+     "as_of": "2026-12-28T23:40:26.971Z"
     },
     "total": {
      "line": 6.5,
@@ -37243,11 +37254,11 @@
     },
     "home": {
      "team": "BUF",
-     "as_of": "2026-12-28T20:17:10.829Z",
-     "checked": "2026-12-28T21:09:51.841952+00:00",
+     "as_of": "2026-12-28T23:40:26.971Z",
+     "checked": "2026-12-28T23:42:18.134984+00:00",
      "stale": false,
-     "source": "Projected",
-     "updated_dfo": "2026-12-28T20:17:10.829Z",
+     "source": "Rachel Lenzi",
+     "updated_dfo": "2026-12-28T23:40:26.971Z",
      "forwards": [
       [
        {
@@ -37367,63 +37378,25 @@
       ],
       [
        {
-        "name": "Jason Zucker",
-        "jersey": 17,
+        "name": "Peyton Krebs",
+        "jersey": 19,
         "pos": "LW",
         "slot": null,
-        "player_id": 8475722,
-        "dfo_id": 1898,
-        "gtd": true,
+        "player_id": 8481522,
+        "dfo_id": 28684,
+        "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": null,
         "pk": null,
-        "bias": "A",
+        "bias": null,
         "season": {
-         "a": 5,
-         "g": 4,
-         "gp": 26,
-         "p": 9,
-         "ppp": 1,
-         "sog": 37,
-         "toi_s": 19550
-        },
-        "last5": {
-         "a": 1,
+         "a": 13,
          "g": 2,
-         "gp": 5,
-         "p": 3,
+         "gp": 38,
+         "p": 15,
          "ppp": 0,
-         "sog": 9,
-         "toi_s": 3734
-        },
-        "l5_point_games": 2,
-        "gp": 26,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": true
-        }
-       },
-       {
-        "name": "Jiri Kulich",
-        "jersey": 20,
-        "pos": "C",
-        "slot": null,
-        "player_id": 8483468,
-        "dfo_id": 36381,
-        "gtd": true,
-        "injury": null,
-        "pp": 2,
-        "pk": null,
-        "bias": "A",
-        "season": {
-         "a": 7,
-         "g": 6,
-         "gp": 28,
-         "p": 13,
-         "ppp": 0,
-         "sog": 49,
-         "toi_s": 25239
+         "sog": 23,
+         "toi_s": 33408
         },
         "last5": {
          "a": 1,
@@ -37431,15 +37404,53 @@
          "gp": 5,
          "p": 1,
          "ppp": 0,
-         "sog": 6,
-         "toi_s": 4325
+         "sog": 1,
+         "toi_s": 4553
         },
         "l5_point_games": 1,
-        "gp": 28,
+        "gp": 38,
+        "move": {
+         "ev": 0,
+         "pp": -1,
+         "new": false
+        }
+       },
+       {
+        "name": "Konsta Helenius",
+        "jersey": 94,
+        "pos": "C",
+        "slot": null,
+        "player_id": 8484797,
+        "dfo_id": 38139,
+        "gtd": false,
+        "injury": null,
+        "pp": 2,
+        "pk": null,
+        "bias": "G",
+        "season": {
+         "a": 6,
+         "g": 4,
+         "gp": 23,
+         "p": 10,
+         "ppp": 0,
+         "sog": 26,
+         "toi_s": 18914
+        },
+        "last5": {
+         "a": 2,
+         "g": 0,
+         "gp": 5,
+         "p": 2,
+         "ppp": 0,
+         "sog": 5,
+         "toi_s": 4549
+        },
+        "l5_point_games": 1,
+        "gp": 23,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": true
+         "new": false
         }
        },
        {
@@ -37483,85 +37494,9 @@
       ],
       [
        {
-        "name": "Peyton Krebs",
-        "jersey": 19,
-        "pos": "LW",
-        "slot": null,
-        "player_id": 8481522,
-        "dfo_id": 28684,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": null,
-        "bias": null,
-        "season": {
-         "a": 13,
-         "g": 2,
-         "gp": 38,
-         "p": 15,
-         "ppp": 0,
-         "sog": 23,
-         "toi_s": 33408
-        },
-        "last5": {
-         "a": 1,
-         "g": 0,
-         "gp": 5,
-         "p": 1,
-         "ppp": 0,
-         "sog": 1,
-         "toi_s": 4553
-        },
-        "l5_point_games": 1,
-        "gp": 38,
-        "move": {
-         "ev": -1,
-         "pp": -1,
-         "new": false
-        }
-       },
-       {
-        "name": "Konsta Helenius",
-        "jersey": 94,
-        "pos": "C",
-        "slot": null,
-        "player_id": 8484797,
-        "dfo_id": 38139,
-        "gtd": false,
-        "injury": null,
-        "pp": 2,
-        "pk": null,
-        "bias": "G",
-        "season": {
-         "a": 6,
-         "g": 4,
-         "gp": 23,
-         "p": 10,
-         "ppp": 0,
-         "sog": 26,
-         "toi_s": 18914
-        },
-        "last5": {
-         "a": 2,
-         "g": 0,
-         "gp": 5,
-         "p": 2,
-         "ppp": 0,
-         "sog": 5,
-         "toi_s": 4549
-        },
-        "l5_point_games": 1,
-        "gp": 23,
-        "move": {
-         "ev": -1,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
         "name": "Justin Danforth",
         "jersey": 15,
-        "pos": "RW",
+        "pos": "LW",
         "slot": null,
         "player_id": 8479941,
         "dfo_id": 28122,
@@ -37592,6 +37527,82 @@
         "gp": 11,
         "move": {
          "ev": 0,
+         "pp": 0,
+         "new": false
+        }
+       },
+       {
+        "name": "Jiri Kulich",
+        "jersey": 20,
+        "pos": "C",
+        "slot": null,
+        "player_id": 8483468,
+        "dfo_id": 36381,
+        "gtd": false,
+        "injury": null,
+        "pp": 2,
+        "pk": null,
+        "bias": "A",
+        "season": {
+         "a": 7,
+         "g": 6,
+         "gp": 28,
+         "p": 13,
+         "ppp": 0,
+         "sog": 49,
+         "toi_s": 25239
+        },
+        "last5": {
+         "a": 1,
+         "g": 0,
+         "gp": 5,
+         "p": 1,
+         "ppp": 0,
+         "sog": 6,
+         "toi_s": 4325
+        },
+        "l5_point_games": 1,
+        "gp": 28,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": true
+        }
+       },
+       {
+        "name": "Jason Polin",
+        "jersey": 41,
+        "pos": "RW",
+        "slot": null,
+        "player_id": 8484255,
+        "dfo_id": 29746,
+        "gtd": false,
+        "injury": null,
+        "pp": 2,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": 0,
+         "g": 1,
+         "gp": 2,
+         "p": 1,
+         "ppp": 0,
+         "sog": 4,
+         "toi_s": 1122
+        },
+        "last5": {
+         "a": 0,
+         "g": 1,
+         "gp": 5,
+         "p": 1,
+         "ppp": 0,
+         "sog": 7,
+         "toi_s": 3326
+        },
+        "l5_point_games": 1,
+        "gp": 2,
+        "move": {
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -38233,41 +38244,41 @@
       ],
       [
        {
-        "name": "Jason Zucker",
-        "jersey": 17,
+        "name": "Jason Polin",
+        "jersey": 41,
         "pos": null,
         "slot": 1,
-        "player_id": 8475722,
-        "dfo_id": 1898,
-        "gtd": true,
+        "player_id": 8484255,
+        "dfo_id": 29746,
+        "gtd": false,
         "injury": null,
         "pp": 2,
         "pk": null,
-        "bias": "A",
+        "bias": null,
         "season": {
-         "a": 5,
-         "g": 4,
-         "gp": 26,
-         "p": 9,
-         "ppp": 1,
-         "sog": 37,
-         "toi_s": 19550
+         "a": 0,
+         "g": 1,
+         "gp": 2,
+         "p": 1,
+         "ppp": 0,
+         "sog": 4,
+         "toi_s": 1122
         },
         "last5": {
-         "a": 1,
-         "g": 2,
+         "a": 0,
+         "g": 1,
          "gp": 5,
-         "p": 3,
+         "p": 1,
          "ppp": 0,
-         "sog": 9,
-         "toi_s": 3734
+         "sog": 7,
+         "toi_s": 3326
         },
-        "l5_point_games": 2,
-        "gp": 26,
+        "l5_point_games": 1,
+        "gp": 2,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
-         "new": true
+         "new": false
         }
        },
        {
@@ -38303,7 +38314,7 @@
         "l5_point_games": 1,
         "gp": 23,
         "move": {
-         "ev": -1,
+         "ev": 0,
          "pp": 0,
          "new": false
         }
@@ -38315,7 +38326,7 @@
         "slot": 3,
         "player_id": 8483468,
         "dfo_id": 36381,
-        "gtd": true,
+        "gtd": false,
         "injury": null,
         "pp": 2,
         "pk": null,
@@ -38746,19 +38757,9 @@
        "news": "Samuelsson (lower body) skated on Saturday and is \"getting close.\""
       },
       {
-       "player": "Jason Zucker",
-       "status": "OUT",
-       "news": "Zucker (upper-body) will be a game-time decision vs. Detroit on Monday."
-      },
-      {
        "player": "Noah Ostlund",
        "status": "OUT",
        "news": "Ostlund (undisclosed) skated ahead of practice on Saturday and is \"getting close.\""
-      },
-      {
-       "player": "Jiri Kulich",
-       "status": "DTD",
-       "news": "Kulich (lower-body) is a game-time decision vs. Detroit on Monday."
       },
       {
        "player": "Ukko-Pekka Luukkonen",
@@ -38769,11 +38770,16 @@
        "player": "Josh Norris",
        "status": "DTD",
        "news": "Norris (lower-body) missed practice on Sunday and is expected to miss some time."
+      },
+      {
+       "player": "Jason Zucker",
+       "status": "DTD",
+       "news": "Zucker (upper-body) will be a game-time decision vs. Detroit on Monday."
       }
      ],
      "unit_ratings": {
       "d1": {
-       "rank": 17,
+       "rank": 18,
        "rating": 73.8636294336494
       },
       "d2": {
@@ -38781,7 +38787,7 @@
        "rating": 0
       },
       "d3": {
-       "rank": 13,
+       "rank": 11,
        "rating": 73.04800009122891
       },
       "d4": {
@@ -38793,8 +38799,8 @@
        "rating": 68.48613547072291
       },
       "f2": {
-       "rank": 12,
-       "rating": 74.63197555734001
+       "rank": 28,
+       "rating": 0
       },
       "f3": {
        "rank": 27,
@@ -58949,9 +58955,9 @@
     "team": "BUF",
     "opp": "DET",
     "home": true,
-    "source": "Projected",
-    "confirmed": false,
-    "as_of": "2026-12-28T20:17:10.829Z",
+    "source": "Rachel Lenzi",
+    "confirmed": true,
+    "as_of": "2026-12-28T23:40:26.971Z",
     "prev": {
      "date": "2026-12-26",
      "source": "Paul Hamilton",
@@ -59010,152 +59016,78 @@
     },
     "moves": [
      {
-      "name": "Peyton Krebs",
-      "player_id": 8481522,
-      "pos": "LW",
-      "sec": "F",
-      "to": 3,
-      "pp_to": null,
-      "mates": [
-       "Helenius",
-       "Danforth"
-      ],
-      "ppg": 0.39,
-      "kind": "down",
-      "from": 2,
-      "pp_from": 2,
-      "line_changed": true,
-      "impact": 0.656,
-      "seat_to": {
-       "pair_gp": 1,
-       "gp": 1,
-       "pg": null,
-       "share": null,
-       "who": []
-      },
-      "seat_from": {
-       "pair_gp": 2,
-       "gp": 2,
-       "pg": null,
-       "share": null,
-       "who": []
-      }
-     },
-     {
-      "name": "Konsta Helenius",
-      "player_id": 8484797,
-      "pos": "C",
-      "sec": "F",
-      "to": 3,
-      "pp_to": 2,
-      "mates": [
-       "Krebs",
-       "Danforth"
-      ],
-      "ppg": 0.43,
-      "kind": "down",
-      "from": 2,
-      "pp_from": 2,
-      "line_changed": true,
-      "impact": 0.627,
-      "seat_to": {
-       "pair_gp": 3,
-       "gp": 3,
-       "pg": null,
-       "share": null,
-       "who": []
-      },
-      "seat_from": {
-       "pair_gp": 9,
-       "gp": 9,
-       "pg": 0.67,
-       "share": 0.32,
-       "who": [
-        {
-         "name": "Noah Ostlund",
-         "gp": 4,
-         "pg": 1.0
-        },
-        {
-         "name": "Josh Norris",
-         "gp": 3,
-         "pg": 0.33
-        },
-        {
-         "name": "Ryan McLeod",
-         "gp": 1,
-         "pg": 1.0
-        }
-       ]
-      }
-     },
-     {
-      "name": "Jason Zucker",
-      "player_id": 8475722,
-      "pos": "LW",
-      "sec": "F",
-      "to": 2,
-      "pp_to": 2,
-      "mates": [
-       "Kulich",
-       "Quinn"
-      ],
-      "ppg": 0.35,
-      "kind": "new",
-      "from": null,
-      "pp_from": null,
-      "line_changed": true,
-      "impact": 0.626,
-      "seat_to": {
-       "pair_gp": 5,
-       "gp": 4,
-       "pg": null,
-       "share": null,
-       "who": []
-      },
-      "seat_from": null
-     },
-     {
       "name": "Jiri Kulich",
       "player_id": 8483468,
       "pos": "C",
       "sec": "F",
-      "to": 2,
+      "to": 3,
       "pp_to": 2,
       "mates": [
-       "Zucker",
-       "Quinn"
+       "Danforth",
+       "Polin"
       ],
       "ppg": 0.46,
       "kind": "new",
       "from": null,
       "pp_from": null,
       "line_changed": true,
-      "impact": 0.589,
+      "impact": 0.429,
       "seat_to": {
-       "pair_gp": 7,
-       "gp": 7,
-       "pg": 0.29,
-       "share": 0.17,
+       "pair_gp": 0,
+       "gp": 0,
+       "pg": null,
+       "share": null,
+       "who": []
+      },
+      "seat_from": null
+     },
+     {
+      "name": "Jason Polin",
+      "player_id": 8484255,
+      "pos": "RW",
+      "sec": "F",
+      "to": 3,
+      "pp_to": 2,
+      "mates": [
+       "Danforth",
+       "Kulich"
+      ],
+      "ppg": 0.5,
+      "kind": "up",
+      "from": 4,
+      "pp_from": 2,
+      "line_changed": true,
+      "impact": 0.387,
+      "seat_to": {
+       "pair_gp": 0,
+       "gp": 0,
+       "pg": null,
+       "share": null,
+       "who": []
+      },
+      "seat_from": {
+       "pair_gp": 26,
+       "gp": 24,
+       "pg": 0.21,
+       "share": 0.38,
        "who": [
         {
-         "name": "Jiri Kulich",
+         "name": "Tyson Kozak",
+         "gp": 14,
+         "pg": 0.21
+        },
+        {
+         "name": "Ryan McLeod",
          "gp": 4,
          "pg": 0.25
         },
         {
-         "name": "Ryan McLeod",
-         "gp": 2,
-         "pg": 0.5
-        },
-        {
-         "name": "Noah Ostlund",
-         "gp": 1,
+         "name": "Justin Danforth",
+         "gp": 3,
          "pg": 0.0
         }
        ]
-      },
-      "seat_from": null
+      }
      },
      {
       "name": "Tyson Kozak",
@@ -59221,6 +59153,38 @@
       "pp_from": null,
       "line_changed": false,
       "impact": 0.025
+     },
+     {
+      "name": "Peyton Krebs",
+      "player_id": 8481522,
+      "pos": "LW",
+      "sec": "F",
+      "to": 2,
+      "pp_to": null,
+      "mates": [
+       "Helenius",
+       "Quinn"
+      ],
+      "ppg": 0.39,
+      "kind": "down",
+      "from": 2,
+      "pp_from": 2,
+      "line_changed": false,
+      "impact": -0.079,
+      "seat_to": {
+       "pair_gp": 2,
+       "gp": 2,
+       "pg": null,
+       "share": null,
+       "who": []
+      },
+      "seat_from": {
+       "pair_gp": 2,
+       "gp": 2,
+       "pg": null,
+       "share": null,
+       "who": []
+      }
      }
     ],
     "out": [
@@ -59240,40 +59204,6 @@
        "pg": null,
        "share": null,
        "who": []
-      }
-     },
-     {
-      "name": "Jason Polin",
-      "pos": "RW",
-      "sec": "F",
-      "from": 4,
-      "pp_from": 2,
-      "ppg": 1.0,
-      "status": "Not in lineup",
-      "news": null,
-      "impact": 0.365,
-      "seat_from": {
-       "pair_gp": 26,
-       "gp": 24,
-       "pg": 0.21,
-       "share": 0.38,
-       "who": [
-        {
-         "name": "Tyson Kozak",
-         "gp": 14,
-         "pg": 0.21
-        },
-        {
-         "name": "Ryan McLeod",
-         "gp": 4,
-         "pg": 0.25
-        },
-        {
-         "name": "Justin Danforth",
-         "gp": 3,
-         "pg": 0.0
-        }
-       ]
       }
      }
     ],
@@ -59305,19 +59235,19 @@
      {
       "line": 2,
       "players": [
-       "Jason Zucker",
-       "Jiri Kulich",
+       "Peyton Krebs",
+       "Konsta Helenius",
        "Jack Quinn"
       ],
-      "trio_gp": 4,
+      "trio_gp": 1,
       "core": [
-       "Jason Zucker",
-       "Jack Quinn"
+       "Peyton Krebs",
+       "Konsta Helenius"
       ],
-      "core_gp": 7,
-      "core_pg": 1.43,
+      "core_gp": 9,
+      "core_pg": 0.67,
       "tag": "familiar",
-      "pg": 1.71,
+      "pg": 1.72,
       "pg_kind": "separately",
       "slot_pg": 2.03,
       "slot_rk": 9,
@@ -59327,19 +59257,16 @@
      {
       "line": 3,
       "players": [
-       "Peyton Krebs",
-       "Konsta Helenius",
-       "Justin Danforth"
+       "Justin Danforth",
+       "Jiri Kulich",
+       "Jason Polin"
       ],
       "trio_gp": 0,
-      "core": [
-       "Peyton Krebs",
-       "Konsta Helenius"
-      ],
-      "core_gp": 9,
-      "core_pg": 0.67,
-      "tag": "familiar",
-      "pg": 1.01,
+      "core": null,
+      "core_gp": 0,
+      "core_pg": null,
+      "tag": "new",
+      "pg": 1.15,
       "pg_kind": "separately",
       "slot_pg": 1.16,
       "slot_rk": 21,
