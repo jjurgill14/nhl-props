@@ -31012,7 +31012,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-28T00:57:33.114200+00:00",
+ "generated_utc": "2026-12-28T01:02:41.831150+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -54535,13 +54535,24 @@
     "goalie_source": "Phil Hulett",
     "sv": "0.891",
     "gaa": "3.0",
-    "lineup_as_of": "2026-12-21T15:44:57.178Z",
-    "lineup_checked": "2026-12-27T09:39:55.290258+00:00",
+    "lineup_as_of": "2026-12-28T00:58:16.064Z",
+    "lineup_checked": "2026-12-28T01:02:36.313532+00:00",
     "lineup_stale": false,
     "ga_rk": 27,
     "gf_rk": 3,
     "ppga_rk": 30,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-28T01:02:36.319324+00:00",
+      "kind": "in",
+      "text": "IN: Noah Juulsen \u2192 L3"
+     },
+     {
+      "at": "2026-12-28T01:02:36.319324+00:00",
+      "kind": "out",
+      "text": "OUT: Mike Reilly (was L3)"
+     }
+    ],
     "rates": {
      "gp": 36,
      "pp_gp": 36,
@@ -55210,11 +55221,11 @@
    "lineup": {
     "away": {
      "team": "COL",
-     "as_of": "2026-12-21T15:44:57.178Z",
-     "checked": "2026-12-27T09:39:55.290258+00:00",
+     "as_of": "2026-12-28T00:58:16.064Z",
+     "checked": "2026-12-28T01:02:36.313532+00:00",
      "stale": false,
-     "source": "Last Game (2026-12-20)",
-     "updated_dfo": "2026-12-21T15:44:57.178Z",
+     "source": "Colorado Avalanche",
+     "updated_dfo": "2026-12-28T00:58:16.064Z",
      "forwards": [
       [
        {
@@ -55840,12 +55851,12 @@
       ],
       [
        {
-        "name": "Mike Reilly",
-        "jersey": 5,
+        "name": "Noah Juulsen",
+        "jersey": 47,
         "pos": "LD",
         "slot": null,
-        "player_id": 8476422,
-        "dfo_id": 2469,
+        "player_id": 8478454,
+        "dfo_id": 2500,
         "gtd": false,
         "injury": null,
         "pp": null,
@@ -55854,27 +55865,27 @@
         "season": {
          "a": 3,
          "g": 0,
-         "gp": 17,
+         "gp": 24,
          "p": 3,
          "ppp": 0,
-         "sog": 12,
-         "toi_s": 12587
+         "sog": 10,
+         "toi_s": 17660
         },
         "last5": {
-         "a": 1,
+         "a": 0,
          "g": 0,
          "gp": 5,
-         "p": 1,
+         "p": 0,
          "ppp": 0,
          "sog": 2,
-         "toi_s": 3455
+         "toi_s": 3324
         },
-        "l5_point_games": 1,
-        "gp": 9,
+        "l5_point_games": 0,
+        "gp": 24,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -56720,7 +56731,7 @@
      ],
      "unit_ratings": {
       "d1": {
-       "rank": 9,
+       "rank": 8,
        "rating": 75.8675366476384
       },
       "d2": {
@@ -56728,8 +56739,8 @@
        "rating": 73.9048795137604
       },
       "d3": {
-       "rank": 2,
-       "rating": 75.0102967553457
+       "rank": 4,
+       "rating": 74.66498255284536
       },
       "d4": {
        "rank": 2,
@@ -56740,11 +56751,11 @@
        "rating": 75.78533003146241
       },
       "f2": {
-       "rank": 8,
+       "rank": 7,
        "rating": 76.27149513105441
       },
       "f3": {
-       "rank": 5,
+       "rank": 4,
        "rating": 76.67752510146376
       },
       "f4": {
@@ -56752,7 +56763,7 @@
        "rating": 72.8649404088274
       },
       "g": {
-       "rank": 3,
+       "rank": 2,
        "rating": 72.53392465379521
       },
       "pk1": {
@@ -62019,9 +62030,9 @@
     "team": "COL",
     "opp": "ANA",
     "home": false,
-    "source": "Last Game (2026-12-20)",
-    "confirmed": false,
-    "as_of": "2026-12-21T15:44:57.178Z",
+    "source": "Colorado Avalanche",
+    "confirmed": true,
+    "as_of": "2026-12-28T00:58:16.064Z",
     "prev": {
      "date": "2026-12-20",
      "source": "Colleen Flynn",
@@ -62078,8 +62089,38 @@
       ]
      ]
     },
-    "moves": [],
-    "out": [],
+    "moves": [
+     {
+      "name": "Noah Juulsen",
+      "player_id": 8478454,
+      "pos": "LD",
+      "sec": "D",
+      "to": 3,
+      "pp_to": null,
+      "mates": [
+       "Burns"
+      ],
+      "ppg": 0.12,
+      "kind": "new",
+      "from": null,
+      "pp_from": null,
+      "line_changed": true,
+      "impact": 0.027
+     }
+    ],
+    "out": [
+     {
+      "name": "Mike Reilly",
+      "pos": "LD",
+      "sec": "D",
+      "from": 3,
+      "pp_from": null,
+      "ppg": 0.12,
+      "status": "Not in lineup",
+      "news": null,
+      "impact": 0.012
+     }
+    ],
     "relabeled": [],
     "game_id": "07",
     "lines": [
