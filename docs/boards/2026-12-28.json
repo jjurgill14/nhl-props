@@ -30932,7 +30932,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-28T23:32:03.894281+00:00",
+ "generated_utc": "2026-12-28T23:37:14.923403+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -38842,19 +38842,25 @@
     "color2": "#041E42",
     "record": "20-10-8",
     "b2b": false,
-    "goalie": "Juuse Saros",
-    "goalie_status": "",
-    "goalie_news": "",
-    "goalie_source": "",
-    "sv": "0.911",
-    "gaa": "2.54",
+    "goalie": "Justus Annunen",
+    "goalie_status": "Confirmed",
+    "goalie_news": "Annunen led the Predators onto the ice for warmups.",
+    "goalie_source": "@PredsNHL",
+    "sv": "0.871",
+    "gaa": "3.68",
     "lineup_as_of": "2026-12-28T20:13:31.403Z",
     "lineup_checked": "2026-12-28T21:25:17.017481+00:00",
     "lineup_stale": false,
     "ga_rk": 26,
     "gf_rk": 14,
     "ppga_rk": 32,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-28T23:37:07.201242+00:00",
+      "kind": "goalie",
+      "text": "G: Justus Annunen (Confirmed) replaces Juuse Saros"
+     }
+    ],
     "rates": {
      "gp": 38,
      "pp_gp": 38,
@@ -42761,13 +42767,24 @@
     "goalie_source": "Tom Gulitti",
     "sv": "0.892",
     "gaa": "2.8",
-    "lineup_as_of": "2026-12-28T20:02:46.302Z",
-    "lineup_checked": "2026-12-28T21:09:52.112432+00:00",
+    "lineup_as_of": "2026-12-28T23:35:49.637Z",
+    "lineup_checked": "2026-12-28T23:37:07.404390+00:00",
     "lineup_stale": false,
     "ga_rk": 10,
     "gf_rk": 4,
     "ppga_rk": 17,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-28T23:37:07.408084+00:00",
+      "kind": "in",
+      "text": "IN: Jakob Chychrun (was IR) \u2192 L1, PP2"
+     },
+     {
+      "at": "2026-12-28T23:37:07.408084+00:00",
+      "kind": "out",
+      "text": "OUT: Timothy Liljegren (was L3)"
+     }
+    ],
     "rates": {
      "gp": 35,
      "pp_gp": 35,
@@ -42810,7 +42827,7 @@
      "away": "-192",
      "home": "+160",
      "provider": "Daily Faceoff",
-     "as_of": "2026-12-28T20:02:46.302Z"
+     "as_of": "2026-12-28T23:35:49.637Z"
     },
     "total": {
      "line": 6.5,
@@ -42909,7 +42926,7 @@
       "player": "Cole Hutson",
       "team": "WSH",
       "pp": 1,
-      "line": 2,
+      "line": 3,
       "bias": null,
       "players": [
        8484873
@@ -42998,7 +43015,7 @@
       "player": "Cole Hutson",
       "team": "WSH",
       "pp": 1,
-      "line": 2,
+      "line": 3,
       "players": [
        8484873
       ]
@@ -43012,7 +43029,7 @@
       "player": "Jakob Chychrun",
       "team": "WSH",
       "pp": 2,
-      "line": 2,
+      "line": 1,
       "players": [
        8479345
       ]
@@ -43112,7 +43129,7 @@
       "player": "Cole Hutson",
       "team": "WSH",
       "pp": 1,
-      "line": 2,
+      "line": 3,
       "players": [
        8484873
       ]
@@ -43141,11 +43158,11 @@
       "prob": 0.261,
       "fair": "+283",
       "need": "+306",
-      "rationale": "D1 \u00b7 PP2 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 3 of 8 season",
+      "rationale": "D2 \u00b7 PP2 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 3 of 8 season",
       "player": "Rasmus Sandin",
       "team": "WSH",
       "pp": 2,
-      "line": 1,
+      "line": 2,
       "players": [
        8480873
       ],
@@ -43317,7 +43334,7 @@
       "player": "Cole Hutson",
       "team": "WSH",
       "pp": 1,
-      "line": 2,
+      "line": 3,
       "players": [
        8484873
       ]
@@ -44973,11 +44990,11 @@
     },
     "home": {
      "team": "WSH",
-     "as_of": "2026-12-28T20:02:46.302Z",
-     "checked": "2026-12-28T21:09:52.112432+00:00",
+     "as_of": "2026-12-28T23:35:49.637Z",
+     "checked": "2026-12-28T23:37:07.404390+00:00",
      "stale": false,
      "source": "Sammi Silber",
-     "updated_dfo": "2026-12-28T20:02:46.302Z",
+     "updated_dfo": "2026-12-28T23:35:49.637Z",
      "forwards": [
       [
        {
@@ -45447,9 +45464,125 @@
      "defense": [
       [
        {
+        "name": "Jakob Chychrun",
+        "jersey": 6,
+        "pos": "LD",
+        "slot": null,
+        "player_id": 8479345,
+        "dfo_id": 2643,
+        "gtd": false,
+        "injury": null,
+        "pp": 2,
+        "pk": null,
+        "bias": "A",
+        "season": {
+         "a": 13,
+         "g": 3,
+         "gp": 24,
+         "p": 16,
+         "ppp": 6,
+         "sog": 72,
+         "toi_s": 33761
+        },
+        "last5": {
+         "a": 2,
+         "g": 1,
+         "gp": 5,
+         "p": 3,
+         "ppp": 1,
+         "sog": 12,
+         "toi_s": 6103
+        },
+        "l5_point_games": 2,
+        "gp": 24,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": true
+        }
+       },
+       {
+        "name": "Matt Roy",
+        "jersey": 3,
+        "pos": "RD",
+        "slot": null,
+        "player_id": 8478911,
+        "dfo_id": 4512,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": 1,
+        "bias": "A",
+        "season": {
+         "a": 8,
+         "g": 3,
+         "gp": 29,
+         "p": 11,
+         "ppp": 0,
+         "sog": 40,
+         "toi_s": 37758
+        },
+        "last5": {
+         "a": 1,
+         "g": 0,
+         "gp": 5,
+         "p": 1,
+         "ppp": 0,
+         "sog": 6,
+         "toi_s": 6764
+        },
+        "l5_point_games": 1,
+        "gp": 29,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": false
+        }
+       }
+      ],
+      [
+       {
+        "name": "Martin Fehervary",
+        "jersey": 42,
+        "pos": "LD",
+        "slot": null,
+        "player_id": 8480796,
+        "dfo_id": 29099,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": 1,
+        "bias": "A",
+        "season": {
+         "a": 9,
+         "g": 0,
+         "gp": 35,
+         "p": 9,
+         "ppp": 0,
+         "sog": 17,
+         "toi_s": 43585
+        },
+        "last5": {
+         "a": 1,
+         "g": 0,
+         "gp": 5,
+         "p": 1,
+         "ppp": 0,
+         "sog": 1,
+         "toi_s": 5802
+        },
+        "l5_point_games": 1,
+        "gp": 35,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": false
+        }
+       },
+       {
         "name": "Rasmus Sandin",
         "jersey": 38,
-        "pos": "LD",
+        "pos": "RD",
         "slot": null,
         "player_id": 8480873,
         "dfo_id": 4806,
@@ -45479,46 +45612,8 @@
         "l5_point_games": 2,
         "gp": 8,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 1,
-         "new": false
-        }
-       },
-       {
-        "name": "Matt Roy",
-        "jersey": 3,
-        "pos": "RD",
-        "slot": null,
-        "player_id": 8478911,
-        "dfo_id": 4512,
-        "gtd": true,
-        "injury": null,
-        "pp": null,
-        "pk": 1,
-        "bias": "A",
-        "season": {
-         "a": 8,
-         "g": 3,
-         "gp": 29,
-         "p": 11,
-         "ppp": 0,
-         "sog": 40,
-         "toi_s": 37758
-        },
-        "last5": {
-         "a": 1,
-         "g": 0,
-         "gp": 5,
-         "p": 1,
-         "ppp": 0,
-         "sog": 6,
-         "toi_s": 6764
-        },
-        "l5_point_games": 1,
-        "gp": 29,
-        "move": {
-         "ev": 0,
-         "pp": 0,
          "new": false
         }
        }
@@ -45557,85 +45652,7 @@
         "l5_point_games": 3,
         "gp": 35,
         "move": {
-         "ev": 1,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
-        "name": "Jakob Chychrun",
-        "jersey": 6,
-        "pos": "RD",
-        "slot": null,
-        "player_id": 8479345,
-        "dfo_id": 2643,
-        "gtd": true,
-        "injury": null,
-        "pp": 2,
-        "pk": null,
-        "bias": "A",
-        "season": {
-         "a": 13,
-         "g": 3,
-         "gp": 24,
-         "p": 16,
-         "ppp": 6,
-         "sog": 72,
-         "toi_s": 33761
-        },
-        "last5": {
-         "a": 2,
-         "g": 1,
-         "gp": 5,
-         "p": 3,
-         "ppp": 1,
-         "sog": 12,
-         "toi_s": 6103
-        },
-        "l5_point_games": 2,
-        "gp": 24,
-        "move": {
          "ev": 0,
-         "pp": 0,
-         "new": true
-        }
-       }
-      ],
-      [
-       {
-        "name": "Martin Fehervary",
-        "jersey": 42,
-        "pos": "LD",
-        "slot": null,
-        "player_id": 8480796,
-        "dfo_id": 29099,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": 1,
-        "bias": "A",
-        "season": {
-         "a": 9,
-         "g": 0,
-         "gp": 35,
-         "p": 9,
-         "ppp": 0,
-         "sog": 17,
-         "toi_s": 43585
-        },
-        "last5": {
-         "a": 1,
-         "g": 0,
-         "gp": 5,
-         "p": 1,
-         "ppp": 0,
-         "sog": 1,
-         "toi_s": 5802
-        },
-        "l5_point_games": 1,
-        "gp": 35,
-        "move": {
-         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -45955,7 +45972,7 @@
         "l5_point_games": 3,
         "gp": 35,
         "move": {
-         "ev": 1,
+         "ev": 0,
          "pp": 0,
          "new": false
         }
@@ -46045,7 +46062,7 @@
         "slot": 3,
         "player_id": 8479345,
         "dfo_id": 2643,
-        "gtd": true,
+        "gtd": false,
         "injury": null,
         "pp": 2,
         "pk": null,
@@ -46147,7 +46164,7 @@
         "l5_point_games": 2,
         "gp": 8,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 1,
          "new": false
         }
@@ -46265,7 +46282,7 @@
         "l5_point_games": 1,
         "gp": 35,
         "move": {
-         "ev": -1,
+         "ev": 0,
          "pp": 0,
          "new": false
         }
@@ -46277,7 +46294,7 @@
         "slot": 4,
         "player_id": 8478911,
         "dfo_id": 4512,
-        "gtd": true,
+        "gtd": false,
         "injury": null,
         "pp": null,
         "pk": 1,
@@ -46419,7 +46436,7 @@
         "l5_point_games": 2,
         "gp": 8,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 1,
          "new": false
         }
@@ -46466,11 +46483,6 @@
      ],
      "injuries": [
       {
-       "player": "Jakob Chychrun",
-       "status": "IR",
-       "news": "Chychrun (upper-body) has been activated off IR and is a game-time decision vs. Edmonton."
-      },
-      {
        "player": "Boone Jenner",
        "status": "OUT",
        "news": "Jenner (finger) is expected to be out for 3-4 weeks."
@@ -46479,25 +46491,20 @@
        "player": "Jordan Kyrou",
        "status": "DTD",
        "news": "Kyrou (upper-body) will remain out Monday vs. Edmonton."
-      },
-      {
-       "player": "Matt Roy",
-       "status": "DTD",
-       "news": "Roy (undisclosed) will be a game-time decision on Monday."
       }
      ],
      "unit_ratings": {
       "d1": {
-       "rank": 23,
-       "rating": 72.2865171378868
-      },
-      "d2": {
-       "rank": 4,
+       "rank": 9,
        "rating": 75.7310075008915
       },
+      "d2": {
+       "rank": 14,
+       "rating": 72.78788258769171
+      },
       "d3": {
-       "rank": 9,
-       "rating": 73.2892480374966
+       "rank": 24,
+       "rating": 0
       },
       "d4": {
        "rank": 2,
@@ -46558,9 +46565,9 @@
     "record": "20-13-5",
     "b2b": false,
     "goalie": "Andrei Vasilevskiy",
-    "goalie_status": "",
-    "goalie_news": "",
-    "goalie_source": "",
+    "goalie_status": "Confirmed",
+    "goalie_news": "Vasilevskiy led the Lightning onto the ice for warmups.",
+    "goalie_source": "Gabby Shirley",
     "sv": "0.901",
     "gaa": "2.45",
     "lineup_as_of": "2026-12-27T15:27:46.120Z",
@@ -60072,7 +60079,7 @@
     "home": true,
     "source": "Sammi Silber",
     "confirmed": true,
-    "as_of": "2026-12-28T20:02:46.302Z",
+    "as_of": "2026-12-28T23:35:49.637Z",
     "prev": {
      "date": "2026-12-26",
      "source": "Sammi Silber",
@@ -60250,12 +60257,12 @@
      {
       "name": "Jakob Chychrun",
       "player_id": 8479345,
-      "pos": "RD",
+      "pos": "LD",
       "sec": "D",
-      "to": 2,
+      "to": 1,
       "pp_to": 2,
       "mates": [
-       "Hutson"
+       "Roy"
       ],
       "ppg": 0.67,
       "kind": "new",
@@ -60265,38 +60272,21 @@
       "impact": 0.123
      },
      {
-      "name": "Cole Hutson",
-      "player_id": 8484873,
-      "pos": "LD",
-      "sec": "D",
-      "to": 2,
-      "pp_to": 1,
-      "mates": [
-       "Chychrun"
-      ],
-      "ppg": 0.97,
-      "kind": "up",
-      "from": 3,
-      "pp_from": 1,
-      "line_changed": true,
-      "impact": 0.056
-     },
-     {
       "name": "Rasmus Sandin",
       "player_id": 8480873,
-      "pos": "LD",
+      "pos": "RD",
       "sec": "D",
-      "to": 1,
+      "to": 2,
       "pp_to": 2,
       "mates": [
-       "Roy"
+       "Fehervary"
       ],
       "ppg": 0.62,
-      "kind": "up",
+      "kind": "down",
       "from": 1,
       "pp_from": null,
-      "line_changed": false,
-      "impact": 0.039
+      "line_changed": true,
+      "impact": 0.077
      },
      {
       "name": "Vincent Desharnais",
@@ -60306,7 +60296,7 @@
       "to": 3,
       "pp_to": null,
       "mates": [
-       "Fehervary"
+       "Hutson"
       ],
       "ppg": 0.35,
       "kind": "down",
@@ -60314,23 +60304,6 @@
       "pp_from": null,
       "line_changed": true,
       "impact": 0.025
-     },
-     {
-      "name": "Martin Fehervary",
-      "player_id": 8480796,
-      "pos": "LD",
-      "sec": "D",
-      "to": 3,
-      "pp_to": null,
-      "mates": [
-       "Desharnais"
-      ],
-      "ppg": 0.26,
-      "kind": "down",
-      "from": 2,
-      "pp_from": null,
-      "line_changed": true,
-      "impact": 0.021
      }
     ],
     "out": [
