@@ -38,9 +38,11 @@ export function CompactRow({ game, slots, lensLabels, onOpen }: Props) {
   const { away, home, markets, smash } = game
   const m = game.market
   const bml = markets.book_moneyline
+  // the worst games on the slate: no smash read and a low implied total (the same red the cards' total uses)
+  const low = !smash?.kind && m?.tone === 'bad'
   const ml = (v: number | null | undefined) => (v == null ? '—' : v > 0 ? `+${v}` : String(v))
   return (
-    <article className="compact-row">
+    <article className={`compact-row${smash?.kind ? ` smash-${smash.kind}` : low ? ' low' : ''}`}>
       <div className={`compact-read ${smash?.kind ?? ''}`} title={smash?.why}>
         {smash?.kind === 'all' ? (
           <>
@@ -53,6 +55,11 @@ export function CompactRow({ game, slots, lensLabels, onOpen }: Props) {
             <b>SMASH</b>
             <small>{smash.side} SIDE</small>
             <i>{smash.side} {(smash.side === away.abbr ? m?.xg_away : m?.xg_home)?.toFixed(2)} goals</i>
+          </>
+        ) : low ? (
+          <>
+            <b>LOW TOTAL</b>
+            <i>total {m?.implied_total?.toFixed(2)}</i>
           </>
         ) : (
           <i>{m?.xg_away != null ? `${m.xg_away.toFixed(2)} / ${m.xg_home?.toFixed(2)} goals` : 'no line'}</i>
