@@ -724,3 +724,27 @@ button.lc-pill:disabled{opacity:1}
 .lc-lines td.dim{color:var(--muted)}
 .lc-lines tr.gap td{text-align:center;padding:6px;background:#0d1722}.lc-lines tr.gap button{border:0;background:none;color:var(--aqua);font-size:12px;font-weight:700;padding:8px 14px}
 .lc-ctx p{margin:0 0 7px;font-size:13.5px;line-height:1.5}.lc-ctx p.seat{color:#c9d8e2}.lc-ctx .lc-chip{margin:0 4px}
+
+/* slate bar: one row of facts and toggles */
+.slatebar{display:flex;align-items:center;justify-content:space-between;gap:10px 18px;flex-wrap:wrap;padding:10px 14px;margin-bottom:14px;border:1px solid #263c4a;border-radius:12px;background:linear-gradient(137deg,#13212d,#0e1925)}
+.sb-facts{display:flex;align-items:center;gap:8px 18px;flex-wrap:wrap}
+.sb-fact{font:inherit;font-size:11px;font-weight:800;letter-spacing:.09em;color:#b9cbd6;display:inline-flex;align-items:baseline;gap:6px;white-space:nowrap}
+.sb-fact b{font-size:20px;letter-spacing:-.5px;color:#edf5fb}
+.sb-fact.dim{color:#8aa3b3;font-weight:700}
+.sb-fact i{font-style:normal;font-weight:600;letter-spacing:0;font-size:11.5px;color:#9fb4c2}
+button.sb-smash{background:none;border:1px solid #2c4050;border-radius:9px;padding:6px 11px;min-height:40px}
+button.sb-smash.has{border-color:#2f7a52}button.sb-smash.has b{color:#4ade80}
+button.sb-smash.on{background:rgba(74,222,128,.12);border-color:#4ade80}
+button.sb-smash:hover{background:#152432}
+.slatebar .toolbar{flex:1;justify-content:flex-end}
+/* list view: start-time groups and the read column */
+.compact-slot-head{display:flex;align-items:baseline;gap:12px;padding:12px 16px 10px;min-width:1270px;background:#0b141d;border-top:3px solid #3d6b74;border-bottom:1px solid #2d4557}
+.compact-slot:first-of-type .compact-slot-head{border-top-width:0}
+.compact-slot-head b{font-size:17px;letter-spacing:-.3px;color:#b1e9e9}
+.compact-slot-head span{font-size:10px;font-weight:800;letter-spacing:.12em;color:#7f98a8}
+.compact-slot .compact-row:last-child{border-bottom:0}
+.compact-read{display:flex;flex-direction:column;gap:2px;line-height:1.2}
+.compact-read b{font-size:11px;font-weight:880;letter-spacing:.1em;color:#4ade80}
+.compact-read small{font-size:9.5px;font-weight:800;letter-spacing:.06em;color:#c9d8e2}
+.compact-read i{font-style:normal;font-size:10px;color:#8aa3b3}
+@media(max-width:710px){.compact-slot-head{min-width:0;border-radius:10px;margin-bottom:8px;border:1px solid #2d4557;border-top:3px solid #3d6b74}.slatebar .toolbar{justify-content:flex-start}}

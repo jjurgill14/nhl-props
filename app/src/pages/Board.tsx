@@ -2,12 +2,20 @@ import { useMemo, useState } from 'react'
 import type { Board as BoardData, Game, LensKey, SplitSel } from '../data/types'
 import { DEFAULT_SPLIT } from '../data/splits'
 import { SplitToggles } from '../components/SplitToggles'
-import { bucketOrder, etBucket, longDate, etStamp } from '../data/time'
+import { bucketOrder, etBucket, etTime, longDate, etStamp } from '../data/time'
 import { GameCard } from '../components/GameCard'
 import { CompactRow } from '../components/CompactRow'
 import { Drawer } from '../components/Drawer'
 
-const WORDS = ['Zero', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Eleven', 'Twelve', 'Thirteen', 'Fourteen', 'Fifteen', 'Sixteen']
+/** List order inside a start time: all-around smash games, then one-sided, then the rest.
+ *  All-around games rank by the market's implied total (most goals expected first); one-sided games by the
+ *  favored team's expected goals; the rest by the higher of the two teams' expected goals. No line goes last. */
+export function playRank(g: Game): [number, number] {
+  const m = g.market
+  if (g.smash?.kind === 'all') return [0, -(m?.implied_total ?? 0)]
+  if (g.smash?.kind === 'side') return [1, -((g.smash.side === g.away.abbr ? m?.xg_away : m?.xg_home) ?? 0)]
+  return [2, m ? -Math.max(m.xg_away ?? 0, m.xg_home ?? 0) : 1]
+}
 
 export function matchesTeam(g: Game, term: string): boolean {
   if (!term) return true
@@ -48,10 +56,20 @@ export function Board({ board, snapshotControls, onLineups, onProps, onMatchup, 
         .sort((a, b) => bucketOrder(a.start_utc) - bucketOrder(b.start_utc) || a.id.localeCompare(b.id)),
     [games, activeTime, term, smashOnly],
   )
-  const ideas = games.reduce((n, g) => n + slots.filter((l) => g.lenses[l]?.length).length, 0)
   const smashCount = games.filter((g) => g.smash?.flag).length
   const smashAll = games.filter((g) => g.smash?.kind === 'all').length
   const pending = games.filter((g) => g.smash?.flag === null && g.smash.label === 'IN PROCESS').length
+  const slotsByTime = useMemo(() => {
+    const groups = new Map<string, Game[]>()
+    for (const g of shown) groups.set(etBucket(g.start_utc), [...(groups.get(etBucket(g.start_utc)) ?? []), g])
+    return [...groups.values()].map((gs) =>
+      [...gs].sort((a, b) => {
+        const [ca, va] = playRank(a)
+        const [cb, vb] = playRank(b)
+        return ca - cb || va - vb || a.id.localeCompare(b.id)
+      }),
+    )
+  }, [shown])
   const openGame = open ? games.find((g) => g.id === open) ?? null : null
   const lensKeys = Object.keys(board.lenses) as LensKey[]
 
@@ -65,10 +83,7 @@ export function Board({ board, snapshotControls, onLineups, onProps, onMatchup, 
           <h1>
             Tonight's <span>board.</span>
           </h1>
-          <p>
-            Every matchup. Your bets. Three equally visible angles per game — pick which three.
-            {board.snapshot_label ? ` ${board.snapshot_label}.` : ''}
-          </p>
+          {board.snapshot_label && <p>{board.snapshot_label}.</p>}
         </div>
         <div className="demo-switch" role="group" aria-label="Choose play lenses">
           {slots.map((lens, i) => (
@@ -91,55 +106,23 @@ export function Board({ board, snapshotControls, onLineups, onProps, onMatchup, 
         </div>
       </section>
 
-      <section className="summary">
-        <div className="stat">
-          <div className="stat-label">Games on slate</div>
-          <div className="stat-main">
-            <span className="stat-value" data-testid="game-count">
-              {String(games.length).padStart(2, '0')}
-            </span>
-            <span className="stat-suffix">of 16 max</span>
-          </div>
-        </div>
-        <div className="stat">
-          <div className="stat-label">Start-time windows</div>
-          <div className="stat-main">
-            <span className="stat-value">{String(buckets.length).padStart(2, '0')}</span>
-            <span className="stat-suffix">Eastern Time</span>
-          </div>
-        </div>
-        <div className={`stat${smashCount ? ' smash-stat' : ''}`} role="button" tabIndex={0} title="All-around: implied total ≥ 6.35 and both xG ≥ 3.0. One-sided: a team xG ≥ 3.2 vs an opponent < 3.0. Click to filter." onClick={() => setSmashOnly(!smashOnly)} onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && setSmashOnly(!smashOnly)} style={{ cursor: 'pointer' }}>
-          <div className="stat-label">Smash games{smashOnly ? ' · filtered' : ''}</div>
-          <div className="stat-main">
-            <span className="stat-value">{String(smashCount).padStart(2, '0')}</span>
-            <span className="stat-suffix">{smashCount ? `${smashAll} all-around · ${smashCount - smashAll} one-sided` : pending ? `${pending} line pending` : 'none tonight'}</span>
-          </div>
-        </div>
-        <div className="stat">
-          <div className="stat-label">Verified plays</div>
-          <div className="stat-main">
-            <span className="stat-value">{String(ideas).padStart(2, '0')}</span>
-            <span className="stat-suffix">of {games.length * 3} slots</span>
-          </div>
-        </div>
-        <div className="stat focus-stat">
-          <div className="stat-label">WORKSPACE / EQUAL-WEIGHT PLAYS</div>
-          <strong>
-            One slate. {WORDS[games.length] ?? games.length} decisions.
-          </strong>
-          <small>
-            Model run {etStamp(board.generated_utc)} ET · lenses: {slots.map((s) => board.lenses[s]).join(' / ')}
-          </small>
-        </div>
-      </section>
-
       <section aria-label="NHL matchups">
-        <div className="boardbar">
-          <div className="board-heading">
-            <h2>Game slate</h2>
-            <span className="count" data-testid="matchup-count">
-              {shown.length} MATCHUP{shown.length === 1 ? '' : 'S'}
+        <div className="slatebar">
+          <div className="sb-facts">
+            <span className="sb-fact" data-testid="matchup-count">
+              <b>{shown.length}</b> {shown.length === games.length ? '' : `OF ${games.length} `}GAME{shown.length === 1 ? '' : 'S'}
             </span>
+            <button
+              type="button"
+              className={`sb-fact sb-smash${smashCount ? ' has' : ''}${smashOnly ? ' on' : ''}`}
+              aria-pressed={smashOnly}
+              title="All-around: implied total ≥ 6.35 and both teams' expected goals ≥ 3.0. One-sided: one team ≥ 3.2 against an opponent under 3.0. Click to show only these."
+              onClick={() => setSmashOnly(!smashOnly)}
+            >
+              <b>{smashCount}</b> SMASH
+              <i>{smashCount ? `${smashAll} all-around · ${smashCount - smashAll} one-sided` : pending ? `${pending} line pending` : 'none tonight'}</i>
+            </button>
+            <span className="sb-fact dim" title="When the board was last built">UPDATED {etStamp(board.generated_utc).split(', ').pop()}</span>
           </div>
           <div className="toolbar">
             <div className="time-filter" role="group" aria-label="Filter by puck-drop time">
@@ -179,17 +162,12 @@ export function Board({ board, snapshotControls, onLineups, onProps, onMatchup, 
             </div>
           </div>
         </div>
-        {onSel && (
+        {onSel && view === 'cards' && (
           <div className="split-bar">
             <SplitToggles sel={sel} onChange={onSel} hasSplits={!!board.splits} />
             <span className="split-hint">Sets what the rank chips on every card show. Ranks are within the selected cut.</span>
           </div>
         )}
-        <div className="board-notes">
-          <span>{activeTime === 'all' ? 'ALL PUCK DROPS · EASTERN TIME' : `${activeTime} PUCK DROP · EASTERN TIME`}</span>
-          <span className="rule" />
-          <span className="muted">MONEYLINE / GAME TOTAL / THREE FULL BETTING ANGLES</span>
-        </div>
         <div aria-live="polite">
           {games.length === 0 ? (
             <div className="state-box">No NHL games on {longDate(board.date)}. The board fills in the morning of the next slate.</div>
@@ -204,7 +182,7 @@ export function Board({ board, snapshotControls, onLineups, onProps, onMatchup, 
           ) : (
             <div className="compact-wrap">
               <div className="compact-head">
-                <span>PUCK DROP</span>
+                <span>READ</span>
                 <span>MATCHUP / RECORDS</span>
                 <span>AWAY / HOME ML</span>
                 <span>O/U</span>
@@ -213,8 +191,16 @@ export function Board({ board, snapshotControls, onLineups, onProps, onMatchup, 
                 <span>TOP PLAY 03 + RATIONALE</span>
                 <span>DETAIL</span>
               </div>
-              {shown.map((g) => (
-                <CompactRow key={g.id} game={g} slots={slots} lensLabels={board.lenses} onOpen={setOpen} />
+              {slotsByTime.map((gs) => (
+                <div key={etBucket(gs[0].start_utc)} className="compact-slot" role="group" aria-label={`${etTime(gs[0].start_utc)} games`}>
+                  <div className="compact-slot-head">
+                    <b>{etTime(gs[0].start_utc)}</b>
+                    <span>{gs.length} GAME{gs.length === 1 ? '' : 'S'}</span>
+                  </div>
+                  {gs.map((g) => (
+                    <CompactRow key={g.id} game={g} slots={slots} lensLabels={board.lenses} onOpen={setOpen} />
+                  ))}
+                </div>
               ))}
             </div>
           )}
@@ -224,8 +210,8 @@ export function Board({ board, snapshotControls, onLineups, onProps, onMatchup, 
       <footer className="legend">
         <span>
           <strong>Our prices, not a book's.</strong> Every number is the model's fair price from this season's boxscores and
-          Daily Faceoff lineups; "need" is the worst price worth taking. Moneylines from {board.sources.moneyline}. Game totals
-          unavailable until the odds feed lands. Not betting advice.
+          Daily Faceoff lineups; "need" is the worst price worth taking. Moneylines and game totals are the book lines loaded
+          for the slate. Not betting advice.
         </span>
         <span className="version">ICEBOARD / {board.mode === 'live' ? 'LIVE' : 'SNAPSHOT'} · {board.date}</span>
       </footer>

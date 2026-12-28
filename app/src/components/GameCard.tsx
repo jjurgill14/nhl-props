@@ -96,8 +96,8 @@ export function TotalsBar({ game }: { game: Game }) {
         )}
       </div>
       <div className="tot-ml">
-        <span>{away.abbr} <b>{amer(bml?.away ?? (markets.moneyline.away ? Number(markets.moneyline.away) : null))}</b></span>
-        <span>{home.abbr} <b>{amer(bml?.home ?? (markets.moneyline.home ? Number(markets.moneyline.home) : null))}</b></span>
+        <span>{away.abbr} <b>{amer(bml?.away ?? null)}</b></span>
+        <span>{home.abbr} <b>{amer(bml?.home ?? null)}</b></span>
       </div>
     </div>
   )

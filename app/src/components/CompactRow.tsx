@@ -1,5 +1,4 @@
 import type { Game, LensKey, Play } from '../data/types'
-import { etTime } from '../data/time'
 import { Crest, playFor } from './GameCard'
 
 function CompactPlay({ play, i, lensLabel }: { play: Play | null; i: number; lensLabel: string }) {
@@ -36,10 +35,29 @@ interface Props {
 }
 
 export function CompactRow({ game, slots, lensLabels, onOpen }: Props) {
-  const { away, home, markets } = game
+  const { away, home, markets, smash } = game
+  const m = game.market
+  const bml = markets.book_moneyline
+  const ml = (v: number | null | undefined) => (v == null ? '—' : v > 0 ? `+${v}` : String(v))
   return (
     <article className="compact-row">
-      <div className="compact-clock">{etTime(game.start_utc)} ET</div>
+      <div className={`compact-read ${smash?.kind ?? ''}`} title={smash?.why}>
+        {smash?.kind === 'all' ? (
+          <>
+            <b>SMASH</b>
+            <small>ALL-AROUND</small>
+            <i>total {m?.implied_total?.toFixed(2)}</i>
+          </>
+        ) : smash?.kind === 'side' ? (
+          <>
+            <b>SMASH</b>
+            <small>{smash.side} SIDE</small>
+            <i>{smash.side} {(smash.side === away.abbr ? m?.xg_away : m?.xg_home)?.toFixed(2)} goals</i>
+          </>
+        ) : (
+          <i>{m?.xg_away != null ? `${m.xg_away.toFixed(2)} / ${m.xg_home?.toFixed(2)} goals` : 'no line'}</i>
+        )}
+      </div>
       <div className="compact-match">
         <Crest team={away} small />
         <Crest team={home} small />
@@ -54,8 +72,8 @@ export function CompactRow({ game, slots, lensLabels, onOpen }: Props) {
       </div>
       <div className="compact-market">
         <b>
-          {markets.moneyline.away ?? '—'} <span style={{ color: '#698b9e' }}>/</span>{' '}
-          <span style={{ color: '#93dedb' }}>{markets.moneyline.home ?? '—'}</span>
+          {ml(bml?.away)} <span style={{ color: '#698b9e' }}>/</span>{' '}
+          <span style={{ color: '#93dedb' }}>{ml(bml?.home)}</span>
         </b>
         <small>
           {away.abbr} away / {home.abbr} home

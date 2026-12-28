@@ -46,7 +46,7 @@ describe('Eastern Time handling', () => {
 describe('The Board', () => {
   it('renders every game with three equal play slots', () => {
     render(<Board board={fixture} />)
-    expect(screen.getByTestId('matchup-count')).toHaveTextContent('3 MATCHUPS')
+    expect(screen.getByTestId('matchup-count')).toHaveTextContent('3 GAMES')
     expect(screen.getAllByRole('button', { name: /Open .* breakdown/ })).toHaveLength(3)
     expect(screen.getAllByText('OPEN BREAKDOWN ↗')).toHaveLength(3)
     expect(screen.getAllByText('No verified play yet').length).toBeGreaterThan(0)
@@ -56,10 +56,10 @@ describe('The Board', () => {
     const user = userEvent.setup()
     render(<Board board={fixture} />)
     await user.click(screen.getByRole('button', { name: '7:30' }))
-    expect(screen.getByTestId('matchup-count')).toHaveTextContent('1 MATCHUP')
+    expect(screen.getByTestId('matchup-count')).toHaveTextContent('1 OF 3 GAME')
     expect(screen.getByText('New Jersey')).toBeInTheDocument()
     await user.click(screen.getByRole('button', { name: /^All/ }))
-    expect(screen.getByTestId('matchup-count')).toHaveTextContent('3 MATCHUPS')
+    expect(screen.getByTestId('matchup-count')).toHaveTextContent('3 GAMES')
   })
 
   it('team search narrows without breaking the time filter', async () => {
@@ -67,20 +67,20 @@ describe('The Board', () => {
     render(<Board board={fixture} />)
     await user.click(screen.getByRole('button', { name: '7' }))
     await user.type(screen.getByLabelText('Search teams'), 'toronto')
-    expect(screen.getByTestId('matchup-count')).toHaveTextContent('1 MATCHUP')
+    expect(screen.getByTestId('matchup-count')).toHaveTextContent('1 OF 3 GAME')
     await user.clear(screen.getByLabelText('Search teams'))
     await user.type(screen.getByLabelText('Search teams'), 'florida')
-    expect(screen.getByTestId('matchup-count')).toHaveTextContent('0 MATCHUPS') // Florida plays at 12:30, not 7
+    expect(screen.getByTestId('matchup-count')).toHaveTextContent('0 OF 3 GAMES') // Florida plays at 12:30, not 7
   })
 
   it('switches between Cards and List', async () => {
     const user = userEvent.setup()
     render(<Board board={fixture} />)
     await user.click(screen.getByTitle('Compact list layout'))
-    expect(screen.getByText('PUCK DROP')).toBeInTheDocument()
+    expect(screen.getByText('TOP PLAY 01 + RATIONALE')).toBeInTheDocument()
     expect(screen.getByTitle('Compact list layout')).toHaveAttribute('aria-pressed', 'true')
     await user.click(screen.getByTitle('Card layout'))
-    expect(screen.queryByText('PUCK DROP')).not.toBeInTheDocument()
+    expect(screen.queryByText('TOP PLAY 01 + RATIONALE')).not.toBeInTheDocument()
   })
 
   it('opens the breakdown drawer for the clicked matchup and closes on Escape', async () => {
