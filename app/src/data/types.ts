@@ -62,6 +62,8 @@ export interface Game {
   markets: Markets
   lenses: Record<LensKey, Play[]>
   lineup?: GameLineup
+  /** What makes each offense bullish or bearish tonight (nhl_props/reads.py). Absent on older boards. */
+  read?: { away: OffenseRead; home: OffenseRead }
   smash?: { flag: boolean | null; kind: 'all' | 'side' | null; side: string | null; label: string; why: string }
   market?: MarketBlock | null
 }
@@ -312,4 +314,22 @@ export interface TeamChanges {
   lines?: LineCtx[]
   /** lines that only traded places in the listing — not counted as changes */
   relabeled: { sec: 'F' | 'D'; a: number; b: number }[]
+}
+
+// ---- The read: bullish / bearish factors for one offense ----
+export interface ReadItem {
+  k: string
+  tone: 'bull' | 'bear'
+  label: string
+  /** points added to "team scores 4+" over five seasons */
+  team4: number
+  /** points added to "a first-line forward gets 2+ points" */
+  two: number
+}
+export interface OffenseRead {
+  /** bullish factors minus bearish factors */
+  net: number
+  team4: number
+  two: number
+  items: ReadItem[]
 }

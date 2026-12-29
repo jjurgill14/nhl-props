@@ -4,6 +4,7 @@ import { Shell, type Route } from './components/Shell'
 import { Board } from './pages/Board'
 import { Placeholder } from './pages/Placeholder'
 import { LineChangesPage } from './pages/LineChanges'
+import { AnalysisPage } from './pages/Analysis'
 import { Lineups } from './pages/Lineups'
 import { PropsPage, type PropsTarget } from './pages/Props'
 import { TeamRatesPage } from './pages/TeamRates'
@@ -55,7 +56,7 @@ export default function App() {
 
   return (
     <Shell route={route} onRoute={setRoute} mode={mode} statusLabel={statusLabel}>
-      {route !== 'slate' && route !== 'lineups' && route !== 'props' && route !== 'rates' && route !== 'search' && route !== 'matchup' && route !== 'changes' ? (
+      {route !== 'slate' && route !== 'lineups' && route !== 'props' && route !== 'rates' && route !== 'search' && route !== 'matchup' && route !== 'changes' && route !== 'analysis' ? (
         <Placeholder route={route} />
       ) : state.kind === 'loading' ? (
         <div className="state-box" style={{ marginTop: 40 }}>
@@ -65,6 +66,8 @@ export default function App() {
         <div className="state-box err" style={{ marginTop: 40 }}>
           Couldn't load the board ({state.message}). The pipeline writes it each morning; if it's early, check back after 6 AM ET.
         </div>
+      ) : route === 'analysis' ? (
+        <AnalysisPage board={state.board} onProps={openProps} />
       ) : route === 'changes' ? (
         <LineChangesPage
           board={state.board}
