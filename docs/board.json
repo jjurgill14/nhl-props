@@ -43472,7 +43472,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-29T21:55:43.219782+00:00",
+ "generated_utc": "2026-12-29T22:10:54.114445+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -63438,8 +63438,8 @@
     "goalie_source": "",
     "sv": "0.902",
     "gaa": "2.51",
-    "lineup_as_of": "2026-12-28T19:00:07.600Z",
-    "lineup_checked": "2026-12-29T14:17:16.059271+00:00",
+    "lineup_as_of": "2026-12-29T14:46:11.075Z",
+    "lineup_checked": "2026-12-29T22:10:47.097146+00:00",
     "lineup_stale": false,
     "ga_rk": 22,
     "gf_rk": 11,
@@ -63496,13 +63496,29 @@
     "goalie_source": "Ben Pope",
     "sv": "0.886",
     "gaa": "3.44",
-    "lineup_as_of": "2026-12-28T17:54:42.627Z",
-    "lineup_checked": "2026-12-29T09:39:46.210628+00:00",
+    "lineup_as_of": "2026-12-29T21:33:13.737Z",
+    "lineup_checked": "2026-12-29T22:10:47.220710+00:00",
     "lineup_stale": false,
     "ga_rk": 2,
     "gf_rk": 31,
     "ppga_rk": 23,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-29T22:10:47.224145+00:00",
+      "kind": "in",
+      "text": "IN: Andrew Mangiapane \u2192 L4"
+     },
+     {
+      "at": "2026-12-29T22:10:47.224145+00:00",
+      "kind": "out",
+      "text": "OUT: Patrick Kane (was L2) \u2192 DTD"
+     },
+     {
+      "at": "2026-12-29T22:10:47.224145+00:00",
+      "kind": "move",
+      "text": "Anton Frondell: PP2\u2192PP1"
+     }
+    ],
     "rates": {
      "gp": 37,
      "pp_gp": 37,
@@ -63545,7 +63561,7 @@
      "away": "+142",
      "home": "-170",
      "provider": "Daily Faceoff",
-     "as_of": "2026-12-28T17:54:42.627Z"
+     "as_of": "2026-12-29T21:33:13.737Z"
     },
     "total": {
      "line": 6.5,
@@ -63599,7 +63615,7 @@
       "player": "Mitch Marner",
       "team": "VGK",
       "pp": 1,
-      "line": 2,
+      "line": 1,
       "bias": null,
       "players": [
        8478483
@@ -63629,7 +63645,7 @@
       "player": "Mark Stone",
       "team": "VGK",
       "pp": 1,
-      "line": 1,
+      "line": 2,
       "bias": null,
       "players": [
        8475913
@@ -63651,21 +63667,6 @@
       ]
      },
      {
-      "selection": "Patrick Kane \u00b7 1+ point",
-      "prob": 0.557,
-      "fair": "-126",
-      "need": "-111",
-      "rationale": "Point in 14 of 23 this season \u00b7 4 of L5 \u00b7 3 of L5 home",
-      "player": "Patrick Kane",
-      "team": "CHI",
-      "pp": 1,
-      "line": 2,
-      "bias": "A",
-      "players": [
-       8474141
-      ]
-     },
-     {
       "selection": "Trevor Connelly \u00b7 1+ point",
       "prob": 0.522,
       "fair": "-109",
@@ -63674,10 +63675,25 @@
       "player": "Trevor Connelly",
       "team": "VGK",
       "pp": 1,
-      "line": 2,
+      "line": 1,
       "bias": "A",
       "players": [
        8484803
+      ]
+     },
+     {
+      "selection": "Roman Kantserov \u00b7 1+ point",
+      "prob": 0.489,
+      "fair": "+104",
+      "need": "+117",
+      "rationale": "Point in 19 of 37 this season \u00b7 2 of L5 \u00b7 2 of L5 home",
+      "player": "Roman Kantserov",
+      "team": "CHI",
+      "pp": 1,
+      "line": 1,
+      "bias": "A",
+      "players": [
+       8484390
       ]
      }
     ],
@@ -63691,7 +63707,7 @@
       "player": "Mitch Marner",
       "team": "VGK",
       "pp": 1,
-      "line": 2,
+      "line": 1,
       "players": [
        8478483
       ]
@@ -63711,20 +63727,6 @@
       ]
      },
      {
-      "selection": "Patrick Kane \u00b7 1+ assist",
-      "prob": 0.49,
-      "fair": "+104",
-      "need": "+116",
-      "rationale": "Assist in 13 of 23 this season \u00b7 4 of L5",
-      "player": "Patrick Kane",
-      "team": "CHI",
-      "pp": 1,
-      "line": 2,
-      "players": [
-       8474141
-      ]
-     },
-     {
       "selection": "Mark Stone \u00b7 1+ assist",
       "prob": 0.407,
       "fair": "+146",
@@ -63733,7 +63735,7 @@
       "player": "Mark Stone",
       "team": "VGK",
       "pp": 1,
-      "line": 1,
+      "line": 2,
       "players": [
        8475913
       ]
@@ -63747,7 +63749,7 @@
       "player": "Trevor Connelly",
       "team": "VGK",
       "pp": 1,
-      "line": 2,
+      "line": 1,
       "players": [
        8484803
       ]
@@ -63765,6 +63767,20 @@
       "players": [
        8476881
       ]
+     },
+     {
+      "selection": "Sam Rinzel \u00b7 1+ assist",
+      "prob": 0.34,
+      "fair": "+194",
+      "need": "+212",
+      "rationale": "Assist in 12 of 36 this season \u00b7 1 of L5",
+      "player": "Sam Rinzel",
+      "team": "CHI",
+      "pp": 1,
+      "line": 1,
+      "players": [
+       8483506
+      ]
      }
     ],
     "goal": [
@@ -63777,7 +63793,7 @@
       "player": "Mark Stone",
       "team": "VGK",
       "pp": 1,
-      "line": 1,
+      "line": 2,
       "players": [
        8475913
       ]
@@ -63847,7 +63863,7 @@
       "player": "Trevor Connelly",
       "team": "VGK",
       "pp": 1,
-      "line": 2,
+      "line": 1,
       "players": [
        8484803
       ]
@@ -64026,13 +64042,29 @@
     ],
     "pair": [
      {
+      "selection": "Marner + Eichel \u00b7 both 1+ point",
+      "prob": 0.68,
+      "fair": "-213",
+      "need": "-179",
+      "rationale": "Both scored 3 of 3 games together \u00b7 independent 52% \u00b7 new pair",
+      "team": "VGK",
+      "line": 1,
+      "read": "new pair",
+      "both": 3,
+      "n": 3,
+      "players": [
+       8478483,
+       8478403
+      ]
+     },
+     {
       "selection": "Marner + Connelly \u00b7 both 1+ point",
       "prob": 0.474,
       "fair": "+111",
       "need": "+124",
       "rationale": "Both scored 9 of 18 games together \u00b7 independent 40% \u00b7 correlated",
       "team": "VGK",
-      "line": 2,
+      "line": 1,
       "read": "correlated",
       "both": 9,
       "n": 18,
@@ -64048,7 +64080,7 @@
       "need": "+132",
       "rationale": "Both scored 12 of 24 games together \u00b7 independent 29% \u00b7 correlated",
       "team": "VGK",
-      "line": 1,
+      "line": 2,
       "read": "correlated",
       "both": 12,
       "n": 24,
@@ -64058,51 +64090,35 @@
       ]
      },
      {
-      "selection": "Eichel + Stone \u00b7 both 1+ point",
-      "prob": 0.452,
-      "fair": "+121",
-      "need": "+135",
-      "rationale": "Both scored 16 of 35 games together \u00b7 independent 42% \u00b7 independent",
+      "selection": "Bowman + Lavoie \u00b7 both 1+ point",
+      "prob": 0.255,
+      "fair": "+292",
+      "need": "+316",
+      "rationale": "Both scored 3 of 8 games together \u00b7 independent 9% \u00b7 correlated",
       "team": "VGK",
-      "line": 1,
-      "read": "independent",
-      "both": 16,
-      "n": 35,
+      "line": 3,
+      "read": "correlated",
+      "both": 3,
+      "n": 8,
       "players": [
-       8478403,
-       8475913
+       8483890,
+       8481534
       ]
      },
      {
-      "selection": "Kane + Nazar \u00b7 both 1+ point",
-      "prob": 0.421,
-      "fair": "+138",
-      "need": "+152",
-      "rationale": "Both scored 7 of 14 games together \u00b7 independent 24% \u00b7 correlated",
-      "team": "CHI",
-      "line": 2,
-      "read": "correlated",
-      "both": 7,
-      "n": 14,
-      "players": [
-       8474141,
-       8483493
-      ]
-     },
-     {
-      "selection": "Connelly + Karlsson \u00b7 both 1+ point",
-      "prob": 0.406,
-      "fair": "+146",
-      "need": "+161",
-      "rationale": "Both scored 8 of 17 games together \u00b7 independent 22% \u00b7 correlated",
+      "selection": "Hertl + Bowman \u00b7 both 1+ point",
+      "prob": 0.239,
+      "fair": "+318",
+      "need": "+343",
+      "rationale": "Both scored 3 of 11 games together \u00b7 independent 18% \u00b7 correlated",
       "team": "VGK",
-      "line": 2,
+      "line": 3,
       "read": "correlated",
-      "both": 8,
-      "n": 17,
+      "both": 3,
+      "n": 11,
       "players": [
-       8484803,
-       8476448
+       8476881,
+       8483890
       ]
      }
     ],
@@ -64116,7 +64132,7 @@
       "player": "Mitch Marner",
       "team": "VGK",
       "pp": 1,
-      "line": 2,
+      "line": 1,
       "players": [
        8478483
       ]
@@ -64158,7 +64174,7 @@
       "player": "Mark Stone",
       "team": "VGK",
       "pp": 1,
-      "line": 1,
+      "line": 2,
       "players": [
        8475913
       ]
@@ -64180,13 +64196,29 @@
     ],
     "pp1": [
      {
+      "selection": "Marner + Eichel \u00b7 PP1 mates \u00b7 both 1+ point",
+      "prob": 0.68,
+      "fair": "-213",
+      "need": "-179",
+      "rationale": "Both scored 3 of 3 games together \u00b7 independent 52% \u00b7 new pair",
+      "team": "VGK",
+      "line": 1,
+      "read": "new pair",
+      "both": 3,
+      "n": 3,
+      "players": [
+       8478483,
+       8478403
+      ]
+     },
+     {
       "selection": "Marner + Connelly \u00b7 PP1 mates \u00b7 both 1+ point",
       "prob": 0.474,
       "fair": "+111",
       "need": "+124",
       "rationale": "Both scored 9 of 18 games together \u00b7 independent 40% \u00b7 correlated",
       "team": "VGK",
-      "line": 2,
+      "line": 1,
       "read": "correlated",
       "both": 9,
       "n": 18,
@@ -64196,51 +64228,35 @@
       ]
      },
      {
-      "selection": "Eichel + Stone \u00b7 PP1 mates \u00b7 both 1+ point",
-      "prob": 0.452,
-      "fair": "+121",
-      "need": "+135",
-      "rationale": "Both scored 16 of 35 games together \u00b7 independent 42% \u00b7 independent",
+      "selection": "Eichel + Connelly \u00b7 PP1 mates \u00b7 both 1+ point",
+      "prob": 0.215,
+      "fair": "+365",
+      "need": "+393",
+      "rationale": "Both scored 0 of 4 games together \u00b7 independent 36% \u00b7 new pair",
       "team": "VGK",
       "line": 1,
-      "read": "independent",
-      "both": 16,
-      "n": 35,
+      "read": "new pair",
+      "both": 0,
+      "n": 4,
       "players": [
        8478403,
-       8475913
+       8484803
       ]
      },
      {
-      "selection": "Kane + Nazar \u00b7 PP1 mates \u00b7 both 1+ point",
-      "prob": 0.421,
-      "fair": "+138",
-      "need": "+152",
-      "rationale": "Both scored 7 of 14 games together \u00b7 independent 24% \u00b7 correlated",
-      "team": "CHI",
-      "line": 2,
-      "read": "correlated",
-      "both": 7,
-      "n": 14,
-      "players": [
-       8474141,
-       8483493
-      ]
-     },
-     {
-      "selection": "Kantserov + Bertuzzi \u00b7 PP1 mates \u00b7 both 1+ point",
-      "prob": 0.196,
-      "fair": "+410",
-      "need": "+440",
-      "rationale": "Both scored 4 of 20 games together \u00b7 independent 18% \u00b7 independent",
+      "selection": "Kantserov + Frondell \u00b7 PP1 mates \u00b7 both 1+ point",
+      "prob": 0.201,
+      "fair": "+397",
+      "need": "+426",
+      "rationale": "Both scored 3 of 14 games together \u00b7 independent 17% \u00b7 correlated",
       "team": "CHI",
       "line": 1,
-      "read": "independent",
-      "both": 4,
-      "n": 20,
+      "read": "correlated",
+      "both": 3,
+      "n": 14,
       "players": [
        8484390,
-       8477479
+       8485391
       ]
      }
     ],
@@ -64258,47 +64274,47 @@
    "lineup": {
     "away": {
      "team": "VGK",
-     "as_of": "2026-12-28T19:00:07.600Z",
-     "checked": "2026-12-29T14:17:16.059271+00:00",
+     "as_of": "2026-12-29T14:46:11.075Z",
+     "checked": "2026-12-29T22:10:47.097146+00:00",
      "stale": false,
-     "source": "@SinBinVegas",
-     "updated_dfo": "2026-12-28T19:00:07.600Z",
+     "source": "Last Game (2026-12-28)",
+     "updated_dfo": "2026-12-29T14:46:11.075Z",
      "forwards": [
       [
        {
-        "name": "Ivan Barbashev",
-        "jersey": 49,
+        "name": "Trevor Connelly",
+        "jersey": 24,
         "pos": "LW",
         "slot": null,
-        "player_id": 8477964,
-        "dfo_id": 2737,
+        "player_id": 8484803,
+        "dfo_id": 36773,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": 1,
         "pk": null,
         "bias": "A",
         "season": {
-         "a": 18,
-         "g": 7,
+         "a": 16,
+         "g": 11,
          "gp": 40,
-         "p": 25,
-         "ppp": 4,
-         "sog": 54,
-         "toi_s": 37238
+         "p": 27,
+         "ppp": 5,
+         "sog": 86,
+         "toi_s": 36532
         },
         "last5": {
-         "a": 2,
+         "a": 3,
          "g": 0,
          "gp": 5,
-         "p": 2,
+         "p": 3,
          "ppp": 0,
-         "sog": 9,
-         "toi_s": 4803
+         "sog": 6,
+         "toi_s": 5377
         },
-        "l5_point_games": 2,
+        "l5_point_games": 3,
         "gp": 40,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -64342,39 +64358,39 @@
         }
        },
        {
-        "name": "Mark Stone",
-        "jersey": 61,
+        "name": "Mitch Marner",
+        "jersey": 93,
         "pos": "RW",
         "slot": null,
-        "player_id": 8475913,
-        "dfo_id": 1779,
+        "player_id": 8478483,
+        "dfo_id": 2475,
         "gtd": false,
         "injury": null,
         "pp": 1,
-        "pk": 2,
+        "pk": 1,
         "bias": null,
         "season": {
-         "a": 18,
-         "g": 15,
-         "gp": 36,
-         "p": 33,
-         "ppp": 18,
-         "sog": 60,
-         "toi_s": 41258
+         "a": 37,
+         "g": 9,
+         "gp": 38,
+         "p": 46,
+         "ppp": 23,
+         "sog": 96,
+         "toi_s": 48010
         },
         "last5": {
-         "a": 1,
-         "g": 2,
+         "a": 4,
+         "g": 3,
          "gp": 5,
-         "p": 3,
-         "ppp": 1,
-         "sog": 6,
-         "toi_s": 5874
+         "p": 7,
+         "ppp": 3,
+         "sog": 19,
+         "toi_s": 6302
         },
-        "l5_point_games": 2,
-        "gp": 36,
+        "l5_point_games": 5,
+        "gp": 38,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -64382,39 +64398,39 @@
       ],
       [
        {
-        "name": "Trevor Connelly",
-        "jersey": 24,
+        "name": "Ivan Barbashev",
+        "jersey": 49,
         "pos": "LW",
         "slot": null,
-        "player_id": 8484803,
-        "dfo_id": 36773,
+        "player_id": 8477964,
+        "dfo_id": 2737,
         "gtd": false,
         "injury": null,
-        "pp": 1,
+        "pp": 2,
         "pk": null,
         "bias": "A",
         "season": {
-         "a": 16,
-         "g": 11,
+         "a": 18,
+         "g": 7,
          "gp": 40,
-         "p": 27,
-         "ppp": 5,
-         "sog": 86,
-         "toi_s": 36532
+         "p": 25,
+         "ppp": 4,
+         "sog": 54,
+         "toi_s": 37238
         },
         "last5": {
-         "a": 3,
+         "a": 2,
          "g": 0,
          "gp": 5,
-         "p": 3,
+         "p": 2,
          "ppp": 0,
-         "sog": 6,
-         "toi_s": 5377
+         "sog": 9,
+         "toi_s": 4803
         },
-        "l5_point_games": 3,
+        "l5_point_games": 2,
         "gp": 40,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -64458,39 +64474,39 @@
         }
        },
        {
-        "name": "Mitch Marner",
-        "jersey": 93,
+        "name": "Mark Stone",
+        "jersey": 61,
         "pos": "RW",
         "slot": null,
-        "player_id": 8478483,
-        "dfo_id": 2475,
+        "player_id": 8475913,
+        "dfo_id": 1779,
         "gtd": false,
         "injury": null,
         "pp": 1,
-        "pk": 1,
+        "pk": 2,
         "bias": null,
         "season": {
-         "a": 37,
-         "g": 9,
-         "gp": 38,
-         "p": 46,
-         "ppp": 23,
-         "sog": 96,
-         "toi_s": 48010
+         "a": 18,
+         "g": 15,
+         "gp": 36,
+         "p": 33,
+         "ppp": 18,
+         "sog": 60,
+         "toi_s": 41258
         },
         "last5": {
-         "a": 4,
-         "g": 3,
+         "a": 1,
+         "g": 2,
          "gp": 5,
-         "p": 7,
-         "ppp": 3,
-         "sog": 19,
-         "toi_s": 6302
+         "p": 3,
+         "ppp": 1,
+         "sog": 6,
+         "toi_s": 5874
         },
-        "l5_point_games": 5,
-        "gp": 38,
+        "l5_point_games": 2,
+        "gp": 36,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -65088,7 +65104,7 @@
         "l5_point_games": 2,
         "gp": 36,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -65164,7 +65180,7 @@
         "l5_point_games": 3,
         "gp": 40,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -65240,7 +65256,7 @@
         "l5_point_games": 5,
         "gp": 38,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -65280,7 +65296,7 @@
         "l5_point_games": 2,
         "gp": 40,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -65512,7 +65528,7 @@
         "l5_point_games": 5,
         "gp": 38,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -65666,7 +65682,7 @@
         "l5_point_games": 2,
         "gp": 36,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -65784,12 +65800,12 @@
        "rating": 0
       },
       "f1": {
-       "rank": 7,
-       "rating": 76.89433849785067
+       "rank": 6,
+       "rating": 78.09410310853656
       },
       "f2": {
        "rank": 6,
-       "rating": 76.61314578299421
+       "rating": 75.90703361415576
       },
       "f3": {
        "rank": 3,
@@ -65823,11 +65839,11 @@
     },
     "home": {
      "team": "CHI",
-     "as_of": "2026-12-28T17:54:42.627Z",
-     "checked": "2026-12-29T09:39:46.210628+00:00",
+     "as_of": "2026-12-29T21:33:13.737Z",
+     "checked": "2026-12-29T22:10:47.220710+00:00",
      "stale": false,
      "source": "Ben Pope",
-     "updated_dfo": "2026-12-28T17:54:42.627Z",
+     "updated_dfo": "2026-12-29T21:33:13.737Z",
      "forwards": [
       [
        {
@@ -65839,7 +65855,7 @@
         "dfo_id": 38471,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": 1,
         "pk": null,
         "bias": "G",
         "season": {
@@ -65864,7 +65880,7 @@
         "gp": 36,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        },
@@ -66023,49 +66039,9 @@
         }
        },
        {
-        "name": "Patrick Kane",
-        "jersey": 88,
-        "pos": "RW",
-        "slot": null,
-        "player_id": 8474141,
-        "dfo_id": 305,
-        "gtd": true,
-        "injury": null,
-        "pp": 1,
-        "pk": null,
-        "bias": "A",
-        "season": {
-         "a": 16,
-         "g": 2,
-         "gp": 23,
-         "p": 18,
-         "ppp": 9,
-         "sog": 50,
-         "toi_s": 24851
-        },
-        "last5": {
-         "a": 6,
-         "g": 1,
-         "gp": 5,
-         "p": 7,
-         "ppp": 5,
-         "sog": 16,
-         "toi_s": 5512
-        },
-        "l5_point_games": 4,
-        "gp": 23,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       }
-      ],
-      [
-       {
         "name": "Ryan Donato",
         "jersey": 8,
-        "pos": "LW",
+        "pos": "RW",
         "slot": null,
         "player_id": 8477987,
         "dfo_id": 4635,
@@ -66095,7 +66071,47 @@
         "l5_point_games": 1,
         "gp": 37,
         "move": {
-         "ev": 0,
+         "ev": 1,
+         "pp": 0,
+         "new": false
+        }
+       }
+      ],
+      [
+       {
+        "name": "Jordan Greenway",
+        "jersey": 12,
+        "pos": "LW",
+        "slot": null,
+        "player_id": 8478413,
+        "dfo_id": 4644,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": 2,
+        "bias": null,
+        "season": {
+         "a": 3,
+         "g": 1,
+         "gp": 29,
+         "p": 4,
+         "ppp": 0,
+         "sog": 32,
+         "toi_s": 21514
+        },
+        "last5": {
+         "a": 1,
+         "g": 0,
+         "gp": 5,
+         "p": 1,
+         "ppp": 0,
+         "sog": 5,
+         "toi_s": 3460
+        },
+        "l5_point_games": 1,
+        "gp": 29,
+        "move": {
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -66145,7 +66161,7 @@
         "slot": null,
         "player_id": 8476882,
         "dfo_id": 2128,
-        "gtd": true,
+        "gtd": false,
         "injury": null,
         "pp": 2,
         "pk": null,
@@ -66255,41 +66271,41 @@
         }
        },
        {
-        "name": "Jordan Greenway",
-        "jersey": 12,
+        "name": "Andrew Mangiapane",
+        "jersey": 26,
         "pos": "RW",
         "slot": null,
-        "player_id": 8478413,
-        "dfo_id": 4644,
+        "player_id": 8478233,
+        "dfo_id": 4622,
         "gtd": false,
         "injury": null,
         "pp": null,
-        "pk": 2,
-        "bias": null,
+        "pk": null,
+        "bias": "G",
         "season": {
          "a": 3,
-         "g": 1,
-         "gp": 29,
-         "p": 4,
-         "ppp": 0,
-         "sog": 32,
-         "toi_s": 21514
+         "g": 4,
+         "gp": 23,
+         "p": 7,
+         "ppp": 3,
+         "sog": 22,
+         "toi_s": 17152
         },
         "last5": {
-         "a": 1,
-         "g": 0,
+         "a": 0,
+         "g": 1,
          "gp": 5,
          "p": 1,
          "ppp": 0,
-         "sog": 5,
-         "toi_s": 3460
+         "sog": 6,
+         "toi_s": 4083
         },
         "l5_point_games": 1,
-        "gp": 29,
+        "gp": 23,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        }
       ]
@@ -66499,7 +66515,7 @@
         "dfo_id": 38138,
         "gtd": false,
         "injury": null,
-        "pp": null,
+        "pp": 2,
         "pk": null,
         "bias": "A",
         "season": {
@@ -66524,7 +66540,7 @@
         "gp": 36,
         "move": {
          "ev": 0,
-         "pp": -1,
+         "pp": 0,
          "new": false
         }
        }
@@ -66773,40 +66789,40 @@
         }
        },
        {
-        "name": "Patrick Kane",
-        "jersey": 88,
+        "name": "Anton Frondell",
+        "jersey": 16,
         "pos": null,
         "slot": 5,
-        "player_id": 8474141,
-        "dfo_id": 305,
-        "gtd": true,
+        "player_id": 8485391,
+        "dfo_id": 38471,
+        "gtd": false,
         "injury": null,
         "pp": 1,
         "pk": null,
-        "bias": "A",
+        "bias": "G",
         "season": {
-         "a": 16,
-         "g": 2,
-         "gp": 23,
-         "p": 18,
-         "ppp": 9,
-         "sog": 50,
-         "toi_s": 24851
+         "a": 10,
+         "g": 7,
+         "gp": 36,
+         "p": 17,
+         "ppp": 1,
+         "sog": 68,
+         "toi_s": 35884
         },
         "last5": {
-         "a": 6,
+         "a": 1,
          "g": 1,
          "gp": 5,
-         "p": 7,
-         "ppp": 5,
-         "sog": 16,
-         "toi_s": 5512
+         "p": 2,
+         "ppp": 0,
+         "sog": 14,
+         "toi_s": 5379
         },
-        "l5_point_games": 4,
-        "gp": 23,
+        "l5_point_games": 2,
+        "gp": 36,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        }
@@ -66883,7 +66899,7 @@
         "l5_point_games": 1,
         "gp": 37,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -66895,7 +66911,7 @@
         "slot": 3,
         "player_id": 8476882,
         "dfo_id": 2128,
-        "gtd": true,
+        "gtd": false,
         "injury": null,
         "pp": 2,
         "pk": null,
@@ -66965,34 +66981,34 @@
         }
        },
        {
-        "name": "Anton Frondell",
-        "jersey": 16,
+        "name": "Artyom Levshunov",
+        "jersey": 55,
         "pos": null,
         "slot": 5,
-        "player_id": 8485391,
-        "dfo_id": 38471,
+        "player_id": 8484783,
+        "dfo_id": 38138,
         "gtd": false,
         "injury": null,
         "pp": 2,
         "pk": null,
-        "bias": "G",
+        "bias": "A",
         "season": {
-         "a": 10,
-         "g": 7,
+         "a": 4,
+         "g": 2,
          "gp": 36,
-         "p": 17,
-         "ppp": 1,
-         "sog": 68,
-         "toi_s": 35884
+         "p": 6,
+         "ppp": 0,
+         "sog": 41,
+         "toi_s": 42112
         },
         "last5": {
-         "a": 1,
+         "a": 2,
          "g": 1,
          "gp": 5,
-         "p": 2,
+         "p": 3,
          "ppp": 0,
-         "sog": 14,
-         "toi_s": 5379
+         "sog": 6,
+         "toi_s": 5238
         },
         "l5_point_games": 2,
         "gp": 36,
@@ -67231,7 +67247,7 @@
         "l5_point_games": 1,
         "gp": 29,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -67328,12 +67344,7 @@
       {
        "player": "Patrick Kane",
        "status": "DTD",
-       "news": "Kane (undisclosed) missed practice on Monday and is questionable vs. Vegas on Tuesday."
-      },
-      {
-       "player": "Teuvo Teravainen",
-       "status": "DTD",
-       "news": "Teravainen (undisclosed) is questionable vs. Vegas on Tuesday."
+       "news": "Kane (swelling) is out vs. Vegas on Tuesday."
       }
      ],
      "unit_ratings": {
@@ -67342,7 +67353,7 @@
        "rating": 0
       },
       "d2": {
-       "rank": 13,
+       "rank": 12,
        "rating": 73.20062632226701
       },
       "d3": {
@@ -67354,20 +67365,20 @@
        "rating": 0
       },
       "f1": {
-       "rank": 17,
+       "rank": 16,
        "rating": 74.62991715151881
       },
       "f2": {
-       "rank": 1,
-       "rating": 80.0821788843248
+       "rank": 23,
+       "rating": 72.0652513213227
       },
       "f3": {
-       "rank": 8,
-       "rating": 74.65366841176436
+       "rank": 10,
+       "rating": 74.2436810222408
       },
       "f4": {
-       "rank": 23,
-       "rating": 69.63367840636536
+       "rank": 20,
+       "rating": 71.12786419187537
       },
       "g": {
        "rank": 21,
@@ -67544,7 +67555,7 @@
     "sv": "0.883",
     "gaa": "3.38",
     "lineup_as_of": "2026-12-28T19:06:29.903Z",
-    "lineup_checked": "2026-12-29T09:39:46.162488+00:00",
+    "lineup_checked": "2026-12-29T22:10:47.343719+00:00",
     "lineup_stale": false,
     "ga_rk": 5,
     "gf_rk": 32,
@@ -69841,7 +69852,7 @@
     "home": {
      "team": "CGY",
      "as_of": "2026-12-28T19:06:29.903Z",
-     "checked": "2026-12-29T09:39:46.162488+00:00",
+     "checked": "2026-12-29T22:10:47.343719+00:00",
      "stale": false,
      "source": "Pat Steinberg",
      "updated_dfo": "2026-12-28T19:06:29.903Z",
@@ -71340,7 +71351,7 @@
       {
        "player": "Brennan Othmann",
        "status": "DTD",
-       "news": "Othmann (undisclosed) is out vs. New York on Saturday and is considered day-to-day."
+       "news": "Othmann has cleared waivers and been assigned to the Calgary Wranglers (AHL)."
       },
       {
        "player": "Zayne Parekh",
@@ -71350,7 +71361,7 @@
      ],
      "unit_ratings": {
       "d1": {
-       "rank": 21,
+       "rank": 22,
        "rating": 73.06152955020622
       },
       "d2": {
@@ -71370,7 +71381,7 @@
        "rating": 76.78844928827381
       },
       "f2": {
-       "rank": 24,
+       "rank": 22,
        "rating": 72.29413833916806
       },
       "f3": {
@@ -71378,7 +71389,7 @@
        "rating": 75.52903686254702
       },
       "f4": {
-       "rank": 5,
+       "rank": 4,
        "rating": 74.48852172320261
       },
       "g": {
@@ -90577,9 +90588,9 @@
     "team": "VGK",
     "opp": "CHI",
     "home": false,
-    "source": "@SinBinVegas",
-    "confirmed": true,
-    "as_of": "2026-12-28T19:00:07.600Z",
+    "source": "Last Game (2026-12-28)",
+    "confirmed": false,
+    "as_of": "2026-12-29T14:46:11.075Z",
     "prev": {
      "date": "2026-12-28",
      "source": "Last Game (2026-12-26)",
@@ -90636,28 +90647,143 @@
       ]
      ]
     },
-    "moves": [],
+    "moves": [
+     {
+      "name": "Jack Eichel",
+      "player_id": 8478403,
+      "pos": "C",
+      "sec": "F",
+      "to": 1,
+      "pp_to": 1,
+      "mates": [
+       "Connelly",
+       "Marner"
+      ],
+      "ppg": 1.15,
+      "kind": "up",
+      "from": 1,
+      "pp_from": 1,
+      "line_changed": true,
+      "impact": 1.098,
+      "seat_to": {
+       "pair_gp": 17,
+       "gp": 17,
+       "pg": 0.65,
+       "share": 0.25,
+       "who": [
+        {
+         "name": "William Karlsson",
+         "gp": 16,
+         "pg": 0.62
+        },
+        {
+         "name": "Jack Eichel",
+         "gp": 1,
+         "pg": 1.0
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 24,
+       "gp": 24,
+       "pg": 1.04,
+       "share": 0.36,
+       "who": [
+        {
+         "name": "Jack Eichel",
+         "gp": 23,
+         "pg": 1.04
+        },
+        {
+         "name": "William Karlsson",
+         "gp": 1,
+         "pg": 1.0
+        }
+       ]
+      }
+     },
+     {
+      "name": "William Karlsson",
+      "player_id": 8476448,
+      "pos": "C",
+      "sec": "F",
+      "to": 2,
+      "pp_to": 2,
+      "mates": [
+       "Barbashev",
+       "Stone"
+      ],
+      "ppg": 0.55,
+      "kind": "down",
+      "from": 2,
+      "pp_from": 2,
+      "line_changed": true,
+      "impact": 0.724,
+      "seat_to": {
+       "pair_gp": 24,
+       "gp": 24,
+       "pg": 1.04,
+       "share": 0.36,
+       "who": [
+        {
+         "name": "Jack Eichel",
+         "gp": 23,
+         "pg": 1.04
+        },
+        {
+         "name": "William Karlsson",
+         "gp": 1,
+         "pg": 1.0
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 17,
+       "gp": 17,
+       "pg": 0.65,
+       "share": 0.25,
+       "who": [
+        {
+         "name": "William Karlsson",
+         "gp": 16,
+         "pg": 0.62
+        },
+        {
+         "name": "Jack Eichel",
+         "gp": 1,
+         "pg": 1.0
+        }
+       ]
+      }
+     }
+    ],
     "out": [],
-    "relabeled": [],
+    "relabeled": [
+     {
+      "sec": "F",
+      "a": 1,
+      "b": 2
+     }
+    ],
     "game_id": "06",
     "lines": [
      {
       "line": 1,
       "players": [
-       "Ivan Barbashev",
+       "Trevor Connelly",
        "Jack Eichel",
-       "Mark Stone"
+       "Mitch Marner"
       ],
-      "trio_gp": 23,
+      "trio_gp": 1,
       "core": [
-       "Jack Eichel",
-       "Mark Stone"
+       "Trevor Connelly",
+       "Mitch Marner"
       ],
-      "core_gp": 34,
-      "core_pg": 2.03,
+      "core_gp": 17,
+      "core_pg": 1.94,
       "tag": "established",
-      "pg": 2.91,
-      "pg_kind": "together",
+      "pg": 3.04,
+      "pg_kind": "separately",
       "slot_pg": 2.05,
       "slot_rk": 20,
       "slot_of": 32,
@@ -90666,20 +90792,20 @@
      {
       "line": 2,
       "players": [
-       "Trevor Connelly",
+       "Ivan Barbashev",
        "William Karlsson",
-       "Mitch Marner"
+       "Mark Stone"
       ],
-      "trio_gp": 16,
+      "trio_gp": 1,
       "core": [
-       "William Karlsson",
-       "Mitch Marner"
+       "Ivan Barbashev",
+       "Mark Stone"
       ],
-      "core_gp": 35,
-      "core_pg": 1.77,
+      "core_gp": 24,
+      "core_pg": 1.88,
       "tag": "established",
-      "pg": 2.62,
-      "pg_kind": "together",
+      "pg": 2.09,
+      "pg_kind": "separately",
       "slot_pg": 2.2,
       "slot_rk": 4,
       "slot_of": 32,
@@ -90737,7 +90863,7 @@
     "home": true,
     "source": "Ben Pope",
     "confirmed": true,
-    "as_of": "2026-12-28T17:54:42.627Z",
+    "as_of": "2026-12-29T21:33:13.737Z",
     "prev": {
      "date": "2026-12-27",
      "source": "Ben Pope",
@@ -90796,6 +90922,208 @@
     },
     "moves": [
      {
+      "name": "Ryan Donato",
+      "player_id": 8477987,
+      "pos": "RW",
+      "sec": "F",
+      "to": 2,
+      "pp_to": 2,
+      "mates": [
+       "Moore",
+       "Nazar"
+      ],
+      "ppg": 0.3,
+      "kind": "up",
+      "from": 3,
+      "pp_from": 2,
+      "line_changed": true,
+      "impact": 0.439,
+      "seat_to": {
+       "pair_gp": 25,
+       "gp": 25,
+       "pg": 0.56,
+       "share": 0.35,
+       "who": [
+        {
+         "name": "Ryan Donato",
+         "gp": 12,
+         "pg": 0.25
+        },
+        {
+         "name": "Patrick Kane",
+         "gp": 10,
+         "pg": 1.1
+        },
+        {
+         "name": "Tyler Bertuzzi",
+         "gp": 1,
+         "pg": 0.0
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 9,
+       "gp": 8,
+       "pg": 0.25,
+       "share": 0.29,
+       "who": [
+        {
+         "name": "Jordan Greenway",
+         "gp": 3,
+         "pg": 0.33
+        },
+        {
+         "name": "Ryan Donato",
+         "gp": 2,
+         "pg": 0.0
+        },
+        {
+         "name": "Andrew Mangiapane",
+         "gp": 2,
+         "pg": 0.0
+        }
+       ]
+      }
+     },
+     {
+      "name": "Jordan Greenway",
+      "player_id": 8478413,
+      "pos": "LW",
+      "sec": "F",
+      "to": 3,
+      "pp_to": null,
+      "mates": [
+       "Greene",
+       "Teravainen"
+      ],
+      "ppg": 0.14,
+      "kind": "up",
+      "from": 4,
+      "pp_from": null,
+      "line_changed": true,
+      "impact": 0.217,
+      "seat_to": {
+       "pair_gp": 9,
+       "gp": 8,
+       "pg": 0.25,
+       "share": 0.29,
+       "who": [
+        {
+         "name": "Jordan Greenway",
+         "gp": 3,
+         "pg": 0.33
+        },
+        {
+         "name": "Ryan Donato",
+         "gp": 2,
+         "pg": 0.0
+        },
+        {
+         "name": "Andrew Mangiapane",
+         "gp": 2,
+         "pg": 0.0
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 3,
+       "gp": 3,
+       "pg": null,
+       "share": null,
+       "who": []
+      }
+     },
+     {
+      "name": "Anton Frondell",
+      "player_id": 8485391,
+      "pos": "LW",
+      "sec": "F",
+      "to": 1,
+      "pp_to": 1,
+      "mates": [
+       "Kantserov",
+       "Bertuzzi"
+      ],
+      "ppg": 0.47,
+      "kind": "up",
+      "from": 1,
+      "pp_from": 2,
+      "line_changed": false,
+      "impact": 0.185,
+      "seat_to": {
+       "pair_gp": 19,
+       "gp": 19,
+       "pg": 0.68,
+       "share": 0.33,
+       "who": [
+        {
+         "name": "Anton Frondell",
+         "gp": 10,
+         "pg": 0.3
+        },
+        {
+         "name": "Connor Bedard",
+         "gp": 6,
+         "pg": 1.33
+        },
+        {
+         "name": "Ryan Donato",
+         "gp": 2,
+         "pg": 1.0
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 19,
+       "gp": 19,
+       "pg": 0.68,
+       "share": 0.33,
+       "who": [
+        {
+         "name": "Anton Frondell",
+         "gp": 10,
+         "pg": 0.3
+        },
+        {
+         "name": "Connor Bedard",
+         "gp": 6,
+         "pg": 1.33
+        },
+        {
+         "name": "Ryan Donato",
+         "gp": 2,
+         "pg": 1.0
+        }
+       ]
+      }
+     },
+     {
+      "name": "Andrew Mangiapane",
+      "player_id": 8478233,
+      "pos": "RW",
+      "sec": "F",
+      "to": 4,
+      "pp_to": null,
+      "mates": [
+       "Smith",
+       "Glendening"
+      ],
+      "ppg": 0.3,
+      "kind": "new",
+      "from": null,
+      "pp_from": null,
+      "line_changed": true,
+      "impact": 0.181,
+      "seat_to": {
+       "pair_gp": 3,
+       "gp": 3,
+       "pg": null,
+       "share": null,
+       "who": []
+      },
+      "seat_from": null
+     },
+     {
       "name": "Wyatt Kaiser",
       "player_id": 8482176,
       "pos": "LD",
@@ -90811,26 +91139,44 @@
       "pp_from": null,
       "line_changed": false,
       "impact": 0.027
-     },
-     {
-      "name": "Artyom Levshunov",
-      "player_id": 8484783,
-      "pos": "RD",
-      "sec": "D",
-      "to": 3,
-      "pp_to": null,
-      "mates": [
-       "Del Mastro"
-      ],
-      "ppg": 0.17,
-      "kind": "down",
-      "from": 3,
-      "pp_from": 2,
-      "line_changed": false,
-      "impact": 0.016
      }
     ],
-    "out": [],
+    "out": [
+     {
+      "name": "Patrick Kane",
+      "pos": "RW",
+      "sec": "F",
+      "from": 2,
+      "pp_from": 1,
+      "ppg": 0.82,
+      "status": "DTD",
+      "news": "Kane (swelling) is out vs. Vegas on Tuesday.",
+      "impact": 0.988,
+      "seat_from": {
+       "pair_gp": 25,
+       "gp": 25,
+       "pg": 0.56,
+       "share": 0.35,
+       "who": [
+        {
+         "name": "Ryan Donato",
+         "gp": 12,
+         "pg": 0.25
+        },
+        {
+         "name": "Patrick Kane",
+         "gp": 10,
+         "pg": 1.1
+        },
+        {
+         "name": "Tyler Bertuzzi",
+         "gp": 1,
+         "pg": 0.0
+        }
+       ]
+      }
+     }
+    ],
     "relabeled": [],
     "game_id": "06",
     "lines": [
@@ -90861,9 +91207,9 @@
       "players": [
        "Oliver Moore",
        "Frank Nazar",
-       "Patrick Kane"
+       "Ryan Donato"
       ],
-      "trio_gp": 10,
+      "trio_gp": 12,
       "core": [
        "Oliver Moore",
        "Frank Nazar"
@@ -90871,7 +91217,7 @@
       "core_gp": 25,
       "core_pg": 1.04,
       "tag": "established",
-      "pg": 2.4,
+      "pg": 1.17,
       "pg_kind": "together",
       "slot_pg": 1.59,
       "slot_rk": 23,
@@ -90881,19 +91227,19 @@
      {
       "line": 3,
       "players": [
-       "Ryan Donato",
+       "Jordan Greenway",
        "Ryan Greene",
        "Teuvo Teravainen"
       ],
-      "trio_gp": 2,
+      "trio_gp": 3,
       "core": [
-       "Ryan Greene",
-       "Teuvo Teravainen"
+       "Jordan Greenway",
+       "Ryan Greene"
       ],
-      "core_gp": 9,
-      "core_pg": 0.78,
-      "tag": "familiar",
-      "pg": 1.05,
+      "core_gp": 18,
+      "core_pg": 0.5,
+      "tag": "established",
+      "pg": 0.89,
       "pg_kind": "separately",
       "slot_pg": 1.16,
       "slot_rk": 20,
@@ -90905,17 +91251,17 @@
       "players": [
        "Cole Smith",
        "Luke Glendening",
-       "Jordan Greenway"
+       "Andrew Mangiapane"
       ],
-      "trio_gp": 1,
+      "trio_gp": 2,
       "core": [
        "Cole Smith",
-       "Jordan Greenway"
+       "Andrew Mangiapane"
       ],
-      "core_gp": 18,
-      "core_pg": 0.39,
-      "tag": "established",
-      "pg": 0.38,
+      "core_gp": 12,
+      "core_pg": 0.67,
+      "tag": "familiar",
+      "pg": 0.55,
       "pg_kind": "separately",
       "slot_pg": 0.68,
       "slot_rk": 22,
