@@ -813,3 +813,8 @@ button.sb-smash:hover{background:#152432}
 .ba-row{grid-template-columns:30px 52px minmax(0,1fr) auto}
 .ba-row img{width:50px;height:50px}
 .ba-row .ba-rank{font-size:22px}.ba-card .ba-rank{font-size:22px}
+/* betting analysis: the three columns share row heights, so row N lines up across all of them */
+@media(min-width:1181px){
+.ba-cols{align-items:stretch;row-gap:0}
+.ba-col{display:grid;grid-template-rows:subgrid;grid-row:span 9}
+}
