@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated_utc": "2026-12-29T21:10:13.859519+00:00",
+ "generated_utc": "2026-12-29T21:25:24.020279+00:00",
  "games": [
   {
    "game_id": 2026020626,
@@ -7819,14 +7819,19 @@
      "ppga_rk": 32,
      "l5_gf": 3.0,
      "l5_ga": 1.8,
-     "lineup_as_of": "2026-12-29T14:50:54.780Z",
-     "lineup_checked": "2026-12-29T21:09:53.974979+00:00",
+     "lineup_as_of": "2026-12-29T21:21:11.692Z",
+     "lineup_checked": "2026-12-29T21:25:19.598149+00:00",
      "lineup_stale": false,
      "out": [
       {
        "player": "Mavrik Bourque",
        "status": "OUT",
        "news": "Bourque (upper-body) is expected to miss the remainder of the week."
+      },
+      {
+       "player": "Ross Colton",
+       "status": "DTD",
+       "news": "Colton (upper-body) left Monday's game vs. Florida and did not return."
       }
      ],
      "lines": {
@@ -7841,14 +7846,14 @@
        "Nils Hoglander"
       ],
       "3": [
-       "Nino Niederreiter",
-       "Alex Kerfoot",
-       "Ross Colton"
-      ],
-      "4": [
        "Reid Schaefer",
        "Jack Drury",
        "Adam Edstrom"
+      ],
+      "4": [
+       "Nino Niederreiter",
+       "Alex Kerfoot",
+       "Cole O'Hara"
       ]
      },
      "pp1": [
@@ -8511,116 +8516,6 @@
        ]
       },
       {
-       "name": "Ross Colton",
-       "jersey": 79,
-       "team": "NSH",
-       "opp": "TBL",
-       "section": "F",
-       "home": false,
-       "line": 3,
-       "pp": null,
-       "sneaky": true,
-       "form": {
-        "points": {
-         "k": 13,
-         "k5": 2,
-         "n5": 5,
-         "k10": 3,
-         "n10": 10,
-         "p": 0.2617185998627316,
-         "p_hot": 0.24958092566619913,
-         "heater": false
-        },
-        "goals": {
-         "k": 10,
-         "k5": 1,
-         "n5": 5,
-         "k10": 2,
-         "n10": 10,
-         "p": 0.19122905696636924,
-         "p_hot": 0.14119149509116408,
-         "heater": false
-        },
-        "assists": {
-         "k": 4,
-         "k5": 1,
-         "n5": 5,
-         "k10": 1,
-         "n10": 10,
-         "p": 0.0907291146190803,
-         "p_hot": 0.11409413744740532,
-         "heater": false
-        }
-       },
-       "pos": "RW",
-       "gtd": false,
-       "role": "other",
-       "bias": "G",
-       "gp": 39,
-       "pt_games": 13,
-       "l5": [
-        2,
-        5
-       ],
-       "ast_games": 4,
-       "goal_games": 10,
-       "two_games": 1,
-       "home_split": [
-        7,
-        19
-       ],
-       "away_split": [
-        6,
-        20
-       ],
-       "l5_venue": [
-        1,
-        5
-       ],
-       "l5_venue_two": 0,
-       "pp_toi": 0.0,
-       "toi": 0.0,
-       "p": 0.262,
-       "fair": "+282",
-       "min": "+305",
-       "p2": 0.021,
-       "fair2": "+4687",
-       "min2": "+4900",
-       "adj": [
-        [
-         "opp",
-         0.9535483870967741
-        ],
-        [
-         "b2b",
-         0.86
-        ]
-       ],
-       "move": {
-        "ev": 1,
-        "pp": -1,
-        "new": false
-       },
-       "partners": [
-        {
-         "name": "Nino Niederreiter",
-         "jersey": 62,
-         "pp": 2,
-         "n": 0,
-         "both": 0,
-         "either": 0
-        },
-        {
-         "name": "Alex Kerfoot",
-         "jersey": 14,
-         "pp": 2,
-         "n": 0,
-         "both": 0,
-         "either": 0
-        }
-       ]
-      },
-      {
        "name": "Adam Wilsby",
        "jersey": 2,
        "team": "NSH",
@@ -8729,7 +8624,7 @@
        "opp": "TBL",
        "section": "F",
        "home": false,
-       "line": 4,
+       "line": 3,
        "pp": null,
        "sneaky": true,
        "form": {
@@ -8809,7 +8704,7 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": 1,
         "pp": 0,
         "new": false
        },
@@ -9059,7 +8954,7 @@
        "opp": "TBL",
        "section": "F",
        "home": false,
-       "line": 3,
+       "line": 4,
        "pp": 2,
        "sneaky": true,
        "form": {
@@ -9139,7 +9034,7 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": -1,
         "pp": 0,
         "new": false
        },
@@ -9153,9 +9048,119 @@
          "either": 0
         },
         {
-         "name": "Ross Colton",
-         "jersey": 79,
+         "name": "Cole O'Hara",
+         "jersey": null,
          "pp": null,
+         "n": 0,
+         "both": 0,
+         "either": 0
+        }
+       ]
+      },
+      {
+       "name": "Cole O'Hara",
+       "jersey": null,
+       "team": "NSH",
+       "opp": "TBL",
+       "section": "F",
+       "home": false,
+       "line": 4,
+       "pp": null,
+       "sneaky": true,
+       "form": {
+        "points": {
+         "k": 0,
+         "k5": 0,
+         "n5": 0,
+         "k10": 0,
+         "n10": 0,
+         "p": 0.20501290322580643,
+         "p_hot": 0.20501290322580643,
+         "heater": false
+        },
+        "goals": {
+         "k": 0,
+         "k5": 0,
+         "n5": 0,
+         "k10": 0,
+         "n10": 0,
+         "p": 0.09840619354838707,
+         "p_hot": 0.09840619354838707,
+         "heater": false
+        },
+        "assists": {
+         "k": 0,
+         "k5": 0,
+         "n5": 0,
+         "k10": 0,
+         "n10": 0,
+         "p": 0.12300774193548385,
+         "p_hot": 0.12300774193548385,
+         "heater": false
+        }
+       },
+       "pos": "RW",
+       "gtd": false,
+       "role": "other",
+       "bias": null,
+       "gp": 0,
+       "pt_games": 0,
+       "l5": [
+        0,
+        0
+       ],
+       "ast_games": 0,
+       "goal_games": 0,
+       "two_games": 0,
+       "home_split": [
+        0,
+        0
+       ],
+       "away_split": [
+        0,
+        0
+       ],
+       "l5_venue": [
+        0,
+        0
+       ],
+       "l5_venue_two": 0,
+       "pp_toi": 0.0,
+       "toi": 0.0,
+       "p": 0.205,
+       "fair": "+388",
+       "min": "+417",
+       "p2": 0.03,
+       "fair2": "+3261",
+       "min2": "+3463",
+       "adj": [
+        [
+         "opp",
+         0.9535483870967741
+        ],
+        [
+         "b2b",
+         0.86
+        ]
+       ],
+       "move": {
+        "ev": 0,
+        "pp": 0,
+        "new": true
+       },
+       "partners": [
+        {
+         "name": "Nino Niederreiter",
+         "jersey": 62,
+         "pp": 2,
+         "n": 0,
+         "both": 0,
+         "either": 0
+        },
+        {
+         "name": "Alex Kerfoot",
+         "jersey": 14,
+         "pp": 2,
          "n": 0,
          "both": 0,
          "either": 0
@@ -9169,7 +9174,7 @@
        "opp": "TBL",
        "section": "F",
        "home": false,
-       "line": 4,
+       "line": 3,
        "pp": null,
        "sneaky": true,
        "form": {
@@ -9249,7 +9254,7 @@
         ]
        ],
        "move": {
-        "ev": -1,
+        "ev": 0,
         "pp": 0,
         "new": false
        },
@@ -9381,7 +9386,7 @@
        "opp": "TBL",
        "section": "F",
        "home": false,
-       "line": 3,
+       "line": 4,
        "pp": 2,
        "sneaky": true,
        "form": {
@@ -9461,7 +9466,7 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": -1,
         "pp": 1,
         "new": false
        },
@@ -9475,8 +9480,8 @@
          "either": 0
         },
         {
-         "name": "Ross Colton",
-         "jersey": 79,
+         "name": "Cole O'Hara",
+         "jersey": null,
          "pp": null,
          "n": 0,
          "both": 0,
@@ -9491,7 +9496,7 @@
        "opp": "TBL",
        "section": "F",
        "home": false,
-       "line": 4,
+       "line": 3,
        "pp": null,
        "sneaky": true,
        "form": {
@@ -9571,7 +9576,7 @@
         ]
        ],
        "move": {
-        "ev": 0,
+        "ev": 1,
         "pp": 0,
         "new": false
        },
