@@ -787,3 +787,29 @@ button.sb-smash:hover{background:#152432}
 .ba-read{font-style:normal;font-size:10.5px;font-weight:700;color:#9fb4c2;margin-top:2px}
 .ba-read.g{color:#4ade80}.ba-read.r{color:#f87171}
 @media(max-width:1180px){.ba-cols{grid-template-columns:1fr}}
+
+/* betting analysis: bigger numbers and logos; cards line up section by section across a row */
+.ba-cards{grid-auto-rows:auto;row-gap:0;column-gap:12px}
+.ba-card{display:grid;grid-row:span 4;grid-template-rows:subgrid;gap:0;margin-bottom:12px;padding:14px 15px 15px}
+.ba-card-top{padding-bottom:10px}
+.ba-card-main{grid-template-columns:48px minmax(0,1fr) auto;gap:12px;align-items:start;padding-bottom:12px}
+.ba-card-main img{width:46px;height:46px}
+.ba-card .ba-rank{font-size:20px;color:#edf5fb;letter-spacing:-.5px}
+.ba-card .ba-name b{font-size:17px;white-space:normal}
+.ba-card .ba-num b{font-size:30px}.ba-card .ba-num i{font-size:12.5px}
+.ba-box{display:flex;flex-direction:column;gap:5px;padding:9px 11px 10px;border-radius:9px;font-size:12.5px;line-height:1.35;border:1px solid}
+.ba-box em{font-style:normal;font-size:9.5px;font-weight:880;letter-spacing:.14em}
+.ba-box.pros{background:rgba(74,222,128,.08);border-color:rgba(74,222,128,.38);color:#d9f7e4;margin-bottom:8px}
+.ba-box.pros em{color:#4ade80}
+.ba-box.cons{background:rgba(248,113,113,.08);border-color:rgba(248,113,113,.38);color:#fbe0e0}
+.ba-box.cons em{color:#f87171}
+.ba-box .none{color:#8aa3b3}
+.ba-row{grid-template-columns:30px 42px minmax(0,1fr) auto;gap:12px;padding:12px 16px}
+.ba-row .ba-rank{font-size:20px;font-weight:880;color:#edf5fb;letter-spacing:-.5px}
+.ba-row img{width:40px;height:40px}
+.ba-row .ba-name b{font-size:15px}.ba-row .ba-num b{font-size:24px}.ba-row .ba-num i{font-size:12px}
+.ba-card-main{grid-template-columns:62px minmax(0,1fr) auto}
+.ba-card-main img{width:60px;height:60px;margin-top:-4px}
+.ba-row{grid-template-columns:30px 52px minmax(0,1fr) auto}
+.ba-row img{width:50px;height:50px}
+.ba-row .ba-rank{font-size:22px}.ba-card .ba-rank{font-size:22px}

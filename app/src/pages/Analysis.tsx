@@ -29,6 +29,8 @@ function ReadTag({ b }: { b: Bet }) {
 
 function TopCard({ b, i, onOpen }: { b: Bet; i: number; onOpen: (b: Bet) => void }) {
   const items = b.read?.items ?? []
+  const pros = items.filter((i) => i.tone === 'bull')
+  const cons = items.filter((i) => i.tone === 'bear')
   return (
     <button type="button" className="ba-card" onClick={() => onOpen(b)} aria-label={`${b.play.selection}, ${matchup(b)}: open player page`}>
       <span className="ba-card-top">
@@ -47,12 +49,20 @@ function TopCard({ b, i, onOpen }: { b: Bet; i: number; onOpen: (b: Bet) => void
           <i>fair {fairOdds(b.adj)}</i>
         </span>
       </span>
-      <span className="ba-why">
-        {items.slice(0, 4).map((it) => (
-          <span key={it.k} className={it.tone}>{it.tone === 'bull' ? '▲' : '▼'} {it.label}</span>
+      <span className="ba-box pros">
+        <em>PROS</em>
+        {pros.map((it) => (
+          <span key={it.k}>{it.label}</span>
         ))}
-        {items.length === 0 && <span>No strong factors either way</span>}
-        {b.confirmed === false && <span className="warn">Tonight's lines for {b.team} are not confirmed yet</span>}
+        {pros.length === 0 && <span className="none">Nothing notable</span>}
+      </span>
+      <span className="ba-box cons">
+        <em>CONS</em>
+        {cons.map((it) => (
+          <span key={it.k}>{it.label}</span>
+        ))}
+        {b.confirmed === false && <span>Tonight's lines for {b.team} are not confirmed yet</span>}
+        {cons.length === 0 && b.confirmed !== false && <span className="none">Nothing notable</span>}
       </span>
     </button>
   )
