@@ -43472,7 +43472,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-29T22:26:03.560612+00:00",
+ "generated_utc": "2026-12-29T22:41:15.834364+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -55464,9 +55464,9 @@
     "record": "15-19-5",
     "b2b": true,
     "goalie": "Daniil Tarasov",
-    "goalie_status": "",
-    "goalie_news": "",
-    "goalie_source": "",
+    "goalie_status": "Confirmed",
+    "goalie_news": "Tarasov will start in New York on Tuesday.",
+    "goalie_source": "Helene St. James",
     "sv": "0.894",
     "gaa": "2.74",
     "lineup_as_of": "2026-12-29T14:48:58.714Z",
@@ -59389,7 +59389,7 @@
       {
        "k": "weak_goalie",
        "tone": "bull",
-       "label": "Daniil Tarasov in net for DET: below-average track record (0.897, not yet confirmed)",
+       "label": "Daniil Tarasov in net for DET: below-average track record (0.897)",
        "team4": 3.5,
        "two": 2
       }
@@ -67491,18 +67491,29 @@
     "record": "21-18-3",
     "b2b": true,
     "goalie": "Eric Comrie",
-    "goalie_status": "",
-    "goalie_news": "",
-    "goalie_source": "",
+    "goalie_status": "Confirmed",
+    "goalie_news": "Comrie will start in Calgary on Tuesday.",
+    "goalie_source": "Curtis Pashelka",
     "sv": "0.0",
     "gaa": "0.0",
-    "lineup_as_of": "2026-12-28T23:49:13.214Z",
-    "lineup_checked": "2026-12-29T14:17:15.825238+00:00",
+    "lineup_as_of": "2026-12-29T14:55:22.613Z",
+    "lineup_checked": "2026-12-29T22:41:08.230478+00:00",
     "lineup_stale": false,
     "ga_rk": 6,
     "gf_rk": 22,
     "ppga_rk": 2,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-29T22:41:08.234039+00:00",
+      "kind": "in",
+      "text": "IN: Patrick Giles \u2192 L4"
+     },
+     {
+      "at": "2026-12-29T22:41:08.234039+00:00",
+      "kind": "out",
+      "text": "OUT: Cameron Lund (was L4)"
+     }
+    ],
     "rates": {
      "gp": 42,
      "pp_gp": 42,
@@ -68286,11 +68297,11 @@
    "lineup": {
     "away": {
      "team": "SJS",
-     "as_of": "2026-12-28T23:49:13.214Z",
-     "checked": "2026-12-29T14:17:15.825238+00:00",
+     "as_of": "2026-12-29T14:55:22.613Z",
+     "checked": "2026-12-29T22:41:08.230478+00:00",
      "stale": false,
-     "source": "Sheng Peng",
-     "updated_dfo": "2026-12-28T23:49:13.214Z",
+     "source": "Last Game (2026-12-28)",
+     "updated_dfo": "2026-12-29T14:55:22.613Z",
      "forwards": [
       [
        {
@@ -68680,9 +68691,47 @@
         }
        },
        {
+        "name": "Patrick Giles",
+        "jersey": 54,
+        "pos": "C",
+        "slot": null,
+        "player_id": null,
+        "dfo_id": 28793,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": 0,
+         "g": 0,
+         "gp": 0,
+         "p": 0,
+         "ppp": 0,
+         "sog": 0,
+         "toi_s": 0
+        },
+        "last5": {
+         "a": 1,
+         "g": 0,
+         "gp": 5,
+         "p": 1,
+         "ppp": 0,
+         "sog": 3,
+         "toi_s": 3144
+        },
+        "l5_point_games": 0,
+        "gp": 0,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": true
+        }
+       },
+       {
         "name": "Ty Dellandrea",
         "jersey": 10,
-        "pos": "C",
+        "pos": "RW",
         "slot": null,
         "player_id": 8480848,
         "dfo_id": 4813,
@@ -68711,44 +68760,6 @@
         },
         "l5_point_games": 0,
         "gp": 28,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
-        "name": "Cameron Lund",
-        "jersey": 46,
-        "pos": "RW",
-        "slot": null,
-        "player_id": null,
-        "dfo_id": 33773,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": null,
-        "bias": null,
-        "season": {
-         "a": 1,
-         "g": 1,
-         "gp": 10,
-         "p": 2,
-         "ppp": 0,
-         "sog": 9,
-         "toi_s": 6491
-        },
-        "last5": {
-         "a": 1,
-         "g": 1,
-         "gp": 5,
-         "p": 2,
-         "ppp": 0,
-         "sog": 4,
-         "toi_s": 3129
-        },
-        "l5_point_games": 0,
-        "gp": 0,
         "move": {
          "ev": 0,
          "pp": 0,
@@ -69796,7 +69807,7 @@
      ],
      "unit_ratings": {
       "d1": {
-       "rank": 16,
+       "rank": 17,
        "rating": 74.06476112866682
       },
       "d2": {
@@ -69804,7 +69815,7 @@
        "rating": 72.691166135604
       },
       "d3": {
-       "rank": 10,
+       "rank": 11,
        "rating": 73.09793157004562
       },
       "d4": {
@@ -69812,19 +69823,19 @@
        "rating": 0
       },
       "f1": {
-       "rank": 29,
+       "rank": 28,
        "rating": 0
       },
       "f2": {
-       "rank": 26,
+       "rank": 25,
        "rating": 71.67833899614547
       },
       "f3": {
-       "rank": 20,
+       "rank": 21,
        "rating": 71.76330165875282
       },
       "f4": {
-       "rank": 20,
+       "rank": 22,
        "rating": 70.6967731079804
       },
       "g": {
@@ -71487,7 +71498,7 @@
       {
        "k": "weak_goalie",
        "tone": "bull",
-       "label": "Eric Comrie in net for SJS: below-average track record (0.899, not yet confirmed)",
+       "label": "Eric Comrie in net for SJS: below-average track record (0.899)",
        "team4": 3.5,
        "two": 2
       },
@@ -91274,9 +91285,9 @@
     "team": "SJS",
     "opp": "CGY",
     "home": false,
-    "source": "Sheng Peng",
-    "confirmed": true,
-    "as_of": "2026-12-28T23:49:13.214Z",
+    "source": "Last Game (2026-12-28)",
+    "confirmed": false,
+    "as_of": "2026-12-29T14:55:22.613Z",
     "prev": {
      "date": "2026-12-28",
      "source": "Sheng Peng",
@@ -91333,8 +91344,86 @@
       ]
      ]
     },
-    "moves": [],
-    "out": [],
+    "moves": [
+     {
+      "name": "Patrick Giles",
+      "player_id": null,
+      "pos": "C",
+      "sec": "F",
+      "to": 4,
+      "pp_to": null,
+      "mates": [
+       "Goodrow",
+       "Dellandrea"
+      ],
+      "ppg": null,
+      "kind": "new",
+      "from": null,
+      "pp_from": null,
+      "line_changed": true,
+      "impact": 0.054,
+      "seat_to": {
+       "pair_gp": 11,
+       "gp": 11,
+       "pg": 0.09,
+       "share": 0.33,
+       "who": [
+        {
+         "name": "Zack Ostapchuk",
+         "gp": 7,
+         "pg": 0.14
+        },
+        {
+         "name": "Adam Gaudette",
+         "gp": 2,
+         "pg": 0.0
+        },
+        {
+         "name": "Cam Lund",
+         "gp": 2,
+         "pg": 0.0
+        }
+       ]
+      },
+      "seat_from": null
+     }
+    ],
+    "out": [
+     {
+      "name": "Cameron Lund",
+      "pos": "RW",
+      "sec": "F",
+      "from": 4,
+      "pp_from": null,
+      "ppg": 0.22,
+      "status": "Not in lineup",
+      "news": null,
+      "impact": 0.077,
+      "seat_from": {
+       "pair_gp": 11,
+       "gp": 11,
+       "pg": 0.09,
+       "share": 0.33,
+       "who": [
+        {
+         "name": "Zack Ostapchuk",
+         "gp": 7,
+         "pg": 0.14
+        },
+        {
+         "name": "Adam Gaudette",
+         "gp": 2,
+         "pg": 0.0
+        },
+        {
+         "name": "Cam Lund",
+         "gp": 2,
+         "pg": 0.0
+        }
+       ]
+      }
+     }
+    ],
     "relabeled": [],
     "game_id": "07",
     "lines": [
@@ -91408,8 +91497,8 @@
       "line": 4,
       "players": [
        "Barclay Goodrow",
-       "Ty Dellandrea",
-       "Cameron Lund"
+       "Patrick Giles",
+       "Ty Dellandrea"
       ],
       "trio_gp": 0,
       "core": [
