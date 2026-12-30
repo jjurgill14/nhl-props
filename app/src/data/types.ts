@@ -102,6 +102,8 @@ export interface Board {
   splits?: Splits
   /** Role changes vs each team's previous game day (see nhl_props/line_changes.py). Absent on older snapshots. */
   line_changes?: { teams: Record<string, TeamChanges>; /** which points the line numbers count */ points?: string }
+  /** Active runs and hot / cold lines for tonight's teams (nhl_props/trends.py). Absent on older boards. */
+  trends?: Trends
   /** Set by the app when a board is loaded as a labeled historical snapshot. */
   snapshot_label?: string
 }
@@ -332,4 +334,64 @@ export interface OffenseRead {
   team4: number
   two: number
   items: ReadItem[]
+}
+
+// ---- Trends ----
+interface TrendBase {
+  team: string
+  opp: string
+  home: boolean
+  game_id: string
+  /** games in the run */
+  n: number
+  /** how often the same thing happens over the season, 0-1 */
+  rate: number
+  /** a run this long happens about once in this many tries at that rate */
+  one_in: number | null
+}
+export interface PlayerRun extends TrendBase {
+  kind: 'point' | 'two' | 'goal' | 'cold'
+  venue: 'all' | 'home' | 'away'
+  g: number
+  a: number
+  player_id: number
+  name: string
+  pos: string | null
+  line: number | null
+}
+export interface PairRun extends TrendBase {
+  players: string[]
+  ids: (number | null)[]
+  line: number
+  together_gp: number
+}
+export interface TeamRun extends TrendBase {
+  kind: 'for4' | 'against4' | 'held2'
+}
+export interface LineHeat {
+  team: string
+  opp: string
+  home: boolean
+  game_id: string
+  slot: number
+  tone: 'hot' | 'cold'
+  window: number
+  /** the slot's points per game over the window, and over the season */
+  pg: number
+  season: number
+  diff: number
+  /** the three forwards who filled the slot most often in the window, and in how many of its games */
+  core: string[]
+  same: number
+  /** same: all three are on one line tonight; split: all dressed but not together; out: someone is not in the lineup */
+  tonight: 'same' | 'split' | 'out' | 'unknown'
+  tonight_line: number | null
+  missing: string[]
+}
+export interface Trends {
+  windows: number[]
+  players: PlayerRun[]
+  pairs: PairRun[]
+  teams: TeamRun[]
+  lines: Record<string, LineHeat[]>
 }

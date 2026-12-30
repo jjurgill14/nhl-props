@@ -818,3 +818,30 @@ button.sb-smash:hover{background:#152432}
 .ba-cols{align-items:stretch;row-gap:0}
 .ba-col{display:grid;grid-template-rows:subgrid;grid-row:span 9}
 }
+
+/* ---- Trends ---- */
+.lc-mode button{font-weight:800}
+.tr-label{font-size:10px;font-weight:800;letter-spacing:.12em;color:var(--muted)}
+.tr-hint{font-size:12px;color:var(--muted)}
+.tr-heat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:16px}
+.tr-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.tr-row{display:grid;grid-template-columns:46px minmax(0,1fr) auto;gap:12px;align-items:center;width:100%;text-align:left;padding:12px 16px;border:0;border-bottom:1px solid #1a2a39;background:none;color:var(--text)}
+.tr-row:last-child{border-bottom:0}.tr-row:hover{background:#152432}
+.tr-row img{width:44px;height:44px}
+.tr-main{display:flex;flex-direction:column;gap:3px;min-width:0;font-size:13.5px}
+.tr-main b{font-size:15px}.tr-row i{font-style:normal;font-weight:500;font-size:11.5px;color:var(--muted)}
+.tr-sub{font-size:11.5px;color:var(--muted)}
+.tr-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
+.tr-chips em{font-style:normal;font-size:10.5px;font-weight:700;padding:3px 7px;border-radius:6px;background:#172635;color:#c9d8e2;border:1px solid #26394a}
+.tr-chips em.solid{color:#edf5fb;border-color:#4b6577}
+.tr-chips em.g{color:#4ade80;border-color:#2f7a52}.tr-chips em.r{color:#f87171;border-color:#8a3f3f}
+.tr-num{display:flex;flex-direction:column;align-items:flex-end;line-height:1.15}
+.tr-num b{font-size:24px;letter-spacing:-.5px;font-variant-numeric:tabular-nums}
+.lc-col.up .tr-num b{color:#4ade80}.lc-col.down .tr-num b{color:#f87171}
+.ba-tags{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center}
+.ba-trend{font-style:normal;font-size:10.5px;font-weight:700;color:#c9d8e2;border:1px solid #2c4050;border-radius:6px;padding:2px 6px;align-self:flex-start;white-space:nowrap}
+@media(min-width:1181px){
+.tr-heat,.tr-cols{align-items:stretch;row-gap:0;grid-auto-rows:auto}
+.tr-heat>.lc-col,.tr-cols>.lc-col{display:grid;grid-template-rows:subgrid;grid-row:span 40;align-content:start}
+}
+@media(max-width:1180px){.tr-heat,.tr-cols{grid-template-columns:1fr}}

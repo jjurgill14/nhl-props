@@ -76,6 +76,7 @@ export default function App() {
             setRoute('lineups')
           }}
           onPlayer={(id) => openProps({ players: [id] })}
+          onPlayers={(ids) => openProps({ players: ids })}
         />
       ) : route === 'rates' ? (
         <TeamRatesPage board={state.board} />

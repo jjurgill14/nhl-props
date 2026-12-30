@@ -27,7 +27,7 @@ const board = {
 
 describe('line changes page', () => {
   it('sorts moves into up, down and in-and-out columns, forwards by default', () => {
-    render(<LineChangesPage board={board} onLineups={() => {}} onPlayer={() => {}} />)
+    render(<LineChangesPage board={board} onLineups={() => {}} onPlayer={() => {}} onPlayers={() => {}} />)
     const up = screen.getByRole('region', { name: 'Moved up' })
     expect(within(up).getByText('Al Up')).toBeInTheDocument()
     expect(within(up).getByText('Pat Proj')).toBeInTheDocument()
@@ -41,7 +41,7 @@ describe('line changes page', () => {
 
   it('"Confirmed today only" drops teams whose lines are a projection', async () => {
     const user = userEvent.setup()
-    render(<LineChangesPage board={board} onLineups={() => {}} onPlayer={() => {}} />)
+    render(<LineChangesPage board={board} onLineups={() => {}} onPlayer={() => {}} onPlayers={() => {}} />)
     await user.click(screen.getByRole('button', { name: 'Confirmed today only' }))
     expect(screen.queryByText('Pat Proj')).not.toBeInTheDocument()
     expect(screen.queryByText('Ned New')).not.toBeInTheDocument()
@@ -50,7 +50,7 @@ describe('line changes page', () => {
 
   it('clicking a row opens that team\u2019s before and after', async () => {
     const user = userEvent.setup()
-    render(<LineChangesPage board={board} onLineups={() => {}} onPlayer={() => {}} />)
+    render(<LineChangesPage board={board} onLineups={() => {}} onPlayer={() => {}} onPlayers={() => {}} />)
     await user.click(screen.getByRole('button', { name: /Al Up, BOS at NYI/ }))
     const dlg = screen.getByRole('dialog')
     expect(within(dlg).getByText('Boston Bruins')).toBeInTheDocument()

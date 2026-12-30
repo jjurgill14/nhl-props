@@ -2,13 +2,27 @@ import { useMemo } from 'react'
 import { LOGO } from '../data/load'
 import { etTime, longDate } from '../data/time'
 import { candidates, fairOdds, spread, topBets, type Bet } from '../data/topbets'
-import type { Board } from '../data/types'
+import { pairText, runText } from '../data/trends'
+import type { Board, Trends } from '../data/types'
 
 const KIND = { point: '1+ POINT', two: '2+ POINTS', pair: 'LINE COMBO' } as const
 const pct = (p: number) => `${Math.round(p * 100)}%`
 const matchup = (b: Bet) => `${b.team} ${b.home ? 'vs' : 'at'} ${b.opp}`
 const shift = (b: Bet) => Math.round((b.adj - b.model) * 100)
 const signed = (n: number) => (n > 0 ? `+${n}` : String(n))
+
+/** The bet's most unusual active run, as a short tag (information only: it does not move the ranking). */
+function trendTag(b: Bet, t?: Trends): string | null {
+  if (!t) return null
+  const ids = (b.play.players ?? []).filter((x): x is number => !!x)
+  if (b.kind === 'pair') {
+    const r = t.pairs.find((p) => p.team === b.team && ids.length === 2 && p.ids.includes(ids[0]) && p.ids.includes(ids[1]))
+    return r ? pairText(r) : null
+  }
+  const runs = t.players.filter((r) => r.player_id === ids[0] && r.kind !== 'cold' && r.venue === 'all')
+  const best = runs.sort((a, c) => (c.one_in ?? 0) - (a.one_in ?? 0))[0]
+  return best ? runText(best) : null
+}
 
 /** What the bet is, without the " · 1+ point" tail the column already says. */
 function title(b: Bet): string {
@@ -27,7 +41,8 @@ function ReadTag({ b }: { b: Bet }) {
   )
 }
 
-function TopCard({ b, i, onOpen }: { b: Bet; i: number; onOpen: (b: Bet) => void }) {
+function TopCard({ b, i, onOpen, trends }: { b: Bet; i: number; onOpen: (b: Bet) => void; trends?: Trends }) {
+  const tag = trendTag(b, trends)
   const items = b.read?.items ?? []
   const pros = items.filter((i) => i.tone === 'bull')
   const cons = items.filter((i) => i.tone === 'bear')
@@ -43,6 +58,7 @@ function TopCard({ b, i, onOpen }: { b: Bet; i: number; onOpen: (b: Bet) => void
         <span className="ba-name">
           <b>{title(b)}</b>
           <i>{matchup(b)}{b.kind === 'pair' && b.play.n ? ` · both scored in ${b.play.both} of ${b.play.n} games together` : ''}</i>
+          {tag && <em className="ba-trend">{tag}</em>}
         </span>
         <span className="ba-num">
           <b>{pct(b.adj)}</b>
@@ -68,7 +84,8 @@ function TopCard({ b, i, onOpen }: { b: Bet; i: number; onOpen: (b: Bet) => void
   )
 }
 
-function Row({ b, i, onOpen }: { b: Bet; i: number; onOpen: (b: Bet) => void }) {
+function Row({ b, i, onOpen, trends }: { b: Bet; i: number; onOpen: (b: Bet) => void; trends?: Trends }) {
+  const tag = trendTag(b, trends)
   return (
     <button type="button" className="ba-row" onClick={() => onOpen(b)} aria-label={`${b.play.selection}, ${matchup(b)}: open player page`}>
       <span className="ba-rank">{i + 1}</span>
@@ -80,7 +97,7 @@ function Row({ b, i, onOpen }: { b: Bet; i: number; onOpen: (b: Bet) => void }) 
           {b.kind === 'pair' && b.play.n ? ` · ${b.play.both} of ${b.play.n} together` : ''}
           {b.confirmed === false ? ' · lines unconfirmed' : ''}
         </i>
-        <ReadTag b={b} />
+        <span className="ba-tags"><ReadTag b={b} />{tag && <em className="ba-trend">{tag}</em>}</span>
       </span>
       <span className="ba-num">
         <b>{pct(b.adj)}</b>
@@ -115,7 +132,7 @@ export function AnalysisPage({ board, onProps }: { board: Board; onProps: (t: { 
         <h2>{heading}</h2>
         <p>{note}</p>
       </header>
-      {cols[k].length ? cols[k].map((b, i) => <Row key={b.play.selection + b.team} b={b} i={i} onOpen={open} />) : <div className="lc-empty">No plays to show.</div>}
+      {cols[k].length ? cols[k].map((b, i) => <Row key={b.play.selection + b.team} b={b} i={i} onOpen={open} trends={board.trends} />) : <div className="lc-empty">No plays to show.</div>}
     </section>
   )
   return (
@@ -137,7 +154,7 @@ export function AnalysisPage({ board, onProps }: { board: Board; onProps: (t: { 
               <p>The best line combo and the best single from each of the strongest spots on the slate.</p>
             </header>
             <div className="ba-cards">
-              {top.map((b, i) => <TopCard key={b.kind + b.play.selection} b={b} i={i} onOpen={open} />)}
+              {top.map((b, i) => <TopCard key={b.kind + b.play.selection} b={b} i={i} onOpen={open} trends={board.trends} />)}
             </div>
           </section>
           <div className="ba-cols">

@@ -61,7 +61,12 @@ def game_lines(box_rows: list[dict], line_rows: list[dict], evp: dict, gid: int)
         fw[r["team"]][analysis.norm(name)] = {"n": analysis.norm(name), "name": name, "pts": pts, "toi": analysis._i(r.get("ev_toi_s"))}
     top: dict[tuple[str, str], list[str]] = {}
     for r in line_rows:
-        top[(r["team"], analysis.norm(r["player"]))] = _mates(r.get("linemates_f"))
+        k = (r["team"], analysis.norm(r["player"]))
+        top[k] = _mates(r.get("linemates_f"))
+        # the boxscore's ice-time split is missing for some games; total shift time still orders the lines
+        p = fw.get(r["team"], {}).get(k[1])
+        if p and not p["toi"]:
+            p["toi"] = analysis._i(r.get("shift_toi_s"))
     out: dict[str, list[list[dict]]] = {}
     for team, ps in fw.items():
         left = dict(ps)

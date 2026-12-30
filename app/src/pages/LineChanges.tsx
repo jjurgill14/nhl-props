@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { LOGO } from '../data/load'
+import { TrendsView } from './Trends'
 import type { Board, LineCtx, LineMove, LineOut, LineupPlayer, Seat, TeamChanges } from '../data/types'
 
 type Pos = 'all' | 'F' | 'D'
@@ -276,7 +277,8 @@ function LinesTable({ rows, onOpen }: { rows: LineRow[]; onOpen: (team: string) 
   )
 }
 
-export function LineChangesPage({ board, onLineups, onPlayer }: { board: Board; onLineups: (gameId: string) => void; onPlayer: (id: number) => void }) {
+export function LineChangesPage({ board, onLineups, onPlayer, onPlayers }: { board: Board; onLineups: (gameId: string) => void; onPlayer: (id: number) => void; onPlayers: (ids: number[]) => void }) {
+  const [mode, setMode] = useState<'changes' | 'trends'>('changes')
   const [pos, setPos] = useState<Pos>('F')
   const [confirmedOnly, setConfirmedOnly] = useState(false)
   const [game, setGame] = useState('all')
@@ -299,9 +301,13 @@ export function LineChangesPage({ board, onLineups, onPlayer }: { board: Board; 
 
   const hero = (
     <section className="hero" style={{ flexDirection: 'column', alignItems: 'flex-start' }}>
-      <div className="eyebrow">NHL / LINE CHANGES</div>
-      <h1>Line changes</h1>
-      <p>Who changed role since each team's last game. Tonight's slate, biggest changes first.</p>
+      <div className="eyebrow">NHL / LINE CHANGES AND TRENDS</div>
+      <h1>{mode === 'changes' ? 'Line changes' : 'Trends'}</h1>
+      <p>
+        {mode === 'changes'
+          ? "Who changed role since each team's last game. Tonight's slate, biggest changes first."
+          : "Who and which lines are on a run coming into tonight. Tonight's teams only."}
+      </p>
     </section>
   )
   if (!teams) return <>{hero}<div className="state-box">This board was built before line changes were tracked.</div></>
@@ -321,6 +327,11 @@ export function LineChangesPage({ board, onLineups, onPlayer }: { board: Board; 
     <>
       {hero}
       <div className="lc-bar" role="group" aria-label="Filters">
+        <div className="seg lc-mode" role="group" aria-label="View">
+          <button type="button" className={mode === 'changes' ? 'on' : ''} aria-pressed={mode === 'changes'} onClick={() => setMode('changes')}>Line changes</button>
+          <button type="button" className={mode === 'trends' ? 'on' : ''} aria-pressed={mode === 'trends'} onClick={() => setMode('trends')}>Trends</button>
+        </div>
+        {mode === 'changes' && (<>
         <div className="seg" role="group" aria-label="Position">
           {(['F', 'D', 'all'] as Pos[]).map((k) => (
             <button key={k} type="button" className={pos === k ? 'on' : ''} aria-pressed={pos === k} onClick={() => setPos(k)}>
@@ -332,6 +343,7 @@ export function LineChangesPage({ board, onLineups, onPlayer }: { board: Board; 
           <button type="button" className={!confirmedOnly ? 'on' : ''} aria-pressed={!confirmedOnly} onClick={() => setConfirmedOnly(false)}>All sources</button>
           <button type="button" className={confirmedOnly ? 'on' : ''} aria-pressed={confirmedOnly} title="Only teams whose lines were reported today by a beat reporter or the team" onClick={() => setConfirmedOnly(true)}>Confirmed today only</button>
         </div>
+        </>)}
         <label className="lc-game">
           <span>GAME</span>
           <select value={game} onChange={(e) => setGame(e.target.value)} aria-label="Game">
@@ -342,6 +354,10 @@ export function LineChangesPage({ board, onLineups, onPlayer }: { board: Board; 
           </select>
         </label>
       </div>
+      {mode === 'trends' ? (
+        <TrendsView board={board} game={game} onOpenTeam={setOpen} onPlayers={(ids) => ids.length && onPlayers(ids)} />
+      ) : (
+        <>
       {lines.length > 0 && pos !== 'D' && <LinesTable rows={lines} onOpen={setOpen} />}
       <div className="lc-cols">
         {col('Moved up', 'Higher line or power-play unit than last game', 'up', up.length, up.map((m) => <MoveRow key={m.tc.team + m.name} m={m} onOpen={setOpen} />))}
@@ -360,6 +376,8 @@ export function LineChangesPage({ board, onLineups, onPlayer }: { board: Board; 
         {' '}Line, pair and seat numbers come from who actually skated together, and count {board.line_changes?.points ?? 'all points'}.
         {swaps.length > 0 && <> Not counted, because the same players only traded places in the listing: {swaps.join(' · ')}.</>}
       </p>
+        </>
+      )}
       {openTc && <Detail tc={openTc} board={board} onClose={() => setOpen(null)} onLineups={onLineups} onPlayer={onPlayer} />}
     </>
   )
