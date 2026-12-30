@@ -43472,7 +43472,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-30T01:44:54.040821+00:00",
+ "generated_utc": "2026-12-30T01:50:01.676969+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -71606,8 +71606,8 @@
     "goalie_source": "Jesse Montano",
     "sv": "0.887",
     "gaa": "3.1",
-    "lineup_as_of": "2026-12-28T19:55:06.550Z",
-    "lineup_checked": "2026-12-29T23:11:29.441292+00:00",
+    "lineup_as_of": "2026-12-30T01:45:29.813Z",
+    "lineup_checked": "2026-12-30T01:49:57.056193+00:00",
     "lineup_stale": false,
     "ga_rk": 25,
     "gf_rk": 3,
@@ -71622,6 +71622,16 @@
       "at": "2026-12-29T23:11:29.445165+00:00",
       "kind": "out",
       "text": "OUT: Noah Juulsen (was L3)"
+     },
+     {
+      "at": "2026-12-30T01:49:57.060125+00:00",
+      "kind": "in",
+      "text": "IN: Logan O'Connor (was OUT) \u2192 L4"
+     },
+     {
+      "at": "2026-12-30T01:49:57.060125+00:00",
+      "kind": "out",
+      "text": "OUT: Fedor Svechkov (was L3)"
      }
     ],
     "rates": {
@@ -71666,7 +71676,7 @@
      "away": "-142",
      "home": "+120",
      "provider": "Daily Faceoff",
-     "as_of": "2026-12-28T19:55:06.550Z"
+     "as_of": "2026-12-30T01:45:29.813Z"
     },
     "total": {
      "line": 6.5,
@@ -73979,11 +73989,11 @@
     },
     "home": {
      "team": "COL",
-     "as_of": "2026-12-28T19:55:06.550Z",
-     "checked": "2026-12-29T23:11:29.441292+00:00",
+     "as_of": "2026-12-30T01:45:29.813Z",
+     "checked": "2026-12-30T01:49:57.056193+00:00",
      "stale": false,
-     "source": "@HockeyMtnHighCO",
-     "updated_dfo": "2026-12-28T19:55:06.550Z",
+     "source": "@Avalanche",
+     "updated_dfo": "2026-12-30T01:45:29.813Z",
      "forwards": [
       [
        {
@@ -74295,39 +74305,39 @@
         }
        },
        {
-        "name": "Fedor Svechkov",
-        "jersey": 9,
+        "name": "Parker Kelly",
+        "jersey": 17,
         "pos": "RW",
         "slot": null,
-        "player_id": 8482768,
-        "dfo_id": 34353,
+        "player_id": 8480448,
+        "dfo_id": 4600,
         "gtd": false,
         "injury": null,
         "pp": null,
-        "pk": null,
-        "bias": null,
+        "pk": 2,
+        "bias": "A",
         "season": {
-         "a": 6,
-         "g": 3,
-         "gp": 33,
-         "p": 9,
+         "a": 8,
+         "g": 7,
+         "gp": 37,
+         "p": 15,
          "ppp": 0,
-         "sog": 27,
-         "toi_s": 23140
+         "sog": 52,
+         "toi_s": 29275
         },
         "last5": {
          "a": 0,
-         "g": 0,
+         "g": 1,
          "gp": 5,
-         "p": 0,
+         "p": 1,
          "ppp": 0,
-         "sog": 3,
-         "toi_s": 3073
+         "sog": 9,
+         "toi_s": 3872
         },
-        "l5_point_games": 0,
-        "gp": 33,
+        "l5_point_games": 1,
+        "gp": 37,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -74411,41 +74421,41 @@
         }
        },
        {
-        "name": "Parker Kelly",
-        "jersey": 17,
+        "name": "Logan O'Connor",
+        "jersey": 25,
         "pos": "RW",
         "slot": null,
-        "player_id": 8480448,
-        "dfo_id": 4600,
+        "player_id": 8481186,
+        "dfo_id": 24994,
         "gtd": false,
         "injury": null,
         "pp": null,
-        "pk": 2,
-        "bias": "A",
+        "pk": null,
+        "bias": "G",
         "season": {
-         "a": 8,
-         "g": 7,
-         "gp": 37,
-         "p": 15,
+         "a": 4,
+         "g": 2,
+         "gp": 22,
+         "p": 6,
          "ppp": 0,
-         "sog": 52,
-         "toi_s": 29275
+         "sog": 21,
+         "toi_s": 17329
         },
         "last5": {
          "a": 0,
-         "g": 1,
+         "g": 0,
          "gp": 5,
-         "p": 1,
+         "p": 0,
          "ppp": 0,
-         "sog": 9,
-         "toi_s": 3872
+         "sog": 3,
+         "toi_s": 3820
         },
-        "l5_point_games": 1,
-        "gp": 37,
+        "l5_point_games": 0,
+        "gp": 22,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        }
       ]
@@ -74609,47 +74619,9 @@
       ],
       [
        {
-        "name": "Brent Burns",
-        "jersey": 84,
-        "pos": "LD",
-        "slot": null,
-        "player_id": 8470613,
-        "dfo_id": 792,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": 2,
-        "bias": "A",
-        "season": {
-         "a": 10,
-         "g": 1,
-         "gp": 37,
-         "p": 11,
-         "ppp": 0,
-         "sog": 55,
-         "toi_s": 35039
-        },
-        "last5": {
-         "a": 1,
-         "g": 0,
-         "gp": 5,
-         "p": 1,
-         "ppp": 0,
-         "sog": 9,
-         "toi_s": 4166
-        },
-        "l5_point_games": 1,
-        "gp": 37,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
         "name": "Josh Manson",
         "jersey": 42,
-        "pos": "RD",
+        "pos": "LD",
         "slot": null,
         "player_id": 8476312,
         "dfo_id": 2400,
@@ -74682,6 +74654,44 @@
          "ev": 0,
          "pp": 0,
          "new": true
+        }
+       },
+       {
+        "name": "Brent Burns",
+        "jersey": 84,
+        "pos": "RD",
+        "slot": null,
+        "player_id": 8470613,
+        "dfo_id": 792,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": 2,
+        "bias": "A",
+        "season": {
+         "a": 10,
+         "g": 1,
+         "gp": 37,
+         "p": 11,
+         "ppp": 0,
+         "sog": 55,
+         "toi_s": 35039
+        },
+        "last5": {
+         "a": 1,
+         "g": 0,
+         "gp": 5,
+         "p": 1,
+         "ppp": 0,
+         "sog": 9,
+         "toi_s": 4166
+        },
+        "l5_point_games": 1,
+        "gp": 37,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": false
         }
        }
       ]
@@ -75349,7 +75359,7 @@
         "l5_point_games": 1,
         "gp": 37,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -75475,11 +75485,6 @@
        "player": "Mackenzie Blackwood",
        "status": "OUT",
        "news": "Blackwood (ankle) is considered week-to-week."
-      },
-      {
-       "player": "Logan O'Connor",
-       "status": "OUT",
-       "news": "O'Connor (upper body) has been upgraded to day-to-day."
       }
      ],
      "unit_ratings": {
@@ -75488,11 +75493,11 @@
        "rating": 75.8675366476384
       },
       "d2": {
-       "rank": 6,
+       "rank": 7,
        "rating": 73.9048795137604
       },
       "d3": {
-       "rank": 4,
+       "rank": 3,
        "rating": 74.4258177266958
       },
       "d4": {
@@ -75512,8 +75517,8 @@
        "rating": 76.67752510146376
       },
       "f4": {
-       "rank": 8,
-       "rating": 72.8649404088274
+       "rank": 7,
+       "rating": 73.03616305513015
       },
       "g": {
        "rank": 2,
@@ -92228,9 +92233,9 @@
     "team": "COL",
     "opp": "STL",
     "home": true,
-    "source": "@HockeyMtnHighCO",
+    "source": "@Avalanche",
     "confirmed": true,
-    "as_of": "2026-12-28T19:55:06.550Z",
+    "as_of": "2026-12-30T01:45:29.813Z",
     "prev": {
      "date": "2026-12-27",
      "source": "Colorado Avalanche",
@@ -92289,9 +92294,110 @@
     },
     "moves": [
      {
+      "name": "Parker Kelly",
+      "player_id": 8480448,
+      "pos": "RW",
+      "sec": "F",
+      "to": 3,
+      "pp_to": null,
+      "mates": [
+       "Schwartz",
+       "Kadri"
+      ],
+      "ppg": 0.41,
+      "kind": "up",
+      "from": 4,
+      "pp_from": null,
+      "line_changed": true,
+      "impact": 0.354,
+      "seat_to": {
+       "pair_gp": 6,
+       "gp": 6,
+       "pg": 0.17,
+       "share": 0.11,
+       "who": [
+        {
+         "name": "T.J. Hughes",
+         "gp": 4,
+         "pg": 0.25
+        },
+        {
+         "name": "Fedor Svechkov",
+         "gp": 2,
+         "pg": 0.0
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 7,
+       "gp": 7,
+       "pg": 0.29,
+       "share": 0.25,
+       "who": [
+        {
+         "name": "Parker Kelly",
+         "gp": 5,
+         "pg": 0.2
+        },
+        {
+         "name": "Matthew DiMarsico",
+         "gp": 1,
+         "pg": 1.0
+        },
+        {
+         "name": "Martin Necas",
+         "gp": 1,
+         "pg": 0.0
+        }
+       ]
+      }
+     },
+     {
+      "name": "Logan O'Connor",
+      "player_id": 8481186,
+      "pos": "RW",
+      "sec": "F",
+      "to": 4,
+      "pp_to": null,
+      "mates": [
+       "L'Heureux",
+       "Roy"
+      ],
+      "ppg": 0.27,
+      "kind": "new",
+      "from": null,
+      "pp_from": null,
+      "line_changed": true,
+      "impact": 0.255,
+      "seat_to": {
+       "pair_gp": 7,
+       "gp": 7,
+       "pg": 0.29,
+       "share": 0.25,
+       "who": [
+        {
+         "name": "Parker Kelly",
+         "gp": 5,
+         "pg": 0.2
+        },
+        {
+         "name": "Matthew DiMarsico",
+         "gp": 1,
+         "pg": 1.0
+        },
+        {
+         "name": "Martin Necas",
+         "gp": 1,
+         "pg": 0.0
+        }
+       ]
+      },
+      "seat_from": null
+     },
+     {
       "name": "Josh Manson",
       "player_id": 8476312,
-      "pos": "RD",
+      "pos": "LD",
       "sec": "D",
       "to": 3,
       "pp_to": null,
@@ -92307,6 +92413,35 @@
      }
     ],
     "out": [
+     {
+      "name": "Fedor Svechkov",
+      "pos": "LW",
+      "sec": "F",
+      "from": 3,
+      "pp_from": null,
+      "ppg": 0.28,
+      "status": "Not in lineup",
+      "news": null,
+      "impact": 0.303,
+      "seat_from": {
+       "pair_gp": 6,
+       "gp": 6,
+       "pg": 0.17,
+       "share": 0.11,
+       "who": [
+        {
+         "name": "T.J. Hughes",
+         "gp": 4,
+         "pg": 0.25
+        },
+        {
+         "name": "Fedor Svechkov",
+         "gp": 2,
+         "pg": 0.0
+        }
+       ]
+      }
+     },
      {
       "name": "Noah Juulsen",
       "pos": "LD",
@@ -92371,17 +92506,17 @@
       "players": [
        "Jaden Schwartz",
        "Nazem Kadri",
-       "Fedor Svechkov"
+       "Parker Kelly"
       ],
-      "trio_gp": 2,
+      "trio_gp": 0,
       "core": [
        "Jaden Schwartz",
-       "Fedor Svechkov"
+       "Nazem Kadri"
       ],
-      "core_gp": 18,
-      "core_pg": 0.78,
-      "tag": "established",
-      "pg": 1.49,
+      "core_gp": 6,
+      "core_pg": 1.33,
+      "tag": "familiar",
+      "pg": 1.62,
       "pg_kind": "separately",
       "slot_pg": 1.43,
       "slot_rk": 9,
@@ -92393,9 +92528,9 @@
       "players": [
        "Zachary L'Heureux",
        "Nicolas Roy",
-       "Parker Kelly"
+       "Logan O'Connor"
       ],
-      "trio_gp": 5,
+      "trio_gp": 0,
       "core": [
        "Zachary L'Heureux",
        "Nicolas Roy"
@@ -92403,7 +92538,7 @@
       "core_gp": 7,
       "core_pg": 0.86,
       "tag": "familiar",
-      "pg": 1.14,
+      "pg": 1.01,
       "pg_kind": "separately",
       "slot_pg": 1.05,
       "slot_rk": 8,
