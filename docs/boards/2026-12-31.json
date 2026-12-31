@@ -32682,7 +32682,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-31T22:58:03.710208+00:00",
+ "generated_utc": "2026-12-31T23:03:14.386746+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -60532,13 +60532,24 @@
     "goalie_source": "Vince Mercogliano",
     "sv": "0.893",
     "gaa": "3.15",
-    "lineup_as_of": "2026-12-30T14:28:18.664Z",
-    "lineup_checked": "2026-12-31T13:42:03.462864+00:00",
+    "lineup_as_of": "2026-12-31T18:05:49.003Z",
+    "lineup_checked": "2026-12-31T23:03:07.785142+00:00",
     "lineup_stale": false,
     "ga_rk": 16,
     "gf_rk": 23,
     "ppga_rk": 27,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-31T23:03:07.790092+00:00",
+      "kind": "in",
+      "text": "IN: Joe Veleno (was IR) \u2192 L4"
+     },
+     {
+      "at": "2026-12-31T23:03:07.790092+00:00",
+      "kind": "out",
+      "text": "OUT: Max Sasson (was L4)"
+     }
+    ],
     "rates": {
      "gp": 40,
      "pp_gp": 40,
@@ -60590,8 +60601,8 @@
     "goalie_source": "Bruce LeVine",
     "sv": "0.873",
     "gaa": "3.16",
-    "lineup_as_of": "2026-12-30T14:23:24.608Z",
-    "lineup_checked": "2026-12-31T09:40:08.902718+00:00",
+    "lineup_as_of": "2026-12-31T18:03:18.027Z",
+    "lineup_checked": "2026-12-31T23:03:07.856925+00:00",
     "lineup_stale": false,
     "ga_rk": 28,
     "gf_rk": 19,
@@ -60639,7 +60650,7 @@
      "away": "-218",
      "home": "+180",
      "provider": "Daily Faceoff",
-     "as_of": "2026-12-30T14:23:24.608Z"
+     "as_of": "2026-12-31T18:03:18.027Z"
     },
     "total": {
      "line": null,
@@ -60972,32 +60983,32 @@
       "sneaky": true
      },
      {
-      "selection": "Kyle Capobianco \u00b7 1+ assist",
-      "prob": 0.238,
-      "fair": "+321",
-      "need": "+346",
-      "rationale": "D4 \u00b7 PP2 \u00b7 2 of L5 \u00b7 2 of L10 \u00b7 2 of 12 season",
-      "player": "Kyle Capobianco",
-      "team": "DAL",
-      "pp": 2,
-      "line": 4,
-      "players": [
-       8478476
-      ],
-      "sneaky": true
-     },
-     {
       "selection": "Colin Blackwell \u00b7 1+ assist",
       "prob": 0.227,
       "fair": "+340",
       "need": "+366",
-      "rationale": "L4 \u00b7 2 of L5 \u00b7 2 of L10 \u00b7 3 of 23 season",
+      "rationale": "L3 \u00b7 2 of L5 \u00b7 2 of L10 \u00b7 3 of 23 season",
       "player": "Colin Blackwell",
       "team": "DAL",
       "pp": null,
-      "line": 4,
+      "line": 3,
       "players": [
        8476278
+      ],
+      "sneaky": true
+     },
+     {
+      "selection": "Sean Durzi \u00b7 1+ assist",
+      "prob": 0.188,
+      "fair": "+433",
+      "need": "+465",
+      "rationale": "D3 \u00b7 PP2 \u00b7 2 of L5 \u00b7 2 of L10 \u00b7 7 of 32 season",
+      "player": "Sean Durzi",
+      "team": "NYR",
+      "pp": 2,
+      "line": 3,
+      "players": [
+       8480434
       ],
       "sneaky": true
      }
@@ -61237,11 +61248,11 @@
    "lineup": {
     "away": {
      "team": "NYR",
-     "as_of": "2026-12-30T14:28:18.664Z",
-     "checked": "2026-12-31T13:42:03.462864+00:00",
+     "as_of": "2026-12-31T18:05:49.003Z",
+     "checked": "2026-12-31T23:03:07.785142+00:00",
      "stale": false,
-     "source": "Last Game (2026-12-29)",
-     "updated_dfo": "2026-12-30T14:28:18.664Z",
+     "source": "Vince Mercogliano",
+     "updated_dfo": "2026-12-31T18:05:49.003Z",
      "forwards": [
       [
        {
@@ -61593,25 +61604,25 @@
       ],
       [
        {
-        "name": "Max Sasson",
-        "jersey": 63,
+        "name": "Joe Veleno",
+        "jersey": 90,
         "pos": "LW",
         "slot": null,
-        "player_id": 8484136,
-        "dfo_id": 30007,
+        "player_id": null,
+        "dfo_id": 26350,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": null,
         "bias": null,
         "season": {
-         "a": 4,
-         "g": 6,
-         "gp": 41,
-         "p": 10,
+         "a": 0,
+         "g": 0,
+         "gp": 4,
+         "p": 0,
          "ppp": 0,
-         "sog": 43,
-         "toi_s": 29275
+         "sog": 2,
+         "toi_s": 2789
         },
         "last5": {
          "a": 0,
@@ -61619,15 +61630,15 @@
          "gp": 5,
          "p": 0,
          "ppp": 0,
-         "sog": 1,
-         "toi_s": 2796
+         "sog": 4,
+         "toi_s": 3808
         },
         "l5_point_games": 0,
-        "gp": 17,
+        "gp": 0,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -62735,9 +62746,9 @@
        "news": "Shesterkin (lower-body) has been placed on Season Ending Injury Reserve."
       },
       {
-       "player": "Joe Veleno",
+       "player": "Alberts Smits",
        "status": "IR",
-       "news": "Veleno (lower-body) has a chance to return vs. Dallas on Thursday."
+       "news": "\u0160mits (upper-body) will miss 2-to-3 months."
       },
       {
        "player": "Eeli Tolvanen",
@@ -62748,28 +62759,23 @@
        "player": "Oliver Bjorkstrand",
        "status": "IR",
        "news": "Bjorkstrand (upper-body) will miss 2-to-3 months."
-      },
-      {
-       "player": "Alberts Smits",
-       "status": "IR",
-       "news": "\u0160mits (upper-body) will miss 2-to-3 months."
       }
      ],
      "unit_ratings": {
       "d1": {
-       "rank": 20,
+       "rank": 19,
        "rating": 73.4497210895543
       },
       "d2": {
-       "rank": 10,
+       "rank": 11,
        "rating": 73.64999425719571
       },
       "d3": {
-       "rank": 24,
+       "rank": 23,
        "rating": 0
       },
       "d4": {
-       "rank": 2,
+       "rank": 1,
        "rating": 0
       },
       "f1": {
@@ -62812,49 +62818,49 @@
     },
     "home": {
      "team": "DAL",
-     "as_of": "2026-12-30T14:23:24.608Z",
-     "checked": "2026-12-31T09:40:08.902718+00:00",
+     "as_of": "2026-12-31T18:03:18.027Z",
+     "checked": "2026-12-31T23:03:07.856925+00:00",
      "stale": false,
-     "source": "Last Game (2026-12-29)",
-     "updated_dfo": "2026-12-30T14:23:24.608Z",
+     "source": "Robert Tiffin",
+     "updated_dfo": "2026-12-31T18:03:18.027Z",
      "forwards": [
       [
        {
-        "name": "Joel Kiviranta",
-        "jersey": 22,
+        "name": "Tyler Seguin",
+        "jersey": 91,
         "pos": "LW",
         "slot": null,
-        "player_id": 8481641,
-        "dfo_id": 31187,
-        "gtd": false,
+        "player_id": 8475794,
+        "dfo_id": 139,
+        "gtd": true,
         "injury": null,
-        "pp": null,
-        "pk": 2,
-        "bias": null,
+        "pp": 2,
+        "pk": null,
+        "bias": "A",
         "season": {
-         "a": 1,
-         "g": 4,
-         "gp": 30,
-         "p": 5,
-         "ppp": 0,
-         "sog": 26,
-         "toi_s": 21009
+         "a": 8,
+         "g": 5,
+         "gp": 33,
+         "p": 13,
+         "ppp": 2,
+         "sog": 66,
+         "toi_s": 29343
         },
         "last5": {
-         "a": 0,
+         "a": 1,
          "g": 1,
          "gp": 5,
-         "p": 1,
-         "ppp": 0,
-         "sog": 7,
-         "toi_s": 4113
+         "p": 2,
+         "ppp": 1,
+         "sog": 5,
+         "toi_s": 4182
         },
-        "l5_point_games": 1,
-        "gp": 30,
+        "l5_point_games": 2,
+        "gp": 33,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -62902,7 +62908,7 @@
         "slot": null,
         "player_id": 8484938,
         "dfo_id": 38114,
-        "gtd": false,
+        "gtd": true,
         "injury": null,
         "pp": 2,
         "pk": 1,
@@ -63052,39 +63058,39 @@
       ],
       [
        {
-        "name": "Oskar Back",
-        "jersey": 10,
+        "name": "Joel Kiviranta",
+        "jersey": 22,
         "pos": "LW",
         "slot": null,
-        "player_id": 8480840,
-        "dfo_id": 29109,
+        "player_id": 8481641,
+        "dfo_id": 31187,
         "gtd": false,
         "injury": null,
         "pp": null,
-        "pk": null,
-        "bias": "A",
+        "pk": 2,
+        "bias": null,
         "season": {
-         "a": 3,
-         "g": 1,
-         "gp": 20,
-         "p": 4,
+         "a": 1,
+         "g": 4,
+         "gp": 30,
+         "p": 5,
          "ppp": 0,
-         "sog": 17,
-         "toi_s": 14493
+         "sog": 26,
+         "toi_s": 21009
         },
         "last5": {
-         "a": 1,
+         "a": 0,
          "g": 1,
          "gp": 5,
-         "p": 2,
+         "p": 1,
          "ppp": 0,
-         "sog": 6,
-         "toi_s": 3959
+         "sog": 7,
+         "toi_s": 4113
         },
-        "l5_point_games": 2,
-        "gp": 20,
+        "l5_point_games": 1,
+        "gp": 30,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -63128,49 +63134,9 @@
         }
        },
        {
-        "name": "David Perron",
-        "jersey": 16,
-        "pos": "RW",
-        "slot": null,
-        "player_id": 8474102,
-        "dfo_id": 1338,
-        "gtd": false,
-        "injury": null,
-        "pp": 2,
-        "pk": null,
-        "bias": null,
-        "season": {
-         "a": 1,
-         "g": 1,
-         "gp": 22,
-         "p": 2,
-         "ppp": 0,
-         "sog": 24,
-         "toi_s": 15307
-        },
-        "last5": {
-         "a": 0,
-         "g": 0,
-         "gp": 5,
-         "p": 0,
-         "ppp": 0,
-         "sog": 8,
-         "toi_s": 3941
-        },
-        "l5_point_games": 0,
-        "gp": 22,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       }
-      ],
-      [
-       {
         "name": "Colin Blackwell",
         "jersey": 15,
-        "pos": "C",
+        "pos": "RW",
         "slot": null,
         "player_id": 8476278,
         "dfo_id": 4822,
@@ -63200,7 +63166,85 @@
         "l5_point_games": 2,
         "gp": 23,
         "move": {
-         "ev": 0,
+         "ev": 1,
+         "pp": 0,
+         "new": false
+        }
+       }
+      ],
+      [
+       {
+        "name": "David Perron",
+        "jersey": 16,
+        "pos": "LW",
+        "slot": null,
+        "player_id": 8474102,
+        "dfo_id": 1338,
+        "gtd": false,
+        "injury": null,
+        "pp": 2,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": 1,
+         "g": 1,
+         "gp": 22,
+         "p": 2,
+         "ppp": 0,
+         "sog": 24,
+         "toi_s": 15307
+        },
+        "last5": {
+         "a": 0,
+         "g": 0,
+         "gp": 5,
+         "p": 0,
+         "ppp": 0,
+         "sog": 8,
+         "toi_s": 3941
+        },
+        "l5_point_games": 0,
+        "gp": 22,
+        "move": {
+         "ev": -1,
+         "pp": 0,
+         "new": false
+        }
+       },
+       {
+        "name": "Oskar Back",
+        "jersey": 10,
+        "pos": "C",
+        "slot": null,
+        "player_id": 8480840,
+        "dfo_id": 29109,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": null,
+        "bias": "A",
+        "season": {
+         "a": 3,
+         "g": 1,
+         "gp": 20,
+         "p": 4,
+         "ppp": 0,
+         "sog": 17,
+         "toi_s": 14493
+        },
+        "last5": {
+         "a": 1,
+         "g": 1,
+         "gp": 5,
+         "p": 2,
+         "ppp": 0,
+         "sog": 6,
+         "toi_s": 3959
+        },
+        "l5_point_games": 2,
+        "gp": 20,
+        "move": {
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -63484,10 +63528,53 @@
      "goalies": [
       [
        {
+        "name": "Casey DeSmith",
+        "jersey": 1,
+        "pos": "G",
+        "slot": 1,
+        "player_id": 8479193,
+        "dfo_id": 2572,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": null,
+         "g": null,
+         "gp": 10,
+         "p": null,
+         "ppp": null,
+         "sog": null,
+         "toi_s": 0
+        },
+        "last5": {
+         "a": null,
+         "g": null,
+         "gp": 5,
+         "p": null,
+         "ppp": null,
+         "sog": null,
+         "toi_s": 0
+        },
+        "l5_point_games": 0,
+        "gp": 0,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": false
+        },
+        "record": "3-5-1",
+        "sv_pct": "0.873",
+        "starts": 9
+       }
+      ],
+      [
+       {
         "name": "Jake Oettinger",
         "jersey": 29,
         "pos": "G",
-        "slot": 1,
+        "slot": 2,
         "player_id": 8479979,
         "dfo_id": 2813,
         "gtd": false,
@@ -63523,49 +63610,6 @@
         "record": "19-8-2",
         "sv_pct": "0.904",
         "starts": 29
-       }
-      ],
-      [
-       {
-        "name": "Brandon Halverson",
-        "jersey": null,
-        "pos": "G",
-        "slot": 2,
-        "player_id": null,
-        "dfo_id": 2752,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": null,
-        "bias": null,
-        "season": {
-         "a": null,
-         "g": null,
-         "gp": 0,
-         "p": null,
-         "ppp": null,
-         "sog": null,
-         "toi_s": 0
-        },
-        "last5": {
-         "a": null,
-         "g": null,
-         "gp": 5,
-         "p": null,
-         "ppp": null,
-         "sog": null,
-         "toi_s": 0
-        },
-        "l5_point_games": 0,
-        "gp": 0,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        },
-        "record": null,
-        "sv_pct": null,
-        "starts": 0
        }
       ]
      ],
@@ -63770,7 +63814,7 @@
         "slot": 1,
         "player_id": 8484938,
         "dfo_id": 38114,
-        "gtd": false,
+        "gtd": true,
         "injury": null,
         "pp": 2,
         "pk": 1,
@@ -63872,16 +63916,54 @@
         "l5_point_games": 0,
         "gp": 22,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
+        }
+       },
+       {
+        "name": "Tyler Seguin",
+        "jersey": 91,
+        "pos": null,
+        "slot": 4,
+        "player_id": 8475794,
+        "dfo_id": 139,
+        "gtd": true,
+        "injury": null,
+        "pp": 2,
+        "pk": null,
+        "bias": "A",
+        "season": {
+         "a": 8,
+         "g": 5,
+         "gp": 33,
+         "p": 13,
+         "ppp": 2,
+         "sog": 66,
+         "toi_s": 29343
+        },
+        "last5": {
+         "a": 1,
+         "g": 1,
+         "gp": 5,
+         "p": 2,
+         "ppp": 1,
+         "sog": 5,
+         "toi_s": 4182
+        },
+        "l5_point_games": 2,
+        "gp": 33,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": true
         }
        },
        {
         "name": "Thomas Harley",
         "jersey": 55,
         "pos": null,
-        "slot": 4,
+        "slot": 5,
         "player_id": 8481581,
         "dfo_id": 29213,
         "gtd": false,
@@ -63909,44 +63991,6 @@
         },
         "l5_point_games": 2,
         "gp": 38,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
-        "name": "Kyle Capobianco",
-        "jersey": 20,
-        "pos": null,
-        "slot": 5,
-        "player_id": 8478476,
-        "dfo_id": 2921,
-        "gtd": false,
-        "injury": null,
-        "pp": 2,
-        "pk": null,
-        "bias": "A",
-        "season": {
-         "a": 3,
-         "g": 0,
-         "gp": 12,
-         "p": 3,
-         "ppp": 0,
-         "sog": 5,
-         "toi_s": 8097
-        },
-        "last5": {
-         "a": 3,
-         "g": 0,
-         "gp": 5,
-         "p": 3,
-         "ppp": 0,
-         "sog": 1,
-         "toi_s": 3257
-        },
-        "l5_point_games": 2,
-        "gp": 12,
         "move": {
          "ev": 0,
          "pp": 0,
@@ -64002,7 +64046,7 @@
         "slot": 2,
         "player_id": 8484938,
         "dfo_id": 38114,
-        "gtd": false,
+        "gtd": true,
         "injury": null,
         "pp": 2,
         "pk": 1,
@@ -64144,7 +64188,7 @@
         "l5_point_games": 2,
         "gp": 23,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -64182,7 +64226,7 @@
         "l5_point_games": 1,
         "gp": 30,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -64279,7 +64323,7 @@
       {
        "player": "Tyler Seguin",
        "status": "IR",
-       "news": "Seguin (lower body) is expected to return in 10-14 days."
+       "news": "Seguin (lower body) will return on Thursday."
       },
       {
        "player": "Radek Faksa",
@@ -64292,47 +64336,47 @@
        "news": "Robertson (lower body) does not require surgery and will be reevaluated in a few weeks."
       },
       {
-       "player": "Casey DeSmith",
-       "status": "OUT",
-       "news": "DeSmith (personal) did not travel with Dallas to Montreal on Sunday."
+       "player": "Arttu Hyry",
+       "status": "DTD",
+       "news": "Hyry (lower body) will be a game-time decision on Thursday."
       }
      ],
      "unit_ratings": {
       "d1": {
-       "rank": 11,
+       "rank": 10,
        "rating": 75.67753277538966
       },
       "d2": {
-       "rank": 26,
+       "rank": 27,
        "rating": 0
       },
       "d3": {
-       "rank": 14,
+       "rank": 13,
        "rating": 72.5573099107805
       },
       "d4": {
        "rank": 1,
-       "rating": 72.15121200610001
+       "rating": 0
       },
       "f1": {
-       "rank": 21,
-       "rating": 73.58115897888356
+       "rank": 13,
+       "rating": 75.35243907956865
       },
       "f2": {
        "rank": 7,
        "rating": 75.54804736087621
       },
       "f3": {
-       "rank": 15,
-       "rating": 72.96019002995855
+       "rank": 16,
+       "rating": 72.3214760382998
       },
       "f4": {
-       "rank": 6,
-       "rating": 73.2055845885124
+       "rank": 3,
+       "rating": 75.33157489243251
       },
       "g": {
-       "rank": 3,
-       "rating": 72.10208134554911
+       "rank": 1,
+       "rating": 74.75640354167801
       },
       "pk1": {
        "rank": 26,
@@ -66422,10 +66466,10 @@
     "n": 2,
     "g": 0,
     "a": 0,
-    "rate": 0.833,
-    "one_in": 1,
-    "player_id": 8481641,
-    "name": "Joel Kiviranta",
+    "rate": 0.697,
+    "one_in": 2,
+    "player_id": 8475794,
+    "name": "Tyler Seguin",
     "pos": "LW",
     "line": 1
    },
@@ -67274,8 +67318,8 @@
      ],
      "same": 1,
      "window": 2,
-     "tonight": "same",
-     "tonight_line": 1,
+     "tonight": "split",
+     "tonight_line": null,
      "missing": []
     }
    ],
@@ -67706,8 +67750,8 @@
      ],
      "same": 1,
      "window": 3,
-     "tonight": "same",
-     "tonight_line": 3,
+     "tonight": "split",
+     "tonight_line": null,
      "missing": []
     }
    ],
@@ -71181,9 +71225,9 @@
     "team": "NYR",
     "opp": "DAL",
     "home": false,
-    "source": "Last Game (2026-12-29)",
-    "confirmed": false,
-    "as_of": "2026-12-30T14:28:18.664Z",
+    "source": "Vince Mercogliano",
+    "confirmed": true,
+    "as_of": "2026-12-31T18:05:49.003Z",
     "prev": {
      "date": "2026-12-29",
      "source": "Mollie Walker",
@@ -71240,8 +71284,86 @@
       ]
      ]
     },
-    "moves": [],
-    "out": [],
+    "moves": [
+     {
+      "name": "Joe Veleno",
+      "player_id": null,
+      "pos": "LW",
+      "sec": "F",
+      "to": 4,
+      "pp_to": null,
+      "mates": [
+       "Laba",
+       "Chmelar"
+      ],
+      "ppg": 0.0,
+      "kind": "new",
+      "from": null,
+      "pp_from": null,
+      "line_changed": true,
+      "impact": 0.073,
+      "seat_to": {
+       "pair_gp": 12,
+       "gp": 9,
+       "pg": 0.0,
+       "share": 0.0,
+       "who": [
+        {
+         "name": "Matt Rempe",
+         "gp": 3,
+         "pg": 0.0
+        },
+        {
+         "name": "Eeli Tolvanen",
+         "gp": 3,
+         "pg": 0.0
+        },
+        {
+         "name": "Max Sasson",
+         "gp": 3,
+         "pg": 0.0
+        }
+       ]
+      },
+      "seat_from": null
+     }
+    ],
+    "out": [
+     {
+      "name": "Max Sasson",
+      "pos": "LW",
+      "sec": "F",
+      "from": 4,
+      "pp_from": null,
+      "ppg": 0.25,
+      "status": "Not in lineup",
+      "news": null,
+      "impact": 0.109,
+      "seat_from": {
+       "pair_gp": 12,
+       "gp": 9,
+       "pg": 0.0,
+       "share": 0.0,
+       "who": [
+        {
+         "name": "Matt Rempe",
+         "gp": 3,
+         "pg": 0.0
+        },
+        {
+         "name": "Eeli Tolvanen",
+         "gp": 3,
+         "pg": 0.0
+        },
+        {
+         "name": "Max Sasson",
+         "gp": 3,
+         "pg": 0.0
+        }
+       ]
+      }
+     }
+    ],
     "relabeled": [],
     "game_id": "08",
     "lines": [
@@ -71311,11 +71433,11 @@
      {
       "line": 4,
       "players": [
-       "Max Sasson",
+       "Joe Veleno",
        "Noah Laba",
        "Jaroslav Chmelar"
       ],
-      "trio_gp": 3,
+      "trio_gp": 0,
       "core": [
        "Noah Laba",
        "Jaroslav Chmelar"
@@ -71323,7 +71445,7 @@
       "core_gp": 12,
       "core_pg": 0.25,
       "tag": "familiar",
-      "pg": 0.47,
+      "pg": 0.35,
       "pg_kind": "separately",
       "slot_pg": 0.7,
       "slot_rk": 20,
@@ -71336,9 +71458,9 @@
     "team": "DAL",
     "opp": "NYR",
     "home": true,
-    "source": "Last Game (2026-12-29)",
-    "confirmed": false,
-    "as_of": "2026-12-30T14:23:24.608Z",
+    "source": "Robert Tiffin",
+    "confirmed": true,
+    "as_of": "2026-12-31T18:03:18.027Z",
     "prev": {
      "date": "2026-12-29",
      "source": "Projected",
@@ -71394,7 +71516,188 @@
       ]
      ]
     },
-    "moves": [],
+    "moves": [
+     {
+      "name": "Tyler Seguin",
+      "player_id": 8475794,
+      "pos": "LW",
+      "sec": "F",
+      "to": 1,
+      "pp_to": 2,
+      "mates": [
+       "Hintz",
+       "Hyry"
+      ],
+      "ppg": 0.39,
+      "kind": "new",
+      "from": null,
+      "pp_from": null,
+      "line_changed": true,
+      "impact": 0.978,
+      "seat_to": {
+       "pair_gp": 15,
+       "gp": 12,
+       "pg": 1.25,
+       "share": 0.43,
+       "who": [
+        {
+         "name": "Jason Robertson",
+         "gp": 9,
+         "pg": 1.56
+        },
+        {
+         "name": "Joel Kiviranta",
+         "gp": 2,
+         "pg": 0.5
+        },
+        {
+         "name": "Jamie Benn",
+         "gp": 1,
+         "pg": 0.0
+        }
+       ]
+      },
+      "seat_from": null
+     },
+     {
+      "name": "Joel Kiviranta",
+      "player_id": 8481641,
+      "pos": "LW",
+      "sec": "F",
+      "to": 3,
+      "pp_to": null,
+      "mates": [
+       "Steel",
+       "Blackwell"
+      ],
+      "ppg": 0.17,
+      "kind": "down",
+      "from": 1,
+      "pp_from": null,
+      "line_changed": true,
+      "impact": 0.696,
+      "seat_to": {
+       "pair_gp": 1,
+       "gp": 1,
+       "pg": null,
+       "share": null,
+       "who": []
+      },
+      "seat_from": {
+       "pair_gp": 15,
+       "gp": 12,
+       "pg": 1.25,
+       "share": 0.43,
+       "who": [
+        {
+         "name": "Jason Robertson",
+         "gp": 9,
+         "pg": 1.56
+        },
+        {
+         "name": "Joel Kiviranta",
+         "gp": 2,
+         "pg": 0.5
+        },
+        {
+         "name": "Jamie Benn",
+         "gp": 1,
+         "pg": 0.0
+        }
+       ]
+      }
+     },
+     {
+      "name": "Oskar Back",
+      "player_id": 8480840,
+      "pos": "C",
+      "sec": "F",
+      "to": 4,
+      "pp_to": null,
+      "mates": [
+       "Perron",
+       "Seminoff"
+      ],
+      "ppg": 0.2,
+      "kind": "down",
+      "from": 3,
+      "pp_from": null,
+      "line_changed": true,
+      "impact": 0.301,
+      "seat_to": {
+       "pair_gp": 0,
+       "gp": 0,
+       "pg": null,
+       "share": null,
+       "who": []
+      },
+      "seat_from": {
+       "pair_gp": 4,
+       "gp": 3,
+       "pg": null,
+       "share": null,
+       "who": []
+      }
+     },
+     {
+      "name": "Colin Blackwell",
+      "player_id": 8476278,
+      "pos": "RW",
+      "sec": "F",
+      "to": 3,
+      "pp_to": null,
+      "mates": [
+       "Kiviranta",
+       "Steel"
+      ],
+      "ppg": 0.17,
+      "kind": "up",
+      "from": 4,
+      "pp_from": null,
+      "line_changed": true,
+      "impact": 0.288,
+      "seat_to": {
+       "pair_gp": 0,
+       "gp": 0,
+       "pg": null,
+       "share": null,
+       "who": []
+      },
+      "seat_from": null
+     },
+     {
+      "name": "David Perron",
+      "player_id": 8474102,
+      "pos": "LW",
+      "sec": "F",
+      "to": 4,
+      "pp_to": 2,
+      "mates": [
+       "Back",
+       "Seminoff"
+      ],
+      "ppg": 0.09,
+      "kind": "down",
+      "from": 3,
+      "pp_from": 2,
+      "line_changed": true,
+      "impact": 0.254,
+      "seat_to": {
+       "pair_gp": 0,
+       "gp": 0,
+       "pg": null,
+       "share": null,
+       "who": []
+      },
+      "seat_from": {
+       "pair_gp": 1,
+       "gp": 1,
+       "pg": null,
+       "share": null,
+       "who": []
+      }
+     }
+    ],
     "out": [],
     "relabeled": [],
     "game_id": "08",
@@ -71402,11 +71705,11 @@
      {
       "line": 1,
       "players": [
-       "Joel Kiviranta",
+       "Tyler Seguin",
        "Roope Hintz",
        "Arttu Hyry"
       ],
-      "trio_gp": 2,
+      "trio_gp": 0,
       "core": [
        "Roope Hintz",
        "Arttu Hyry"
@@ -71414,7 +71717,7 @@
       "core_gp": 15,
       "core_pg": 1.4,
       "tag": "established",
-      "pg": 1.27,
+      "pg": 1.5,
       "pg_kind": "separately",
       "slot_pg": 2.61,
       "slot_rk": 10,
@@ -71446,19 +71749,19 @@
      {
       "line": 3,
       "players": [
-       "Oskar Back",
+       "Joel Kiviranta",
        "Sam Steel",
-       "David Perron"
+       "Colin Blackwell"
       ],
-      "trio_gp": 1,
+      "trio_gp": 0,
       "core": [
-       "Oskar Back",
-       "David Perron"
+       "Joel Kiviranta",
+       "Colin Blackwell"
       ],
-      "core_gp": 7,
-      "core_pg": 0.29,
+      "core_gp": 6,
+      "core_pg": 0.0,
       "tag": "familiar",
-      "pg": 0.46,
+      "pg": 0.51,
       "pg_kind": "separately",
       "slot_pg": 1.29,
       "slot_rk": 14,
@@ -71468,18 +71771,19 @@
      {
       "line": 4,
       "players": [
-       "Colin Blackwell",
+       "David Perron",
+       "Oskar Back",
        "Matthew Seminoff"
       ],
       "trio_gp": 0,
       "core": [
-       "Colin Blackwell",
-       "Matthew Seminoff"
+       "David Perron",
+       "Oskar Back"
       ],
-      "core_gp": 3,
-      "core_pg": 0.33,
-      "tag": "new",
-      "pg": 0.17,
+      "core_gp": 7,
+      "core_pg": 0.29,
+      "tag": "familiar",
+      "pg": 0.29,
       "pg_kind": "separately",
       "slot_pg": 0.42,
       "slot_rk": 29,
