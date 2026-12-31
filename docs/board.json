@@ -32682,7 +32682,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-31T19:39:17.600642+00:00",
+ "generated_utc": "2026-12-31T19:44:28.155843+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -48798,13 +48798,24 @@
     "goalie_source": "Danny Webster",
     "sv": "0.885",
     "gaa": "2.88",
-    "lineup_as_of": "2026-12-30T15:00:58.456Z",
-    "lineup_checked": "2026-12-31T13:42:03.760689+00:00",
+    "lineup_as_of": "2026-12-31T19:39:05.073Z",
+    "lineup_checked": "2026-12-31T19:44:22.247726+00:00",
     "lineup_stale": false,
     "ga_rk": 23,
     "gf_rk": 8,
     "ppga_rk": 26,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-31T19:44:22.250217+00:00",
+      "kind": "in",
+      "text": "IN: Tanner Laczynski \u2192 L4"
+     },
+     {
+      "at": "2026-12-31T19:44:22.250217+00:00",
+      "kind": "out",
+      "text": "OUT: Jonas Rondbjerg (was L4)"
+     }
+    ],
     "rates": {
      "gp": 41,
      "pp_gp": 41,
@@ -48844,10 +48855,10 @@
    },
    "markets": {
     "moneyline": {
-     "away": "-192",
-     "home": "+160",
+     "away": "-185",
+     "home": "+154",
      "provider": "Daily Faceoff",
-     "as_of": "2026-12-30T15:00:58.456Z"
+     "as_of": "2026-12-31T19:39:05.073Z"
     },
     "total": {
      "line": null,
@@ -48953,7 +48964,7 @@
       "player": "Trevor Connelly",
       "team": "VGK",
       "pp": 1,
-      "line": 1,
+      "line": 3,
       "bias": "A",
       "players": [
        8484803
@@ -49026,7 +49037,7 @@
       "player": "Trevor Connelly",
       "team": "VGK",
       "pp": 1,
-      "line": 1,
+      "line": 3,
       "players": [
        8484803
       ]
@@ -49126,28 +49137,13 @@
       "player": "Trevor Connelly",
       "team": "VGK",
       "pp": 1,
-      "line": 1,
+      "line": 3,
       "players": [
        8484803
       ]
      }
     ],
     "sneaky_point": [
-     {
-      "selection": "Braeden Bowman \u00b7 1+ point",
-      "prob": 0.505,
-      "fair": "-102",
-      "need": "+110",
-      "rationale": "L3 \u00b7 PP2 \u00b7 4 of L5 \u00b7 5 of L10 \u00b7 14 of 40 season",
-      "player": "Braeden Bowman",
-      "team": "VGK",
-      "pp": 2,
-      "line": 3,
-      "players": [
-       8483890
-      ],
-      "sneaky": true
-     },
      {
       "selection": "Pius Suter \u00b7 1+ point",
       "prob": 0.446,
@@ -49211,21 +49207,6 @@
     ],
     "sneaky_assist": [
      {
-      "selection": "Braeden Bowman \u00b7 1+ assist",
-      "prob": 0.285,
-      "fair": "+251",
-      "need": "+272",
-      "rationale": "L3 \u00b7 PP2 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 7 of 40 season",
-      "player": "Braeden Bowman",
-      "team": "VGK",
-      "pp": 2,
-      "line": 3,
-      "players": [
-       8483890
-      ],
-      "sneaky": true
-     },
-     {
       "selection": "Raphael Lavoie \u00b7 1+ assist",
       "prob": 0.285,
       "fair": "+251",
@@ -49284,6 +49265,21 @@
        8477447
       ],
       "sneaky": true
+     },
+     {
+      "selection": "Dylan Holloway \u00b7 1+ assist",
+      "prob": 0.211,
+      "fair": "+374",
+      "need": "+403",
+      "rationale": "L3 \u00b7 PP2 \u00b7 2 of L5 \u00b7 2 of L10 \u00b7 14 of 41 season",
+      "player": "Dylan Holloway",
+      "team": "STL",
+      "pp": 2,
+      "line": 3,
+      "players": [
+       8482077
+      ],
+      "sneaky": true
      }
     ],
     "sneaky_goal": [
@@ -49314,21 +49310,6 @@
       "line": 4,
       "players": [
        8480281
-      ],
-      "sneaky": true
-     },
-     {
-      "selection": "Braeden Bowman \u00b7 1+ goal",
-      "prob": 0.228,
-      "fair": "+339",
-      "need": "+365",
-      "rationale": "L3 \u00b7 PP2 \u00b7 2 of L5 \u00b7 2 of L10 \u00b7 7 of 40 season",
-      "player": "Braeden Bowman",
-      "team": "VGK",
-      "pp": 2,
-      "line": 3,
-      "players": [
-       8483890
       ],
       "sneaky": true
      },
@@ -49381,22 +49362,6 @@
       ]
      },
      {
-      "selection": "Marner + Connelly \u00b7 both 1+ point",
-      "prob": 0.487,
-      "fair": "+106",
-      "need": "+118",
-      "rationale": "Both scored 9 of 18 games together \u00b7 independent 45% \u00b7 independent",
-      "team": "VGK",
-      "line": 1,
-      "read": "independent",
-      "both": 9,
-      "n": 18,
-      "players": [
-       8478483,
-       8484803
-      ]
-     },
-     {
       "selection": "Stone + Barbashev \u00b7 both 1+ point",
       "prob": 0.468,
       "fair": "+114",
@@ -49442,6 +49407,22 @@
       "players": [
        8480023,
        8483516
+      ]
+     },
+     {
+      "selection": "Stone + Karlsson \u00b7 both 1+ point",
+      "prob": 0.41,
+      "fair": "+144",
+      "need": "+159",
+      "rationale": "Both scored 1 of 1 games together \u00b7 independent 31% \u00b7 new pair",
+      "team": "VGK",
+      "line": 2,
+      "read": "new pair",
+      "both": 1,
+      "n": 1,
+      "players": [
+       8475913,
+       8476448
       ]
      }
     ],
@@ -49535,22 +49516,6 @@
       ]
      },
      {
-      "selection": "Marner + Connelly \u00b7 PP1 mates \u00b7 both 1+ point",
-      "prob": 0.487,
-      "fair": "+106",
-      "need": "+118",
-      "rationale": "Both scored 9 of 18 games together \u00b7 independent 45% \u00b7 independent",
-      "team": "VGK",
-      "line": 1,
-      "read": "independent",
-      "both": 9,
-      "n": 18,
-      "players": [
-       8478483,
-       8484803
-      ]
-     },
-     {
       "selection": "Thomas + Neighbours \u00b7 PP1 mates \u00b7 both 1+ point",
       "prob": 0.44,
       "fair": "+127",
@@ -49580,6 +49545,22 @@
       "players": [
        8480023,
        8483516
+      ]
+     },
+     {
+      "selection": "Hertl + Connelly \u00b7 PP1 mates \u00b7 both 1+ point",
+      "prob": 0.36,
+      "fair": "+177",
+      "need": "+194",
+      "rationale": "Both scored 6 of 16 games together \u00b7 independent 32% \u00b7 correlated",
+      "team": "VGK",
+      "line": 3,
+      "read": "correlated",
+      "both": 6,
+      "n": 16,
+      "players": [
+       8476881,
+       8484803
       ]
      }
     ],
@@ -51152,45 +51133,45 @@
     },
     "home": {
      "team": "VGK",
-     "as_of": "2026-12-30T15:00:58.456Z",
-     "checked": "2026-12-31T13:42:03.760689+00:00",
+     "as_of": "2026-12-31T19:39:05.073Z",
+     "checked": "2026-12-31T19:44:22.247726+00:00",
      "stale": false,
-     "source": "Last Game (2026-12-29)",
-     "updated_dfo": "2026-12-30T15:00:58.456Z",
+     "source": "@SinBinVegas",
+     "updated_dfo": "2026-12-31T19:39:05.073Z",
      "forwards": [
       [
        {
-        "name": "Trevor Connelly",
-        "jersey": 24,
+        "name": "Mitch Marner",
+        "jersey": 93,
         "pos": "LW",
         "slot": null,
-        "player_id": 8484803,
-        "dfo_id": 36773,
+        "player_id": 8478483,
+        "dfo_id": 2475,
         "gtd": false,
         "injury": null,
         "pp": 1,
-        "pk": null,
-        "bias": "A",
+        "pk": 1,
+        "bias": null,
         "season": {
-         "a": 16,
-         "g": 11,
-         "gp": 41,
-         "p": 27,
-         "ppp": 5,
-         "sog": 88,
-         "toi_s": 37465
+         "a": 38,
+         "g": 9,
+         "gp": 39,
+         "p": 47,
+         "ppp": 23,
+         "sog": 97,
+         "toi_s": 49242
         },
         "last5": {
-         "a": 2,
-         "g": 0,
+         "a": 4,
+         "g": 2,
          "gp": 5,
-         "p": 2,
-         "ppp": 0,
-         "sog": 7,
-         "toi_s": 5189
+         "p": 6,
+         "ppp": 2,
+         "sog": 13,
+         "toi_s": 6242
         },
-        "l5_point_games": 2,
-        "gp": 41,
+        "l5_point_games": 5,
+        "gp": 39,
         "move": {
          "ev": 0,
          "pp": 0,
@@ -51236,39 +51217,39 @@
         }
        },
        {
-        "name": "Mitch Marner",
-        "jersey": 93,
+        "name": "Braeden Bowman",
+        "jersey": 42,
         "pos": "RW",
         "slot": null,
-        "player_id": 8478483,
-        "dfo_id": 2475,
+        "player_id": 8483890,
+        "dfo_id": 30925,
         "gtd": false,
         "injury": null,
-        "pp": 1,
-        "pk": 1,
-        "bias": null,
+        "pp": 2,
+        "pk": null,
+        "bias": "A",
         "season": {
-         "a": 38,
-         "g": 9,
-         "gp": 39,
-         "p": 47,
-         "ppp": 23,
-         "sog": 97,
-         "toi_s": 49242
+         "a": 8,
+         "g": 7,
+         "gp": 40,
+         "p": 15,
+         "ppp": 3,
+         "sog": 41,
+         "toi_s": 30755
         },
         "last5": {
-         "a": 4,
+         "a": 2,
          "g": 2,
          "gp": 5,
-         "p": 6,
-         "ppp": 2,
-         "sog": 13,
-         "toi_s": 6242
+         "p": 4,
+         "ppp": 0,
+         "sog": 5,
+         "toi_s": 4122
         },
-        "l5_point_games": 5,
-        "gp": 39,
+        "l5_point_games": 4,
+        "gp": 40,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -51392,25 +51373,25 @@
       ],
       [
        {
-        "name": "Raphael Lavoie",
-        "jersey": 36,
+        "name": "Trevor Connelly",
+        "jersey": 24,
         "pos": "LW",
         "slot": null,
-        "player_id": 8481534,
-        "dfo_id": 27948,
+        "player_id": 8484803,
+        "dfo_id": 36773,
         "gtd": false,
         "injury": null,
-        "pp": null,
+        "pp": 1,
         "pk": null,
         "bias": "A",
         "season": {
-         "a": 5,
-         "g": 3,
-         "gp": 26,
-         "p": 8,
-         "ppp": 0,
-         "sog": 28,
-         "toi_s": 16875
+         "a": 16,
+         "g": 11,
+         "gp": 41,
+         "p": 27,
+         "ppp": 5,
+         "sog": 88,
+         "toi_s": 37465
         },
         "last5": {
          "a": 2,
@@ -51419,12 +51400,12 @@
          "p": 2,
          "ppp": 0,
          "sog": 7,
-         "toi_s": 3929
+         "toi_s": 5189
         },
         "l5_point_games": 2,
-        "gp": 26,
+        "gp": 41,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -51468,37 +51449,37 @@
         }
        },
        {
-        "name": "Braeden Bowman",
-        "jersey": 42,
+        "name": "Raphael Lavoie",
+        "jersey": 36,
         "pos": "RW",
         "slot": null,
-        "player_id": 8483890,
-        "dfo_id": 30925,
+        "player_id": 8481534,
+        "dfo_id": 27948,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": null,
         "pk": null,
         "bias": "A",
         "season": {
-         "a": 8,
-         "g": 7,
-         "gp": 40,
-         "p": 15,
-         "ppp": 3,
-         "sog": 41,
-         "toi_s": 30755
+         "a": 5,
+         "g": 3,
+         "gp": 26,
+         "p": 8,
+         "ppp": 0,
+         "sog": 28,
+         "toi_s": 16875
         },
         "last5": {
          "a": 2,
-         "g": 2,
+         "g": 0,
          "gp": 5,
-         "p": 4,
+         "p": 2,
          "ppp": 0,
-         "sog": 5,
-         "toi_s": 4122
+         "sog": 7,
+         "toi_s": 3929
         },
-        "l5_point_games": 4,
-        "gp": 40,
+        "l5_point_games": 2,
+        "gp": 26,
         "move": {
          "ev": 0,
          "pp": 0,
@@ -51508,41 +51489,41 @@
       ],
       [
        {
-        "name": "Jonas Rondbjerg",
-        "jersey": 46,
+        "name": "Tanner Laczynski",
+        "jersey": 28,
         "pos": "LW",
         "slot": null,
-        "player_id": 8480007,
-        "dfo_id": 28111,
+        "player_id": null,
+        "dfo_id": 27245,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": null,
-        "bias": "G",
+        "bias": null,
         "season": {
-         "a": 1,
-         "g": 2,
-         "gp": 9,
-         "p": 3,
+         "a": 0,
+         "g": 0,
+         "gp": 0,
+         "p": 0,
          "ppp": 0,
-         "sog": 7,
-         "toi_s": 5446
+         "sog": 0,
+         "toi_s": 0
         },
         "last5": {
-         "a": 1,
-         "g": 2,
+         "a": 4,
+         "g": 0,
          "gp": 5,
-         "p": 3,
-         "ppp": 0,
-         "sog": 6,
-         "toi_s": 2972
+         "p": 4,
+         "ppp": 1,
+         "sog": 3,
+         "toi_s": 3399
         },
-        "l5_point_games": 2,
-        "gp": 9,
+        "l5_point_games": 0,
+        "gp": 0,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -52058,7 +52039,7 @@
         "l5_point_games": 2,
         "gp": 41,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -52250,7 +52231,7 @@
         "l5_point_games": 4,
         "gp": 40,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -52662,23 +52643,23 @@
      ],
      "unit_ratings": {
       "d1": {
-       "rank": 10,
+       "rank": 9,
        "rating": 75.67780830809967
       },
       "d2": {
-       "rank": 18,
+       "rank": 19,
        "rating": 72.58410780232965
       },
       "d3": {
-       "rank": 24,
+       "rank": 23,
        "rating": 0
       },
       "d4": {
-       "rank": 2,
+       "rank": 1,
        "rating": 0
       },
       "f1": {
-       "rank": 6,
+       "rank": 5,
        "rating": 78.09410310853656
       },
       "f2": {
@@ -52686,11 +52667,11 @@
        "rating": 75.90703361415576
       },
       "f3": {
-       "rank": 3,
+       "rank": 4,
        "rating": 77.31039701343191
       },
       "f4": {
-       "rank": 16,
+       "rank": 15,
        "rating": 71.77406311806222
       },
       "g": {
@@ -65546,15 +65527,15 @@
     "opp": "STL",
     "home": true,
     "game_id": "05",
-    "kind": "cold",
+    "kind": "point",
     "venue": "all",
-    "n": 2,
-    "g": 0,
-    "a": 0,
-    "rate": 0.488,
+    "n": 7,
+    "g": 3,
+    "a": 6,
+    "rate": 0.821,
     "one_in": 4,
-    "player_id": 8484803,
-    "name": "Trevor Connelly",
+    "player_id": 8478483,
+    "name": "Mitch Marner",
     "pos": "LW",
     "line": 1
    },
@@ -65563,15 +65544,32 @@
     "opp": "STL",
     "home": true,
     "game_id": "05",
-    "kind": "point",
+    "kind": "two",
     "venue": "home",
-    "n": 4,
-    "g": 1,
-    "a": 3,
-    "rate": 0.55,
-    "one_in": 11,
-    "player_id": 8484803,
-    "name": "Trevor Connelly",
+    "n": 2,
+    "g": 3,
+    "a": 1,
+    "rate": 0.5,
+    "one_in": 4,
+    "player_id": 8478483,
+    "name": "Mitch Marner",
+    "pos": "LW",
+    "line": 1
+   },
+   {
+    "team": "VGK",
+    "opp": "STL",
+    "home": true,
+    "game_id": "05",
+    "kind": "goal",
+    "venue": "home",
+    "n": 2,
+    "g": 3,
+    "a": 1,
+    "rate": 0.2,
+    "one_in": 25,
+    "player_id": 8478483,
+    "name": "Mitch Marner",
     "pos": "LW",
     "line": 1
    },
@@ -65599,47 +65597,13 @@
     "game_id": "05",
     "kind": "point",
     "venue": "all",
-    "n": 7,
-    "g": 3,
-    "a": 6,
-    "rate": 0.821,
-    "one_in": 4,
-    "player_id": 8478483,
-    "name": "Mitch Marner",
-    "pos": "RW",
-    "line": 1
-   },
-   {
-    "team": "VGK",
-    "opp": "STL",
-    "home": true,
-    "game_id": "05",
-    "kind": "two",
-    "venue": "home",
-    "n": 2,
-    "g": 3,
-    "a": 1,
-    "rate": 0.5,
-    "one_in": 4,
-    "player_id": 8478483,
-    "name": "Mitch Marner",
-    "pos": "RW",
-    "line": 1
-   },
-   {
-    "team": "VGK",
-    "opp": "STL",
-    "home": true,
-    "game_id": "05",
-    "kind": "goal",
-    "venue": "home",
-    "n": 2,
-    "g": 3,
-    "a": 1,
-    "rate": 0.2,
-    "one_in": 25,
-    "player_id": 8478483,
-    "name": "Mitch Marner",
+    "n": 3,
+    "g": 1,
+    "a": 2,
+    "rate": 0.35,
+    "one_in": 23,
+    "player_id": 8483890,
+    "name": "Braeden Bowman",
     "pos": "RW",
     "line": 1
    },
@@ -65716,16 +65680,33 @@
     "opp": "STL",
     "home": true,
     "game_id": "05",
-    "kind": "point",
+    "kind": "cold",
     "venue": "all",
-    "n": 3,
+    "n": 2,
+    "g": 0,
+    "a": 0,
+    "rate": 0.488,
+    "one_in": 4,
+    "player_id": 8484803,
+    "name": "Trevor Connelly",
+    "pos": "LW",
+    "line": 3
+   },
+   {
+    "team": "VGK",
+    "opp": "STL",
+    "home": true,
+    "game_id": "05",
+    "kind": "point",
+    "venue": "home",
+    "n": 4,
     "g": 1,
-    "a": 2,
-    "rate": 0.35,
-    "one_in": 23,
-    "player_id": 8483890,
-    "name": "Braeden Bowman",
-    "pos": "RW",
+    "a": 3,
+    "rate": 0.55,
+    "one_in": 11,
+    "player_id": 8484803,
+    "name": "Trevor Connelly",
+    "pos": "LW",
     "line": 3
    },
    {
@@ -66702,12 +66683,12 @@
     "home": true,
     "game_id": "05",
     "players": [
-     "Jack Eichel",
-     "Mitch Marner"
+     "Mitch Marner",
+     "Jack Eichel"
     ],
     "ids": [
-     8478403,
-     8478483
+     8478483,
+     8478403
     ],
     "line": 1,
     "n": 2,
@@ -66721,18 +66702,18 @@
     "home": true,
     "game_id": "05",
     "players": [
-     "Tomas Hertl",
-     "Braeden Bowman"
+     "Trevor Connelly",
+     "Tomas Hertl"
     ],
     "ids": [
-     8476881,
-     8483890
+     8484803,
+     8476881
     ],
     "line": 3,
-    "n": 2,
-    "together_gp": 9,
-    "rate": 0.222,
-    "one_in": 20
+    "n": 3,
+    "together_gp": 16,
+    "rate": 0.375,
+    "one_in": 19
    },
    {
     "team": "COL",
@@ -69858,9 +69839,9 @@
     "team": "VGK",
     "opp": "STL",
     "home": true,
-    "source": "Last Game (2026-12-29)",
-    "confirmed": false,
-    "as_of": "2026-12-30T15:00:58.456Z",
+    "source": "@SinBinVegas",
+    "confirmed": true,
+    "as_of": "2026-12-31T19:39:05.073Z",
     "prev": {
      "date": "2026-12-29",
      "source": "Last Game (2026-12-28)",
@@ -69917,27 +69898,191 @@
       ]
      ]
     },
-    "moves": [],
-    "out": [],
+    "moves": [
+     {
+      "name": "Trevor Connelly",
+      "player_id": 8484803,
+      "pos": "LW",
+      "sec": "F",
+      "to": 3,
+      "pp_to": 1,
+      "mates": [
+       "Hertl",
+       "Lavoie"
+      ],
+      "ppg": 0.66,
+      "kind": "down",
+      "from": 1,
+      "pp_from": 1,
+      "line_changed": true,
+      "impact": 0.812,
+      "seat_to": {
+       "pair_gp": 11,
+       "gp": 10,
+       "pg": 1.0,
+       "share": 0.53,
+       "who": [
+        {
+         "name": "Braeden Bowman",
+         "gp": 6,
+         "pg": 0.83
+        },
+        {
+         "name": "Trevor Connelly",
+         "gp": 4,
+         "pg": 1.25
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 4,
+       "gp": 4,
+       "pg": null,
+       "share": null,
+       "who": []
+      }
+     },
+     {
+      "name": "Braeden Bowman",
+      "player_id": 8483890,
+      "pos": "RW",
+      "sec": "F",
+      "to": 1,
+      "pp_to": 2,
+      "mates": [
+       "Marner",
+       "Eichel"
+      ],
+      "ppg": 0.38,
+      "kind": "up",
+      "from": 3,
+      "pp_from": 2,
+      "line_changed": true,
+      "impact": 0.616,
+      "seat_to": {
+       "pair_gp": 4,
+       "gp": 4,
+       "pg": null,
+       "share": null,
+       "who": []
+      },
+      "seat_from": {
+       "pair_gp": 11,
+       "gp": 10,
+       "pg": 1.0,
+       "share": 0.53,
+       "who": [
+        {
+         "name": "Braeden Bowman",
+         "gp": 6,
+         "pg": 0.83
+        },
+        {
+         "name": "Trevor Connelly",
+         "gp": 4,
+         "pg": 1.25
+        }
+       ]
+      }
+     },
+     {
+      "name": "Tanner Laczynski",
+      "player_id": null,
+      "pos": "LW",
+      "sec": "F",
+      "to": 4,
+      "pp_to": null,
+      "mates": [
+       "Dowd",
+       "Gatcomb"
+      ],
+      "ppg": null,
+      "kind": "new",
+      "from": null,
+      "pp_from": null,
+      "line_changed": true,
+      "impact": 0.144,
+      "seat_to": {
+       "pair_gp": 36,
+       "gp": 35,
+       "pg": 0.26,
+       "share": 0.45,
+       "who": [
+        {
+         "name": "Braeden Bowman",
+         "gp": 18,
+         "pg": 0.22
+        },
+        {
+         "name": "Jonas Rondbjerg",
+         "gp": 9,
+         "pg": 0.33
+        },
+        {
+         "name": "Raphael Lavoie",
+         "gp": 8,
+         "pg": 0.25
+        }
+       ]
+      },
+      "seat_from": null
+     }
+    ],
+    "out": [
+     {
+      "name": "Jonas Rondbjerg",
+      "pos": "LW",
+      "sec": "F",
+      "from": 4,
+      "pp_from": null,
+      "ppg": 0.12,
+      "status": "Not in lineup",
+      "news": null,
+      "impact": 0.178,
+      "seat_from": {
+       "pair_gp": 36,
+       "gp": 35,
+       "pg": 0.26,
+       "share": 0.45,
+       "who": [
+        {
+         "name": "Braeden Bowman",
+         "gp": 18,
+         "pg": 0.22
+        },
+        {
+         "name": "Jonas Rondbjerg",
+         "gp": 9,
+         "pg": 0.33
+        },
+        {
+         "name": "Raphael Lavoie",
+         "gp": 8,
+         "pg": 0.25
+        }
+       ]
+      }
+     }
+    ],
     "relabeled": [],
     "game_id": "05",
     "lines": [
      {
       "line": 1,
       "players": [
-       "Trevor Connelly",
+       "Mitch Marner",
        "Jack Eichel",
-       "Mitch Marner"
+       "Braeden Bowman"
       ],
-      "trio_gp": 1,
+      "trio_gp": 0,
       "core": [
-       "Trevor Connelly",
-       "Mitch Marner"
+       "Mitch Marner",
+       "Jack Eichel"
       ],
-      "core_gp": 17,
-      "core_pg": 1.94,
-      "tag": "established",
-      "pg": 3.01,
+      "core_gp": 4,
+      "core_pg": 2.0,
+      "tag": "new",
+      "pg": 2.73,
       "pg_kind": "separately",
       "slot_pg": 2.1,
       "slot_rk": 19,
@@ -69969,19 +70114,19 @@
      {
       "line": 3,
       "players": [
-       "Raphael Lavoie",
+       "Trevor Connelly",
        "Tomas Hertl",
-       "Braeden Bowman"
+       "Raphael Lavoie"
       ],
-      "trio_gp": 6,
+      "trio_gp": 4,
       "core": [
-       "Raphael Lavoie",
+       "Trevor Connelly",
        "Tomas Hertl"
       ],
-      "core_gp": 11,
-      "core_pg": 0.82,
-      "tag": "familiar",
-      "pg": 1.41,
+      "core_gp": 16,
+      "core_pg": 1.44,
+      "tag": "established",
+      "pg": 1.7,
       "pg_kind": "separately",
       "slot_pg": 1.63,
       "slot_rk": 3,
@@ -69991,11 +70136,11 @@
      {
       "line": 4,
       "players": [
-       "Jonas Rondbjerg",
+       "Tanner Laczynski",
        "Nic Dowd",
        "Marc Gatcomb"
       ],
-      "trio_gp": 9,
+      "trio_gp": 0,
       "core": [
        "Nic Dowd",
        "Marc Gatcomb"
@@ -70003,7 +70148,7 @@
       "core_gp": 36,
       "core_pg": 0.31,
       "tag": "established",
-      "pg": 0.64,
+      "pg": 0.31,
       "pg_kind": "separately",
       "slot_pg": 1.05,
       "slot_rk": 6,
