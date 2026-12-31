@@ -23517,7 +23517,7 @@
    ]
   }
  },
- "generated_utc": "2026-12-31T02:50:56.980690+00:00",
+ "generated_utc": "2026-12-31T02:56:04.119799+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -39444,13 +39444,29 @@
     "goalie_source": "Alexander Legget",
     "sv": "0.907",
     "gaa": "2.48",
-    "lineup_as_of": "2026-12-30T20:59:24.001Z",
-    "lineup_checked": "2026-12-31T00:02:31.463112+00:00",
+    "lineup_as_of": "2026-12-31T02:52:17.171Z",
+    "lineup_checked": "2026-12-31T02:56:00.388093+00:00",
     "lineup_stale": false,
     "ga_rk": 14,
     "gf_rk": 16,
     "ppga_rk": 7,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2026-12-31T02:56:00.391094+00:00",
+      "kind": "in",
+      "text": "IN: Corey Perry \u2192 L4, PP2"
+     },
+     {
+      "at": "2026-12-31T02:56:00.391094+00:00",
+      "kind": "out",
+      "text": "OUT: Quinton Byfield (was L2) \u2192 DTD"
+     },
+     {
+      "at": "2026-12-31T02:56:00.391094+00:00",
+      "kind": "move",
+      "text": "Kevin Fiala: PP2\u2192PP1"
+     }
+    ],
     "rates": {
      "gp": 37,
      "pp_gp": 37,
@@ -39493,7 +39509,7 @@
      "away": "-180",
      "home": "+150",
      "provider": "Daily Faceoff",
-     "as_of": "2026-12-30T20:59:24.001Z"
+     "as_of": "2026-12-31T02:52:17.171Z"
     },
     "total": {
      "line": 6.5,
@@ -39614,18 +39630,18 @@
       ]
      },
      {
-      "selection": "Kirill Marchenko \u00b7 1+ point",
-      "prob": 0.484,
-      "fair": "+107",
-      "need": "+119",
-      "rationale": "Point in 16 of 29 this season \u00b7 2 of L5 \u00b7 3 of L5 away \u00b7 B2B",
-      "player": "Kirill Marchenko",
-      "team": "TOR",
+      "selection": "Kevin Fiala \u00b7 1+ point",
+      "prob": 0.517,
+      "fair": "-107",
+      "need": "+105",
+      "rationale": "Point in 9 of 20 this season \u00b7 3 of L5 \u00b7 3 of L5 home",
+      "player": "Kevin Fiala",
+      "team": "LAK",
       "pp": 1,
-      "line": 1,
-      "bias": "A",
+      "line": 2,
+      "bias": "G",
       "players": [
-       8480893
+       8477942
       ]
      }
     ],
@@ -39773,31 +39789,31 @@
       ]
      },
      {
-      "selection": "Quinton Byfield \u00b7 1+ goal",
-      "prob": 0.272,
-      "fair": "+268",
-      "need": "+290",
-      "rationale": "Goal in 8 of 33 this season \u00b7 1 of L5",
-      "player": "Quinton Byfield",
+      "selection": "Kevin Fiala \u00b7 1+ goal",
+      "prob": 0.281,
+      "fair": "+256",
+      "need": "+277",
+      "rationale": "Goal in 5 of 20 this season \u00b7 3 of L5",
+      "player": "Kevin Fiala",
       "team": "LAK",
       "pp": 1,
       "line": 2,
       "players": [
-       8482124
+       8477942
       ]
      },
      {
-      "selection": "Kevin Fiala \u00b7 1+ goal",
-      "prob": 0.253,
-      "fair": "+295",
-      "need": "+318",
-      "rationale": "Goal in 5 of 20 this season \u00b7 3 of L5",
-      "player": "Kevin Fiala",
-      "team": "LAK",
+      "selection": "Jack Roslovic \u00b7 1+ goal",
+      "prob": 0.245,
+      "fair": "+307",
+      "need": "+332",
+      "rationale": "Goal in 11 of 37 this season \u00b7 1 of L5 \u00b7 B2B",
+      "player": "Jack Roslovic",
+      "team": "TOR",
       "pp": 2,
-      "line": 2,
+      "line": 1,
       "players": [
-       8477942
+       8478458
       ]
      }
     ],
@@ -39816,21 +39832,6 @@
        8476979
       ],
       "sneaky": true
-     },
-     {
-      "selection": "Erik Haula \u00b7 1+ point",
-      "prob": 0.426,
-      "fair": "+135",
-      "need": "+149",
-      "rationale": "L3 \u00b7 PP2 \u00b7 3 of L5 \u00b7 4 of L10 \u00b7 15 of 37 season",
-      "player": "Erik Haula",
-      "team": "LAK",
-      "pp": 2,
-      "line": 3,
-      "players": [
-       8475287
-      ],
-      "sneaky": true
      }
     ],
     "sneaky_assist": [
@@ -39846,21 +39847,6 @@
       "line": 1,
       "players": [
        8476979
-      ],
-      "sneaky": true
-     },
-     {
-      "selection": "Erik Haula \u00b7 1+ assist",
-      "prob": 0.341,
-      "fair": "+194",
-      "need": "+211",
-      "rationale": "L3 \u00b7 PP2 \u00b7 3 of L5 \u00b7 3 of L10 \u00b7 10 of 37 season",
-      "player": "Erik Haula",
-      "team": "LAK",
-      "pp": 2,
-      "line": 3,
-      "players": [
-       8475287
       ],
       "sneaky": true
      },
@@ -41701,11 +41687,11 @@
     },
     "home": {
      "team": "LAK",
-     "as_of": "2026-12-30T20:59:24.001Z",
-     "checked": "2026-12-31T00:02:31.463112+00:00",
+     "as_of": "2026-12-31T02:52:17.171Z",
+     "checked": "2026-12-31T02:56:00.388093+00:00",
      "stale": false,
-     "source": "Zach Dooley",
-     "updated_dfo": "2026-12-30T20:59:24.001Z",
+     "source": "Projected",
+     "updated_dfo": "2026-12-31T02:52:17.171Z",
      "forwards": [
       [
        {
@@ -41833,7 +41819,7 @@
         "dfo_id": 2455,
         "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": 1,
         "pk": null,
         "bias": "G",
         "season": {
@@ -41858,44 +41844,44 @@
         "gp": 20,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        },
        {
-        "name": "Quinton Byfield",
-        "jersey": 55,
+        "name": "Erik Haula",
+        "jersey": 56,
         "pos": "C",
         "slot": null,
-        "player_id": 8482124,
-        "dfo_id": 29855,
-        "gtd": true,
+        "player_id": 8475287,
+        "dfo_id": 2135,
+        "gtd": false,
         "injury": null,
-        "pp": 1,
+        "pp": 2,
         "pk": null,
-        "bias": null,
+        "bias": "A",
         "season": {
-         "a": 6,
-         "g": 10,
-         "gp": 33,
-         "p": 16,
-         "ppp": 8,
-         "sog": 75,
-         "toi_s": 39538
+         "a": 11,
+         "g": 6,
+         "gp": 37,
+         "p": 17,
+         "ppp": 3,
+         "sog": 61,
+         "toi_s": 34558
         },
         "last5": {
-         "a": 1,
-         "g": 1,
+         "a": 4,
+         "g": 0,
          "gp": 5,
-         "p": 2,
-         "ppp": 0,
-         "sog": 7,
-         "toi_s": 6028
+         "p": 4,
+         "ppp": 2,
+         "sog": 9,
+         "toi_s": 4563
         },
-        "l5_point_games": 2,
-        "gp": 33,
+        "l5_point_games": 3,
+        "gp": 37,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -41979,39 +41965,39 @@
         }
        },
        {
-        "name": "Erik Haula",
-        "jersey": 56,
+        "name": "Scott Laughton",
+        "jersey": 21,
         "pos": "C",
         "slot": null,
-        "player_id": 8475287,
-        "dfo_id": 2135,
+        "player_id": 8476872,
+        "dfo_id": 2018,
         "gtd": false,
         "injury": null,
-        "pp": 2,
-        "pk": null,
-        "bias": "A",
+        "pp": null,
+        "pk": 1,
+        "bias": null,
         "season": {
-         "a": 11,
-         "g": 6,
-         "gp": 37,
-         "p": 17,
-         "ppp": 3,
-         "sog": 61,
-         "toi_s": 34558
+         "a": 5,
+         "g": 3,
+         "gp": 34,
+         "p": 8,
+         "ppp": 0,
+         "sog": 41,
+         "toi_s": 25716
         },
         "last5": {
-         "a": 4,
+         "a": 1,
          "g": 0,
          "gp": 5,
-         "p": 4,
-         "ppp": 2,
-         "sog": 9,
-         "toi_s": 4563
+         "p": 1,
+         "ppp": 0,
+         "sog": 6,
+         "toi_s": 3165
         },
-        "l5_point_games": 3,
-        "gp": 37,
+        "l5_point_games": 1,
+        "gp": 34,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -42095,47 +42081,9 @@
         }
        },
        {
-        "name": "Scott Laughton",
-        "jersey": 21,
-        "pos": "C",
-        "slot": null,
-        "player_id": 8476872,
-        "dfo_id": 2018,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": 1,
-        "bias": null,
-        "season": {
-         "a": 5,
-         "g": 3,
-         "gp": 34,
-         "p": 8,
-         "ppp": 0,
-         "sog": 41,
-         "toi_s": 25716
-        },
-        "last5": {
-         "a": 1,
-         "g": 0,
-         "gp": 5,
-         "p": 1,
-         "ppp": 0,
-         "sog": 6,
-         "toi_s": 3165
-        },
-        "l5_point_games": 1,
-        "gp": 34,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
         "name": "Alex Turcotte",
         "jersey": 15,
-        "pos": "RW",
+        "pos": "C",
         "slot": null,
         "player_id": 8481532,
         "dfo_id": 30420,
@@ -42168,6 +42116,44 @@
          "ev": 0,
          "pp": 0,
          "new": false
+        }
+       },
+       {
+        "name": "Corey Perry",
+        "jersey": 90,
+        "pos": "RW",
+        "slot": null,
+        "player_id": 8470621,
+        "dfo_id": 36,
+        "gtd": false,
+        "injury": null,
+        "pp": 2,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": 1,
+         "g": 3,
+         "gp": 27,
+         "p": 4,
+         "ppp": 2,
+         "sog": 31,
+         "toi_s": 18314
+        },
+        "last5": {
+         "a": 0,
+         "g": 1,
+         "gp": 5,
+         "p": 1,
+         "ppp": 1,
+         "sog": 2,
+         "toi_s": 2945
+        },
+        "l5_point_games": 1,
+        "gp": 27,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": true
         }
        }
       ]
@@ -42499,40 +42485,40 @@
      "pp": [
       [
        {
-        "name": "Quinton Byfield",
-        "jersey": 55,
+        "name": "Kevin Fiala",
+        "jersey": 22,
         "pos": null,
         "slot": 1,
-        "player_id": 8482124,
-        "dfo_id": 29855,
-        "gtd": true,
+        "player_id": 8477942,
+        "dfo_id": 2455,
+        "gtd": false,
         "injury": null,
         "pp": 1,
         "pk": null,
-        "bias": null,
+        "bias": "G",
         "season": {
-         "a": 6,
-         "g": 10,
-         "gp": 33,
-         "p": 16,
-         "ppp": 8,
-         "sog": 75,
-         "toi_s": 39538
+         "a": 5,
+         "g": 6,
+         "gp": 20,
+         "p": 11,
+         "ppp": 3,
+         "sog": 42,
+         "toi_s": 19796
         },
         "last5": {
-         "a": 1,
-         "g": 1,
+         "a": 0,
+         "g": 4,
          "gp": 5,
-         "p": 2,
+         "p": 4,
          "ppp": 0,
-         "sog": 7,
-         "toi_s": 6028
+         "sog": 12,
+         "toi_s": 4953
         },
-        "l5_point_games": 2,
-        "gp": 33,
+        "l5_point_games": 3,
+        "gp": 20,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        },
@@ -42691,41 +42677,41 @@
       ],
       [
        {
-        "name": "Kevin Fiala",
-        "jersey": 22,
+        "name": "Corey Perry",
+        "jersey": 90,
         "pos": null,
         "slot": 1,
-        "player_id": 8477942,
-        "dfo_id": 2455,
+        "player_id": 8470621,
+        "dfo_id": 36,
         "gtd": false,
         "injury": null,
         "pp": 2,
         "pk": null,
-        "bias": "G",
+        "bias": null,
         "season": {
-         "a": 5,
-         "g": 6,
-         "gp": 20,
-         "p": 11,
-         "ppp": 3,
-         "sog": 42,
-         "toi_s": 19796
+         "a": 1,
+         "g": 3,
+         "gp": 27,
+         "p": 4,
+         "ppp": 2,
+         "sog": 31,
+         "toi_s": 18314
         },
         "last5": {
          "a": 0,
-         "g": 4,
+         "g": 1,
          "gp": 5,
-         "p": 4,
-         "ppp": 0,
-         "sog": 12,
-         "toi_s": 4953
+         "p": 1,
+         "ppp": 1,
+         "sog": 2,
+         "toi_s": 2945
         },
-        "l5_point_games": 3,
-        "gp": 20,
+        "l5_point_games": 1,
+        "gp": 27,
         "move": {
          "ev": 0,
          "pp": 0,
-         "new": false
+         "new": true
         }
        },
        {
@@ -42761,7 +42747,7 @@
         "l5_point_games": 3,
         "gp": 37,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -42917,7 +42903,7 @@
         "l5_point_games": 1,
         "gp": 34,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -43202,6 +43188,11 @@
        "player": "Mikey Anderson",
        "status": "IR",
        "news": "Anderson (lower-body) has been placed on IR and is considered week-to-week."
+      },
+      {
+       "player": "Quinton Byfield",
+       "status": "DTD",
+       "news": "Byfield is listed as a scratch vs. the Maple Leafs."
       }
      ],
      "unit_ratings": {
@@ -43226,16 +43217,16 @@
        "rating": 76.3627668181256
       },
       "f2": {
-       "rank": 10,
-       "rating": 75.02746990116675
+       "rank": 14,
+       "rating": 74.26778623056838
       },
       "f3": {
        "rank": 22,
-       "rating": 71.73977015218512
+       "rating": 71.67125823025027
       },
       "f4": {
-       "rank": 11,
-       "rating": 72.5428831235671
+       "rank": 21,
+       "rating": 70.8289477596359
       },
       "g": {
        "rank": 18,
@@ -44554,23 +44545,6 @@
     "home": true,
     "game_id": "05",
     "kind": "point",
-    "venue": "home",
-    "n": 2,
-    "g": 2,
-    "a": 2,
-    "rate": 0.438,
-    "one_in": 5,
-    "player_id": 8482124,
-    "name": "Quinton Byfield",
-    "pos": "C",
-    "line": 2
-   },
-   {
-    "team": "LAK",
-    "opp": "TOR",
-    "home": true,
-    "game_id": "05",
-    "kind": "point",
     "venue": "all",
     "n": 6,
     "g": 0,
@@ -45326,9 +45300,11 @@
      ],
      "same": 1,
      "window": 3,
-     "tonight": "split",
+     "tonight": "out",
      "tonight_line": null,
-     "missing": []
+     "missing": [
+      "Quinton Byfield"
+     ]
     }
    ],
    "5": [
@@ -47601,9 +47577,9 @@
     "team": "LAK",
     "opp": "TOR",
     "home": true,
-    "source": "Zach Dooley",
-    "confirmed": true,
-    "as_of": "2026-12-30T20:59:24.001Z",
+    "source": "Projected",
+    "confirmed": false,
+    "as_of": "2026-12-31T02:52:17.171Z",
     "prev": {
      "date": "2026-12-28",
      "source": "Zach Dooley",
@@ -47661,6 +47637,225 @@
     },
     "moves": [
      {
+      "name": "Erik Haula",
+      "player_id": 8475287,
+      "pos": "C",
+      "sec": "F",
+      "to": 2,
+      "pp_to": 2,
+      "mates": [
+       "Fiala",
+       "Zuccarello"
+      ],
+      "ppg": 0.46,
+      "kind": "up",
+      "from": 3,
+      "pp_from": 2,
+      "line_changed": true,
+      "impact": 0.431,
+      "seat_to": {
+       "pair_gp": 19,
+       "gp": 19,
+       "pg": 0.42,
+       "share": 0.3,
+       "who": [
+        {
+         "name": "Quinton Byfield",
+         "gp": 17,
+         "pg": 0.47
+        },
+        {
+         "name": "Scott Laughton",
+         "gp": 1,
+         "pg": 0.0
+        },
+        {
+         "name": "Erik Haula",
+         "gp": 1,
+         "pg": 0.0
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 23,
+       "gp": 23,
+       "pg": 0.43,
+       "share": 0.48,
+       "who": [
+        {
+         "name": "Erik Haula",
+         "gp": 18,
+         "pg": 0.44
+        },
+        {
+         "name": "Scott Laughton",
+         "gp": 5,
+         "pg": 0.4
+        }
+       ]
+      }
+     },
+     {
+      "name": "Scott Laughton",
+      "player_id": 8476872,
+      "pos": "C",
+      "sec": "F",
+      "to": 3,
+      "pp_to": null,
+      "mates": [
+       "Moore",
+       "Armia"
+      ],
+      "ppg": 0.24,
+      "kind": "up",
+      "from": 4,
+      "pp_from": null,
+      "line_changed": true,
+      "impact": 0.319,
+      "seat_to": {
+       "pair_gp": 23,
+       "gp": 23,
+       "pg": 0.43,
+       "share": 0.48,
+       "who": [
+        {
+         "name": "Erik Haula",
+         "gp": 18,
+         "pg": 0.44
+        },
+        {
+         "name": "Scott Laughton",
+         "gp": 5,
+         "pg": 0.4
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 13,
+       "gp": 13,
+       "pg": 0.08,
+       "share": 0.1,
+       "who": [
+        {
+         "name": "Scott Laughton",
+         "gp": 9,
+         "pg": 0.11
+        },
+        {
+         "name": "Corey Perry",
+         "gp": 3,
+         "pg": 0.0
+        },
+        {
+         "name": "Samuel Helenius",
+         "gp": 1,
+         "pg": 0.0
+        }
+       ]
+      }
+     },
+     {
+      "name": "Kevin Fiala",
+      "player_id": 8477942,
+      "pos": "LW",
+      "sec": "F",
+      "to": 2,
+      "pp_to": 1,
+      "mates": [
+       "Haula",
+       "Zuccarello"
+      ],
+      "ppg": 0.55,
+      "kind": "up",
+      "from": 2,
+      "pp_from": 2,
+      "line_changed": false,
+      "impact": 0.22,
+      "seat_to": {
+       "pair_gp": 5,
+       "gp": 5,
+       "pg": 0.4,
+       "share": 0.5,
+       "who": [
+        {
+         "name": "Andre Lee",
+         "gp": 2,
+         "pg": 0.5
+        },
+        {
+         "name": "Alex Laferriere",
+         "gp": 1,
+         "pg": 1.0
+        },
+        {
+         "name": "Trevor Moore",
+         "gp": 1,
+         "pg": 0.0
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 18,
+       "gp": 18,
+       "pg": 0.61,
+       "share": 0.37,
+       "who": [
+        {
+         "name": "Kevin Fiala",
+         "gp": 17,
+         "pg": 0.59
+        },
+        {
+         "name": "Joel Armia",
+         "gp": 1,
+         "pg": 1.0
+        }
+       ]
+      }
+     },
+     {
+      "name": "Corey Perry",
+      "player_id": 8470621,
+      "pos": "RW",
+      "sec": "F",
+      "to": 4,
+      "pp_to": 2,
+      "mates": [
+       "Lee",
+       "Turcotte"
+      ],
+      "ppg": 0.15,
+      "kind": "new",
+      "from": null,
+      "pp_from": null,
+      "line_changed": true,
+      "impact": 0.113,
+      "seat_to": {
+       "pair_gp": 13,
+       "gp": 13,
+       "pg": 0.08,
+       "share": 0.1,
+       "who": [
+        {
+         "name": "Scott Laughton",
+         "gp": 9,
+         "pg": 0.11
+        },
+        {
+         "name": "Corey Perry",
+         "gp": 3,
+         "pg": 0.0
+        },
+        {
+         "name": "Samuel Helenius",
+         "gp": 1,
+         "pg": 0.0
+        }
+       ]
+      },
+      "seat_from": null
+     },
+     {
       "name": "Joel Armia",
       "player_id": 8476469,
       "pos": "RW",
@@ -47669,7 +47864,7 @@
       "pp_to": 2,
       "mates": [
        "Moore",
-       "Haula"
+       "Laughton"
       ],
       "ppg": 0.32,
       "kind": "up",
@@ -47678,25 +47873,20 @@
       "line_changed": false,
       "impact": -0.093,
       "seat_to": {
-       "pair_gp": 22,
-       "gp": 22,
-       "pg": 0.23,
-       "share": 0.21,
+       "pair_gp": 6,
+       "gp": 6,
+       "pg": 0.17,
+       "share": 0.2,
        "who": [
         {
          "name": "Joel Armia",
-         "gp": 18,
-         "pg": 0.22
-        },
-        {
-         "name": "Scott Laughton",
-         "gp": 1,
+         "gp": 5,
          "pg": 0.0
         },
         {
-         "name": "Alex Laferriere",
+         "name": "Erik Haula",
          "gp": 1,
-         "pg": 0.0
+         "pg": 1.0
         }
        ]
       },
@@ -47725,7 +47915,42 @@
       }
      }
     ],
-    "out": [],
+    "out": [
+     {
+      "name": "Quinton Byfield",
+      "pos": "C",
+      "sec": "F",
+      "from": 2,
+      "pp_from": 1,
+      "ppg": 0.5,
+      "status": "DTD",
+      "news": "Byfield is listed as a scratch vs. the Maple Leafs.",
+      "impact": 0.649,
+      "seat_from": {
+       "pair_gp": 19,
+       "gp": 19,
+       "pg": 0.42,
+       "share": 0.3,
+       "who": [
+        {
+         "name": "Quinton Byfield",
+         "gp": 17,
+         "pg": 0.47
+        },
+        {
+         "name": "Scott Laughton",
+         "gp": 1,
+         "pg": 0.0
+        },
+        {
+         "name": "Erik Haula",
+         "gp": 1,
+         "pg": 0.0
+        }
+       ]
+      }
+     }
+    ],
     "relabeled": [],
     "game_id": "05",
     "lines": [
@@ -47755,10 +47980,10 @@
       "line": 2,
       "players": [
        "Kevin Fiala",
-       "Quinton Byfield",
+       "Erik Haula",
        "Mats Zuccarello"
       ],
-      "trio_gp": 17,
+      "trio_gp": 1,
       "core": [
        "Kevin Fiala",
        "Mats Zuccarello"
@@ -47766,8 +47991,8 @@
       "core_gp": 19,
       "core_pg": 1.0,
       "tag": "established",
-      "pg": 1.59,
-      "pg_kind": "together",
+      "pg": 1.44,
+      "pg_kind": "separately",
       "slot_pg": 1.46,
       "slot_rk": 24,
       "slot_of": 32,
@@ -47777,19 +48002,19 @@
       "line": 3,
       "players": [
        "Trevor Moore",
-       "Erik Haula",
+       "Scott Laughton",
        "Joel Armia"
       ],
-      "trio_gp": 18,
+      "trio_gp": 5,
       "core": [
-       "Erik Haula",
+       "Trevor Moore",
        "Joel Armia"
       ],
-      "core_gp": 26,
-      "core_pg": 0.69,
+      "core_gp": 23,
+      "core_pg": 0.48,
       "tag": "established",
-      "pg": 1.0,
-      "pg_kind": "together",
+      "pg": 0.87,
+      "pg_kind": "separately",
       "slot_pg": 1.3,
       "slot_rk": 12,
       "slot_of": 32,
@@ -47799,18 +48024,18 @@
       "line": 4,
       "players": [
        "Andre Lee",
-       "Scott Laughton",
-       "Alex Turcotte"
+       "Alex Turcotte",
+       "Corey Perry"
       ],
-      "trio_gp": 9,
+      "trio_gp": 3,
       "core": [
        "Andre Lee",
-       "Scott Laughton"
+       "Alex Turcotte"
       ],
-      "core_gp": 20,
-      "core_pg": 0.55,
-      "tag": "established",
-      "pg": 0.79,
+      "core_gp": 13,
+      "core_pg": 0.69,
+      "tag": "familiar",
+      "pg": 0.71,
       "pg_kind": "separately",
       "slot_pg": 0.43,
       "slot_rk": 28,
