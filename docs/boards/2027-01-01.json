@@ -23422,7 +23422,7 @@
    ]
   }
  },
- "generated_utc": "2027-01-01T22:37:57.482003+00:00",
+ "generated_utc": "2027-01-01T22:43:04.595336+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -27375,7 +27375,7 @@
    "id": "02",
    "game_id": 2026020651,
    "start_utc": "2027-01-01T20:00:00Z",
-   "status": "CRIT",
+   "status": "OVER",
    "venue": "United Center",
    "away": {
     "abbr": "BOS",
@@ -39207,8 +39207,8 @@
     "goalie_source": "Kevin Falness",
     "sv": "0.904",
     "gaa": "2.43",
-    "lineup_as_of": "2026-12-31T18:01:19.318Z",
-    "lineup_checked": "2027-01-01T09:39:45.606168+00:00",
+    "lineup_as_of": "2027-01-01T22:40:55.674Z",
+    "lineup_checked": "2027-01-01T22:43:00.794487+00:00",
     "lineup_stale": false,
     "ga_rk": 29,
     "gf_rk": 7,
@@ -39694,6 +39694,21 @@
       "sneaky": true
      },
      {
+      "selection": "Ryan Hartman \u00b7 1+ assist",
+      "prob": 0.357,
+      "fair": "+180",
+      "need": "+197",
+      "rationale": "L4 \u00b7 PP2 \u00b7 2 of L5 \u00b7 4 of L10 \u00b7 12 of 41 season",
+      "player": "Ryan Hartman",
+      "team": "MIN",
+      "pp": 2,
+      "line": 4,
+      "players": [
+       8477451
+      ],
+      "sneaky": true
+     },
+     {
       "selection": "Rutger McGroarty \u00b7 1+ assist",
       "prob": 0.267,
       "fair": "+274",
@@ -39745,11 +39760,11 @@
       "prob": 0.246,
       "fair": "+307",
       "need": "+331",
-      "rationale": "L4 \u00b7 2 of L5 \u00b7 2 of L10 \u00b7 3 of 27 season",
+      "rationale": "L3 \u00b7 2 of L5 \u00b7 2 of L10 \u00b7 3 of 27 season",
       "player": "Marcus Foligno",
       "team": "MIN",
       "pp": null,
-      "line": 4,
+      "line": 3,
       "players": [
        8475220
       ],
@@ -39852,19 +39867,19 @@
       ]
      },
      {
-      "selection": "Shabanov + Hartman \u00b7 both 1+ point",
-      "prob": 0.321,
-      "fair": "+211",
-      "need": "+230",
-      "rationale": "Both scored 5 of 14 games together \u00b7 independent 24% \u00b7 correlated",
-      "team": "MIN",
+      "selection": "Kindel + Novak \u00b7 both 1+ point",
+      "prob": 0.315,
+      "fair": "+217",
+      "need": "+236",
+      "rationale": "Both scored 5 of 12 games together \u00b7 independent 11% \u00b7 correlated",
+      "team": "PIT",
       "line": 2,
       "read": "correlated",
       "both": 5,
-      "n": 14,
+      "n": 12,
       "players": [
-       8485702,
-       8477451
+       8485414,
+       8478438
       ]
      }
     ],
@@ -40020,11 +40035,11 @@
    "lineup": {
     "away": {
      "team": "MIN",
-     "as_of": "2026-12-31T18:01:19.318Z",
-     "checked": "2027-01-01T09:39:45.606168+00:00",
+     "as_of": "2027-01-01T22:40:55.674Z",
+     "checked": "2027-01-01T22:43:00.794487+00:00",
      "stale": false,
-     "source": "Joe Smith",
-     "updated_dfo": "2026-12-31T18:01:19.318Z",
+     "source": "Michael Russo",
+     "updated_dfo": "2027-01-01T22:40:55.674Z",
      "forwards": [
       [
        {
@@ -40182,40 +40197,40 @@
         }
        },
        {
-        "name": "Ryan Hartman",
-        "jersey": 38,
+        "name": "Danila Yurov",
+        "jersey": 22,
         "pos": "C",
         "slot": null,
-        "player_id": 8477451,
-        "dfo_id": 2161,
+        "player_id": 8483525,
+        "dfo_id": 36363,
         "gtd": false,
         "injury": null,
         "pp": 2,
-        "pk": null,
-        "bias": null,
+        "pk": 2,
+        "bias": "A",
         "season": {
-         "a": 12,
-         "g": 7,
-         "gp": 41,
-         "p": 19,
-         "ppp": 4,
-         "sog": 70,
-         "toi_s": 34639
+         "a": 5,
+         "g": 9,
+         "gp": 35,
+         "p": 14,
+         "ppp": 3,
+         "sog": 60,
+         "toi_s": 32124
         },
         "last5": {
-         "a": 2,
-         "g": 1,
+         "a": 1,
+         "g": 0,
          "gp": 5,
-         "p": 3,
-         "ppp": 2,
-         "sog": 20,
-         "toi_s": 4926
+         "p": 1,
+         "ppp": 0,
+         "sog": 11,
+         "toi_s": 4612
         },
-        "l5_point_games": 2,
-        "gp": 41,
+        "l5_point_games": 1,
+        "gp": 35,
         "move": {
-         "ev": 0,
-         "pp": -1,
+         "ev": 1,
+         "pp": 0,
          "new": false
         }
        },
@@ -40260,39 +40275,39 @@
       ],
       [
        {
-        "name": "Danila Yurov",
-        "jersey": 22,
+        "name": "Marcus Foligno",
+        "jersey": 17,
         "pos": "LW",
         "slot": null,
-        "player_id": 8483525,
-        "dfo_id": 36363,
+        "player_id": 8475220,
+        "dfo_id": 1689,
         "gtd": false,
         "injury": null,
-        "pp": 2,
-        "pk": 2,
-        "bias": "A",
+        "pp": null,
+        "pk": null,
+        "bias": null,
         "season": {
-         "a": 5,
-         "g": 9,
-         "gp": 35,
-         "p": 14,
-         "ppp": 3,
-         "sog": 60,
-         "toi_s": 32124
+         "a": 3,
+         "g": 3,
+         "gp": 27,
+         "p": 6,
+         "ppp": 0,
+         "sog": 26,
+         "toi_s": 17795
         },
         "last5": {
-         "a": 1,
-         "g": 0,
+         "a": 0,
+         "g": 2,
          "gp": 5,
-         "p": 1,
+         "p": 2,
          "ppp": 0,
-         "sog": 11,
-         "toi_s": 4612
+         "sog": 7,
+         "toi_s": 3609
         },
-        "l5_point_games": 1,
-        "gp": 35,
+        "l5_point_games": 2,
+        "gp": 27,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -40376,85 +40391,9 @@
       ],
       [
        {
-        "name": "Marcus Foligno",
-        "jersey": 17,
-        "pos": "LW",
-        "slot": null,
-        "player_id": 8475220,
-        "dfo_id": 1689,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": null,
-        "bias": null,
-        "season": {
-         "a": 3,
-         "g": 3,
-         "gp": 27,
-         "p": 6,
-         "ppp": 0,
-         "sog": 26,
-         "toi_s": 17795
-        },
-        "last5": {
-         "a": 0,
-         "g": 2,
-         "gp": 5,
-         "p": 2,
-         "ppp": 0,
-         "sog": 7,
-         "toi_s": 3609
-        },
-        "l5_point_games": 2,
-        "gp": 27,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
-        "name": "Nick Foligno",
-        "jersey": 71,
-        "pos": "C",
-        "slot": null,
-        "player_id": 8473422,
-        "dfo_id": 1081,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": null,
-        "bias": null,
-        "season": {
-         "a": 3,
-         "g": 2,
-         "gp": 25,
-         "p": 5,
-         "ppp": 0,
-         "sog": 13,
-         "toi_s": 15620
-        },
-        "last5": {
-         "a": 0,
-         "g": 0,
-         "gp": 5,
-         "p": 0,
-         "ppp": 0,
-         "sog": 5,
-         "toi_s": 3065
-        },
-        "l5_point_games": 0,
-        "gp": 25,
-        "move": {
-         "ev": 0,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
         "name": "Rieger Lorenz",
         "jersey": 61,
-        "pos": "RW",
+        "pos": "LW",
         "slot": null,
         "player_id": 8483478,
         "dfo_id": 31571,
@@ -40487,6 +40426,82 @@
          "ev": 0,
          "pp": 0,
          "new": true
+        }
+       },
+       {
+        "name": "Ryan Hartman",
+        "jersey": 38,
+        "pos": "C",
+        "slot": null,
+        "player_id": 8477451,
+        "dfo_id": 2161,
+        "gtd": false,
+        "injury": null,
+        "pp": 2,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": 12,
+         "g": 7,
+         "gp": 41,
+         "p": 19,
+         "ppp": 4,
+         "sog": 70,
+         "toi_s": 34639
+        },
+        "last5": {
+         "a": 2,
+         "g": 1,
+         "gp": 5,
+         "p": 3,
+         "ppp": 2,
+         "sog": 20,
+         "toi_s": 4926
+        },
+        "l5_point_games": 2,
+        "gp": 41,
+        "move": {
+         "ev": -1,
+         "pp": -1,
+         "new": false
+        }
+       },
+       {
+        "name": "Nick Foligno",
+        "jersey": 71,
+        "pos": "RW",
+        "slot": null,
+        "player_id": 8473422,
+        "dfo_id": 1081,
+        "gtd": false,
+        "injury": null,
+        "pp": null,
+        "pk": null,
+        "bias": null,
+        "season": {
+         "a": 3,
+         "g": 2,
+         "gp": 25,
+         "p": 5,
+         "ppp": 0,
+         "sog": 13,
+         "toi_s": 15620
+        },
+        "last5": {
+         "a": 0,
+         "g": 0,
+         "gp": 5,
+         "p": 0,
+         "ppp": 0,
+         "sog": 5,
+         "toi_s": 3065
+        },
+        "l5_point_games": 0,
+        "gp": 25,
+        "move": {
+         "ev": 0,
+         "pp": 0,
+         "new": false
         }
        }
       ]
@@ -41080,7 +41095,7 @@
         "l5_point_games": 1,
         "gp": 35,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -41118,7 +41133,7 @@
         "l5_point_games": 2,
         "gp": 41,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": -1,
          "new": false
         }
@@ -41390,7 +41405,7 @@
         "l5_point_games": 1,
         "gp": 35,
         "move": {
-         "ev": 0,
+         "ev": 1,
          "pp": 0,
          "new": false
         }
@@ -41525,19 +41540,19 @@
      ],
      "unit_ratings": {
       "d1": {
-       "rank": 11,
+       "rank": 12,
        "rating": 75.66983706046227
       },
       "d2": {
-       "rank": 11,
+       "rank": 12,
        "rating": 73.65198042712801
       },
       "d3": {
-       "rank": 19,
+       "rank": 18,
        "rating": 71.46397242247191
       },
       "d4": {
-       "rank": 2,
+       "rank": 1,
        "rating": 0
       },
       "f1": {
@@ -41545,16 +41560,16 @@
        "rating": 71.5629880288299
       },
       "f2": {
-       "rank": 24,
-       "rating": 72.19322908399022
+       "rank": 21,
+       "rating": 73.2334277150432
       },
       "f3": {
-       "rank": 25,
-       "rating": 67.7130507041415
+       "rank": 26,
+       "rating": 69.72127174936315
       },
       "f4": {
-       "rank": 11,
-       "rating": 72.11909834158611
+       "rank": 16,
+       "rating": 71.83086717076232
       },
       "g": {
        "rank": 21,
@@ -43950,7 +43965,7 @@
     "player_id": 8477451,
     "name": "Ryan Hartman",
     "pos": "C",
-    "line": 2
+    "line": 4
    },
    {
     "team": "MIN",
@@ -44220,25 +44235,6 @@
     "together_gp": 36,
     "rate": 0.639,
     "one_in": 2
-   },
-   {
-    "team": "MIN",
-    "opp": "PIT",
-    "home": false,
-    "game_id": "05",
-    "players": [
-     "Blake Coleman",
-     "Ryan Hartman"
-    ],
-    "ids": [
-     8476399,
-     8477451
-    ],
-    "line": 2,
-    "n": 2,
-    "together_gp": 11,
-    "rate": 0.182,
-    "one_in": 30
    }
   ],
   "teams": [
@@ -47227,9 +47223,9 @@
     "team": "MIN",
     "opp": "PIT",
     "home": false,
-    "source": "Joe Smith",
+    "source": "Michael Russo",
     "confirmed": true,
-    "as_of": "2026-12-31T18:01:19.318Z",
+    "as_of": "2027-01-01T22:40:55.674Z",
     "prev": {
      "date": "2026-12-28",
      "source": "Last Game (2026-12-26)",
@@ -47288,60 +47284,157 @@
     },
     "moves": [
      {
-      "name": "Blake Coleman",
-      "player_id": 8476399,
-      "pos": "LW",
+      "name": "Ryan Hartman",
+      "player_id": 8477451,
+      "pos": "C",
+      "sec": "F",
+      "to": 4,
+      "pp_to": 2,
+      "mates": [
+       "Lorenz",
+       "Foligno"
+      ],
+      "ppg": 0.46,
+      "kind": "down",
+      "from": 2,
+      "pp_from": 1,
+      "line_changed": true,
+      "impact": 0.672,
+      "seat_to": {
+       "pair_gp": 1,
+       "gp": 1,
+       "pg": null,
+       "share": null,
+       "who": []
+      },
+      "seat_from": {
+       "pair_gp": 5,
+       "gp": 5,
+       "pg": 0.8,
+       "share": 0.33,
+       "who": [
+        {
+         "name": "Ryan Hartman",
+         "gp": 5,
+         "pg": 0.8
+        }
+       ]
+      }
+     },
+     {
+      "name": "Danila Yurov",
+      "player_id": 8483525,
+      "pos": "C",
       "sec": "F",
       "to": 2,
       "pp_to": 2,
       "mates": [
-       "Hartman",
+       "Coleman",
        "Shabanov"
       ],
-      "ppg": 0.61,
+      "ppg": 0.4,
       "kind": "up",
       "from": 3,
       "pp_from": 2,
       "line_changed": true,
-      "impact": 0.503,
+      "impact": 0.476,
       "seat_to": {
-       "pair_gp": 14,
-       "gp": 12,
-       "pg": 0.42,
-       "share": 0.21,
+       "pair_gp": 8,
+       "gp": 8,
+       "pg": 0.62,
+       "share": 0.42,
+       "who": [
+        {
+         "name": "Ryan Hartman",
+         "gp": 6,
+         "pg": 0.67
+        },
+        {
+         "name": "Danila Yurov",
+         "gp": 2,
+         "pg": 0.5
+        }
+       ]
+      },
+      "seat_from": {
+       "pair_gp": 20,
+       "gp": 20,
+       "pg": 0.45,
+       "share": 0.3,
+       "who": [
+        {
+         "name": "Bobby Brink",
+         "gp": 17,
+         "pg": 0.53
+        },
+        {
+         "name": "Danila Yurov",
+         "gp": 3,
+         "pg": 0.0
+        }
+       ]
+      }
+     },
+     {
+      "name": "Marcus Foligno",
+      "player_id": 8475220,
+      "pos": "LW",
+      "sec": "F",
+      "to": 3,
+      "pp_to": null,
+      "mates": [
+       "McCarron",
+       "Brink"
+      ],
+      "ppg": 0.22,
+      "kind": "up",
+      "from": 4,
+      "pp_from": null,
+      "line_changed": true,
+      "impact": 0.468,
+      "seat_to": {
+       "pair_gp": 22,
+       "gp": 22,
+       "pg": 0.82,
+       "share": 0.49,
        "who": [
         {
          "name": "Blake Coleman",
-         "gp": 6,
-         "pg": 0.33
+         "gp": 17,
+         "pg": 0.88
         },
         {
-         "name": "Bobby Brink",
-         "gp": 5,
-         "pg": 0.6
+         "name": "Marcus Foligno",
+         "gp": 4,
+         "pg": 0.75
         },
         {
-         "name": "Kirill Kaprizov",
+         "name": "Yakov Trenin",
          "gp": 1,
          "pg": 0.0
         }
        ]
       },
       "seat_from": {
-       "pair_gp": 6,
-       "gp": 6,
-       "pg": 0.17,
+       "pair_gp": 10,
+       "gp": 10,
+       "pg": 0.1,
        "share": 0.33,
        "who": [
         {
          "name": "Marcus Foligno",
+         "gp": 5,
+         "pg": 0.2
+        },
+        {
+         "name": "Dylan Gambrell",
          "gp": 3,
          "pg": 0.0
         },
         {
-         "name": "Blake Coleman",
-         "gp": 3,
-         "pg": 0.33
+         "name": "Tyler Pitlick",
+         "gp": 2,
+         "pg": 0.0
         }
        ]
       }
@@ -47354,7 +47447,7 @@
       "to": 3,
       "pp_to": 2,
       "mates": [
-       "Yurov",
+       "Foligno",
        "McCarron"
       ],
       "ppg": 0.51,
@@ -47364,20 +47457,25 @@
       "line_changed": true,
       "impact": 0.458,
       "seat_to": {
-       "pair_gp": 6,
-       "gp": 6,
-       "pg": 0.17,
-       "share": 0.33,
+       "pair_gp": 10,
+       "gp": 10,
+       "pg": 0.6,
+       "share": 0.43,
        "who": [
         {
-         "name": "Marcus Foligno",
-         "gp": 3,
-         "pg": 0.0
+         "name": "Bobby Brink",
+         "gp": 4,
+         "pg": 1.0
         },
         {
-         "name": "Blake Coleman",
+         "name": "Danila Yurov",
          "gp": 3,
          "pg": 0.33
+        },
+        {
+         "name": "Nick Foligno",
+         "gp": 2,
+         "pg": 0.5
         }
        ]
       },
@@ -47406,46 +47504,63 @@
       }
      },
      {
-      "name": "Rieger Lorenz",
-      "player_id": 8483478,
-      "pos": "RW",
+      "name": "Blake Coleman",
+      "player_id": 8476399,
+      "pos": "LW",
       "sec": "F",
-      "to": 4,
-      "pp_to": null,
+      "to": 2,
+      "pp_to": 2,
       "mates": [
-       "Foligno",
-       "Foligno"
+       "Yurov",
+       "Shabanov"
       ],
-      "ppg": 0.29,
-      "kind": "new",
-      "from": null,
-      "pp_from": null,
+      "ppg": 0.61,
+      "kind": "up",
+      "from": 3,
+      "pp_from": 2,
       "line_changed": true,
-      "impact": 0.251,
+      "impact": 0.412,
       "seat_to": {
-       "pair_gp": 16,
-       "gp": 15,
-       "pg": 0.4,
-       "share": 0.46,
+       "pair_gp": 24,
+       "gp": 23,
+       "pg": 0.3,
+       "share": 0.24,
        "who": [
         {
-         "name": "Ryan Hartman",
-         "gp": 8,
-         "pg": 0.38
+         "name": "Yakov Trenin",
+         "gp": 19,
+         "pg": 0.26
         },
         {
-         "name": "Nico Sturm",
-         "gp": 5,
-         "pg": 0.2
-        },
-        {
-         "name": "Michael McCarron",
+         "name": "Blake Coleman",
          "gp": 2,
-         "pg": 1.0
+         "pg": 0.0
+        },
+        {
+         "name": "Kirill Kaprizov",
+         "gp": 1,
+         "pg": 2.0
         }
        ]
       },
-      "seat_from": null
+      "seat_from": {
+       "pair_gp": 6,
+       "gp": 6,
+       "pg": 0.17,
+       "share": 0.33,
+       "who": [
+        {
+         "name": "Marcus Foligno",
+         "gp": 3,
+         "pg": 0.0
+        },
+        {
+         "name": "Blake Coleman",
+         "gp": 3,
+         "pg": 0.33
+        }
+       ]
+      }
      },
      {
       "name": "Maxim Shabanov",
@@ -47456,7 +47571,7 @@
       "pp_to": 1,
       "mates": [
        "Coleman",
-       "Hartman"
+       "Yurov"
       ],
       "ppg": 0.6,
       "kind": "up",
@@ -47465,20 +47580,20 @@
       "line_changed": false,
       "impact": 0.243,
       "seat_to": {
-       "pair_gp": 11,
-       "gp": 11,
-       "pg": 0.45,
-       "share": 0.38,
+       "pair_gp": 5,
+       "gp": 5,
+       "pg": 0.2,
+       "share": 0.33,
        "who": [
         {
-         "name": "Maxim Shabanov",
-         "gp": 6,
-         "pg": 0.67
+         "name": "Michael McCarron",
+         "gp": 3,
+         "pg": 0.0
         },
         {
-         "name": "Bobby Brink",
-         "gp": 5,
-         "pg": 0.2
+         "name": "Maxim Shabanov",
+         "gp": 2,
+         "pg": 0.5
         }
        ]
       },
@@ -47507,53 +47622,41 @@
       }
      },
      {
-      "name": "Ryan Hartman",
-      "player_id": 8477451,
-      "pos": "C",
+      "name": "Rieger Lorenz",
+      "player_id": 8483478,
+      "pos": "LW",
       "sec": "F",
-      "to": 2,
-      "pp_to": 2,
+      "to": 4,
+      "pp_to": null,
       "mates": [
-       "Coleman",
-       "Shabanov"
+       "Hartman",
+       "Foligno"
       ],
-      "ppg": 0.46,
-      "kind": "down",
-      "from": 2,
-      "pp_from": 1,
-      "line_changed": false,
-      "impact": 0.18,
+      "ppg": 0.29,
+      "kind": "new",
+      "from": null,
+      "pp_from": null,
+      "line_changed": true,
+      "impact": 0.215,
       "seat_to": {
-       "pair_gp": 8,
-       "gp": 8,
-       "pg": 0.62,
-       "share": 0.42,
-       "who": [
-        {
-         "name": "Ryan Hartman",
-         "gp": 6,
-         "pg": 0.67
-        },
-        {
-         "name": "Danila Yurov",
-         "gp": 2,
-         "pg": 0.5
-        }
-       ]
-      },
-      "seat_from": {
-       "pair_gp": 5,
-       "gp": 5,
-       "pg": 0.8,
+       "pair_gp": 9,
+       "gp": 9,
+       "pg": 0.33,
        "share": 0.33,
        "who": [
         {
-         "name": "Ryan Hartman",
-         "gp": 5,
-         "pg": 0.8
+         "name": "Marcus Foligno",
+         "gp": 8,
+         "pg": 0.25
+        },
+        {
+         "name": "Rieger Lorenz",
+         "gp": 1,
+         "pg": 1.0
         }
        ]
-      }
+      },
+      "seat_from": null
      }
     ],
     "out": [
@@ -47621,18 +47724,18 @@
       "line": 2,
       "players": [
        "Blake Coleman",
-       "Ryan Hartman",
+       "Danila Yurov",
        "Maxim Shabanov"
       ],
-      "trio_gp": 6,
+      "trio_gp": 2,
       "core": [
-       "Ryan Hartman",
+       "Danila Yurov",
        "Maxim Shabanov"
       ],
-      "core_gp": 14,
-      "core_pg": 1.5,
-      "tag": "familiar",
-      "pg": 1.67,
+      "core_gp": 24,
+      "core_pg": 0.92,
+      "tag": "established",
+      "pg": 1.61,
       "pg_kind": "separately",
       "slot_pg": 1.44,
       "slot_rk": 24,
@@ -47642,11 +47745,11 @@
      {
       "line": 3,
       "players": [
-       "Danila Yurov",
+       "Marcus Foligno",
        "Michael McCarron",
        "Bobby Brink"
       ],
-      "trio_gp": 0,
+      "trio_gp": 4,
       "core": [
        "Michael McCarron",
        "Bobby Brink"
@@ -47654,7 +47757,7 @@
       "core_gp": 22,
       "core_pg": 0.86,
       "tag": "established",
-      "pg": 1.24,
+      "pg": 1.06,
       "pg_kind": "separately",
       "slot_pg": 1.2,
       "slot_rk": 19,
@@ -47664,19 +47767,19 @@
      {
       "line": 4,
       "players": [
-       "Marcus Foligno",
-       "Nick Foligno",
-       "Rieger Lorenz"
-      ],
-      "trio_gp": 0,
-      "core": [
-       "Marcus Foligno",
+       "Rieger Lorenz",
+       "Ryan Hartman",
        "Nick Foligno"
       ],
-      "core_gp": 16,
-      "core_pg": 0.5,
-      "tag": "established",
-      "pg": 0.71,
+      "trio_gp": 1,
+      "core": [
+       "Ryan Hartman",
+       "Nick Foligno"
+      ],
+      "core_gp": 9,
+      "core_pg": 0.67,
+      "tag": "familiar",
+      "pg": 0.95,
       "pg_kind": "separately",
       "slot_pg": 0.71,
       "slot_rk": 18,
