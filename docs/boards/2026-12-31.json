@@ -32682,7 +32682,7 @@
    ]
   }
  },
- "generated_utc": "2027-01-01T01:55:03.950504+00:00",
+ "generated_utc": "2027-01-01T02:00:13.502711+00:00",
  "lenses": {
   "point": "Point",
   "assist": "Assist",
@@ -52746,7 +52746,7 @@
    "id": "06",
    "game_id": 2026020647,
    "start_utc": "2026-12-31T23:00:00Z",
-   "status": "LIVE",
+   "status": "CRIT",
    "venue": "Rice-Eccles Stadium",
    "away": {
     "abbr": "COL",
@@ -60532,9 +60532,9 @@
     "record": "21-16-3",
     "b2b": false,
     "goalie": "Joonas Korpisalo",
-    "goalie_status": "Likely",
-    "goalie_news": "Korpisalo was the first goalie off the ice at New York's morning skate on Thursday.",
-    "goalie_source": "Vince Mercogliano",
+    "goalie_status": "Confirmed",
+    "goalie_news": "Korpisalo led the Rangers onto the ice for warmups.",
+    "goalie_source": "Mollie Walker",
     "sv": "0.893",
     "gaa": "3.15",
     "lineup_as_of": "2026-12-31T18:05:49.003Z",
@@ -60606,13 +60606,24 @@
     "goalie_source": "Bruce LeVine",
     "sv": "0.873",
     "gaa": "3.16",
-    "lineup_as_of": "2026-12-31T18:03:18.027Z",
-    "lineup_checked": "2026-12-31T23:03:07.856925+00:00",
+    "lineup_as_of": "2027-01-01T01:55:48.352Z",
+    "lineup_checked": "2027-01-01T02:00:07.820688+00:00",
     "lineup_stale": false,
     "ga_rk": 28,
     "gf_rk": 19,
     "ppga_rk": 31,
-    "late_changes": [],
+    "late_changes": [
+     {
+      "at": "2027-01-01T02:00:07.827367+00:00",
+      "kind": "in",
+      "text": "IN: Tyler Seguin (was IR) \u2192 L1, PP2"
+     },
+     {
+      "at": "2027-01-01T02:00:07.827367+00:00",
+      "kind": "out",
+      "text": "OUT: Arttu Hyry (was L1) \u2192 DTD"
+     }
+    ],
     "rates": {
      "gp": 38,
      "pp_gp": 38,
@@ -60652,10 +60663,10 @@
    },
    "markets": {
     "moneyline": {
-     "away": "-205",
-     "home": "+170",
+     "away": "-198",
+     "home": "+164",
      "provider": "Daily Faceoff",
-     "as_of": "2026-12-31T18:03:18.027Z"
+     "as_of": "2027-01-01T01:55:48.352Z"
     },
     "total": {
      "line": null,
@@ -60962,10 +60973,10 @@
       "prob": 0.281,
       "fair": "+255",
       "need": "+277",
-      "rationale": "D2 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 11 of 38 season",
+      "rationale": "D2 \u00b7 PP2 \u00b7 2 of L5 \u00b7 3 of L10 \u00b7 11 of 38 season",
       "player": "Nils Lundkvist",
       "team": "DAL",
-      "pp": null,
+      "pp": 2,
       "line": 2,
       "players": [
        8480878
@@ -60988,6 +60999,21 @@
       "sneaky": true
      },
      {
+      "selection": "Kyle Capobianco \u00b7 1+ assist",
+      "prob": 0.238,
+      "fair": "+321",
+      "need": "+346",
+      "rationale": "D4 \u00b7 2 of L5 \u00b7 2 of L10 \u00b7 2 of 12 season",
+      "player": "Kyle Capobianco",
+      "team": "DAL",
+      "pp": null,
+      "line": 4,
+      "players": [
+       8478476
+      ],
+      "sneaky": true
+     },
+     {
       "selection": "Colin Blackwell \u00b7 1+ assist",
       "prob": 0.227,
       "fair": "+340",
@@ -60999,21 +61025,6 @@
       "line": 3,
       "players": [
        8476278
-      ],
-      "sneaky": true
-     },
-     {
-      "selection": "Sean Durzi \u00b7 1+ assist",
-      "prob": 0.188,
-      "fair": "+433",
-      "need": "+465",
-      "rationale": "D3 \u00b7 PP2 \u00b7 2 of L5 \u00b7 2 of L10 \u00b7 7 of 32 season",
-      "player": "Sean Durzi",
-      "team": "NYR",
-      "pp": 2,
-      "line": 3,
-      "players": [
-       8480434
       ],
       "sneaky": true
      }
@@ -62823,11 +62834,11 @@
     },
     "home": {
      "team": "DAL",
-     "as_of": "2026-12-31T18:03:18.027Z",
-     "checked": "2026-12-31T23:03:07.856925+00:00",
+     "as_of": "2027-01-01T01:55:48.352Z",
+     "checked": "2027-01-01T02:00:07.820688+00:00",
      "stale": false,
      "source": "Robert Tiffin",
-     "updated_dfo": "2026-12-31T18:03:18.027Z",
+     "updated_dfo": "2027-01-01T01:55:48.352Z",
      "forwards": [
       [
        {
@@ -62837,7 +62848,7 @@
         "slot": null,
         "player_id": 8475794,
         "dfo_id": 139,
-        "gtd": true,
+        "gtd": false,
         "injury": null,
         "pp": 2,
         "pk": null,
@@ -62907,37 +62918,37 @@
         }
        },
        {
-        "name": "Arttu Hyry",
-        "jersey": 25,
+        "name": "Joel Kiviranta",
+        "jersey": 22,
         "pos": "RW",
         "slot": null,
-        "player_id": 8484938,
-        "dfo_id": 38114,
-        "gtd": true,
+        "player_id": 8481641,
+        "dfo_id": 31187,
+        "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": null,
         "pk": 1,
-        "bias": "A",
+        "bias": null,
         "season": {
-         "a": 6,
-         "g": 7,
-         "gp": 38,
-         "p": 13,
+         "a": 1,
+         "g": 4,
+         "gp": 30,
+         "p": 5,
          "ppp": 0,
-         "sog": 66,
-         "toi_s": 34106
+         "sog": 26,
+         "toi_s": 21009
         },
         "last5": {
          "a": 0,
-         "g": 0,
+         "g": 1,
          "gp": 5,
-         "p": 0,
+         "p": 1,
          "ppp": 0,
-         "sog": 8,
-         "toi_s": 5252
+         "sog": 7,
+         "toi_s": 4113
         },
-        "l5_point_games": 0,
-        "gp": 38,
+        "l5_point_games": 1,
+        "gp": 30,
         "move": {
          "ev": 0,
          "pp": 0,
@@ -63063,39 +63074,39 @@
       ],
       [
        {
-        "name": "Joel Kiviranta",
-        "jersey": 22,
+        "name": "Oskar Back",
+        "jersey": 10,
         "pos": "LW",
         "slot": null,
-        "player_id": 8481641,
-        "dfo_id": 31187,
+        "player_id": 8480840,
+        "dfo_id": 29109,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": 2,
-        "bias": null,
+        "bias": "A",
         "season": {
-         "a": 1,
-         "g": 4,
-         "gp": 30,
-         "p": 5,
+         "a": 3,
+         "g": 1,
+         "gp": 20,
+         "p": 4,
          "ppp": 0,
-         "sog": 26,
-         "toi_s": 21009
+         "sog": 17,
+         "toi_s": 14493
         },
         "last5": {
-         "a": 0,
+         "a": 1,
          "g": 1,
          "gp": 5,
-         "p": 1,
+         "p": 2,
          "ppp": 0,
-         "sog": 7,
-         "toi_s": 4113
+         "sog": 6,
+         "toi_s": 3959
         },
-        "l5_point_games": 1,
-        "gp": 30,
+        "l5_point_games": 2,
+        "gp": 20,
         "move": {
-         "ev": -1,
+         "ev": 0,
          "pp": 0,
          "new": false
         }
@@ -63217,47 +63228,9 @@
         }
        },
        {
-        "name": "Oskar Back",
-        "jersey": 10,
-        "pos": "C",
-        "slot": null,
-        "player_id": 8480840,
-        "dfo_id": 29109,
-        "gtd": false,
-        "injury": null,
-        "pp": null,
-        "pk": null,
-        "bias": "A",
-        "season": {
-         "a": 3,
-         "g": 1,
-         "gp": 20,
-         "p": 4,
-         "ppp": 0,
-         "sog": 17,
-         "toi_s": 14493
-        },
-        "last5": {
-         "a": 1,
-         "g": 1,
-         "gp": 5,
-         "p": 2,
-         "ppp": 0,
-         "sog": 6,
-         "toi_s": 3959
-        },
-        "l5_point_games": 2,
-        "gp": 20,
-        "move": {
-         "ev": -1,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
         "name": "Matthew Seminoff",
         "jersey": 43,
-        "pos": "RW",
+        "pos": "C",
         "slot": null,
         "player_id": 8483514,
         "dfo_id": 32796,
@@ -63421,7 +63394,7 @@
         "dfo_id": 4821,
         "gtd": false,
         "injury": null,
-        "pp": null,
+        "pp": 2,
         "pk": null,
         "bias": "A",
         "season": {
@@ -63446,7 +63419,7 @@
         "gp": 38,
         "move": {
          "ev": 0,
-         "pp": 0,
+         "pp": 1,
          "new": false
         }
        }
@@ -63813,25 +63786,25 @@
       ],
       [
        {
-        "name": "Arttu Hyry",
-        "jersey": 25,
+        "name": "David Perron",
+        "jersey": 16,
         "pos": null,
         "slot": 1,
-        "player_id": 8484938,
-        "dfo_id": 38114,
-        "gtd": true,
+        "player_id": 8474102,
+        "dfo_id": 1338,
+        "gtd": false,
         "injury": null,
         "pp": 2,
-        "pk": 1,
-        "bias": "A",
+        "pk": null,
+        "bias": null,
         "season": {
-         "a": 6,
-         "g": 7,
-         "gp": 38,
-         "p": 13,
+         "a": 1,
+         "g": 1,
+         "gp": 22,
+         "p": 2,
          "ppp": 0,
-         "sog": 66,
-         "toi_s": 34106
+         "sog": 24,
+         "toi_s": 15307
         },
         "last5": {
          "a": 0,
@@ -63840,12 +63813,12 @@
          "p": 0,
          "ppp": 0,
          "sog": 8,
-         "toi_s": 5252
+         "toi_s": 3941
         },
         "l5_point_games": 0,
-        "gp": 38,
+        "gp": 22,
         "move": {
-         "ev": 0,
+         "ev": -1,
          "pp": 0,
          "new": false
         }
@@ -63889,51 +63862,13 @@
         }
        },
        {
-        "name": "David Perron",
-        "jersey": 16,
-        "pos": null,
-        "slot": 3,
-        "player_id": 8474102,
-        "dfo_id": 1338,
-        "gtd": false,
-        "injury": null,
-        "pp": 2,
-        "pk": null,
-        "bias": null,
-        "season": {
-         "a": 1,
-         "g": 1,
-         "gp": 22,
-         "p": 2,
-         "ppp": 0,
-         "sog": 24,
-         "toi_s": 15307
-        },
-        "last5": {
-         "a": 0,
-         "g": 0,
-         "gp": 5,
-         "p": 0,
-         "ppp": 0,
-         "sog": 8,
-         "toi_s": 3941
-        },
-        "l5_point_games": 0,
-        "gp": 22,
-        "move": {
-         "ev": -1,
-         "pp": 0,
-         "new": false
-        }
-       },
-       {
         "name": "Tyler Seguin",
         "jersey": 91,
         "pos": null,
-        "slot": 4,
+        "slot": 3,
         "player_id": 8475794,
         "dfo_id": 139,
-        "gtd": true,
+        "gtd": false,
         "injury": null,
         "pp": 2,
         "pk": null,
@@ -63962,6 +63897,44 @@
          "ev": 0,
          "pp": 0,
          "new": true
+        }
+       },
+       {
+        "name": "Nils Lundkvist",
+        "jersey": 5,
+        "pos": null,
+        "slot": 4,
+        "player_id": 8480878,
+        "dfo_id": 4821,
+        "gtd": false,
+        "injury": null,
+        "pp": 2,
+        "pk": null,
+        "bias": "A",
+        "season": {
+         "a": 13,
+         "g": 2,
+         "gp": 38,
+         "p": 15,
+         "ppp": 0,
+         "sog": 33,
+         "toi_s": 41201
+        },
+        "last5": {
+         "a": 3,
+         "g": 0,
+         "gp": 5,
+         "p": 3,
+         "ppp": 0,
+         "sog": 2,
+         "toi_s": 4218
+        },
+        "l5_point_games": 2,
+        "gp": 38,
+        "move": {
+         "ev": 0,
+         "pp": 1,
+         "new": false
         }
        },
        {
@@ -64045,37 +64018,37 @@
         }
        },
        {
-        "name": "Arttu Hyry",
-        "jersey": 25,
+        "name": "Joel Kiviranta",
+        "jersey": 22,
         "pos": null,
         "slot": 2,
-        "player_id": 8484938,
-        "dfo_id": 38114,
-        "gtd": true,
+        "player_id": 8481641,
+        "dfo_id": 31187,
+        "gtd": false,
         "injury": null,
-        "pp": 2,
+        "pp": null,
         "pk": 1,
-        "bias": "A",
+        "bias": null,
         "season": {
-         "a": 6,
-         "g": 7,
-         "gp": 38,
-         "p": 13,
+         "a": 1,
+         "g": 4,
+         "gp": 30,
+         "p": 5,
          "ppp": 0,
-         "sog": 66,
-         "toi_s": 34106
+         "sog": 26,
+         "toi_s": 21009
         },
         "last5": {
          "a": 0,
-         "g": 0,
+         "g": 1,
          "gp": 5,
-         "p": 0,
+         "p": 1,
          "ppp": 0,
-         "sog": 8,
-         "toi_s": 5252
+         "sog": 7,
+         "toi_s": 4113
         },
-        "l5_point_games": 0,
-        "gp": 38,
+        "l5_point_games": 1,
+        "gp": 30,
         "move": {
          "ev": 0,
          "pp": 0,
@@ -64199,39 +64172,39 @@
         }
        },
        {
-        "name": "Joel Kiviranta",
-        "jersey": 22,
+        "name": "Oskar Back",
+        "jersey": 10,
         "pos": null,
         "slot": 2,
-        "player_id": 8481641,
-        "dfo_id": 31187,
+        "player_id": 8480840,
+        "dfo_id": 29109,
         "gtd": false,
         "injury": null,
         "pp": null,
         "pk": 2,
-        "bias": null,
+        "bias": "A",
         "season": {
-         "a": 1,
-         "g": 4,
-         "gp": 30,
-         "p": 5,
+         "a": 3,
+         "g": 1,
+         "gp": 20,
+         "p": 4,
          "ppp": 0,
-         "sog": 26,
-         "toi_s": 21009
+         "sog": 17,
+         "toi_s": 14493
         },
         "last5": {
-         "a": 0,
+         "a": 1,
          "g": 1,
          "gp": 5,
-         "p": 1,
+         "p": 2,
          "ppp": 0,
-         "sog": 7,
-         "toi_s": 4113
+         "sog": 6,
+         "toi_s": 3959
         },
-        "l5_point_games": 1,
-        "gp": 30,
+        "l5_point_games": 2,
+        "gp": 20,
         "move": {
-         "ev": -1,
+         "ev": 0,
          "pp": 0,
          "new": false
         }
@@ -64326,11 +64299,6 @@
        "news": "Rantanen (hand) has been placed on IR retroactive to December 22nd."
       },
       {
-       "player": "Tyler Seguin",
-       "status": "IR",
-       "news": "Seguin (lower body) will return on Thursday."
-      },
-      {
        "player": "Radek Faksa",
        "status": "IR",
        "news": "Faksa (lower-body) is considered month-to-month."
@@ -64361,19 +64329,19 @@
       },
       "d4": {
        "rank": 1,
-       "rating": 0
+       "rating": 72.15121200610001
       },
       "f1": {
-       "rank": 13,
-       "rating": 75.35243907956865
+       "rank": 17,
+       "rating": 74.6249721726799
       },
       "f2": {
        "rank": 7,
        "rating": 75.54804736087621
       },
       "f3": {
-       "rank": 16,
-       "rating": 72.3214760382998
+       "rank": 19,
+       "rating": 71.89719487799849
       },
       "f4": {
        "rank": 3,
@@ -64439,7 +64407,7 @@
       {
        "k": "weak_goalie",
        "tone": "bull",
-       "label": "Joonas Korpisalo in net for NYR: below-average track record (0.895, not yet confirmed)",
+       "label": "Joonas Korpisalo in net for NYR: below-average track record (0.895)",
        "team4": 3.5,
        "two": 2
       }
@@ -66502,13 +66470,13 @@
     "game_id": "08",
     "kind": "cold",
     "venue": "all",
-    "n": 7,
+    "n": 2,
     "g": 0,
     "a": 0,
-    "rate": 0.737,
-    "one_in": 8,
-    "player_id": 8484938,
-    "name": "Arttu Hyry",
+    "rate": 0.833,
+    "one_in": 1,
+    "player_id": 8481641,
+    "name": "Joel Kiviranta",
     "pos": "RW",
     "line": 1
    },
@@ -67323,9 +67291,11 @@
      ],
      "same": 1,
      "window": 2,
-     "tonight": "split",
+     "tonight": "out",
      "tonight_line": null,
-     "missing": []
+     "missing": [
+      "Arttu Hyry"
+     ]
     }
    ],
    "3": [
@@ -71465,7 +71435,7 @@
     "home": true,
     "source": "Robert Tiffin",
     "confirmed": true,
-    "as_of": "2026-12-31T18:03:18.027Z",
+    "as_of": "2027-01-01T01:55:48.352Z",
     "prev": {
      "date": "2026-12-29",
      "source": "Projected",
@@ -71531,118 +71501,22 @@
       "pp_to": 2,
       "mates": [
        "Hintz",
-       "Hyry"
+       "Kiviranta"
       ],
       "ppg": 0.39,
       "kind": "new",
       "from": null,
       "pp_from": null,
       "line_changed": true,
-      "impact": 0.978,
+      "impact": 0.828,
       "seat_to": {
-       "pair_gp": 15,
-       "gp": 12,
-       "pg": 1.25,
-       "share": 0.43,
-       "who": [
-        {
-         "name": "Jason Robertson",
-         "gp": 9,
-         "pg": 1.56
-        },
-        {
-         "name": "Joel Kiviranta",
-         "gp": 2,
-         "pg": 0.5
-        },
-        {
-         "name": "Jamie Benn",
-         "gp": 1,
-         "pg": 0.0
-        }
-       ]
+       "pair_gp": 3,
+       "gp": 2,
+       "pg": null,
+       "share": null,
+       "who": []
       },
       "seat_from": null
-     },
-     {
-      "name": "Joel Kiviranta",
-      "player_id": 8481641,
-      "pos": "LW",
-      "sec": "F",
-      "to": 3,
-      "pp_to": null,
-      "mates": [
-       "Steel",
-       "Blackwell"
-      ],
-      "ppg": 0.17,
-      "kind": "down",
-      "from": 1,
-      "pp_from": null,
-      "line_changed": true,
-      "impact": 0.696,
-      "seat_to": {
-       "pair_gp": 1,
-       "gp": 1,
-       "pg": null,
-       "share": null,
-       "who": []
-      },
-      "seat_from": {
-       "pair_gp": 15,
-       "gp": 12,
-       "pg": 1.25,
-       "share": 0.43,
-       "who": [
-        {
-         "name": "Jason Robertson",
-         "gp": 9,
-         "pg": 1.56
-        },
-        {
-         "name": "Joel Kiviranta",
-         "gp": 2,
-         "pg": 0.5
-        },
-        {
-         "name": "Jamie Benn",
-         "gp": 1,
-         "pg": 0.0
-        }
-       ]
-      }
-     },
-     {
-      "name": "Oskar Back",
-      "player_id": 8480840,
-      "pos": "C",
-      "sec": "F",
-      "to": 4,
-      "pp_to": null,
-      "mates": [
-       "Perron",
-       "Seminoff"
-      ],
-      "ppg": 0.2,
-      "kind": "down",
-      "from": 3,
-      "pp_from": null,
-      "line_changed": true,
-      "impact": 0.301,
-      "seat_to": {
-       "pair_gp": 0,
-       "gp": 0,
-       "pg": null,
-       "share": null,
-       "who": []
-      },
-      "seat_from": {
-       "pair_gp": 4,
-       "gp": 3,
-       "pg": null,
-       "share": null,
-       "who": []
-      }
      },
      {
       "name": "Colin Blackwell",
@@ -71652,7 +71526,7 @@
       "to": 3,
       "pp_to": null,
       "mates": [
-       "Kiviranta",
+       "Back",
        "Steel"
       ],
       "ppg": 0.17,
@@ -71662,8 +71536,8 @@
       "line_changed": true,
       "impact": 0.288,
       "seat_to": {
-       "pair_gp": 0,
-       "gp": 0,
+       "pair_gp": 1,
+       "gp": 1,
        "pg": null,
        "share": null,
        "who": []
@@ -71678,7 +71552,6 @@
       "to": 4,
       "pp_to": 2,
       "mates": [
-       "Back",
        "Seminoff"
       ],
       "ppg": 0.09,
@@ -71687,13 +71560,7 @@
       "pp_from": 2,
       "line_changed": true,
       "impact": 0.254,
-      "seat_to": {
-       "pair_gp": 0,
-       "gp": 0,
-       "pg": null,
-       "share": null,
-       "who": []
-      },
+      "seat_to": null,
       "seat_from": {
        "pair_gp": 1,
        "gp": 1,
@@ -71701,9 +71568,45 @@
        "share": null,
        "who": []
       }
+     },
+     {
+      "name": "Nils Lundkvist",
+      "player_id": 8480878,
+      "pos": "RD",
+      "sec": "D",
+      "to": 2,
+      "pp_to": 2,
+      "mates": [
+       "Harley"
+      ],
+      "ppg": 0.39,
+      "kind": "up",
+      "from": 2,
+      "pp_from": null,
+      "line_changed": false,
+      "impact": 0.027
      }
     ],
-    "out": [],
+    "out": [
+     {
+      "name": "Arttu Hyry",
+      "pos": "RW",
+      "sec": "F",
+      "from": 1,
+      "pp_from": 2,
+      "ppg": 0.35,
+      "status": "DTD",
+      "news": "Hyry (lower body) will be a game-time decision on Thursday.",
+      "impact": 0.79,
+      "seat_from": {
+       "pair_gp": 3,
+       "gp": 2,
+       "pg": null,
+       "share": null,
+       "who": []
+      }
+     }
+    ],
     "relabeled": [],
     "game_id": "08",
     "lines": [
@@ -71712,17 +71615,17 @@
       "players": [
        "Tyler Seguin",
        "Roope Hintz",
-       "Arttu Hyry"
+       "Joel Kiviranta"
       ],
       "trio_gp": 0,
       "core": [
-       "Roope Hintz",
-       "Arttu Hyry"
+       "Tyler Seguin",
+       "Roope Hintz"
       ],
-      "core_gp": 15,
-      "core_pg": 1.4,
-      "tag": "established",
-      "pg": 1.5,
+      "core_gp": 7,
+      "core_pg": 1.14,
+      "tag": "familiar",
+      "pg": 1.32,
       "pg_kind": "separately",
       "slot_pg": 2.61,
       "slot_rk": 10,
@@ -71754,19 +71657,19 @@
      {
       "line": 3,
       "players": [
-       "Joel Kiviranta",
+       "Oskar Back",
        "Sam Steel",
        "Colin Blackwell"
       ],
       "trio_gp": 0,
       "core": [
-       "Joel Kiviranta",
+       "Oskar Back",
        "Colin Blackwell"
       ],
-      "core_gp": 6,
-      "core_pg": 0.0,
+      "core_gp": 9,
+      "core_pg": 0.22,
       "tag": "familiar",
-      "pg": 0.51,
+      "pg": 0.55,
       "pg_kind": "separately",
       "slot_pg": 1.29,
       "slot_rk": 14,
@@ -71777,18 +71680,14 @@
       "line": 4,
       "players": [
        "David Perron",
-       "Oskar Back",
        "Matthew Seminoff"
       ],
       "trio_gp": 0,
-      "core": [
-       "David Perron",
-       "Oskar Back"
-      ],
-      "core_gp": 7,
-      "core_pg": 0.29,
-      "tag": "familiar",
-      "pg": 0.29,
+      "core": null,
+      "core_gp": 0,
+      "core_pg": null,
+      "tag": "new",
+      "pg": 0.09,
       "pg_kind": "separately",
       "slot_pg": 0.42,
       "slot_rk": 29,
